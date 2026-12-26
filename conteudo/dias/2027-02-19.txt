@@ -1,0 +1,280 @@
+== BLOCO esp | Revisão final: Código Penal e leis especiais
+fonte: cp | Código Penal, arts. 121 a 183 e 312 a 337-A
+fonte: lei10826 | Lei 10.826/2003, Estatuto do Desarmamento
+fonte: lei11343 | Lei 11.343/2006, Lei de Drogas
+fonte: lei11340 | Lei 11.340/2006, Lei Maria da Penha
+pontos: Crimes contra a pessoa; Patrimônio; Crimes funcionais; Crimes de particular; Armas; Drogas; Maria da Penha
+youtube: revisão crimes contra o patrimônio concurso; diferença concussão corrupção prevaricação; revisão Lei Maria da Penha guarda municipal
+---
+Hoje valem as **fichas de erros**. Cubra a coluna da direita, responda e confira. O que você acertar de primeira não precisa de nova leitura.
+## 1. Contra a pessoa
+| Pergunta | Crime |
+| Quis matar? | **Homicídio**, consumado ou tentado |
+| Quis ferir, e a morte veio sem querer? | **Lesão seguida de morte** |
+| Ofendeu com **fato** falso que é crime? | **Calúnia** |
+| Ofendeu com **fato** que atinge a reputação? | **Difamação** |
+| Xingou, sem fato? | **Injúria** |
+| Prometeu mal injusto e grave? | **Ameaça** |
+| Perseguiu **reiteradamente**? | **Perseguição** (147-A) |
+Lesão **grave**: incapacidade por mais de 30 dias, perigo de vida, **debilidade** permanente, aceleração do parto. **Gravíssima**: incapacidade permanente para o trabalho, doença incurável, **perda** ou inutilização, deformidade permanente, aborto.
+> [pegadinha] **Debilidade** é enfraquecimento: grave. **Perda ou inutilização** é resultado maior: gravíssima. “Gravíssima” é nome da doutrina; a lei descreve esses casos no § 2º do art. 129.
+**Domicílio**: a entrada sem consentimento é possível de dia com ordem judicial; e, a **qualquer hora**, em flagrante, desastre ou para prestar socorro, segundo a Constituição.
+## 2. Patrimônio
+| Como o agente obteve o bem? | Crime |
+| Subtraiu sem violência | **Furto** |
+| Subtraiu com violência ou grave ameaça | **Roubo** |
+| Forçou a vítima a **fazer** algo, para obter vantagem econômica | **Extorsão** |
+| Enganou a vítima, que **entregou** | **Estelionato** |
+| Já tinha posse legítima e resolveu ficar | **Apropriação indébita** |
+| Comprou ou recebeu produto de crime | **Receptação** |
+> [atualizacao] A Lei 15.397/2026 elevou penas de crimes patrimoniais. Em provas antigas, desconfie das penas de furto, roubo e receptação. Emprestar a conta bancária para movimentar dinheiro de crime também passou a constar do art. 171.
+? A vítima entrega o celular porque o golpista mostra um comprovante falso de pagamento. Furto ou estelionato?
+! **Estelionato**: ela entregou o bem porque foi enganada.
+## 3. Administração Pública
+| Verbo ou motivo | Crime |
+| **Apropriar-se**, desviar ou subtrair pelo cargo | **Peculato** |
+| **Exigir** vantagem | **Concussão** |
+| **Solicitar, receber, aceitar promessa** | **Corrupção passiva** |
+| Ceder a **pedido ou influência**, sem vantagem | Corrupção passiva privilegiada (317, § 2º) |
+| **Interesse ou sentimento pessoal** | **Prevaricação** |
+| Chefe tolera por **indulgência** | **Condescendência criminosa** |
+| Defender interesse privado perante a Administração | **Advocacia administrativa** |
+Do lado do particular: **violência ou ameaça** ao ato legal é **resistência**; descumprir ordem legal é **desobediência**; ofender é **desacato**; oferecer ou prometer vantagem é **corrupção ativa**.
+> [exemplo] Peculato **culposo**: reparar o dano **antes** da sentença irrecorrível extingue a punibilidade; **depois**, reduz a pena à **metade**. O benefício não vale para o peculato doloso.
+## 4. Armas e drogas
+- **Posse** (art. 12): arma permitida, em casa ou no trabalho do titular, sem registro.
+- **Porte** (art. 14): arma permitida, fora desses locais, sem autorização.
+- **Art. 16**: arma restrita, proibida ou com numeração suprimida, em qualquer lugar.
+- **Uso pessoal** (art. 28): advertência, serviços e curso; **não** há prisão como pena.
+- **Tráfico** (art. 33): também quando a entrega é gratuita.
+- **Associação** (art. 35): **duas** ou mais pessoas.
+A quantidade, sozinha, não define o destino da droga: a lei manda avaliar também local, circunstâncias, conduta e antecedentes. Para **maconha**, vale ainda a decisão do STF sobre uso pessoal, no Tema 506.
+## 5. Maria da Penha
+Três contextos (art. 5º): **unidade doméstica**, **família** e **relação íntima de afeto**, mesmo sem morar junto. Seis formas de violência: **física, psicológica, sexual, patrimonial, moral e vicária**.
+Descumprir medida protetiva é crime: **reclusão de 2 a 5 anos e multa**. O consentimento da vítima não revoga a decisão do juiz.
+> [caso] A equipe chega e encontra a mulher ferida. Primeiro protege e aciona socorro. Depois separa as partes, preserva vestígios, evita perguntas repetidas e encaminha à autoridade policial.
+? Namorados que nunca moraram juntos podem estar no âmbito da lei?
+! **Sim.** A relação íntima de afeto dispensa coabitação.
+## Resumo
+- Exigir: concussão. Solicitar: corrupção passiva. Sentimento pessoal: prevaricação.
+- Vítima entrega por engano: estelionato. Já tinha a posse: apropriação.
+- Debilidade: lesão grave. Perda: gravíssima.
+- Casa: posse. Rua: porte. Numeração suprimida: art. 16.
+- Entrega gratuita também pode ser tráfico.
+- Maria da Penha dispensa coabitação e inclui violência vicária.
+== BLOCO info | Informática: correção final dos erros frequentes
+fonte: https://cartilha.cert.br/ | CERT.br: Cartilha de Segurança para Internet
+fonte: https://support.microsoft.com/pt-br/windows | Microsoft: suporte do Windows
+pontos: Sistemas e arquivos; Aplicativos; Planilhas; Redes; Nuvem; E-mail e comunicação; Segurança
+youtube: revisão final informática concurso; diferença IaaS PaaS SaaS; tipos de malware concurso; fórmulas básicas Excel concurso
+---
+Refaça primeiro o que está no **caderno de erros**. Depois use os quadros para conferir pares que as bancas costumam trocar.
+## 1. Sistemas e arquivos
+| Windows 11 | Ação |
+| **Win + E** | Explorador de Arquivos |
+| **Win + L** | Bloqueia a tela |
+| **Alt + Tab** | Alterna janelas |
+| **Ctrl + Shift + Esc** | Gerenciador de Tarefas |
+| **Shift + Delete** | Exclui sem passar pela Lixeira |
+| **F2** | Renomeia |
+Ubuntu é uma **distribuição Linux**. No terminal, **ls** lista, **cd** muda de pasta, **cp** copia, **mv** move ou renomeia e **rm** remove. O Linux diferencia maiúsculas de minúsculas nos nomes de arquivos.
+? No Linux, “Escala.txt” e “escala.txt” podem existir na mesma pasta?
+! **Sim**, nos sistemas de arquivos usuais do Linux, que diferenciam maiúsculas e minúsculas.
+## 2. Aplicativos
+### Planilhas
+- Toda fórmula começa por **=**.
+- **Dois-pontos** indicam intervalo; **ponto e vírgula** separa argumentos.
+- **$** trava a parte que vem logo depois: em **B$2**, trava-se a linha.
+- Ordem: parênteses, potência, multiplicação e divisão, soma e subtração.
+> [passo] Para =SOMA(A1:A3)/2, com 4, 6 e 10: soma do intervalo = 20; dividido por 2 = **10**.
+### Textos e apresentações
+Word trabalha com **páginas** e seções; PowerPoint, com **slides**. **Transição** ocorre entre slides; **animação**, em objetos do slide. No Google Docs, o **histórico de versões** recupera estados anteriores.
+### Banco de dados
+**Tabela** reúne registros; **registro** é a linha; **campo** é a coluna; **chave primária** identifica cada registro sem repetição.
+## 3. Redes e Internet
+| Sigla | Função |
+| **DNS** | Traduz nome em endereço IP |
+| **DHCP** | Distribui configurações IP automaticamente |
+| **HTTPS** | Navegação com criptografia |
+| **SMTP** | Envio de e-mail |
+| **IMAP** | Leitura sincronizada no servidor |
+| **POP3** | Baixa mensagens para o computador |
+> [pegadinha] **HTTPS não garante** que o site seja honesto. Um site falso também pode usar conexão cifrada.
+**Cc** mostra os destinatários; **Cco** os oculta dos demais. O **Thunderbird** é cliente de e-mail. Já o **Skype**, ainda citado no edital, teve o serviço ao consumidor encerrado em maio de 2025; estude-o como exemplo de chamada e mensagem pela Internet.
+## 4. Nuvem
+| Modelo | O que você recebe | Exemplo de uso |
+| **IaaS** | Servidores, rede e armazenamento virtuais | Instalar o próprio sistema |
+| **PaaS** | Ambiente pronto para desenvolver | Publicar um aplicativo |
+| **SaaS** | Programa pronto | E-mail pelo navegador |
+Sincronizar **não** é o mesmo que fazer backup: a exclusão pode se repetir nos outros aparelhos.
+## 5. Segurança
+- **Vírus** depende de arquivo hospedeiro; **worm** se propaga pela rede.
+- **Trojan** finge ser útil; **spyware** espiona; **ransomware** bloqueia dados e cobra resgate.
+- **Phishing** engana a pessoa para obter dados.
+- **Firewall** controla tráfego; **antivírus** detecta e remove código malicioso.
+- **Confidencialidade** é sigilo; **integridade**, ausência de alteração indevida; **disponibilidade**, acesso quando necessário.
+? Um servidor recebe ligação de um “técnico” que pede o código enviado ao seu celular. O que fazer?
+! **Não informar.** É uma tentativa típica de engenharia social. Encerre e procure o canal oficial.
+## Resumo
+- Dois-pontos: intervalo. Ponto e vírgula: argumentos separados.
+- DNS traduz; DHCP distribui. SMTP envia; IMAP sincroniza.
+- IaaS infraestrutura; PaaS plataforma; SaaS programa pronto.
+- Firewall controla tráfego; antivírus combate malware.
+- HTTPS cifra a conexão, mas não atesta honestidade.
+== QUESTOES
+Q esp | Crimes contra a pessoa | A | Código Penal, art. 129, § 1º, III, e § 2º, III
+Em consequência de agressão dolosa, a vítima teve um dedo da mão amputado, mas conservou a função da mão, com força reduzida. Considerando a mão como o membro afetado, o resultado corresponde a
++ debilidade permanente de membro, lesão grave. :: Houve redução, sem perda da função da mão.
+- perda do membro, lesão gravíssima. :: A mão não foi perdida nem inutilizada.
+- lesão leve, pois ainda há movimento. :: A debilidade permanente qualifica a lesão.
+- lesão culposa, por não haver morte. :: O enunciado informa agressão dolosa.
+= Debilidade é enfraquecimento duradouro; perda ou inutilização representa resultado mais intenso.
+Q esp | Crimes contra a pessoa | M | Código Penal, art. 147-A
+Uma única mensagem ofensiva foi enviada a um ex-colega, sem novos contatos. Para o crime de perseguição, falta
++ a reiteração da conduta. :: O tipo exige perseguir reiteradamente.
+- o uso de arma. :: Arma é causa de aumento, não requisito.
+- a condição de mulher da vítima. :: Qualquer pessoa pode ser vítima.
+- o contato físico. :: A conduta admite qualquer meio.
+= O fato pode, conforme o conteúdo, configurar outro crime, mas não perseguição por ato isolado.
+Q esp | Patrimônio | A | Código Penal, art. 171, § 2º, VII
+Um homem cedeu sua conta bancária, de graça, para que por ela passasse dinheiro destinado a financiar atividade criminosa. Pela redação atual do Código Penal, a gratuidade
++ não afasta o crime de cessão de conta laranja. :: A lei pune a cessão gratuita ou onerosa.
+- afasta o crime, por falta de lucro. :: O pagamento não é exigido.
+- reduz a conduta a infração bancária. :: Há previsão penal expressa.
+- transforma o fato em peculato. :: O caso não envolve funcionário e bem do cargo.
+= A Lei 15.397/2026 incluiu a cessão de conta entre as condutas equiparadas ao estelionato.
+Q esp | Patrimônio | M | Código Penal, art. 168, § 1º, III
+Um técnico recebeu um computador para consertar e, já com o aparelho, decidiu vendê-lo e ficar com o dinheiro. O crime é
++ apropriação indébita, com aumento de um terço. :: Recebeu a coisa em razão da profissão.
+- roubo, porque o dono não consentiu. :: Não houve violência nem grave ameaça.
+- furto simples, porque a coisa é móvel. :: Ele já tinha a posse legítima.
+- receptação, porque houve venda. :: O bem não era produto de crime anterior.
+= A intenção de não devolver surgiu depois do recebimento lícito do aparelho.
+Q esp | Crimes funcionais | A | Código Penal, art. 312, §§ 2º e 3º
+Condenado definitivamente por peculato culposo, o servidor reparou todo o dano depois. A consequência legal é
++ a redução da pena pela metade. :: A reparação foi posterior à sentença irrecorrível.
+- a extinção da punibilidade. :: Exigiria reparação anterior à sentença irrecorrível.
+- o aumento da pena de um terço. :: Reparar o dano não agrava a pena.
+- a absolvição por falta de dolo. :: O crime é punido na forma culposa.
+= O momento da reparação define o efeito: antes extingue; depois reduz pela metade.
+Q esp | Crimes funcionais | A | Código Penal, art. 321
+Um servidor usou a influência do cargo para defender, em outro setor, o interesse de uma empresa em processo administrativo. Descobriu-se que o interesse era legítimo. A legitimidade
++ não exclui a advocacia administrativa. :: O caput alcança interesse privado, ainda que legítimo.
+- exclui qualquer crime. :: O interesse ilegítimo apenas aumenta a pena.
+- converte o fato em concussão. :: Não houve exigência de vantagem.
+- converte o fato em contrabando. :: Não houve entrada ou saída de mercadoria.
+= Se o interesse for ilegítimo, aplica-se a pena maior do parágrafo único.
+Q esp | Crimes de particular | A | Código Penal, art. 331
+Um homem publicou críticas duras à política de segurança do Município, sem ofender agente algum nem se dirigir a funcionário. Quanto ao desacato, a crítica
++ não o configura, por falta de ofensa a funcionário. :: O tipo exige desacatar funcionário na função ou em razão dela.
+- configura-o, pois toda crítica ao governo é crime. :: A crítica é protegida pela liberdade de expressão.
+- configura-o, se tiver muitas visualizações. :: O alcance não substitui o elemento do tipo.
+- configura-o somente quando o prefeito reclama. :: A reclamação não cria o crime.
+= Desacato exige menosprezo dirigido ao funcionário, no exercício da função ou em razão dela.
+Q esp | Desarmamento | A | Lei 10.826/2003, arts. 5º e 12
+O dono de uma padaria mantém no estabelecimento, do qual é titular, arma de uso permitido com registro válido. Ele não tem porte. A situação é
++ regular, pois o registro permite mantê-la nesse local. :: Art. 5º: local de trabalho do titular ou responsável.
+- crime de porte ilegal, por falta de autorização para a rua. :: A arma não saiu do local permitido.
+- crime de posse irregular, por estar fora da residência. :: O local de trabalho do titular também é admitido.
+- tráfico internacional de arma. :: Não houve entrada ou saída do país.
+= O registro permite manter a arma, mas não autoriza transportá-la consigo na via pública.
+Q esp | Drogas | A | Lei 11.343/2006, art. 33, § 2º
+Um homem convenceu o colega a usar droga, sem lhe fornecer a substância. A conduta prevista na lei é
++ induzir ou instigar ao uso, com pena própria. :: Art. 33, § 2º: detenção de 1 a 3 anos e multa.
+- tráfico do caput, com pena de 5 a 15 anos. :: Não houve fornecimento da droga.
+- porte para consumo pessoal. :: Ele não tinha droga para uso próprio.
+- associação para o tráfico. :: Não há união estável para traficar.
+= Induzir, instigar ou auxiliar alguém ao uso indevido tem tratamento mais brando que o tráfico.
+Q esp | Drogas | M | Lei 11.343/2006, art. 28, § 1º
+Quem cultiva plantas para preparar pequena quantidade de droga, destinada apenas ao próprio consumo, fica sujeito
++ às mesmas medidas do porte para consumo. :: Art. 28, § 1º.
+- à pena do tráfico, sem exceção. :: A finalidade e a pequena quantidade alteram o enquadramento.
+- à pena da associação criminosa. :: Não há associação no caso.
+- somente à perda da nacionalidade. :: A Lei de Drogas não prevê essa consequência.
+= Destino pessoal e pequena quantidade são elementos expressos do parágrafo.
+Q esp | Maria da Penha | A | Lei 11.340/2006, art. 7º, VI
+Um homem ameaça a mãe da ex-companheira com o objetivo de atingir a mulher. Entre as formas de violência previstas atualmente na Lei Maria da Penha, a conduta caracteriza violência
++ vicária. :: Atinge ascendente para alcançar a mulher.
+- patrimonial. :: Não há retenção ou destruição de bens.
+- moral. :: O enunciado não descreve calúnia, difamação ou injúria.
+- institucional. :: Não é uma das formas listadas no art. 7º.
+= A Lei 15.384/2026 incluiu a violência vicária, que também alcança filhos, dependentes e rede de apoio.
+Q esp | Maria da Penha | M | Lei 11.340/2006, art. 24-A
+A pena para o crime de descumprimento de medida protetiva de urgência é, atualmente, de
++ reclusão, de 2 a 5 anos, e multa. :: Redação dada pela Lei 14.994/2024.
+- detenção, de 3 meses a 2 anos. :: É a pena da redação anterior.
+- reclusão, de 12 a 30 anos. :: Não corresponde a esse crime.
+- multa, sem pena de prisão. :: A lei prevê reclusão.
+= Quando houver prisão em flagrante por esse crime, somente o juiz poderá conceder fiança.
+Q info | Planilhas | A |
+Em uma planilha, A1=2, A2=3 e A3=4. O resultado de =A1+A2*A3^2 é
++ 50. :: 4² = 16; 3 × 16 = 48; 2 + 48 = 50.
+- 80. :: Somaria antes de multiplicar.
+- 146. :: Multiplicaria antes de elevar ao quadrado e somaria 2.
+- 26. :: Trocaria a potência por multiplicação por 2.
+= A potência é calculada primeiro, depois a multiplicação e, por fim, a soma.
+Q info | Sistemas operacionais | M |
+No terminal do Ubuntu, o comando que move um arquivo e também pode ser usado para renomeá-lo é
++ mv :: Abreviação de “move”.
+- ls :: Lista o conteúdo da pasta.
+- cd :: Muda o diretório atual.
+- pwd :: Mostra o diretório atual.
+= Renomear equivale a mover o arquivo para outro nome dentro da mesma pasta.
+Q info | Windows | M |
+Um agente vai se afastar por alguns minutos e quer bloquear a tela do Windows 11, sem fechar os programas. O atalho é
++ Windows + L :: Bloqueia a sessão.
+- Windows + E :: Abre o Explorador de Arquivos.
+- Ctrl + Z :: Desfaz a última ação.
+- Alt + F4 :: Fecha a janela ativa.
+= Ao voltar, basta autenticar-se; os programas permanecem abertos.
+Q info | Correio eletrônico | A |
+Ao configurar um programa de e-mail, informou-se corretamente o servidor IMAP, mas o SMTP está errado. O efeito mais provável é
++ receber mensagens, mas não conseguir enviá-las. :: SMTP é responsável pelo envio.
+- enviar mensagens, mas não conseguir recebê-las. :: O IMAP, usado na leitura, está correto.
+- perder todas as mensagens do servidor. :: O erro de envio não apaga mensagens.
+- ficar sem acesso a qualquer site. :: Navegação não depende de SMTP.
+= Leitura e envio usam configurações distintas, por isso uma pode funcionar sem a outra.
+Q info | Segurança | A |
+Um programa oferecido como leitor de PDF funciona normalmente, mas instala em segredo uma porta de acesso remoto para o invasor. O programa é um exemplo de
++ cavalo de troia. :: Parece útil e executa ação oculta.
+- firewall. :: É recurso de proteção de tráfego.
+- cookie. :: É arquivo de dados usado por sites.
+- backup incremental. :: É cópia de segurança.
+= A porta instalada é um backdoor; o programa disfarçado que a introduziu é o trojan.
+Q info | Nuvem | M |
+Uma empresa aluga máquinas virtuais e instala nelas o sistema operacional e os programas que deseja. O modelo contratado é
++ IaaS. :: O provedor entrega infraestrutura.
+- SaaS. :: Entregaria o programa pronto.
+- PaaS. :: Entregaria o ambiente de desenvolvimento gerenciado.
+- DHCP. :: É serviço de rede, não modelo de nuvem.
+= A responsabilidade pelo sistema operacional do cliente é típica da infraestrutura como serviço.
+Q info | Banco de dados | A |
+Uma tabela de servidores tem as colunas matrícula, nome e setor. Cada linha com os dados de uma pessoa corresponde a um
++ registro. :: É o conjunto de dados de uma ocorrência da tabela.
+- campo. :: Corresponde à coluna.
+- relatório. :: É uma forma de apresentação dos dados.
+- navegador. :: É programa para acessar páginas.
+= Matrícula, nome e setor são campos; os dados completos de uma pessoa formam um registro.
+Q info | Segurança | M |
+Em um servidor da Prefeitura, um ataque sobrecarrega o serviço e impede que cidadãos acessem o portal. A propriedade da segurança atingida é principalmente a
++ disponibilidade. :: O serviço deixou de estar acessível.
+- confidencialidade. :: Não se informou vazamento de dados.
+- integridade. :: Não se informou alteração de dados.
+- irretratabilidade. :: Não se discute a autoria de uma ação.
+= Ataques de negação de serviço buscam tornar o recurso inacessível aos usuários.
+== CARDS
+esp | Debilidade x perda de membro? => Lesão grave x gravíssima.
+esp | Perseguição exige o quê? => Reiteração.
+esp | Ceder conta para dinheiro do crime, de graça? => Crime equiparado ao estelionato (art. 171, § 2º, VII).
+esp | Recebeu para consertar e vendeu? => Apropriação indébita, com aumento pela profissão.
+esp | Peculato culposo: reparou depois da sentença definitiva? => Pena reduzida pela metade.
+esp | Advocacia administrativa exige interesse ilegítimo? => Não. Ele apenas torna a pena maior.
+esp | Registro de arma permite andar com ela na rua? => Não. Para isso é preciso porte.
+esp | Seis formas de violência da Maria da Penha? => Física, psicológica, sexual, patrimonial, moral e vicária.
+esp | Descumprir medida protetiva: pena? => Reclusão de 2 a 5 anos e multa.
+info | =2+3*4^2? => 50.
+info | Comando Linux que move e renomeia? => mv.
+info | Recebe, mas não envia e-mail: verificar? => SMTP.
+info | Alugar máquina virtual: qual modelo? => IaaS.
+info | Linha e coluna de uma tabela de banco de dados? => Registro e campo.
+info | Site fora do ar por ataque: propriedade atingida? => Disponibilidade.

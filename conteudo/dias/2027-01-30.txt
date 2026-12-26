@@ -1,0 +1,340 @@
+== BLOCO esp | Convenção Americana sobre Direitos Humanos (Pacto de São José)
+fonte: cadh | Decreto 678/1992 e texto da Convenção
+fonte: cf88 | Constituição, art. 5º, LXII, LXVII e §§ 2º e 3º
+pontos: Datas e hierarquia; Vida e integridade; Liberdade pessoal; Garantias judiciais; Expressão, religião e reunião; Direitos que não se suspendem; Comissão; Corte; Petição individual
+youtube: pacto de são josé da costa rica resumo direitos; comissão e corte interamericana diferença; audiência de custódia convenção americana
+---
+A **Convenção Americana sobre Direitos Humanos** foi celebrada em **São José da Costa Rica, em 22/11/1969**. Daí o nome **Pacto de São José**. O Brasil aderiu em **25/09/1992** e a promulgou pelo **Decreto 678, de 06/11/1992**.
+| Item | Convenção Americana |
+| Sistema | **Regional**, da **OEA** |
+| Foco | Direitos **civis e políticos** |
+| Direitos sociais | Um artigo (**26**), de desenvolvimento **progressivo** |
+| Órgãos | **Comissão** e **Corte** |
+| Hierarquia no Brasil | **Supralegal**, segundo o STF |
+> [importante] **Supralegal** é acima da lei e abaixo da Constituição. Só tem valor de **emenda** o tratado de direitos humanos aprovado em cada Casa, em **dois turnos**, por **três quintos** (CF, art. 5º, § 3º). O Pacto não passou por esse rito.
+Deveres iniciais: **respeitar e garantir** os direitos, sem discriminação (art. 1º), e **adotar normas internas** para efetivá-los (art. 2º). “**Pessoa é todo ser humano**”: empresa não é titular, para esse efeito.
+## Vida e integridade (arts. 4º a 6º)
+**Vida**: protegida pela lei “e, **em geral**, desde o momento da **concepção**”. Ninguém será privado dela **arbitrariamente**.
+**Pena de morte**, nos países que a mantêm:
+- só pelos delitos **mais graves**, com sentença final e lei anterior;
+- **não** pode ser restabelecida em Estado que a aboliu;
+- **nunca** por crime **político** ou comum conexo;
+- não se impõe a quem era **menor de 18** ou **maior de 70** no momento do crime;
+- não se aplica a **gestante**.
+**Integridade** física, **psíquica e moral**: vedada a tortura; processados **separados** dos condenados, salvo circunstâncias excepcionais; pena não passa da pessoa; finalidade essencial da prisão: **reforma e readaptação social**.
+**Escravidão e servidão**: proibidas em todas as formas. Não são trabalho forçado: serviço militar, obrigação cívica normal, serviço em calamidade e trabalho normal do preso, sob controle público.
+> [pegadinha] O serviço do preso **não pode** ser posto à disposição de particulares, na redação da Convenção (art. 6º, 3, “a”).
+## Liberdade pessoal (art. 7º): o artigo da rua
+> [lei] Toda pessoa **detida ou retida** deve ser **informada das razões** da detenção, notificada **sem demora** da acusação e conduzida, **sem demora**, à presença de um **juiz** ou outra autoridade autorizada por lei a exercer funções judiciais.
+É a base da **audiência de custódia**. O tratado fala em “**sem demora**”; o prazo de **24 horas** vem do **CPP** (art. 310).
+> [pegadinha] “A Convenção exige apresentação em 24 horas” é **falso**. Ela não dá o número.
+**Dívida** (art. 7º, 7): ninguém é detido por dívida, exceto por **obrigação alimentar**. A Constituição cita também o depositário infiel, mas a **Súmula Vinculante 25** declara **ilícita** a prisão civil do depositário infiel, em qualquer modalidade de depósito.
+> [caso] Em abordagem, o guarda verifica mandado de prisão por pensão alimentícia. O mandado é cumprível: é a exceção. Se um comerciante pede que “leve preso” o cliente que não pagou a conta, não há prisão por dívida; o caso é civil, salvo indício de crime, como fraude.
+? Um detido pergunta por que está sendo levado. A equipe responde: “Na delegacia você descobre”. Que direito foi violado?
+! O de ser **informado das razões** da detenção (art. 7º, 4; e CF, art. 5º, LXIII e LXIV).
+## Garantias judiciais (art. 8º)
+- Juiz competente, independente, imparcial e **previamente** estabelecido por lei.
+- **Presunção de inocência** até a comprovação legal da culpa.
+- **Intérprete** gratuito.
+- Acusação comunicada de forma **prévia e pormenorizada**.
+- **Defensor** de escolha, com conversa **livre e particular**; ou fornecido pelo Estado, direito **irrenunciável**.
+- Não depor **contra si** nem se declarar culpado.
+- **Recorrer** a juiz ou tribunal superior.
+- Confissão só vale **sem coação de nenhuma natureza**.
+- Absolvido em definitivo **não** é processado de novo pelos **mesmos fatos**.
+- Processo penal **público**, com exceções.
+**Legalidade** (art. 9º): lei penal não retroage para prejudicar; a pena mais leve **beneficia**. **Erro judiciário** (art. 10): indenização a quem foi condenado em sentença definitiva.
+## Outras liberdades
+| Artigo | Regra |
+| 11 | Honra, dignidade, vida privada, domicílio e correspondência |
+| 12 | Religião: conservar, **mudar**, professar, em público ou em privado |
+| 13 | Expressão: **sem censura prévia**, mas com **responsabilidade ulterior** |
+| 14 | **Resposta** pelo mesmo órgão de difusão |
+| 15 | Reunião **pacífica e sem armas** |
+| 16 | Associação; admite restrições a militares e **policiais** |
+| 17 | Família; filhos iguais, dentro e fora do casamento |
+| 18 a 20 | Nome, proteção da criança e **nacionalidade** |
+| 21 | Propriedade, subordinada ao **interesse social** |
+| 22 | Circulação; vedadas expulsão de **nacional** e expulsão **coletiva** de estrangeiros |
+| 23 a 25 | Direitos políticos, igualdade e recurso **simples e rápido** |
+> [pegadinha] A Convenção admite, por lei, classificação prévia de **espetáculos públicos**, com o objetivo **exclusivo** de proteger moralmente a **infância e a adolescência**. Também manda proibir propaganda de **guerra** e apologia ao **ódio** que incite à discriminação ou à violência.
+## Emergência: o que nunca se suspende (art. 27)
+Em guerra, perigo público ou outra emergência, o Estado pode suspender certas obrigações, na **medida e pelo tempo estritamente necessários**, sem discriminação, informando os demais. **Não** se suspendem:
+**personalidade jurídica, vida, integridade, proibição da escravidão, legalidade penal, religião, família, nome, direitos da criança, nacionalidade e direitos políticos**, além das **garantias indispensáveis** para protegê-los.
+> [compare] No **PIDCP** (Decreto 592), a lista intocável é menor. Na Convenção Americana, estão também **família, nome, criança, nacionalidade** e **direitos políticos**.
+? Em emergência, liberdade de reunião e direito à integridade podem ser suspensos?
+! A **reunião**, sim, dentro dos limites. A **integridade**, nunca.
+## Comissão × Corte
+| | **Comissão** | **Corte** |
+| Composição | **7 membros** | **7 juízes** |
+| Mandato | **4 anos**, uma reeleição | **6 anos**, uma reeleição |
+| Natureza | Promove, investiga, **recomenda** | **Julga** e dá pareceres |
+| Quem aciona | **Pessoa, grupo ou ONG**; Estados, em condições próprias | Só **Estados Partes e a Comissão** |
+| Resultado | Relatório e recomendação | Sentença **definitiva e inapelável** |
+| Quórum | — | 5 juízes |
+O Brasil aceita a competência contenciosa da **Corte** desde **1998** (Decreto 4.463/2002), para fatos posteriores a 10/12/1998.
+### Requisitos da petição (art. 46)
+1. **Esgotar** os recursos internos.
+2. Apresentar em **6 meses** da notificação da decisão definitiva.
+3. Não haver **outro processo internacional** pendente sobre o caso.
+4. Identificar quem peticiona.
+Os dois primeiros são dispensados se **não há devido processo** no país, se o acesso foi **impedido** ou se há **demora injustificada**.
+> [compare] Foi a **demora injustificada** que permitiu a análise do caso Maria da Penha antes do fim do processo no Brasil.
+> [pegadinha] A sentença da Corte é inapelável, mas cabe pedido de **interpretação** em **90 dias** da notificação. Isso não reabre o julgamento.
+? Uma vítima quer levar seu caso **diretamente** à Corte. É possível?
+! Não. Ela apresenta petição à **Comissão**, que poderá submeter o caso à Corte.
+## Resumo
+- OEA, 1969; Decreto 678/1992; valor supralegal.
+- Detido: informado e levado sem demora ao juiz.
+- Dívida: só alimentos.
+- Sem censura prévia; responsabilidade posterior.
+- Vida, integridade, legalidade e direitos políticos não se suspendem.
+- Comissão: 7 membros, 4 anos. Corte: 7 juízes, 6 anos.
+- Pessoa vai à Comissão, após esgotar recursos, em 6 meses.
+== BLOCO mat | Estatística I: dados, tabelas e gráficos
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: População e amostra; Tipos de variável; Frequência absoluta, relativa e acumulada; Tabelas de dupla entrada; Gráficos de barras, linhas e setores; Histograma; Variação percentual; Gráficos enganosos
+youtube: frequência absoluta relativa e acumulada; interpretação de gráficos e tabelas concurso; gráfico de setores ângulo
+---
+## Palavras básicas
+- **População**: todos os elementos estudados.
+- **Amostra**: parte escolhida da população.
+- **Variável**: característica observada.
+| Variável | Tipo | Exemplo |
+| **Qualitativa nominal** | Categoria sem ordem | Bairro, tipo de ocorrência |
+| **Qualitativa ordinal** | Categoria com ordem | Escolaridade, gravidade |
+| **Quantitativa discreta** | Contagem | Número de chamados |
+| **Quantitativa contínua** | Medida | Tempo, altura |
+> [pegadinha] Nem todo número é variável quantitativa. **CEP** e número da viatura são **códigos**: não faz sentido calcular a média deles.
+## Tabela de frequências
+Uma base registrou 40 ocorrências numa semana:
+| Tipo | Absoluta | Relativa | Percentual | Acumulada |
+| Trânsito | 16 | 16/40 | 40% | 16 |
+| Perturbação | 10 | 10/40 | 25% | 26 |
+| Patrimônio | 8 | 8/40 | 20% | 34 |
+| Apoio social | 6 | 6/40 | 15% | 40 |
+| Total | 40 | 1 | 100% | |
+- **Absoluta**: quantas vezes ocorreu.
+- **Relativa**: parte ÷ total.
+- **Acumulada**: soma até aquela linha. Faz mais sentido quando há **ordem**.
+> [passo] Verificações: absolutas somam **o total**; percentuais somam **100%**; a última acumulada é **igual ao total**.
+? Na tabela, qual percentual **não** é de trânsito?
+! 100% − 40% = **60%**, ou 24 ocorrências.
+### Descobrir o total
+> [passo] “18 agentes são 30% do grupo.” Total = 18 ÷ 0,30 = **60**.
+### Tabela de dupla entrada
+| | Dia | Noite | Total |
+| Centro | 24 | 36 | 60 |
+| Bairros | 16 | 24 | 40 |
+| Total | 40 | 60 | 100 |
+Leia bem a **base** da pergunta:
+- Do **total**, quantos são do Centro à noite? 36/100 = **36%**.
+- **Entre os do Centro**, quantos são à noite? 36/60 = **60%**.
+- **Entre os da noite**, quantos são do Centro? 36/60 = **60%**.
+> [pegadinha] “Entre”, “dos que” e “daqueles” trocam o **denominador**. É o erro mais comum em tabela de dupla entrada.
+## Gráficos: qual usar?
+| Gráfico | Serve para |
+| **Barras ou colunas** | Comparar **categorias** |
+| **Linhas** | Mostrar **evolução no tempo** |
+| **Setores** (pizza) | Mostrar **partes de um todo** |
+| **Histograma** | Distribuir valores em **intervalos** (barras encostadas) |
+| **Pictograma** | Usar figuras; veja quanto vale **cada figura** |
+### Setores: 360° para 100%
+Regra de três: 100% ↔ 360°. Cada **1% vale 3,6°**.
+> [passo] 40% → 40 × 3,6 = **144°**. 25% → **90°**. 15% → **54°**.
+> [passo] Volta: um setor de 72° → 72 ÷ 360 = 0,20 = **20%**. Se o total é 150 pessoas, são **30**.
+? No gráfico, um setor de 108° representa 45 atendimentos. Qual é o total?
+! 108/360 = 30%. Total = 45 ÷ 0,3 = **150**.
+## Crescimento em gráfico
+**Variação absoluta** = final − inicial. **Variação percentual** = (final − inicial) ÷ **inicial**.
+| Mês | Jan | Fev | Mar | Abr |
+| Chamados | 80 | 100 | 90 | 117 |
+> [passo] Jan → fev: 20 ÷ 80 = **25%** de aumento.
+> [passo] Fev → mar: −10 ÷ 100 = **10%** de queda.
+> [passo] Mar → abr: 27 ÷ 90 = **30%** de aumento.
+> [pegadinha] A base é sempre o valor **inicial** daquela comparação. De 80 para 100 sobe 25%; de 100 para 80 cai **20%**.
+**Ponto percentual** é diferença **direta** entre percentuais. De 20% para 25%: aumento de **5 pontos percentuais**, ou de **25%** em termos relativos (5 ÷ 20).
+? O índice de resolução foi de 40% para 50%. Quanto subiu?
+! **10 pontos percentuais**; em termos relativos, **25%**.
+## Quando o gráfico engana
+1. **Eixo cortado**: começa em 95, e não em zero. Uma diferença pequena parece enorme.
+2. **Escala irregular**: intervalos diferentes com espaços iguais.
+3. **Base ausente**: “aumentou 100%”, mas foi de 1 para 2 casos.
+4. **Pizza que não soma 100%**.
+5. **Comparação injusta**: bairros com populações diferentes. Use **taxa**.
+> [passo] Taxa por 1.000 habitantes: bairro A, 30 casos em 6.000 → 30 ÷ 6.000 × 1.000 = **5**. Bairro B, 20 casos em 2.000 → **10**. O bairro A tem mais casos, mas o B tem taxa **maior**.
+> [caso] O comando quer decidir onde reforçar a ronda. Olhar só o total pode favorecer bairros populosos. O ideal é ver **total e taxa**, além do horário e do tipo de ocorrência.
+## Roteiro para qualquer gráfico
+1. Título e período.
+2. Eixos e **unidade** (milhares? %?).
+3. O que a pergunta quer: valor, diferença, percentual ou total.
+4. Qual é a **base**?
+5. Estime antes de calcular; elimine o absurdo.
+? Um gráfico em “milhares de reais” mostra a coluna de maio em 12,5. Quanto é?
+! **R$ 12.500,00**.
+## Resumo
+- Relativa = parte ÷ total.
+- Entre os... = novo denominador.
+- Linhas: tempo. Setores: partes do todo. Barras: categorias.
+- 1% = 3,6° no gráfico de setores.
+- Variação percentual divide pelo valor inicial.
+- Ponto percentual é diferença entre percentuais.
+== QUESTOES
+Q esp | CADH: origem e hierarquia | M | Decreto 678/1992; Constituição, art. 5º, § 3º
+Segundo o entendimento do STF, a Convenção Americana sobre Direitos Humanos tem, no Brasil, hierarquia
++ supralegal. :: Acima das leis e abaixo da Constituição.
+- de emenda constitucional. :: Não foi aprovada pelo rito do art. 5º, § 3º.
+- de lei municipal. :: É tratado incorporado pela União.
+- superior à Constituição. :: Nenhuma norma tem essa posição no sistema brasileiro.
+= Para valer como emenda, exige-se aprovação em dois turnos, por três quintos, em cada Casa.
+Q esp | CADH: origem e hierarquia | M | Decreto 678/1992
+O Pacto de São José da Costa Rica foi celebrado no âmbito
++ da OEA, em 1969. :: Sistema regional interamericano.
+- da ONU, em 1966. :: É a data dos dois Pactos Internacionais.
+- do Mercosul, em 1992. :: O ano é o da adesão brasileira.
+- da OIT, em 1948. :: Organização e ano incorretos.
+= O Brasil aderiu em setembro de 1992 e o promulgou em novembro.
+Q esp | CADH: direitos | A | Decreto 678/1992, Convenção, art. 7º, item 5
+A Convenção determina que a pessoa detida seja conduzida à presença de um juiz
++ sem demora. :: Expressão usada pelo tratado.
+- em 24 horas, conforme prazo fixado no próprio tratado. :: O número vem da lei processual brasileira.
+- em cinco dias úteis. :: Não existe tal prazo.
+- somente após a conclusão do inquérito. :: Contraria a apresentação rápida.
+= Essa previsão fundamenta a audiência de custódia.
+Q esp | CADH: direitos | M | Decreto 678/1992, Convenção, art. 7º, item 7; Súmula Vinculante 25
+A prisão civil por dívida, considerando a Convenção e a jurisprudência vinculante do STF, é admitida para
++ devedor de obrigação alimentar. :: Exceção do art. 7º, item 7.
+- depositário infiel. :: A Súmula Vinculante 25 a considera ilícita.
+- cliente que não paga conta de restaurante. :: Dívida comum não autoriza prisão.
+- contribuinte com imposto atrasado. :: O simples atraso é dívida, e não prisão civil.
+= É preciso mandado de autoridade judiciária competente.
+Q esp | CADH: direitos | A | Decreto 678/1992, Convenção, art. 4º
+Em relação à pena de morte, a Convenção estabelece que ela
++ não pode ser restabelecida nos Estados que a hajam abolido. :: Art. 4º, item 3.
+- pode ser aplicada por crimes políticos graves. :: É proibida para delitos políticos.
+- pode ser imposta a quem tinha 17 anos no crime. :: Vedada para menor de 18 na data do delito.
+- foi abolida em todos os Estados americanos. :: O texto regula os países que ainda a mantêm.
+= Também não se aplica à gestante nem se impõe ao maior de 70 anos.
+Q esp | CADH: direitos | M | Decreto 678/1992, Convenção, art. 13
+Quanto à liberdade de expressão, a regra da Convenção é
++ vedação da censura prévia, com responsabilidade posterior. :: Art. 13, item 2.
+- censura prévia de toda crítica a autoridade. :: Contraria a garantia do artigo.
+- liberdade absoluta, sem nenhuma responsabilidade. :: Há responsabilização ulterior, fixada em lei.
+- autorização obrigatória para publicar opinião. :: Seria forma de censura.
+= Espetáculos podem ter acesso regulado para proteger crianças e adolescentes.
+Q esp | CADH: suspensão | A | Decreto 678/1992, Convenção, art. 27
+Mesmo em guerra ou grave emergência, a Convenção Americana não autoriza suspender
++ os direitos políticos. :: Estão na lista do art. 27, item 2.
+- o direito de reunião. :: Não está na lista dos intocáveis.
+- a liberdade de circulação. :: Pode sofrer suspensão, nos limites da emergência.
+- a liberdade de associação. :: Não integra a lista protegida.
+= A lista inclui ainda vida, integridade, religião, família, nome, criança e nacionalidade.
+Q esp | CADH: órgãos | A | Decreto 678/1992, Convenção, arts. 34, 37, 52 e 54
+Assinale a comparação correta entre a Comissão e a Corte Interamericanas.
++ Ambas têm sete integrantes; os mandatos são de quatro e seis anos. :: Nessa ordem.
+- A Comissão tem sete membros, e a Corte, onze juízes. :: A Corte tem sete juízes.
+- Ambas têm mandato de quatro anos. :: O dos juízes é de seis.
+- Os mandatos são vitalícios nas duas. :: São temporários, com uma reeleição.
+= Na Comissão e na Corte, admite-se uma única reeleição.
+Q esp | CADH: órgãos | M | Decreto 678/1992, Convenção, art. 61, item 1
+Têm direito de submeter um caso à decisão da Corte Interamericana
++ os Estados Partes e a Comissão. :: Art. 61, item 1.
+- qualquer pessoa e qualquer município. :: A pessoa apresenta petição à Comissão.
+- somente as vítimas e seus advogados. :: Não têm acesso direto para iniciar o caso.
+- somente a Assembleia Geral da ONU. :: O sistema é o da OEA.
+= Antes, devem ser cumpridas as etapas do processo perante a Comissão.
+Q esp | CADH: petição | A | Decreto 678/1992, Convenção, art. 46
+A exigência de esgotar os recursos internos, para petição à Comissão, é dispensada quando há
++ demora injustificada na decisão dos recursos. :: Art. 46, item 2, “c”.
+- preferência da vítima pela via internacional. :: A preferência não basta.
+- publicação do caso na imprensa. :: A repercussão não dispensa o requisito.
+- processo pendente em outro órgão internacional. :: Ao contrário, isso impede a admissão.
+= Também se dispensa quando não há devido processo ou quando o acesso foi impedido.
+Q esp | CADH: petição | M | Decreto 678/1992, Convenção, art. 46, item 1, “b”
+Em regra, a petição à Comissão deve ser apresentada, a partir da notificação da decisão definitiva, no prazo de
++ seis meses. :: Art. 46, item 1, “b”.
+- noventa dias. :: É o prazo para pedir interpretação da sentença da Corte.
+- dois anos. :: Não é o prazo da Convenção.
+- trinta dias. :: Não é o prazo da Convenção.
+= O prazo pressupõe o esgotamento dos recursos do país.
+Q esp | CADH: atuação | A | Decreto 678/1992, Convenção, arts. 5º, 7º e 8º
+Suspeito detido em flagrante recebe ameaça para confessar durante a condução. De acordo com a Convenção,
++ a confissão obtida é inválida, e a integridade psíquica foi violada. :: Arts. 5º, item 1, e 8º, item 3.
+- a confissão é válida, se for verdadeira. :: A validade exige ausência de coação.
+- a confissão é válida, porque não houve lesão física. :: Coação psicológica também invalida.
+- a garantia só começa a valer diante do juiz. :: Os direitos existem desde a detenção.
+= A equipe deve informar as razões da detenção e o direito ao silêncio.
+Q mat | Variáveis | M |
+É exemplo de variável quantitativa contínua o
++ tempo de resposta a um chamado. :: É medido e admite valores fracionados.
+- número de chamados por dia. :: É contagem, portanto discreta.
+- bairro do chamado. :: É qualitativa nominal.
+- grau de urgência: baixo, médio ou alto. :: É qualitativa ordinal.
+= O que se conta é variável discreta; o que se mede é contínua.
+Q mat | Frequências | M |
+De 80 ocorrências, 28 envolveram trânsito. A frequência relativa percentual é
++ 35%. :: 28 ÷ 80 = 0,35.
+- 28%. :: Usou o número absoluto como percentual.
+- 52%. :: É o número das demais ocorrências, e não um percentual.
+- 65%. :: Corresponde às que não envolveram trânsito.
+= Frequência relativa é a parte dividida pelo total.
+Q mat | Frequências | A |
+Em uma equipe com 50 pessoas, há 20 mulheres, das quais 15 dirigem. Entre os homens, 21 dirigem. Dos que dirigem, a fração de mulheres é
++ 5/12. :: 15 em 36 = 5/12.
+- 3/4. :: É a parte das mulheres que dirigem.
+- 3/10. :: É a parte de mulheres que dirigem no total de 50.
+- 2/5. :: É a parte de mulheres no grupo inteiro.
+= “Dos que dirigem” define o denominador: 15 + 21 = 36.
+Q mat | Setores | M |
+Em um gráfico de setores, a categoria que representa 35% do total ocupa ângulo de
++ 126°. :: 35 × 3,6 = 126.
+- 35°. :: Confundiu percentual com grau.
+- 63°. :: Usou metade do círculo.
+- 105°. :: Multiplicou 35 por 3.
+= Cem por cento correspondem a 360 graus; logo, 1% vale 3,6 graus.
+Q mat | Setores | A |
+Em um gráfico de setores, o ângulo de 54° corresponde a 27 atendimentos. O total de atendimentos é
++ 180. :: 54/360 = 15%; 27 ÷ 0,15 = 180.
+- 160. :: Resultado de fração incorreta.
+- 200. :: Corresponderia a 13,5%.
+- 97. :: Resultado sem relação de proporção.
+= Também se resolve por regra de três: 54 está para 27 como 360 está para 180.
+Q mat | Variação | M |
+O número de chamados foi de 120 em maio e de 150 em junho. O aumento percentual foi de
++ 25%. :: 30 ÷ 120 = 0,25.
+- 20%. :: Dividiu por 150.
+- 30%. :: Usou a diferença como percentual.
+- 80%. :: Dividiu 120 por 150.
+= Divida sempre a variação pelo valor inicial, que é a base da comparação.
+Q mat | Variação | A |
+Um indicador passou de 30% para 36%. Está correto afirmar que ele subiu
++ 6 pontos percentuais, o que corresponde a 20%. :: 6 ÷ 30 = 0,20.
+- 6%, o que corresponde a 20 pontos percentuais. :: Os termos foram trocados.
+- 6 pontos percentuais, o que corresponde a 6%. :: A variação relativa é de 20%.
+- 36%, pois esse é o valor final. :: O valor final não é a variação.
+= Ponto percentual é a diferença direta entre duas porcentagens.
+Q mat | Interpretação | A |
+O bairro Norte teve 24 furtos e tem 8.000 moradores; o Sul teve 15 furtos e tem 3.000 moradores. Comparando as taxas por 1.000 moradores,
++ a do Sul é maior: 5 contra 3. :: 15/3 = 5 e 24/8 = 3.
+- a do Norte é maior: 24 contra 15. :: Comparou totais, e não taxas.
+- as duas são iguais. :: Os quocientes são diferentes.
+- a do Norte é maior: 8 contra 3. :: Comparou as populações em milhares.
+= A taxa elimina a distorção causada pela diferença de população.
+== CARDS
+esp | Pacto de São José: decreto? => Decreto 678/1992.
+esp | Hierarquia da Convenção Americana? => Supralegal.
+esp | Prazo da Convenção para levar o detido ao juiz? => “Sem demora”. As 24 horas vêm do CPP.
+esp | Única prisão civil por dívida admitida? => Por obrigação alimentar.
+esp | Expressão: censura prévia ou responsabilidade posterior? => Responsabilidade posterior.
+esp | Direitos políticos podem ser suspensos em emergência, pela Convenção? => Não.
+esp | Comissão: membros e mandato? => 7 membros, 4 anos.
+esp | Corte: juízes e mandato? => 7 juízes, 6 anos.
+esp | Quem leva caso à Corte? => Estados Partes e a Comissão.
+esp | Prazo para petição à Comissão? => 6 meses da notificação da decisão definitiva.
+esp | A sentença da Corte admite recurso? => Não. Só pedido de interpretação, em 90 dias.
+mat | Frequência relativa? => Parte dividida pelo total.
+mat | 1% em gráfico de setores? => 3,6 graus.
+mat | Variação percentual? => (Final − inicial) ÷ inicial.
+mat | De 20% para 25%: quantos pontos percentuais? => 5 pontos (25% em termos relativos).
+mat | Gráfico para evolução no tempo? => De linhas.
+mat | Contagem é variável de que tipo? => Quantitativa discreta.

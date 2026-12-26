@@ -1,0 +1,295 @@
+== BLOCO esp | CP, arts. 328 a 337-A: particular contra a Administração
+fonte: cp | Código Penal, arts. 328 a 337-A (com a LC 225/2026)
+pontos: Usurpação de função; Resistência, desobediência e desacato; Tráfico de influência e corrupção ativa; Descaminho e contrabando; Edital, livro e documento; Sonegação previdenciária
+youtube: resistência desobediência e desacato diferença; corrupção ativa e tráfico de influência; contrabando e descaminho diferença lei 13.008; crimes praticados por particular contra a administração
+---
+Ontem o autor era o servidor. Hoje, em regra, é o **particular**. Um funcionário também pode cometer esses crimes quando age **como particular**. São as ocorrências mais comuns no serviço de rua: resistência, desobediência e desacato.
+## Usurpação de função pública (328)
+Exercer, sem direito, função pública. Exige **praticar ato** da função; apenas dizer-se guarda, sem agir, não basta para este crime. Detenção, 3 meses a 2 anos, e multa. Se obtiver **vantagem**: reclusão, 2 a 5 anos, e multa.
+> [caso] Com colete comprado na internet, um homem para carros e “multa” motoristas, recebendo dinheiro. É usurpação com vantagem.
+## O trio da abordagem
+| Crime | O que faz | Violência ou ameaça? | Pena básica |
+| **Resistência** (329) | **Opõe-se à execução** de ato legal | **Sim**, contra o funcionário ou quem o auxilia | Detenção, 2 meses a 2 anos |
+| **Desobediência** (330) | **Não cumpre** ordem legal | **Não** | Detenção, 15 dias a 6 meses, e multa |
+| **Desacato** (331) | **Humilha, menospreza** o funcionário no exercício ou em razão da função | Pode haver ou não | Detenção, 6 meses a 2 anos, ou multa |
+> [importante] Os três exigem atenção à **legalidade**. Se o ato ou a ordem for **ilegal**, não há resistência nem desobediência.
+### Resistência
+- Só há crime com **violência ou ameaça**. Resistência **passiva** (sentar no chão, segurar no poste) não configura o art. 329; pode, conforme o caso, ser desobediência.
+- A ameaça **não precisa ser grave**: o tipo diz “ameaça”.
+- Protege também **quem auxilia** o funcionário.
+- Se o ato **não se executa** por causa da resistência: reclusão, 1 a 3 anos.
+- Responde também pela **violência** (lesão, por exemplo).
+### Desobediência
+Ordem **legal**, **clara**, dirigida a quem tem o **dever** de cumpri-la, por funcionário **competente**. Se a lei já prevê sanção administrativa ou civil para o descumprimento e **não ressalva** a pena criminal, a jurisprudência costuma afastar o crime.
+> [caso] Um motorista se nega a apresentar o documento do veículo. O Código de Trânsito tem infração própria; por isso, não se conclui automaticamente por desobediência.
+### Desacato
+- Basta a ofensa **no exercício** da função **ou em razão dela**. O funcionário deve estar **presente** (não se exige contato visual). Por telefone ou rede social, a tendência é **injúria** com aumento.
+- **Crítica** ao serviço, mesmo dura, não é desacato.
+- O STF julgou o crime **compatível** com a Constituição (**ADPF 496**).
+? “Essa fiscalização é péssima, vou reclamar na ouvidoria”, disse o cidadão ao agente. Houve desacato?
+! Não. É crítica e exercício do direito de reclamar. Desacato exige menosprezo à função pública ou ao agente nessa condição.
+## Influência e corrupção
+| Crime | Autor | Núcleo |
+| **Tráfico de influência** (332) | Particular que “**vende prestígio**” | Solicita, exige, cobra ou obtém vantagem **a pretexto de influir** em ato de **funcionário** |
+| **Corrupção ativa** (333) | Particular | **Oferece ou promete** vantagem **ao** funcionário |
+- **332**: reclusão, 2 a 5 anos, e multa; aumento de **metade** se insinua que a vantagem também é para o funcionário. Se o pretexto é influir em **juiz, jurado, membro do MP, perito ou testemunha**, o crime é **exploração de prestígio** (357), fora do intervalo do edital.
+- **333**: reclusão, 2 a 12 anos, e multa; aumento de **1/3** se o funcionário retarda, omite ou pratica ato com infração do dever.
+> [pegadinha] O art. 333 tem os verbos **oferecer e prometer**. **Não traz “dar”**. Quem apenas cede à **solicitação** do agente não se enquadra, em regra, no tipo. Oferecer dinheiro **depois** do ato, sem ajuste anterior, também não é corrupção ativa, pois falta o fim de determinar a conduta.
+## Descaminho e contrabando
+| Critério | **Descaminho** (334) | **Contrabando** (334-A) |
+| Mercadoria | **Permitida** | **Proibida** ou sem autorização exigida |
+| Conduta | **Iludir** o pagamento do tributo de entrada, saída ou consumo | Importar ou exportar |
+| Pena | Reclusão, 1 a 4 anos | Reclusão, 2 a 5 anos |
+Em ambos, pena em **dobro** no transporte **aéreo, marítimo ou fluvial**. Vender ou guardar para o comércio, conhecendo a origem ilícita, equipara-se. O comércio clandestino, até em **residência**, conta.
+> [exemplo] Perfumes permitidos trazidos sem pagar imposto: **descaminho**. Cigarro cuja importação é proibida: **contrabando**. O STJ e o STF admitem insignificância no descaminho até R$ 20 mil em tributo, em regra; no contrabando, a regra é não admitir, com exceção estreita do STJ para pequena quantidade de cigarros (Tema 1.143).
+Quem apura é a **polícia federal** (CF, art. 144, § 1º, II). O **funcionário** que facilita responde pelo art. 318.
+## Documentos, editais e concorrência
+- **335**: perturbar concorrência. Em licitações, valem hoje os tipos dos arts. **337-E a 337-P** (Lei 14.133/2021), fora do intervalo do edital.
+- **336**: **rasgar, inutilizar ou sujar edital** afixado por ordem de funcionário; **violar selo ou sinal**. Detenção, 1 mês a 1 ano, ou multa.
+- **337**: **subtrair ou inutilizar** livro oficial, processo ou documento sob custódia de funcionário. Reclusão, 2 a 5 anos.
+> [compare] Se quem extravia ou inutiliza é o **funcionário** que tem a guarda: art. **314**. Se é o **particular**: art. **337**.
+> [caso] O dono de um bar rompe o lacre de interdição colocado pela vigilância e reabre: art. 336.
+## Sonegação de contribuição previdenciária (337-A)
+**Suprimir ou reduzir** contribuição previdenciária por **omissão de informações**: empregados fora da folha, quantias não lançadas, receitas omitidas. Reclusão, 2 a 5 anos, e multa.
+- **Extingue** a punibilidade: **declarar e confessar** espontaneamente, **antes do início da ação fiscal**. O texto **não exige pagamento**.
+> [compare] **Apropriação indébita previdenciária** (168-A): **descontou e não repassou**; para extinguir a punibilidade, a lei pede declarar, confessar **e pagar**. **Sonegação** (337-A): **escondeu** o fato gerador.
+> [atualizacao] A **LC 225/2026** excluiu esse benefício para o **devedor contumaz** assim declarado em decisão administrativa definitiva e inscrito no Cadin.
+? Um cidadão diz ao guarda: “Te dou R$ 50 para esquecer isso”. O guarda recusa. Houve crime?
+! Sim, **corrupção ativa consumada**. Basta oferecer; a aceitação é desnecessária.
+## Resumo
+- Resistência: violência ou ameaça. Desobediência: descumpre sem violência. Desacato: menospreza.
+- Ordem ilegal não gera resistência nem desobediência.
+- Oferecer ou prometer ao agente: corrupção ativa. Vender influência: art. 332.
+- Permitida sem imposto: descaminho. Proibida: contrabando.
+- 314: funcionário que guarda. 337: particular.
+- 337-A: basta declarar e confessar antes da ação fiscal, salvo devedor contumaz.
+== BLOCO info | Microsoft Office e Google Workspace
+fonte: https://support.microsoft.com/pt-br/office | Suporte oficial do Microsoft Office
+fonte: https://support.google.com/docs | Ajuda oficial dos editores do Google
+pontos: Word: seleção, formatação e revisão; Excel: referências e funções; PowerPoint: slides e exibição; Google Docs, Planilhas e Apresentações; Compartilhamento e permissões; Banco de dados: conceitos
+youtube: Excel para concursos funções SE PROCV CONT.SE; referência absoluta e relativa Excel; Word quebra de seção controlar alterações; Google Workspace compartilhamento permissões concurso
+---
+Abra uma planilha vazia (Excel ou Google Planilhas) e reproduza os exemplos. O que você digita fixa melhor do que o que você lê.
+## Editores de texto
+**Word** (.docx) e **Google Documentos**.
+| Ação | Word em português | Observação |
+| Negrito / itálico / sublinhado | Ctrl+N / Ctrl+I / Ctrl+S | No Word em português, **Ctrl+S sublinha** |
+| Salvar | **Ctrl+B** | Em programas em inglês e no Google, Ctrl+S salva |
+| Selecionar tudo | Ctrl+T | No Google Documentos: Ctrl+A |
+| Localizar / substituir | Ctrl+L / Ctrl+U | |
+| Desfazer / refazer | Ctrl+Z / Ctrl+Y | |
+| Quebra de página | Ctrl+Enter | |
+Seleção com o mouse no Word: **duplo clique** na palavra; **triplo clique** no parágrafo; na margem esquerda, um clique seleciona a **linha**, dois o parágrafo, três o documento.
+- **Estilos** padronizam títulos e permitem **sumário automático**.
+- **Quebra de seção** permite orientação ou cabeçalho diferente em partes do documento.
+- **Controlar Alterações** (guia Revisão) registra edições para aceitar ou rejeitar. No Google: modo **Sugestões**.
+- **Pincel de Formatação** copia **formato**, não o texto.
+- **Mala direta** gera documentos personalizados a partir de lista (guia Correspondências).
+> [pegadinha] **Quebra de página** só inicia nova página. Para deixar **uma** página deitada (paisagem) no meio do documento, é preciso **quebra de seção**.
+## Planilhas
+**Excel** (.xlsx) e **Google Planilhas**. Toda fórmula começa por **=**. A célula é coluna + linha: **B3**.
+- **Dois-pontos** indicam intervalo: A1:A4 são quatro células.
+- **Ponto e vírgula** separa argumentos: A1;A4 são duas células.
+| Função | O que faz |
+| =SOMA(A1:A4) | Soma |
+| =MÉDIA(A1:A4) | Média (ignora células vazias e textos) |
+| =MÁXIMO / =MÍNIMO | Maior / menor |
+| =CONT.NÚM(A1:A9) | Conta **números** |
+| =CONT.VALORES(A1:A9) | Conta células **não vazias** |
+| =CONT.SE(A1:A9;">10") | Conta as que atendem ao critério |
+| =SOMASE(A1:A9;"Norte";B1:B9) | Soma B onde A é “Norte” |
+| =SE(A1>=7;"Aprovado";"Revisar") | Teste; verdadeiro; falso |
+| =PROCV(valor;tabela;coluna;0) | Procura na **1ª coluna** da tabela e traz a coluna indicada; 0 = exato |
+**Ordem**: parênteses, %, ^, × e ÷, + e −. =2+3*4 resulta 14.
+### Referências ao copiar
+| Tipo | Escrita | Ao copiar |
+| Relativa | A1 | Linha e coluna mudam |
+| Absoluta | $A$1 | Nada muda |
+| Mista | $A1 ou A$1 | Só muda o que não tem $ |
+> [passo] C1 contém =A1*$B$1. Copie C1 para C3 (duas linhas abaixo).
+> A1 é relativa: vira A3. $B$1 é absoluta: fica igual.
+> Resultado em C3: **=A3*$B$1**.
+**Erros**: #DIV/0! (divisão por zero); #REF! (referência inválida); #NOME? (nome não reconhecido); #N/D (não encontrado); ##### (coluna estreita).
+? A1=5, A2=vazia, A3=“falta”, A4=7. Quanto vale =MÉDIA(A1:A4)?
+! **6**. A função ignora a vazia e o texto: (5 + 7) ÷ 2.
+## Apresentações
+**PowerPoint** (.pptx) e **Google Apresentações**.
+- **F5**: do **início**. **Shift+F5**: do slide **atual**. **Ctrl+M**: novo slide.
+- **Transição**: efeito **entre slides**. **Animação**: efeito em **objetos** do slide.
+- **Slide mestre**: define o padrão de todos. **Modo do Apresentador**: mostra anotações só a quem apresenta.
+- **.ppsx** abre direto na apresentação.
+## Google Workspace
+Conjunto em **nuvem**: Gmail, Agenda, **Drive** (armazenamento), Documentos, Planilhas, Apresentações, **Formulários**, **Meet** (reuniões) e **Chat**. Salva **automaticamente**, guarda **histórico de versões** e permite edição simultânea.
+Permissões: **Leitor** (só vê), **Comentador** (vê e comenta), **Editor** (altera). Pode-se restringir a pessoas ou liberar por **link**. No Microsoft 365, o papel do Drive é do **OneDrive**, e o de reuniões, do **Teams**.
+> [caso] Para que a equipe opine sobre a escala sem mudar o conteúdo, compartilhe como **Comentador**.
+## Banco de dados: noções
+**Access** é o gerenciador de banco de dados do Office. **Tabela** guarda; **registro** é a linha; **campo** é a coluna; **chave primária** identifica o registro sem repetição; **consulta** filtra; **formulário** facilita a entrada; **relatório** apresenta para impressão. **SQL** é a linguagem usual: SELECT, INSERT, UPDATE, DELETE.
+? CPF, nome ou cidade: qual serve melhor como chave primária de um cadastro de pessoas?
+! **CPF**, por identificar uma só pessoa. Nome e cidade se repetem.
+## Resumo
+- Word em português: Ctrl+B salva, Ctrl+S sublinha, Ctrl+N é negrito.
+- Dois-pontos = intervalo; ponto e vírgula = separador.
+- $ trava linha ou coluna.
+- MÉDIA ignora vazias e textos.
+- Transição entre slides; animação em objetos.
+- Leitor, Comentador e Editor.
+== QUESTOES
+Q esp | Resistência, desobediência e desacato | M | CP, art. 329
+Ao ser legalmente conduzido, um homem deu chutes no agente para impedir a detenção, sem lhe causar lesão. O crime contra a Administração configurado é
++ resistência. :: Opôs-se à execução de ato legal mediante violência.
+- desobediência. :: Esse crime não envolve violência ou ameaça.
+- desacato. :: O objetivo foi impedir o ato, e não menosprezar a função.
+- usurpação de função pública. :: O autor não exerceu função alheia.
+= Violência ou ameaça para impedir ato legal: art. 329.
+Q esp | Resistência, desobediência e desacato | A | CP, arts. 329 e 330
+Durante desocupação ordenada legalmente, uma manifestante sentou-se no chão e se recusou a sair, sem ameaçar nem agredir ninguém. Quanto ao crime de resistência, a conduta
++ não o configura, pois faltam violência e ameaça. :: A oposição passiva não preenche o art. 329.
+- configura, pois todo descumprimento é resistência. :: O tipo exige violência ou ameaça.
+- configura, desde que a desocupação tenha sido impedida. :: O resultado só agrava quando há violência ou ameaça.
+- não o configura, pois só servidores podem praticá-lo. :: O autor típico é justamente o particular.
+= A recusa pacífica pode, em tese, ser analisada como desobediência.
+Q esp | Resistência, desobediência e desacato | M | CP, art. 331
+Irritado com uma notificação, um comerciante cuspiu na direção do fiscal e lhe disse palavras humilhantes, no local e por causa do serviço. O crime é de
++ desacato. :: Menosprezou funcionário no exercício e em razão da função.
+- calúnia. :: Não houve imputação falsa de crime.
+- desobediência. :: A conduta central não foi descumprir ordem.
+- tráfico de influência. :: Não se falou em vantagem para influir em ato.
+= A presença do funcionário e a ligação com a função distinguem o desacato da injúria comum.
+Q esp | Resistência, desobediência e desacato | A | CP, art. 330
+Um agente sem competência para isso mandou que um morador retirasse da própria casa uma faixa com crítica lícita à prefeitura. O morador não obedeceu. Em relação ao crime de desobediência, a recusa
++ não o configura, pois a ordem não era legal. :: O tipo exige ordem legal de funcionário competente.
+- o configura, pois ordem de agente público deve ser sempre cumprida. :: Não há dever de cumprir ordem ilegal.
+- o configura, se a ordem foi dada por escrito. :: A forma escrita não corrige a ilegalidade.
+- não o configura, pois o crime exige violência. :: A violência é elemento da resistência, não da desobediência.
+= A ausência de crime decorre da ilegalidade da ordem, e não da falta de violência.
+Q esp | Corrupção ativa e tráfico de influência | M | CP, art. 333
+Parado em fiscalização, um condutor ofereceu dinheiro ao agente para que não registrasse a infração. O agente recusou. A conduta do condutor é
++ corrupção ativa consumada. :: Basta oferecer ou prometer a vantagem.
+- corrupção ativa tentada. :: A recusa do agente não impede a consumação.
+- fato atípico, pois nada foi entregue. :: O tipo não exige a entrega.
+- concussão. :: É crime de funcionário que exige vantagem.
+= O crime se consuma quando a oferta chega ao conhecimento do funcionário.
+Q esp | Corrupção ativa e tráfico de influência | A | CP, art. 332
+Dizendo-se “amigo do chefe do setor de alvarás”, um homem cobrou R$ 800 de uma comerciante para apressar a licença, prometendo interceder. Ele cometeu
++ tráfico de influência. :: Cobrou vantagem a pretexto de influir em ato de funcionário.
+- corrupção ativa. :: Não ofereceu vantagem a funcionário; cobrou-a da comerciante.
+- advocacia administrativa. :: É crime de funcionário que se vale do cargo.
+- corrupção passiva. :: Ele não é funcionário nem agiu em razão de função.
+= A pena é aumentada da metade se insinuar que parte do dinheiro irá para o funcionário.
+Q esp | Corrupção ativa e tráfico de influência | A | CP, arts. 316 e 333
+Sob ameaça de interdição indevida, uma feirante entregou a quantia exigida por um fiscal corrupto. Quanto à feirante, é correto afirmar que
++ é vítima da concussão e não responde por corrupção ativa. :: Ela não ofereceu nem prometeu; cedeu a uma exigência.
+- responde por corrupção ativa, pois entregou dinheiro ao fiscal. :: O art. 333 tem os verbos oferecer e prometer.
+- responde por tráfico de influência. :: Não vendeu influência sobre ato de funcionário.
+- responde por concussão, em coautoria com o fiscal. :: Ela sofreu a exigência, não a praticou.
+= Exigência do agente transforma o particular em vítima.
+Q esp | Descaminho, contrabando e documentos | M | CP, arts. 334 e 334-A
+A diferença entre descaminho e contrabando está em que, no primeiro,
++ a mercadoria é permitida, e o agente ilude o pagamento do tributo. :: É o núcleo do art. 334.
+- a mercadoria é proibida, e o agente a introduz no país. :: É o conteúdo do contrabando.
+- o autor é necessariamente funcionário público. :: Para o funcionário que facilita há o art. 318.
+- a pena é maior que a prevista para o contrabando. :: A do descaminho é menor: 1 a 4 anos, contra 2 a 5.
+= Tributo iludido: descaminho. Proibição violada: contrabando.
+Q esp | Descaminho, contrabando e documentos | M | CP, art. 336
+Um comerciante rompeu o lacre oficial colocado na porta de seu estabelecimento interditado e voltou a funcionar. A violação do lacre configura crime de
++ inutilização de edital ou de sinal. :: O art. 336 inclui violar selo ou sinal empregado por ordem de funcionário.
+- dano qualificado ao patrimônio histórico. :: Não se trata de bem tombado.
+- subtração de documento público. :: Lacre não é livro oficial, processo ou documento.
+- resistência. :: Não houve violência nem ameaça a funcionário.
+= O tipo protege o edital afixado e também selos e sinais que identificam ou fecham objetos.
+Q esp | Descaminho, contrabando e documentos | A | CP, arts. 314 e 337
+Um advogado, examinando processo na repartição, escondeu e levou algumas folhas confiadas à custódia do servidor. A conduta amolda-se à
++ subtração ou inutilização de livro ou documento (art. 337). :: Particular que subtrai documento sob custódia de funcionário.
+- extravio ou sonegação de documento (art. 314). :: Tipo próprio do funcionário que tem a guarda em razão do cargo.
+- violação de sigilo funcional (art. 325). :: Exige agente que conheça o fato em razão do cargo.
+- prevaricação (art. 319). :: Também é crime de funcionário público.
+= Quem tinha a guarda praticou? 314. Um terceiro subtraiu? 337.
+Q esp | Sonegação previdenciária e usurpação | A | CP, art. 337-A, § 1º
+Um empregador omitiu empregados da folha para reduzir contribuição previdenciária. Antes do início da ação fiscal, declarou e confessou espontaneamente os valores e prestou as informações devidas. Não sendo devedor contumaz, sua punibilidade
++ é extinta, pois o dispositivo não menciona pagamento como condição. :: O § 1º exige declarar, confessar e prestar as informações.
+- só é extinta com o pagamento integral. :: O pagamento é exigido no art. 168-A, § 2º, e não aqui.
+- não é extinta, pois o crime já estava consumado. :: A lei prevê a extinção mesmo após a consumação.
+- é reduzida pela metade, como no peculato culposo. :: Trata-se de regra de outro crime.
+= Compare os arts. 168-A e 337-A: a palavra “pagamento” aparece apenas no primeiro.
+Q esp | Sonegação previdenciária e usurpação | M | CP, art. 328
+Usando uniforme semelhante ao da guarda, um homem abordou motoristas e realizou “vistorias”, sem obter vantagem. Ele praticou
++ usurpação de função pública. :: Exerceu atos próprios de função que não possuía.
+- desacato. :: Não ofendeu funcionário.
+- exercício funcional prolongado. :: Esse crime é de quem foi afastado e continua na função.
+- estelionato consumado. :: Não obteve vantagem ilícita.
+= Se obtivesse vantagem, a pena seria de reclusão, de 2 a 5 anos, e multa.
+Q info | Editores de texto | M | 
+No Microsoft Word em português, com configuração padrão, o atalho Ctrl+B serve para
++ salvar o documento. :: Na versão em português, B é usado para salvar.
+- aplicar negrito. :: Em português, o negrito é Ctrl+N.
+- localizar um texto. :: Localizar é Ctrl+L.
+- quebrar a página. :: A quebra de página é Ctrl+Enter.
+= Em programas em inglês, Ctrl+B é negrito (bold). A versão do programa importa.
+Q info | Editores de texto | A | 
+Em um relatório todo em orientação retrato, apenas a página de uma tabela larga deve ficar em paisagem. No Word, o recurso adequado é
++ inserir quebras de seção antes e depois da página. :: A orientação é propriedade da seção.
+- inserir somente quebras de página. :: Elas mudam de página, mas mantêm a configuração.
+- aplicar o Pincel de Formatação na tabela. :: Copia formatação de texto, não orientação de página.
+- ativar o controle de alterações. :: Registra edições, sem mudar a orientação.
+= Seções permitem margens, cabeçalhos e orientação próprios.
+Q info | Planilhas | M | 
+Em uma planilha, A1=4, A2=6, A3=8 e A4=10. O resultado de =SOMA(A1;A4)-MÉDIA(A2:A3) é
++ 7. :: A1 + A4 = 14; média de 6 e 8 é 7; 14 − 7 = 7.
+- 21. :: Interpreta A1;A4 como intervalo, somando 28.
+- 14. :: Esquece de subtrair a média.
+- 0. :: Subtrai a soma de A2 e A3 em vez da média.
+= Ponto e vírgula separa; dois-pontos formam intervalo.
+Q info | Planilhas | A | 
+A célula D2 contém a fórmula =B2*C$1. Ao copiá-la para E4, a fórmula resultante será
++ =C4*D$1 :: Uma coluna à direita e duas linhas abaixo; a linha 1 está travada.
+- =B4*C$1 :: Não atualiza as colunas, que são relativas.
+- =C4*D$3 :: A linha com $ não se altera.
+- =C2*D$1 :: Não atualiza a linha da primeira referência.
+= B→C e C→D (uma coluna); 2→4 (duas linhas). O $1 permanece.
+Q info | Planilhas | A | 
+Com A1=7, o resultado de =SE(A1>7;"Alto";SE(A1>=5;"Médio";"Baixo")) é
++ Médio. :: 7 não é maior que 7; no segundo teste, 7 ≥ 5 é verdadeiro.
+- Alto. :: Exigiria valor maior que 7.
+- Baixo. :: Só apareceria se o valor fosse menor que 5.
+- #VALOR! :: Não há erro de tipo na fórmula.
+= Avalie na ordem: o segundo SE só é lido porque o primeiro teste foi falso.
+Q info | Apresentações e Workspace | M | 
+No PowerPoint, para iniciar a apresentação a partir do slide que está sendo editado, usa-se
++ Shift+F5. :: Inicia do slide atual.
+- F5. :: Inicia do primeiro slide.
+- Ctrl+M. :: Insere um novo slide.
+- Esc. :: Encerra a apresentação.
+= F5 começa do início; o Shift muda para o slide atual.
+Q info | Apresentações e Workspace | M | 
+Uma coordenadora deseja que a equipe veja um arquivo do Google Documentos e deixe observações, sem alterar diretamente o texto. A permissão indicada é a de
++ comentador. :: Permite visualizar e comentar, sem editar.
+- leitor. :: Permite só visualizar.
+- editor. :: Permite modificar o conteúdo.
+- proprietário. :: Dá controle total sobre o arquivo.
+= Conceda sempre a menor permissão suficiente.
+Q info | Apresentações e Workspace | M | 
+Em um banco de dados de servidores, a matrícula, que não se repete, foi escolhida para identificar cada registro. Ela é a
++ chave primária. :: Identifica de modo único cada registro.
+- consulta. :: É a pesquisa feita sobre os dados.
+- tabela. :: É o conjunto de registros e campos.
+- referência mista. :: É conceito de planilha.
+= Registro é a linha; campo é a coluna; chave primária não admite repetição nem valor nulo.
+== CARDS
+esp | Resistência, desobediência e desacato? => Resistência: violência ou ameaça contra a execução de ato legal. Desobediência: descumprir ordem legal sem violência. Desacato: menosprezar o funcionário na função ou em razão dela.
+esp | Resistência passiva configura o art. 329? => Não. Faltam violência e ameaça.
+esp | O STF considera o desacato constitucional? => Sim (ADPF 496).
+esp | Verbos da corrupção ativa? => Oferecer e prometer vantagem indevida a funcionário público.
+esp | Tráfico de influência? => Obter ou cobrar vantagem a pretexto de influir em ato de funcionário público.
+esp | Descaminho x contrabando? => Descaminho: mercadoria permitida, tributo iludido (1 a 4 anos). Contrabando: mercadoria proibida (2 a 5 anos).
+esp | Pena em dobro no descaminho e no contrabando? => Transporte aéreo, marítimo ou fluvial.
+esp | Romper lacre oficial é qual crime? => Inutilização de edital ou de sinal (art. 336).
+esp | Art. 314 x art. 337? => 314: funcionário que tem a guarda. 337: particular que subtrai ou inutiliza.
+esp | 337-A: como se extingue a punibilidade? => Declarar e confessar espontaneamente antes da ação fiscal; não vale para devedor contumaz (LC 225/2026).
+esp | Usurpação de função com vantagem: pena? => Reclusão, 2 a 5 anos, e multa.
+info | Word em português: salvar, negrito, sublinhado? => Ctrl+B, Ctrl+N, Ctrl+S.
+info | A1:A4 x A1;A4? => Intervalo de quatro células; duas células.
+info | $A$1, $A1 e A$1? => Tudo travado; coluna travada; linha travada.
+info | CONT.NÚM x CONT.VALORES? => Conta números; conta células não vazias.
+info | Transição x animação? => Entre slides; em objetos do slide.
+info | F5 x Shift+F5? => Do início; do slide atual.
+info | Permissões no Google Drive? => Leitor, comentador e editor.

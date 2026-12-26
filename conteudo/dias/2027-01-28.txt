@@ -1,0 +1,297 @@
+== BLOCO esp | Convenção de Palermo: crime organizado transnacional
+fonte: palermo | Decreto 5.015/2004 e texto da Convenção
+fonte: https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12850.htm | Lei 12.850/2013, organizações criminosas
+fonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/Lei/L15358.htm | Lei 15.358/2026, facções criminosas
+pontos: Objetivo; Grupo criminoso organizado; Infração grave; Transnacionalidade; Quatro incriminações; Bloqueio e confisco; Extradição; Cooperação; Vítimas e testemunhas; Comparação com leis brasileiras
+youtube: convenção de palermo decreto 5015 2004 resumo; organização criminosa lei 12850 diferença convenção de palermo; cooperação jurídica internacional extradição
+---
+A **Convenção das Nações Unidas contra o Crime Organizado Transnacional** é chamada de **Convenção de Palermo**, cidade italiana em que foi aberta à assinatura. Foi adotada em **Nova York, em 15/11/2000**, e promulgada no Brasil pelo **Decreto 5.015, de 12/03/2004**.
+> [importante] **Objetivo** (art. 1º): **promover a cooperação** para prevenir e combater mais eficazmente a criminalidade organizada **transnacional**. Não é criar um tribunal nem uma polícia mundial.
+## Definições (art. 2º)
+> [lei] **Grupo criminoso organizado**: grupo **estruturado** de **três ou mais pessoas**, existente **há algum tempo** e atuando **concertadamente**, com o propósito de cometer uma ou mais infrações **graves** ou enunciadas na Convenção, para obter, direta ou indiretamente, **benefício econômico ou outro benefício material**.
+| Termo | Significado |
+| **Infração grave** | Pena privativa de liberdade com máximo **não inferior a 4 anos** |
+| **Grupo estruturado** | Não formado ao acaso para crime imediato; **dispensa** funções formais, continuidade na composição e estrutura elaborada |
+| **Produto do crime** | Bens que provêm, **direta ou indiretamente**, da infração |
+| **Bloqueio ou apreensão** | Proibição **temporária** de mover ou dispor de bens |
+| **Confisco** | Privação **definitiva**, por decisão de tribunal ou autoridade competente |
+| **Entrega vigiada** | Deixar passar remessa suspeita, **com conhecimento e controle** das autoridades, para investigar e identificar envolvidos |
+> [pegadinha] “Não inferior a 4 anos” **inclui** a pena máxima de exatamente 4 anos. Na lei brasileira, a exigência é “**superior** a 4”.
+### Três conceitos que não se misturam
+| | Palermo | Lei 12.850/2013 | Lei 15.358/2026 (facção) |
+| Pessoas | **3** ou mais | **4** ou mais | **3** ou mais |
+| Marca | Grupo estruturado, por algum tempo | Estrutura ordenada e **divisão de tarefas**, ainda que informal | Violência, ameaça ou coação para **controle territorial ou social**, intimidar ou atacar serviços essenciais |
+| Pena máxima dos crimes | **4 anos ou mais** | **Superior a 4**, ou caráter transnacional | Ligada aos crimes da própria lei |
+| Vantagem | Econômica ou material | De **qualquer natureza** | Não é elemento central |
+> [compare] Existe ainda a **associação criminosa** (CP, art. 288): **3 ou mais** pessoas, para o fim específico de cometer crimes. Na prova, veja **qual norma** o enunciado cita antes de responder o número.
+? Três pessoas atuam juntas em contrabando entre dois países. Podem ser “organização criminosa” pela Lei 12.850?
+! Pelo número, **não**: a lei exige **quatro**. Podem se enquadrar no conceito de **Palermo**, voltado à cooperação, e em outros crimes da lei brasileira.
+O tratado orienta e obriga o Estado, mas **não cria**, sozinho, crime ou pena no Brasil: isso depende de **lei** (CF, art. 5º, XXXIX).
+## Quando o crime é transnacional? (art. 3º)
+1. Cometido em **mais de um Estado**.
+2. Cometido em um só, mas com parte **substancial** da preparação, planejamento, direção ou controle em outro.
+3. Cometido em um só, com grupo que atua em **mais de um**.
+4. Cometido em um só, com **efeitos substanciais** em outro.
+> [caso] Um golpe é praticado apenas no Brasil, mas o comando e as contas ficam em outro país. É transnacional pela hipótese **2**. Não é preciso que alguém cruze a fronteira.
+**Soberania** (art. 4º): nenhum Estado pode agir com sua autoridade no território de outro sem permissão. Cooperação **não** é invasão.
+## O que os Estados devem incriminar
+- **Participação** em grupo criminoso organizado (art. 5º).
+- **Lavagem** do produto do crime (art. 6º).
+- **Corrupção**, ativa e passiva (art. 8º).
+- **Obstrução à justiça** (art. 23): força, ameaça ou vantagem para obter falso testemunho ou atrapalhar agentes.
+> [exemplo] Memorize **PLaCO**: **P**articipação, **L**avagem, **C**orrupção, **O**bstrução.
+**Pessoas jurídicas** (art. 10) devem poder responder, de forma **penal, civil ou administrativa**, sem excluir as pessoas físicas que agiram.
+### Medidas contra a lavagem (art. 7º)
+Controle de bancos e outras instituições; **identificação de clientes**; registro das operações; comunicação de **operações suspeitas**; unidade de inteligência financeira. No Brasil, esse papel é do **Coaf**.
+## Bens, extradição e provas
+- **Confisco** (art. 12): produto do crime, bens de valor equivalente e instrumentos. O **sigilo bancário não** pode ser usado para recusar. Protegem-se **terceiros de boa-fé**.
+- **Restituição**: bens confiscados podem ser usados para **indenizar vítimas** ou devolver a legítimos donos.
+- **Extradição** (art. 16): se o Estado recusar **só porque a pessoa é sua nacional**, deve submeter o caso às próprias autoridades. Em latim: *aut dedere aut judicare*, “ou entrega, ou julga”.
+- Não há obrigação de extraditar se houver razões sérias de **perseguição** por sexo, raça, religião, nacionalidade, origem étnica ou opinião política.
+- Não se recusa **unicamente** por envolver **questões fiscais**.
+- **Assistência judiciária** (art. 18): depoimentos, buscas, documentos e provas entre Estados. Sigilo bancário não é motivo de recusa; **falta de dupla incriminação** pode ser.
+> [compare] No Brasil, o **nato nunca** é extraditado. O **naturalizado**, por crime comum **anterior** à naturalização ou envolvimento comprovado com **tráfico** de drogas (CF, art. 5º, LI).
+### Técnicas especiais (art. 20)
+**Entrega vigiada**, vigilância eletrônica e **operações de infiltração**, nos limites do direito interno. No Brasil, a Lei 12.850 exige controles próprios, e a infiltração de agentes é tarefa de **polícia** em investigação, com **autorização judicial**. O guarda municipal **não** se infiltra por conta própria.
+## Pessoas protegidas
+**Testemunhas** (art. 24): proteção contra represálias, novo domicílio, sigilo, depoimento por **vídeo**. Alcança familiares e pessoas próximas, quando necessário.
+**Vítimas** (art. 25): assistência, proteção, **reparação** e chance de apresentar suas opiniões, sem prejudicar a defesa.
+**Colaboradores** (art. 26): Estados podem prever redução de pena ou imunidade para quem coopera de forma **substancial**.
+### Os protocolos
+São textos **adicionais**, com decretos próprios de 2004:
+| Protocolo | Decreto |
+| **Migrantes** (contrabando de pessoas) | 5.016 |
+| **Tráfico de pessoas**, em especial mulheres e crianças | 5.017 |
+| **Armas de fogo** (2001) | 5.941, de 2006 |
+> [pegadinha] **Contrabando de migrantes** é promover **entrada ilegal** em país, em troca de vantagem. **Tráfico de pessoas** exige finalidade de **exploração**. Pode ocorrer sem cruzar fronteira.
+> [caso] Em revista de rotina, após fundada suspeita, a guarnição encontra dezenas de cartões de outros países e lista de pagamentos no exterior. O que fazer? **Preservar** o material, conduzir à delegacia e relatar com detalhes. Não abrir celulares nem “seguir a rede” sozinho: a prova pode ser perdida ou anulada.
+? Qual é a diferença entre bloqueio e confisco?
+! Bloqueio é **temporário**, para impedir que o bem suma. Confisco é **definitivo**.
+## Resumo
+- Decreto 5.015/2004; objetivo: **cooperação**.
+- 3 ou mais pessoas; pena máxima de 4 anos ou mais; benefício material.
+- Lei 12.850: 4 ou mais; pena superior a 4.
+- Quatro hipóteses de transnacionalidade.
+- Participação, lavagem, corrupção e obstrução.
+- Sigilo bancário não impede confisco nem cooperação.
+- Não extraditou o nacional? Submete a julgamento.
+== BLOCO port | Colocação pronominal
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Próclise, mesóclise e ênclise; Palavras atrativas; Início de frase; Futuro; Particípio; Locuções verbais; Formas lo, no; Uso brasileiro e norma-padrão
+youtube: colocação pronominal próclise ênclise mesóclise; palavras atrativas próclise; colocação pronominal nas locuções verbais
+---
+O pronome oblíquo **átono** (*me, te, se, o, a, lhe, nos, vos, os, as, lhes*) não fica solto: apoia-se no verbo.
+| Posição | Nome | Exemplo |
+| Antes | **Próclise** | *Não **me** avisaram.* |
+| No meio | **Mesóclise** | *Avisar-**me**-ão.* |
+| Depois | **Ênclise** | *Avisaram-**me**.* |
+> [passo] Decida em ordem: **1.** Há palavra que atrai? Próclise. **2.** O verbo está no futuro? Mesóclise, se nada atrai e a posição for inicial. **3.** Senão, ênclise no início da frase.
+## Quando a próclise é obrigatória
+1. **Negação**: *não, nunca, jamais, ninguém, nada, nem*. *Ninguém **se** feriu.*
+2. **Advérbios** sem vírgula depois: *aqui, já, sempre, ontem, talvez, bem*. *Já **lhe** disse.*
+3. **Relativos**: *que, quem, qual, onde, cujo*. *O guarda que **me** ajudou.*
+4. **Conjunções subordinativas**: *que, se, quando, porque, embora, conforme*. *Quando **o** vi, parei.*
+5. **Indefinidos**: *alguém, todos, tudo, poucos*. *Tudo **se** resolveu.*
+6. **Demonstrativos neutros**: *isso, isto, aquilo*. *Isso **me** preocupa.*
+7. Frases **interrogativas**, **exclamativas** e **optativas**: *Quem **te** chamou? Deus **o** proteja!*
+8. ***Em* + gerúndio**: *Em **se** tratando de criança, a prioridade é absoluta.*
+> [pegadinha] A **vírgula** depois do advérbio quebra a atração: *Aqui **se** trabalha.* Mas: *Aqui, trabalha-**se**.*
+> [exemplo] A atração continua mesmo com palavras no meio: *O cidadão que ontem à noite **se** apresentou...*
+? “O agente que apresentou-se ao comando foi elogiado.” Corrija.
+! *O agente que **se** apresentou ao comando foi elogiado.* O relativo “que” atrai.
+## Quando a ênclise aparece
+- **Início de frase** ou depois de pausa: *Informaram-**me** o horário.* A norma-padrão evita começar com pronome átono.
+- **Imperativo afirmativo**: *Afaste-**se** da pista.* No **negativo**, próclise: *Não **se** afaste.*
+- **Gerúndio** sem “em”: *Saiu, deixando-**nos** a chave.*
+- **Infinitivo** impessoal: *É preciso ouvi-**la**.* Com palavra que atrai, as duas formas são aceitas: *para não **a** ouvir / para não ouvi-**la***.
+> [compare] No Brasil, a fala prefere próclise até no começo: “*Me empresta a caneta*”. É natural na conversa. Em **relatório** e em **prova** que pede norma-padrão, escreva *Empreste-**me***.
+## Mesóclise: só com futuro
+Vale para o **futuro do presente** (*farei*) e o **futuro do pretérito** (*faria*), quando **nada** atrai.
+- *Entregar-**lhe**-ei o relatório.*
+- *Realizar-**se**-ia a reunião.*
+Com atração: *Não **lhe** entregarei.* E **nunca** há ênclise a futuro: *entregarei-lhe* está errado.
+> [passo] Como montar: *entregarei* → *entregar* + *lhe* + *ei*. Com “o”: *entregar* + *o* + *ei* → *entregá-**lo**-ei*.
+Para evitar a mesóclise num texto moderno, ponha o **sujeito** antes: *Eu **lhe** entregarei o relatório.*
+## Particípio não aceita ênclise
+*Tinham **me** avisado*, *tinham-**me** avisado*, *não **me** tinham avisado*. Nunca: *tinham avisado-me*.
+## Locuções verbais
+| Estrutura | Possibilidades |
+| Auxiliar + **infinitivo** | *Quero-**lhe** falar* / *Quero falar-**lhe*** |
+| Auxiliar + **gerúndio** | *Estou-**lhe** falando* / *Estou falando-**lhe*** |
+| Auxiliar + **particípio** | *Tenho-**lhe** falado* (nunca depois do particípio) |
+Com palavra atrativa: *Não **lhe** quero falar* ou *Não quero falar-**lhe***. Com particípio: *Não **lhe** tenho falado*.
+No português brasileiro, também se usa o pronome solto entre os verbos: *Quero **lhe** falar*.
+## As formas lo e no
+- Verbo termina em **r, s, z**: cai a letra e entra **lo**. *Ouvir + o = ouvi-**lo***; *fizemos + o = fizemo-**lo***; *fez + o = fê-**lo***.
+- Verbo termina em **som nasal** (*m, ão, õe*): entra **no**. *Levaram + o = levaram-**no***; *põe + as = põe-**nas***.
+> [pegadinha] Acentue pela regra geral: *cantá-lo, vendê-lo, repô-lo*; mas *ouvi-lo* e *parti-lo* **não** têm acento. Oxítona em “i” só é acentuada quando há hiato: *construí-lo*, *atraí-lo*.
+? Substitua por pronome: “Os guardas socorreram a vítima e vão conduzir a vítima ao hospital.”
+! *Os guardas socorreram-**na** e vão conduzi-**la** ao hospital.*
+? “Me informaram que não abrir-se-á o portão.” Quantos ajustes a norma-padrão pede?
+! Dois: *Informaram-**me** que não **se** abrirá o portão*.
+## Resumo
+- Atraiu, próclise: negação, advérbio, relativo, subordinativa, indefinido.
+- Vírgula depois do advérbio desfaz a atração.
+- Começo de frase: não use pronome átono no padrão formal.
+- Futuro: próclise ou mesóclise, nunca ênclise.
+- Particípio: nunca ênclise.
+- R, S, Z → lo; nasal → no.
+== QUESTOES
+Q esp | Palermo: definições | M | Decreto 5.015/2004, Convenção, art. 2º
+Para a Convenção de Palermo, o grupo criminoso organizado é formado por, no mínimo,
++ três pessoas. :: Definição do art. 2º, “a”.
+- duas pessoas. :: É o mínimo da associação para o tráfico, na Lei de Drogas.
+- quatro pessoas. :: É o mínimo da Lei 12.850/2013.
+- cinco pessoas. :: Nenhuma das normas estudadas usa esse número.
+= A definição também exige estrutura, algum tempo de existência e atuação concertada.
+Q esp | Palermo: definições | A | Decreto 5.015/2004, Convenção, art. 2º; Lei 12.850/2013, art. 1º, § 1º
+Comparando a Convenção de Palermo com a Lei 12.850/2013, é correto afirmar que
++ a lei brasileira exige quatro ou mais pessoas e penas máximas superiores a 4 anos. :: Ressalvado o caráter transnacional.
+- a lei brasileira exige três pessoas e benefício apenas econômico. :: O mínimo é quatro, e a vantagem pode ser de qualquer natureza.
+- a Convenção exige divisão formal de funções entre os membros. :: Ela dispensa funções formalmente definidas.
+- as duas normas têm definições idênticas. :: Há diferenças de número, de pena e de vantagem.
+= Observe também “não inferior a 4”, na Convenção, e “superior a 4”, na lei.
+Q esp | Palermo: definições | M | Decreto 5.015/2004, Convenção, art. 2º, “f” e “g”
+A proibição temporária de transferir ou movimentar bens, por decisão da autoridade competente, chama-se
++ bloqueio ou apreensão. :: Medida temporária.
+- confisco. :: É privação definitiva.
+- extradição. :: Refere-se à entrega de pessoa.
+- restituição. :: É a devolução do bem ao titular.
+= A palavra “temporária” é a chave para separar os conceitos.
+Q esp | Palermo: definições | A | Decreto 5.015/2004, Convenção, art. 2º, “i”
+Autoridades permitem que carga ilícita siga viagem, sob monitoramento, para descobrir os destinatários. A técnica é a
++ entrega vigiada. :: Há conhecimento e controle das autoridades.
+- transferência de processos. :: Diz respeito à jurisdição entre Estados.
+- infiltração de agentes. :: Nela, o agente atua dentro do grupo.
+- extradição simplificada. :: Não há entrega de pessoa.
+= Se não houvesse controle, seria omissão, e não técnica de investigação.
+Q esp | Palermo: alcance | A | Decreto 5.015/2004, Convenção, art. 3º, item 2
+Fraudes foram executadas somente no Brasil, mas dirigidas a partir de outro país. Pela Convenção, a infração
++ é transnacional, pela direção em outro Estado. :: Art. 3º, item 2, “b”.
+- é nacional, pois nenhum autor cruzou a fronteira. :: A passagem pela fronteira não é exigida.
+- é transnacional somente se houver vítimas estrangeiras. :: Não é um requisito.
+- só pode ser julgada por tribunal internacional. :: A Convenção não cria tribunal.
+= São quatro hipóteses alternativas; basta a presença de uma.
+Q esp | Palermo: alcance | M | Decreto 5.015/2004, Convenção, arts. 1º e 4º
+Policiais de um Estado Parte pretendem prender suspeito no Brasil, sem comunicar as autoridades brasileiras. A Convenção
++ não autoriza a ação, pois preserva a soberania dos Estados. :: Limite expresso no art. 4º.
+- autoriza a ação, porque ambos os países são signatários. :: Cooperar não equivale a atuar livremente.
+- autoriza a ação, se a pena passar de quatro anos. :: A gravidade não elimina a soberania.
+- autoriza a ação, desde que ocorra durante o dia. :: O horário não é critério do tratado.
+= O caminho é a cooperação: pedidos de prisão, extradição e assistência judiciária.
+Q esp | Palermo: incriminações | M | Decreto 5.015/2004, Convenção, arts. 5º, 6º, 8º e 23
+As condutas que os Estados se obrigam a criminalizar, segundo a Convenção, são participação em grupo criminoso organizado, corrupção,
++ lavagem do produto do crime e obstrução à justiça. :: Completa os arts. 6º e 23.
+- homicídio e roubo. :: Não têm artigo próprio de incriminação na Convenção.
+- sonegação e contrabando. :: Não integram as quatro incriminações.
+- terrorismo e pirataria. :: São objeto de outros tratados.
+= Memória: participação, lavagem, corrupção e obstrução.
+Q esp | Palermo: incriminações | A | Decreto 5.015/2004, Convenção, art. 10
+Quanto à empresa que participa de infrações previstas na Convenção,
++ pode responder penal, civil ou administrativamente, sem excluir as pessoas físicas. :: Art. 10, itens 2 e 3.
+- só pode responder civilmente, e apenas se for estrangeira. :: Não há essa limitação.
+- sua punição extingue a responsabilidade dos dirigentes. :: As responsabilidades se acumulam.
+- não pode ser responsabilizada, por falta de vontade própria. :: O tratado prevê a responsabilidade.
+= O tipo de responsabilidade observa os princípios jurídicos de cada Estado.
+Q esp | Palermo: cooperação | A | Decreto 5.015/2004, Convenção, art. 16, item 10
+Um Estado Parte nega a extradição unicamente porque a pessoa é sua nacional. Nesse caso, a pedido do requerente, ele deve
++ submeter o caso às suas autoridades competentes, para julgamento. :: Regra “entregar ou julgar”.
+- encerrar o caso, sem outra providência. :: Isso produziria impunidade.
+- retirar a nacionalidade da pessoa. :: O tratado não prevê essa medida.
+- enviar a pessoa a um terceiro Estado. :: Não é a solução prevista.
+= O caso deve ser tratado com a mesma seriedade de uma infração grave interna.
+Q esp | Palermo: cooperação | M | Decreto 5.015/2004, Convenção, arts. 12 e 18
+O sigilo bancário, conforme a Convenção,
++ não pode ser invocado para recusar a cooperação prevista. :: Arts. 12, item 6, e 18, item 8.
+- impede qualquer pedido de informação entre países. :: O texto afasta essa recusa.
+- só pode ser afastado se o investigado concordar. :: Não depende do investigado.
+- foi extinto em todos os Estados Partes. :: Ele continua existindo, com limites.
+= A quebra ainda segue o procedimento e as autorizações do direito interno.
+Q esp | Palermo: proteção | M | Decreto 5.015/2004, Convenção, art. 24
+Testemunha de processo sobre crime organizado teme represália. A Convenção prevê, entre as medidas possíveis,
++ novo domicílio e depoimento por vídeo. :: Art. 24, item 2.
+- dispensa de dizer a verdade no processo. :: A proteção não altera o dever de verdade.
+- porte de arma automático para a família. :: Não há essa previsão.
+- pagamento proporcional ao tempo de pena. :: O tratado não prevê essa recompensa.
+= As medidas não podem prejudicar os direitos do acusado, inclusive o julgamento regular.
+Q esp | Facção criminosa | A | Lei 15.358/2026, art. 2º, § 2º
+Na Lei 15.358/2026, a organização criminosa ultraviolenta, ou facção criminosa, caracteriza-se pelo agrupamento de
++ três ou mais pessoas, com violência para impor controle territorial ou social. :: Uma das formas do art. 2º, § 2º.
+- quatro ou mais pessoas, com divisão de tarefas documentada. :: Mistura e altera o conceito da Lei 12.850.
+- duas ou mais pessoas, com finalidade exclusiva de tráfico. :: O conceito não se limita ao tráfico.
+- dez ou mais pessoas, com registro de estatuto próprio. :: Não existe tal exigência.
+= A definição inclui intimidar populações ou autoridades e atacar serviços essenciais.
+Q port | Próclise | M |
+A colocação do pronome está de acordo com a norma-padrão em:
++ Ninguém se apresentou como testemunha. :: Pronome indefinido negativo atrai a próclise.
+- Ninguém apresentou-se como testemunha. :: “Ninguém” exige próclise.
+- Me disseram que havia testemunhas. :: Pronome átono em início de frase.
+- Os guardas que apresentaram-se foram elogiados. :: O relativo “que” atrai.
+= Procure primeiro a palavra que atrai o pronome.
+Q port | Próclise | A |
+Em qual frase há ênclise adequada, justificada pela pausa da vírgula?
++ Hoje, realizam-se duas reuniões na base. :: A pausa desfaz a atração do advérbio.
+- Não, realizam-se nunca reuniões na base. :: Frase malformada, com negação mal empregada.
+- Quando, realizam-se reuniões, a base fecha. :: A conjunção não admite essa vírgula.
+- As reuniões que, realizam-se na base são públicas. :: A vírgula separa indevidamente o relativo.
+= Sem vírgula, o advérbio atrairia: “Hoje se realizam duas reuniões”.
+Q port | Mesóclise | M |
+Assinale a frase adequada à norma-padrão com verbo no futuro.
++ Entregar-lhe-emos o documento amanhã. :: Mesóclise com futuro em início de frase.
+- Entregaremos-lhe o documento amanhã. :: Não há ênclise a futuro.
+- Lhe entregaremos o documento amanhã. :: Pronome átono em início de frase.
+- Não entregar-lhe-emos o documento amanhã. :: A negação exige próclise.
+= Alternativa menos formal, também correta: “Nós lhe entregaremos o documento”.
+Q port | Mesóclise | A |
+Reescrevendo “O comando realizaria a cerimônia” com pronome e iniciando pelo verbo, obtém-se
++ Realizá-la-ia o comando. :: Realizar + a = realizá-la; depois, a terminação.
+- Realizaria-a o comando. :: Ênclise a futuro do pretérito é inadequada.
+- A realizaria o comando. :: Inicia a frase com pronome átono.
+- Realizar-lhe-ia o comando. :: “A cerimônia” é objeto direto.
+= No futuro do pretérito, a mesóclise segue a mesma montagem do futuro do presente.
+Q port | Formas pronominais | M |
+Substituindo os complementos por pronomes em “conduzir o suspeito” e “ouviram a vítima”, obtém-se
++ conduzi-lo; ouviram-na. :: R cai e entra “lo”; terminação nasal pede “na”.
+- conduzir-lo; ouviram-a. :: Falta retirar o “r” e usar “na”.
+- conduzí-lo; ouviram-na. :: “Conduzi-lo” não leva acento.
+- conduzir-lhe; ouviram-lhe. :: Os complementos são objetos diretos.
+= “Conduzi” é oxítona terminada em “i”, sem hiato, por isso não recebe acento.
+Q port | Locuções e particípio | A |
+Está INADEQUADA à norma-padrão a frase:
++ O plantonista havia comunicado-nos o fato. :: Não há ênclise ao particípio.
+- O plantonista havia-nos comunicado o fato. :: O pronome se apoia no auxiliar.
+- O plantonista não nos havia comunicado o fato. :: A negação atrai o pronome.
+- O plantonista queria comunicar-nos o fato. :: O infinitivo aceita ênclise.
+= Em tempo composto, o pronome se liga ao verbo auxiliar.
+Q port | Próclise | M |
+Na frase “Afaste-se da pista”, a passagem para a forma negativa resulta em
++ Não se afaste da pista. :: A negação atrai o pronome.
+- Não afaste-se da pista. :: Falta a próclise obrigatória.
+- Não afasta-te da pista. :: Além da colocação, muda a pessoa.
+- Se não afaste da pista. :: Ordem inadequada, que ainda cria outro sentido.
+= Imperativo afirmativo admite ênclise; o negativo exige próclise.
+Q port | Próclise | A |
+Em “Embora ........ esforçado muito, não ........ o resultado”, as lacunas são preenchidas adequadamente por
++ se tenha; lhe agradou. :: Subordinativa e negação atraem o pronome.
+- tenha-se; agradou-lhe. :: As duas atrações foram ignoradas.
+- se tenha; agradou-lhe. :: “Não” atrai o segundo pronome.
+- tenha-se; lhe agradou. :: “Embora” atrai o primeiro pronome.
+= “Agradar”, no sentido de satisfazer, pede “a” na regência tradicional, por isso “lhe”.
+== CARDS
+esp | Convenção de Palermo: decreto? => Decreto 5.015/2004.
+esp | Objetivo da Convenção de Palermo? => Promover a cooperação contra o crime organizado transnacional.
+esp | Mínimo de pessoas: Palermo e Lei 12.850? => 3 e 4.
+esp | Infração grave em Palermo? => Pena máxima não inferior a 4 anos.
+esp | Bloqueio ou confisco: qual é definitivo? => Confisco.
+esp | Quatro incriminações de Palermo? => Participação, lavagem, corrupção e obstrução à justiça.
+esp | Não extraditou só por ser nacional: e agora? => Deve submeter o caso às próprias autoridades.
+esp | Sigilo bancário impede a cooperação? => Não.
+esp | Facção criminosa na Lei 15.358/2026? => 3 ou mais pessoas, violência ou coação para controle territorial ou social, ou ataques a serviços essenciais.
+esp | Tráfico de pessoas e contrabando de migrantes: diferença? => Tráfico tem finalidade de exploração; contrabando promove entrada ilegal.
+port | Palavra negativa pede que colocação? => Próclise.
+port | Pode começar frase com “me” na norma-padrão? => Não: Disseram-me.
+port | Mesóclise ocorre com que tempos? => Futuro do presente e futuro do pretérito.
+port | Pronome depois de particípio? => Nunca.
+port | Ouvir + o? => Ouvi-lo, sem acento.
+port | Levaram + o? => Levaram-no.
+port | Vírgula depois do advérbio: efeito? => Desfaz a atração: Hoje, reúnem-se.

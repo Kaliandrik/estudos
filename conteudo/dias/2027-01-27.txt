@@ -1,0 +1,316 @@
+== BLOCO esp | CEDAW: eliminação da discriminação contra a mulher
+fonte: cedaw | Decreto 4.377/2002 e texto da Convenção
+fonte: cf88 | Constituição, arts. 5º, I, 7º, XX e XXX, e 226, § 8º
+pontos: Datas e reservas; Conceito de discriminação; Objeto ou resultado; Medidas especiais temporárias; Estereótipos; Tráfico; Trabalho e saúde; Mulher rural; Casamento; Comitê e relatórios
+youtube: CEDAW convenção eliminação discriminação contra a mulher resumo; ações afirmativas medidas especiais temporárias cedaw; decreto 4377 2002 explicado
+---
+**CEDAW** é a sigla em inglês da **Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher**. É o tratado **global** (ONU) sobre igualdade de gênero. O sistema **regional** (OEA) tem a Convenção de **Belém do Pará**, focada na violência, que você estudará em dois dias.
+## Datas que a banca troca
+| Fato | Data |
+| Adoção pela ONU | **18/12/1979** |
+| Vigor para o Brasil (com reservas) | 02/03/1984 |
+| Retirada das reservas dos arts. 15 e 16 | 20/12/1994 |
+| **Decreto 4.377** | **13/09/2002** (revogou o Decreto 89.460/1984) |
+Permanece **uma reserva**: ao **art. 29, § 2º**, sobre submeter disputas entre Estados à arbitragem e à Corte Internacional de Justiça.
+> [caso] Por que houve reservas? Em 1984, o Código Civil de 1916 ainda dava ao marido a chefia da família. A Convenção exigia igualdade no casamento. Com a Constituição de 1988, a incompatibilidade perdeu sentido, e as reservas sobre família foram retiradas.
+## O conceito mais importante (art. 1º)
+> [lei] Discriminação contra a mulher é toda **distinção, exclusão ou restrição** baseada no **sexo** e que tenha por **objeto ou resultado** prejudicar ou anular o reconhecimento, gozo ou exercício, **independentemente de seu estado civil**, dos direitos humanos nos campos político, econômico, social, cultural, civil **ou em qualquer outro campo**.
+Repare no “**ou**”: não é preciso intenção. Uma regra aparentemente neutra, mas com **resultado** discriminatório, também entra.
+> [exemplo] Uma repartição exige que toda promoção dependa de cursos noturnos presenciais, sem alternativa, e quase todas as servidoras com filhos pequenos são excluídas. Ainda que ninguém quisesse discriminar, o **resultado** precisa ser examinado.
+? A discriminação precisa partir de autoridade pública para violar a Convenção?
+! Não. Os Estados devem agir contra a discriminação praticada por **qualquer pessoa, organização ou empresa** (art. 2º).
+## Deveres do Estado (arts. 2º a 5º)
+1. Inscrever a **igualdade** nas constituições e leis e garantir sua realização **prática**.
+2. Proibir a discriminação, com **sanções** quando couber.
+3. Dar proteção **judicial** efetiva.
+4. Fazer com que autoridades e instituições **não discriminem**.
+5. Agir contra a discriminação de **particulares**.
+6. Mudar ou abolir leis, usos e práticas discriminatórias, inclusive **disposições penais**.
+A política deve ser seguida “**sem dilações**”, isto é, sem adiamento.
+### Medidas especiais temporárias (art. 4º)
+Ações que **aceleram a igualdade de fato** não são discriminação. Mas são **temporárias**: cessam quando alcançados os objetivos de igualdade de oportunidade e tratamento. Não podem criar normas desiguais ou separadas de modo permanente.
+> [pegadinha] A proteção à **maternidade** também não é discriminação. Só que ela **não é** “temporária” por natureza: o art. 4º traz as duas hipóteses em itens separados.
+### Estereótipos (art. 5º)
+O Estado deve modificar **padrões socioculturais** baseados na ideia de inferioridade ou superioridade de um sexo ou em **funções estereotipadas**. A maternidade é **função social**, e a educação dos filhos é responsabilidade **comum** do homem e da mulher.
+> [caso] Durante uma ocorrência, um colega diz à vítima: “Mulher casada tem que ter paciência”. A frase transforma um estereótipo em barreira ao serviço. A Convenção exige o contrário: autoridade pública não discrimina e garante acesso à proteção.
+## Direitos por campo
+| Artigo | Tema | Ponto de prova |
+| 6 | **Tráfico** e exploração da prostituição | Estado deve suprimir **todas** as formas |
+| 7 | Vida política | Votar, ser eleita, exercer **funções públicas**, participar de ONGs |
+| 8 | Representação internacional | Igualdade para representar o governo |
+| 9 | **Nacionalidade** | Casamento não muda automaticamente a da esposa; igualdade quanto à dos **filhos** |
+| 10 | **Educação** | Mesmos currículos, bolsas, esporte; eliminar estereótipo do material |
+| 11 | **Emprego** | Igual remuneração, licença-maternidade, proibição de demissão por gravidez |
+| 12 | **Saúde** | Acesso em igualdade; assistência na gravidez, **gratuita quando necessário** |
+| 13 | Economia e cultura | Benefícios, **crédito**, lazer e esporte |
+| **14** | **Mulher rural** | Planejamento, saúde, crédito, terra, água, moradia |
+| 15 | Capacidade civil | Contratos que a **restrinjam** são **nulos**; liberdade de movimento e domicílio |
+| 16 | **Casamento e família** | Mesmo direito de escolher, mesmos deveres e direitos quanto aos filhos |
+> [pegadinha] A **mulher rural** tem artigo próprio (14). É a única categoria de mulheres com dispositivo inteiro na Convenção. Já a violência doméstica **não** tem artigo expresso; é tratada por interpretação do Comitê e, na América, pela Convenção de Belém do Pará.
+Sobre o art. 16: os esponsais e o **casamento de criança não têm efeito legal**. O Estado deve fixar **idade mínima** e tornar obrigatório o **registro** oficial.
+> [compare] No Brasil, a idade núbil é de **16 anos**, com autorização dos pais até os 18. Desde a Lei 13.811/2019, **não se permite, em qualquer caso**, casamento de quem não atingiu a idade núbil.
+? Uma empresa demite empregada ao saber da gravidez e diz que “o serviço ficou incompatível”. Que artigo da Convenção responde?
+! O art. **11**, que veda, com sanções, a demissão por gravidez ou licença-maternidade.
+## O Comitê e os relatórios (arts. 17 a 21)
+- **23 peritos** (eram **18** no início, até a 35ª ratificação).
+- Atuam a **título pessoal**, com mandato de **4 anos**.
+- Eleitos em **escrutínio secreto** pelos Estados-Partes.
+- Relatórios: em **1 ano** da entrada em vigor para o Estado; depois, **pelo menos a cada 4 anos** e quando o Comitê pedir.
+- O Comitê informa a Assembleia Geral **anualmente**, pelo Conselho Econômico e Social.
+O **Protocolo Facultativo** (Decreto 4.316/2002) é outro documento. Ele permite **comunicações individuais** ao Comitê, depois de esgotados, em regra, os recursos internos.
+### Norma mais favorável (art. 23)
+Se a lei nacional ou outro tratado for **mais propício** à igualdade, prevalece a proteção maior.
+## Na Constituição brasileira
+- Art. 5º, **I**: homens e mulheres são iguais em direitos e obrigações, **nos termos da Constituição**.
+- Art. 7º, **XX**: proteção do mercado de trabalho da mulher, com incentivos específicos.
+- Art. 7º, **XXX**: vedada diferença de salário por sexo, idade, cor ou estado civil.
+- Art. 226, **§ 5º**: igualdade na sociedade conjugal; **§ 8º**: coibir a violência familiar.
+> [importante] Igualdade **formal** é a lei igual para todos. Igualdade **material** é a que se realiza na vida. O art. 4º da CEDAW trabalha com a segunda.
+? Uma lei cria, por prazo definido, programa para aumentar o número de mulheres em chefias. Isso viola a igualdade?
+! Em princípio, não. É medida especial **temporária** para acelerar a igualdade de fato (art. 4º).
+## Resumo
+- ONU, 1979; Decreto 4.377/2002; resta reserva ao art. 29, § 2º.
+- Discriminação: distinção, exclusão ou restrição, por objeto **ou resultado**.
+- Vale para atos do Estado, pessoas, organizações e empresas.
+- Medidas especiais são temporárias; maternidade não é discriminação.
+- Mulher rural: art. 14. Contrato restritivo: nulo.
+- Comitê: 23 peritos, 4 anos. Relatório: 1 ano, depois a cada 4.
+== BLOCO dir | Constituição, arts. 1º a 16: visão geral
+fonte: cf88 | Constituição atualizada até a EC 142/2026
+pontos: Fundamentos, objetivos e princípios; Direitos fundamentais; Remédios; Direitos sociais; Nacionalidade; Direitos políticos; Perda e suspensão; Anualidade eleitoral
+youtube: fundamentos objetivos e princípios internacionais constituição; nacionalidade nato e naturalizado EC 131; direitos políticos artigo 14 constituição
+---
+Hoje o objetivo é ver o **conjunto** e estudar bem o que ainda falta: **nacionalidade** (arts. 12 e 13) e **direitos políticos** (arts. 14 a 16).
+## Três listas do começo (arts. 1º a 4º)
+| Lista | Como reconhecer | Conteúdo |
+| **Fundamentos** (1º) | Substantivos | Soberania, cidadania, dignidade, valores sociais do trabalho **e da livre iniciativa**, pluralismo político |
+| **Objetivos** (3º) | **Verbos** | Construir, garantir, erradicar, promover |
+| **Relações internacionais** (4º) | Brasil e outros países | Independência, direitos humanos, autodeterminação, não intervenção, asilo... |
+> [pegadinha] “Dignidade da pessoa humana” é **fundamento**; “**prevalência** dos direitos humanos” é princípio das **relações internacionais**. “Erradicar a pobreza” é **objetivo**.
+Os Poderes são **independentes e harmônicos** (art. 2º): Legislativo, Executivo e Judiciário. MP e Tribunal de Contas **não** são Poderes.
+## Revisão rápida dos arts. 5º a 11
+- **Casa** (XI): flagrante, desastre, socorro a qualquer hora; ordem judicial, só **durante o dia**.
+- **Reunião** (XVI): pacífica, sem armas, com **prévio aviso**, sem autorização.
+- **Associação** (XIX): dissolver exige **trânsito em julgado**; suspender, decisão judicial.
+- **Remédios**: *habeas corpus* (locomoção), *habeas data* (informação pessoal), mandado de segurança (direito líquido e certo), mandado de injunção (falta de norma), ação popular (**cidadão**).
+- **Direitos sociais** (6º): educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e à infância, assistência aos desamparados.
+> [atualizacao] A **EC 142/2026** incluiu no art. 5º a tutela das **vítimas** (LXXX), a finalidade da pena ligada à reparação e à proteção (LXXXI) e sanções mais graves para organizações criminosas de alta periculosidade (XLVI-A).
+## Nacionalidade (arts. 12 e 13)
+**Nacionalidade** é o vínculo jurídico com o Estado. **Cidadania**, em sentido estrito, é o exercício de direitos **políticos**. Uma criança brasileira tem nacionalidade, mas ainda não vota.
+### Brasileiro nato
+1. **Nascido no Brasil**, ainda que de pais estrangeiros, desde que **não estejam a serviço de seu país**.
+2. Nascido no exterior, de pai **ou** mãe brasileira **a serviço do Brasil**.
+3. Nascido no exterior, de pai **ou** mãe brasileira, **registrado** em repartição brasileira competente; **ou** que venha a **residir** no Brasil e **opte**, a qualquer tempo, depois da maioridade.
+> [caso] Filha de casal argentino em férias nasce em Sobral. É brasileira **nata**. Se o pai fosse diplomata a serviço da Argentina, não seria.
+### Brasileiro naturalizado
+| Situação | Exigência |
+| Ordinária | Na forma da **lei** |
+| Originário de país de **língua portuguesa** | **1 ano** ininterrupto de residência e **idoneidade moral** |
+| Extraordinária | Mais de **15 anos** ininterruptos, **sem condenação penal**, com requerimento |
+A lei **não pode** distinguir nato e naturalizado. Só a **Constituição** pode.
+### Cargos privativos de nato (art. 12, § 3º)
+Presidente e **Vice**-Presidente; Presidente da **Câmara**; Presidente do **Senado**; Ministro do **STF**; carreira **diplomática**; oficial das **Forças Armadas**; Ministro da **Defesa**.
+> [pegadinha] Naturalizado **pode** ser deputado, senador, governador, prefeito, Ministro do STJ e guarda municipal. Não pode **presidir** a Câmara ou o Senado.
+### Perda da nacionalidade
+> [atualizacao] Desde a **EC 131/2023**, adquirir outra nacionalidade **não** faz perder a brasileira. A perda ocorre por **cancelamento da naturalização**, por sentença judicial, em caso de fraude no processo ou atentado contra a ordem constitucional e o Estado Democrático; ou por **pedido expresso**, salvo se gerar **apatridia**.
+Quem renunciou pode **readquirir** a nacionalidade originária, nos termos da lei.
+Art. 13: o **português** é o idioma oficial. Símbolos: **bandeira, hino, armas e selo**. Estados, DF e **Municípios** podem ter símbolos próprios.
+? Brasileira nata adquire a cidadania italiana por vontade própria. Perde a brasileira?
+! Não. Só perderia se fizesse **pedido expresso**.
+## Direitos políticos (arts. 14 a 16)
+A soberania popular se exerce pelo **sufrágio universal**, voto **direto e secreto**, de valor igual, e por **plebiscito, referendo e iniciativa popular**. No **plebiscito**, consulta-se **antes** do ato; no **referendo**, **depois**, para confirmar ou rejeitar.
+| Alistamento e voto | Quem |
+| **Obrigatórios** | Maiores de 18 anos |
+| **Facultativos** | Analfabetos; maiores de **70**; de **16 a 18** |
+| **Vedados** | **Estrangeiros** e **conscritos** no serviço militar obrigatório |
+### Quem pode ser eleito
+Condições: nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento, **domicílio** eleitoral, **filiação** partidária e idade mínima.
+| Idade | Cargos |
+| **35** | Presidente, Vice e **Senador** |
+| **30** | Governador e Vice |
+| **21** | Deputados, **Prefeito**, Vice-Prefeito e juiz de paz |
+| **18** | **Vereador** |
+> [pegadinha] O **analfabeto** pode **votar**, mas é **inelegível**. O jovem de 16 anos vota, mas não pode ser vereador.
+**Reeleição**: chefes do Executivo, para **um único** período seguinte. Para concorrer a **outro** cargo, devem **renunciar até 6 meses** antes.
+**Inelegibilidade reflexa** (§ 7º): cônjuge e parentes até o **2º grau** do chefe do Executivo, no território dele, salvo se já titular de mandato e candidato à **reeleição**.
+**Militar** alistável é elegível: com **menos de 10 anos**, afasta-se da atividade; com **mais de 10**, é agregado e, se eleito, passa à inatividade na **diplomação**.
+A **ação de impugnação de mandato** é proposta em **15 dias** da diplomação e corre em segredo de justiça.
+### Perda e suspensão (art. 15)
+A **cassação** é proibida. As hipóteses são:
+- cancelamento da naturalização por sentença transitada em julgado;
+- incapacidade civil absoluta;
+- condenação criminal **transitada em julgado**, enquanto durarem os efeitos;
+- **prisão provisória**, durante o recolhimento (**EC 142/2026**);
+- recusa de obrigação a todos imposta e da prestação alternativa;
+- **improbidade**.
+> [atualizacao] A inclusão da **prisão provisória** (inciso III-A) mudou uma resposta tradicional. Antes da EC 142, o preso provisório **mantinha** o direito de votar. Questões antigas podem trazer esse gabarito superado.
+**Anualidade** (art. 16): a lei que altera o processo eleitoral entra em vigor na **publicação**, mas não se aplica à eleição que ocorra **até um ano** da vigência.
+? Lei eleitoral publicada em março de 2028 vale para a eleição de outubro de 2028?
+! Está em vigor, mas **não se aplica** àquela eleição, pois não passou um ano.
+## Resumo
+- Fundamentos ≠ objetivos (verbos) ≠ princípios internacionais.
+- Língua portuguesa: 1 ano. Extraordinária: mais de 15.
+- Outra nacionalidade não retira a brasileira (EC 131).
+- Prefeito: 21 anos. Vereador: 18.
+- Preso provisório: direitos políticos suspensos durante o recolhimento (EC 142).
+- Anualidade eleitoral: um ano.
+== QUESTOES
+Q esp | CEDAW: conceito | M | Decreto 4.377/2002, Convenção, art. 1º
+Para a Convenção, a discriminação contra a mulher se caracteriza por distinção, exclusão ou restrição baseada no sexo que
++ tenha por objeto ou resultado prejudicar o exercício de direitos. :: Basta o objetivo ou o efeito.
+- tenha sido praticada com intenção comprovada em juízo. :: O resultado também caracteriza a discriminação.
+- atinja apenas mulheres casadas, no âmbito da família. :: O estado civil é irrelevante, e vale em qualquer campo.
+- seja praticada somente por autoridade pública. :: Atos de particulares também são alcançados.
+= A expressão “objeto ou resultado” é o núcleo do art. 1º.
+Q esp | CEDAW: conceito | A | Decreto 4.377/2002, Convenção, arts. 1º e 2º
+Um clube particular veda a participação de mulheres em sua diretoria. Em relação à Convenção, é correto afirmar que o Estado
++ deve adotar medidas também contra a discriminação de organizações privadas. :: Art. 2º, alínea “e”.
+- só deve agir se a diretoria for composta por servidores. :: A regra não depende disso.
+- não pode agir, porque a Convenção vincula apenas órgãos públicos. :: O Estado assumiu dever frente a particulares.
+- deve agir apenas se houver violência física. :: O conceito de discriminação é bem mais amplo.
+= A obrigação alcança pessoa, organização ou empresa.
+Q esp | CEDAW: deveres do Estado | M | Decreto 4.377/2002, Convenção, art. 4º
+As medidas especiais destinadas a acelerar a igualdade de fato entre homens e mulheres
++ são temporárias e não se consideram discriminação. :: Art. 4º, item 1.
+- são permanentes e independem de resultado. :: Cessam quando alcançados os objetivos.
+- são discriminação, ainda que justificadas. :: O texto afirma o contrário.
+- dependem de autorização do Comitê da ONU. :: Não existe essa exigência.
+= Elas não podem resultar na manutenção de normas desiguais ou separadas.
+Q esp | CEDAW: deveres do Estado | A | Decreto 4.377/2002, Convenção, art. 5º
+Um projeto educativo da guarda discute a ideia de que “cuidar dos filhos é dever só da mãe”. O projeto se harmoniza com a Convenção, que
++ determina modificar padrões baseados em funções estereotipadas. :: Dever previsto no art. 5º.
+- reserva à mulher a educação dos filhos. :: A responsabilidade é comum.
+- proíbe o poder público de tratar de costumes. :: O texto manda agir sobre padrões socioculturais.
+- limita a igualdade ao ambiente de trabalho. :: Abrange também família e cultura.
+= A Convenção trata a maternidade como função social e responsabiliza homens e mulheres.
+Q esp | CEDAW: direitos | M | Decreto 4.377/2002, Convenção, art. 11
+Demitir empregada por motivo de gravidez, segundo a Convenção, é conduta
++ que o Estado deve proibir, sob sanções. :: Art. 11, item 2.
+- permitida, se houver aviso com 30 dias. :: O aviso não legitima a discriminação.
+- permitida em empresas pequenas. :: Não há essa exceção.
+- estranha ao tratado, que só cuida do voto. :: O tratado abrange o emprego.
+= O mesmo artigo trata de igual remuneração e licença-maternidade.
+Q esp | CEDAW: direitos | M | Decreto 4.377/2002, Convenção, art. 14
+A Convenção dedica um artigo específico aos problemas enfrentados pela mulher
++ rural. :: O art. 14 trata só da mulher rural.
+- militar. :: Não há artigo próprio.
+- estudante. :: A educação é tratada no art. 10, para todas.
+- servidora pública. :: Não há artigo próprio para ela.
+= O artigo menciona saúde, crédito, capacitação, moradia, água e participação.
+Q esp | CEDAW: direitos | A | Decreto 4.377/2002, Convenção, art. 15, item 3
+Contrato firmado por mulher contém cláusula que restringe sua capacidade jurídica por ser mulher. Conforme a Convenção, o instrumento restritivo será considerado
++ nulo. :: Art. 15, item 3.
+- válido, se assinado por duas testemunhas. :: Forma não corrige a discriminação.
+- válido, se houver autorização do cônjuge. :: A autorização reforçaria a desigualdade.
+- suspenso até a manifestação do Comitê. :: A Convenção já manda considerá-lo nulo.
+= Homens e mulheres têm a mesma capacidade para contratar e administrar bens.
+Q esp | CEDAW: direitos | A | Decreto 4.377/2002, Convenção, arts. 9º e 16
+De acordo com a Convenção, assinale a afirmação correta.
++ O casamento com estrangeiro não muda automaticamente a nacionalidade da esposa. :: Art. 9º, item 1.
+- O casamento de criança tem efeito legal, se houver consentimento dos pais. :: O art. 16 nega efeito legal.
+- A nacionalidade dos filhos segue somente a do pai. :: Há igualdade de direitos entre os pais.
+- O registro do casamento é facultativo em qualquer país. :: O Estado deve torná-lo obrigatório.
+= O art. 16 determina também que os Estados estabeleçam idade mínima.
+Q esp | CEDAW: Comitê | M | Decreto 4.377/2002, Convenção, art. 17
+O Comitê sobre a Eliminação da Discriminação contra a Mulher tem, atualmente,
++ 23 peritos, com mandato de quatro anos. :: Número posterior à 35ª ratificação ou adesão.
+- 18 peritos, com mandato de dois anos. :: Dezoito era a composição inicial, e o mandato é de quatro.
+- 7 peritos, com mandato de seis anos. :: Lembra a Corte Interamericana.
+- 11 peritos, com mandato vitalício. :: Não corresponde ao tratado.
+= Os peritos atuam a título pessoal, e não como representantes do governo.
+Q esp | CEDAW: Comitê | A | Decreto 4.377/2002, Convenção, art. 18
+Após o primeiro relatório, apresentado em um ano, o Estado deve apresentar novos relatórios
++ pelo menos a cada quatro anos e quando o Comitê solicitar. :: Art. 18, item 1, alínea “b”.
+- pelo menos a cada dez anos, sem outra hipótese. :: O prazo e a restrição estão errados.
+- somente quando houver denúncia individual. :: O relatório é dever periódico.
+- todos os meses, por meio dos municípios. :: O tratado não prevê isso.
+= Os relatórios indicam medidas, progressos e dificuldades.
+Q esp | CEDAW: Brasil | A | Decreto 4.377/2002, preâmbulo e art. 1º
+Quanto à participação do Brasil na Convenção, está correto que
++ foi mantida apenas a reserva relativa ao art. 29, § 2º. :: As demais foram retiradas em 1994.
+- foram mantidas as reservas sobre igualdade no casamento. :: Elas foram retiradas.
+- o Decreto 4.377/2002 excluiu o país do tratado. :: O decreto o promulgou.
+- a Convenção foi adotada pela OEA, em Belém. :: A CEDAW é da ONU; a de Belém é outra.
+= A reserva mantida trata da solução de controvérsias entre Estados.
+Q esp | CEDAW: Brasil | M | Decreto 4.377/2002, Convenção, art. 23
+Se a legislação brasileira for mais favorável à igualdade do que a Convenção,
++ aplica-se a disposição nacional mais propícia. :: Art. 23, alínea “a”.
+- a Convenção revoga a lei nacional. :: O tratado não reduz proteção maior.
+- as duas deixam de ser aplicadas. :: Não há essa consequência.
+- a escolha depende de decisão do Secretário-Geral. :: O tratado não prevê isso.
+= É a regra da norma mais favorável, comum nos tratados de direitos humanos.
+Q dir | Princípios fundamentais | M | Constituição, arts. 1º, 3º e 4º
+É objetivo fundamental da República Federativa do Brasil
++ erradicar a pobreza e a marginalização. :: Art. 3º, III.
+- o pluralismo político. :: É fundamento, art. 1º, V.
+- a prevalência dos direitos humanos. :: É princípio das relações internacionais.
+- a soberania. :: É fundamento, art. 1º, I.
+= Os objetivos do art. 3º começam por verbos de ação.
+Q dir | Nacionalidade | M | Constituição, art. 12, I
+Nasceu em Fortaleza o filho de um casal uruguaio que trabalhava, por conta própria, em um restaurante. A criança é
++ brasileira nata. :: Os pais não estavam a serviço de seu país.
+- estrangeira, até completar 18 anos. :: O nascimento no território já define a condição.
+- brasileira naturalizada. :: Não há naturalização nesse caso.
+- apátrida, até a opção pela nacionalidade. :: Ela já é brasileira desde o nascimento.
+= A exceção depende de o pai ou a mãe estrangeiros estarem a serviço do próprio país.
+Q dir | Nacionalidade | A | Constituição, art. 12, § 4º, com a EC 131/2023
+Brasileiro nato obteve, por vontade própria, a nacionalidade canadense. Nas regras atuais, ele
++ conserva a brasileira, salvo se pedir expressamente a perda. :: Redação da EC 131/2023.
+- perde a brasileira de forma automática. :: A regra antiga deixou de valer.
+- torna-se brasileiro naturalizado. :: A condição de nato não se converte.
+- conserva a brasileira somente por quinze anos. :: Não existe esse prazo.
+= O pedido expresso não produz perda quando a pessoa ficaria apátrida.
+Q dir | Nacionalidade | A | Constituição, art. 12, § 3º
+Uma pessoa naturalizada brasileira pode exercer o cargo de
++ Senador da República. :: Só a presidência da Casa é privativa de nato.
+- Vice-Presidente da República. :: Cargo privativo de nato.
+- Ministro do Supremo Tribunal Federal. :: Cargo privativo de nato.
+- Ministro de Estado da Defesa. :: Cargo privativo de nato.
+= A lista do § 3º é fechada e não pode ser ampliada por lei.
+Q dir | Direitos políticos | M | Constituição, art. 14, § 3º, VI
+A idade mínima para ser eleito Prefeito é de
++ 21 anos. :: Mesma idade exigida de deputados e juiz de paz.
+- 18 anos. :: É a idade para vereador.
+- 30 anos. :: É a idade para governador.
+- 35 anos. :: É a idade para presidente e senador.
+= Memorize a escada de idades: 18 (vereador), 21, 30 e 35 anos.
+Q dir | Direitos políticos | A | Constituição, art. 14, §§ 1º, 2º e 4º
+Em relação ao analfabeto, a Constituição estabelece que
++ pode votar, de forma facultativa, mas é inelegível. :: Combinação dos §§ 1º e 4º.
+- não pode votar nem ser votado. :: O voto é facultativo, e não proibido.
+- deve votar e pode concorrer a vereador. :: O voto não é obrigatório, e há inelegibilidade.
+- pode concorrer, mas não pode votar. :: Os efeitos foram invertidos.
+= Capacidade de votar e capacidade de ser eleito não coincidem sempre.
+Q dir | Direitos políticos | A | Constituição, art. 15, III-A, incluído pela EC 142/2026
+Eleitor está preso preventivamente, sem condenação. Conforme o texto constitucional vigente, seus direitos políticos
++ ficam suspensos enquanto durar o recolhimento. :: Hipótese incluída pela EC 142/2026.
+- são cassados de modo definitivo. :: A cassação é vedada.
+- só podem ser atingidos após o trânsito em julgado. :: Essa é a hipótese da condenação criminal.
+- ficam suspensos por oito anos após a soltura. :: A suspensão dura o período de recolhimento.
+= É uma mudança recente: questões anteriores à emenda podem trazer outra resposta.
+Q dir | Direitos políticos | M | Constituição, art. 16
+Lei que altere o processo eleitoral, publicada seis meses antes da eleição,
++ entra em vigor na publicação, mas não se aplica àquela eleição. :: Princípio da anualidade.
+- é nula, porque foi publicada em ano eleitoral. :: Vigência e aplicação são coisas distintas.
+- aplica-se àquela eleição, se aprovada por unanimidade. :: A votação não afasta a regra.
+- só entra em vigor depois de quatro anos. :: Vigora na data de sua publicação.
+= A regra evita mudanças de última hora nas condições da disputa.
+== CARDS
+esp | CEDAW: ano de adoção e organização? => 1979, ONU.
+esp | Decreto que promulga a CEDAW? => Decreto 4.377/2002.
+esp | Discriminação exige intenção? => Não: basta o objeto ou o resultado.
+esp | Medidas especiais do art. 4º? => Temporárias; não são discriminação.
+esp | Categoria de mulheres com artigo próprio na CEDAW? => Mulher rural (art. 14).
+esp | Comitê CEDAW? => 23 peritos, mandato de 4 anos.
+esp | Relatórios à CEDAW? => Em 1 ano e depois ao menos a cada 4 anos.
+esp | Reserva brasileira mantida? => Ao art. 29, § 2º.
+esp | Contrato que restringe a capacidade da mulher? => Nulo (art. 15).
+dir | Verbos no início indicam qual lista da CF? => Objetivos fundamentais (art. 3º).
+dir | Outra nacionalidade faz perder a brasileira? => Não. Só pedido expresso ou cancelamento da naturalização.
+dir | Naturalização de originário de país de língua portuguesa? => 1 ano ininterrupto e idoneidade moral.
+dir | Naturalização extraordinária? => Mais de 15 anos ininterruptos, sem condenação penal.
+dir | Idade mínima de prefeito e vereador? => 21 e 18 anos.
+dir | Quem tem voto facultativo? => Analfabetos, maiores de 70 e quem tem de 16 a 18 anos.
+dir | Plebiscito ou referendo: qual é antes do ato? => Plebiscito.
+dir | Preso provisório e direitos políticos? => Suspensos durante o recolhimento (EC 142/2026).
+dir | Parentes inelegíveis por reflexo? => Cônjuge e parentes até o 2º grau.

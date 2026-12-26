@@ -1,0 +1,292 @@
+== BLOCO esp | CP, arts. 155 a 183: crimes contra o patrimônio
+fonte: cp | Código Penal, arts. 155 a 183-A (com as Leis 15.181/2025, 15.358, 15.397 e 15.517/2026)
+fonte: https://api.tjsp.jus.br/Handlers/Handler/FileFetch.ashx?codigo=207790 | TJSP, CADICRIM: resumo das ADPFs 1185 e 1241 (STF, 18/11/2026)
+pontos: Furto e formas qualificadas; Roubo próprio e impróprio; Latrocínio; Extorsão e sequestro; Dano e apropriação indébita; Estelionato e fraude eletrônica; Receptação; Fim das isenções familiares (STF, 2026)
+youtube: crimes contra o patrimônio lei 15.397 de 2026; furto e roubo diferença próprio e impróprio; extorsão mediante sequestro e roubo diferença; estelionato e furto mediante fraude; escusas absolutórias artigo 181
+---
+> [atualizacao] A **Lei 15.397, de 30/04/2026**, aumentou penas de furto, roubo, estelionato e receptação. Se a sua apostila diz “furto: 1 a 4 anos” ou “roubo: 4 a 10 anos”, está desatualizada. Os números abaixo são do texto oficial vigente no corte do edital.
+## Furto (art. 155)
+**Subtrair**, para si ou para outrem, **coisa alheia móvel**, **sem** violência nem ameaça. Energia elétrica equivale a coisa móvel (§ 3º). Consuma-se com a inversão da posse, mesmo por pouco tempo e com perseguição imediata (STJ, Tema 934).
+| Situação | Pena (reclusão e multa) |
+| Simples | **1 a 6 anos** |
+| Repouso noturno (§ 1º) | Aumento de **metade** |
+| Qualificado (§ 4º): rompimento de obstáculo; abuso de confiança, fraude, escalada ou destreza; chave falsa; duas ou mais pessoas; bens que comprometam órgãos públicos ou serviços essenciais | **2 a 8 anos** |
+| Fios, cabos e equipamentos de energia, telefonia ou dados; material ferroviário (§ 8º) | 2 a 8 anos |
+| Explosivo empregado (§ 4º-A); fraude por dispositivo eletrônico (§ 4º-B); veículo levado a outro estado ou exterior (§ 5º); animal de produção ou doméstico, **celular, computador** e semelhantes (§ 6º); explosivos ou **arma de fogo** (§ 7º); combustíveis de dutos e instalações (§ 10) | **4 a 10 anos** |
+**Furto privilegiado** (§ 2º): réu **primário** + coisa de **pequeno valor**. O juiz pode trocar reclusão por detenção, reduzir de 1/3 a 2/3 ou aplicar só multa.
+> [pegadinha] Furto de celular **não é** mais furto simples: tem pena própria de 4 a 10 anos (§ 6º, II). E “furto de uso” (pegar e devolver logo, intacto, sem intenção de ficar) é, em regra, fato atípico.
+**Coisa comum** (156): sócio, condômino ou coerdeiro que subtrai a coisa de todos. Depende de **representação**.
+## Roubo (art. 157)
+Furto **com** violência, grave ameaça ou redução da resistência da vítima.
+- **Próprio** (caput): a violência vem **antes ou durante** a subtração.
+- **Impróprio** (§ 1º): a violência vem **logo depois**, para garantir a impunidade ou a posse.
+> [caso] Um homem pega uma mochila sem ser visto. Ao ser alcançado, empurra e fere a dona para fugir com a mochila. É **roubo impróprio**. Se largasse a mochila e só corresse, seria furto.
+| Hipótese | Efeito |
+| Forma básica | Reclusão, **6 a 10 anos**, e multa |
+| Bens que comprometam órgãos públicos ou serviços essenciais (§ 1º-A) | 6 a 12 anos |
+| Duas ou mais pessoas; **arma branca**; restrição da liberdade; transporte de valores; veículo para outro estado; cabos; **celular e computador**; **arma de fogo subtraída**; combustíveis (§ 2º) | Aumento de **1/3 até metade** |
+| **Emprego de arma de fogo**; explosivo para romper obstáculo (§ 2º-A) | Aumento de **2/3** |
+| Arma de fogo de uso **restrito ou proibido** (§ 2º-B) | Pena do caput em **dobro** |
+| Lesão grave (§ 3º, I) | 7 a 18 anos |
+| **Morte: latrocínio** (§ 3º, II) | **24 a 30 anos** |
+| Organização criminosa ultraviolenta (§ 4º) | Pena do caput em **triplo** |
+> [compare] **Empregar** arma de fogo: + 2/3. **Subtrair** arma de fogo: + 1/3 até metade. A banca pode trocar os verbos.
+**Latrocínio** é crime **contra o patrimônio**, julgado por juiz singular e não pelo júri (Súmula 603 do STF). Consuma-se com a morte, mesmo sem a subtração (Súmula 610).
+? Um assaltante usa arma de brinquedo. Aplica-se o aumento de 2/3?
+! Não. O simulacro serve à grave ameaça e caracteriza o roubo, mas não é arma de fogo e não gera o aumento.
+## Extorsão (158 e 159)
+**Constranger** com violência ou grave ameaça a **fazer, tolerar ou deixar de fazer** algo, com intuito de **vantagem econômica indevida**. Pena: 4 a 10 anos. Consuma-se **sem** a obtenção da vantagem (Súmula 96 do STJ).
+| Crime | Chave |
+| Roubo | O agente **toma**; a colaboração da vítima é dispensável |
+| Extorsão | A vítima **precisa agir** (dar a senha, assinar) |
+| Extorsão com restrição da liberdade (158, § 3º), 6 a 12 anos | “Sequestro relâmpago” |
+| **Extorsão mediante sequestro** (159), 8 a 15 anos | Privar da liberdade **para obter resgate** |
+No art. 159, a pena é de 12 a 20 anos se durar mais de **24 horas**, se a vítima for menor de 18 ou maior de 60 ou se houver bando. **Delação** que facilite a libertação reduz a pena de 1/3 a 2/3.
+> [compare] **Concussão** (316): o **funcionário** exige em razão da função, sem violência ou grave ameaça típica da extorsão. Se um agente usa violência ou grave ameaça para obter dinheiro, pode haver extorsão.
+## Dano, limites e apropriação
+- **Dano** (163): destruir, inutilizar ou deteriorar coisa alheia. Simples: detenção, 1 a 6 meses, ou multa. **Qualificado**: com violência; inflamável ou explosivo; **contra o patrimônio público**, inclusive municipal; motivo egoístico. Detenção, 6 meses a 3 anos, e multa.
+- **Dano culposo não é crime** no Código Penal; gera dever de indenizar.
+- **Esbulho** (161, II): invadir terreno ou edifício com violência, ameaça ou mais de duas pessoas.
+- **Apropriação indébita** (168): o agente **já tem** a posse lícita e depois age como dono. Reclusão, 1 a 4 anos, e multa.
+- **Coisa achada** (169, II): quem acha coisa **perdida** deve devolvê-la ou entregá-la à autoridade em **15 dias**.
+> [importante] Dolo **antes** ou **depois**? No **furto**, tira. Na **apropriação**, recebe de boa-fé e depois não devolve. No **estelionato**, engana para receber.
+## Estelionato (171)
+Obter vantagem ilícita, em prejuízo alheio, **induzindo ou mantendo em erro**, por meio fraudulento. Reclusão, **1 a 5 anos**, e multa.
+- **Fraude eletrônica** (§ 2º-A): dados obtidos por rede social, telefone, e-mail falso, clonagem: **4 a 8 anos**.
+- **Conta laranja** (§ 2º, VII): ceder conta bancária para trânsito de dinheiro ligado a crime.
+- Contra **idoso ou vulnerável**: aumento de 1/3 ao dobro. Contra entidade pública: 1/3.
+> [atualizacao] A Lei 15.397/2026 **revogou o § 5º**, que exigia representação na maioria dos casos. A ação penal do estelionato voltou a ser **pública incondicionada**.
+> [compare] **Furto mediante fraude**: a fraude **distrai**, e o agente **subtrai**. **Estelionato**: a vítima, enganada, **entrega**. Falso técnico que pede para “ver a internet” e leva o relógio: furto. Falso vendedor que recebe Pix por produto inexistente: estelionato.
+## Receptação (180)
+Adquirir, receber, transportar, conduzir ou ocultar coisa que **sabe** ser produto de crime. Reclusão, **2 a 6 anos**, e multa.
+- **Qualificada** (§ 1º): atividade **comercial ou industrial**, coisa que **deve saber** ser de crime: 3 a 8 anos.
+- **Culposa** (§ 3º): devia presumir pela natureza, desproporção de preço ou condição de quem oferece: detenção, 1 mês a 1 ano, ou multa.
+- Pune-se mesmo com autor do crime anterior **desconhecido ou isento de pena**.
+- Bens públicos (§ 6º) e cabos (§ 7º): pena em **dobro**. Animal (180-A): 3 a 8 anos.
+## Crimes entre familiares (181 a 183)
+O texto do art. 181 isenta de pena o crime contra **cônjuge**, **ascendente** ou **descendente**. O art. 182 exige **representação** em casos com irmão, cônjuge separado, tio ou sobrinho que coabita. Mas essas regras **não valem mais**.
+> [atualizacao] Em **18/11/2026**, antes do edital, o **STF** (ADPFs **1185** e **1241**) decidiu, por unanimidade, que **todo o art. 181** e, por consequência, o **art. 182** **não foram recepcionados** pela Constituição. Não importa o sexo da vítima. Em regra, a decisão produz efeitos **a partir dessa data**, com ressalvas para ações baseadas na Lei Maria da Penha.
+> [pegadinha] O texto antigo ainda aparece no Código. Leia o comando: “segundo a **literalidade** do Código” pede o texto; “segundo o **STF**” ou “atualmente” pede a decisão. O art. 183, que listava exceções à isenção, perdeu utilidade prática.
+? Em dezembro de 2026, um filho de 25 anos furta o relógio do pai de 58. Ele é isento de pena?
+! **Não.** O fato é posterior à decisão do STF que afastou a isenção. Antes dela, a isenção se aplicaria, pois o pai tinha menos de 60 anos.
+## Resumo
+- Furto simples 1-6; qualificado 2-8; celular, arma, fraude eletrônica 4-10.
+- Roubo 6-10; arma branca + 1/3 a 1/2; arma de fogo + 2/3; latrocínio 24-30.
+- Extorsão: a vítima precisa colaborar. Resgate: art. 159.
+- Dano a bem público é qualificado; dano culposo não é crime.
+- Estelionato 1-5, fraude eletrônica 4-8, ação incondicionada.
+- Receptação 2-6; comércio 3-8.
+== BLOCO dir | Poderes administrativos e atos administrativos
+fonte: cf88 | Constituição Federal, arts. 37, 84, IV e VI
+fonte: lei9784 | Lei 9.784/1999, arts. 11 a 15 (competência, delegação e avocação)
+fonte: https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm | Código Tributário Nacional, art. 78 (poder de polícia)
+pontos: Poder vinculado e discricionário; Hierárquico: delegação e avocação; Disciplinar; Regulamentar; Poder de polícia: ciclo e atributos; Abuso de poder: excesso e desvio
+youtube: poderes administrativos hierárquico disciplinar regulamentar polícia; ciclo de polícia ordem consentimento fiscalização sanção; excesso de poder e desvio de poder; delegação e avocação lei 9784
+---
+Você já conhece os atos (22/12). Agora ligue cada ato ao **poder** que o sustenta e ao **abuso** que pode viciá-lo.
+## Vinculado e discricionário
+No **vinculado**, a lei define tudo: preenchidos os requisitos, o ato **deve** ser praticado. No **discricionário**, a lei deixa escolha entre soluções válidas. **Discricionariedade não é arbitrariedade**: arbitrário é agir fora da lei. O Judiciário controla a **legalidade** do ato discricionário, inclusive motivos, finalidade e proporcionalidade, mas não substitui a escolha legítima do gestor.
+## Poder hierárquico
+Permite dar ordens, fiscalizar, rever atos, **delegar** e **avocar**. Existe **dentro** de uma mesma pessoa jurídica. **Não há hierarquia** entre Poderes, entre entes federativos nem entre administração direta e indireta.
+| Instituto | Movimento | Regras da Lei 9.784/1999 |
+| **Delegação** (12 a 14) | Transfere o **exercício** de parte da competência | Pode ser a órgão **não subordinado**; revogável a qualquer tempo; publicada |
+| **Avocação** (15) | O superior chama para si competência de **subordinado** | Excepcional, temporária, motivada |
+**Não se delega** (art. 13): edição de atos **normativos**; decisão de **recursos** administrativos; matérias de competência **exclusiva**. Lembre **NO-RE-EX**.
+> [pegadinha] O ato praticado por delegação considera-se editado pelo **delegado** (art. 14, § 3º). A competência em si é **irrenunciável**: delega-se o exercício, não a titularidade.
+**Ordem manifestamente ilegal** não deve ser cumprida.
+## Poder disciplinar
+Apurar infrações e punir **servidores** e pessoas com **vínculo especial** com a Administração: empresa contratada, aluno de escola pública, preso. Exige contraditório e ampla defesa.
+> [compare] Multa à empresa que atrasou obra **contratada** pela prefeitura: **disciplinar**. Multa ao restaurante por falta de higiene: **polícia**. A diferença é o **vínculo específico**.
+## Poder regulamentar (normativo)
+O chefe do Executivo expede **decretos e regulamentos** para a **fiel execução** da lei (CF, art. 84, IV). Não pode criar obrigação nova nem contrariar a lei. O **decreto autônomo** (84, VI) é exceção: organizar a administração federal **sem aumento de despesa nem criação ou extinção de órgãos** e extinguir funções ou cargos **vagos**. Municípios aplicam regras equivalentes de suas leis orgânicas.
+## Poder de polícia
+Limita ou disciplina direito, interesse ou liberdade em favor do **interesse público** (segurança, higiene, ordem, costumes, tranquilidade...). A definição legal está no **CTN, art. 78**.
+| Critério | Polícia administrativa | Polícia judiciária |
+| Incide sobre | Bens, direitos, atividades | Pessoas suspeitas de crime |
+| Objetivo principal | Evitar dano ao interesse coletivo | Apurar infração penal |
+| Quem | Diversos órgãos, inclusive guardas | Polícias civil e federal |
+| Ilícito | Administrativo | Penal |
+**Ciclo de polícia**:
+1. **Ordem** (legislação): a norma que limita.
+2. **Consentimento**: licença ou autorização.
+3. **Fiscalização**.
+4. **Sanção**.
+> [importante] O STF (**Tema 532**) admite delegar o poder de polícia, **por lei**, a pessoa jurídica de **direito privado integrante da administração indireta**, de capital social majoritariamente público, que preste exclusivamente serviço público de atuação própria do Estado e em regime **não concorrencial**. Fica fora a **ordem de polícia** (legislar). A particulares, não se delega a sanção; admitem-se atividades materiais de apoio, como operar radares.
+**Atributos**: discricionariedade (em regra), autoexecutoriedade (quando a lei prevê ou há urgência) e **coercibilidade**. Lembre **DAC**.
+> [caso] Uma barraca bloqueia a saída de emergência de um ginásio lotado. A retirada imediata, sem ordem judicial, é possível pela urgência. Destruir a barraca depois de removida seria desproporcional.
+? Uma licença para construir é exemplo de poder de polícia discricionário?
+! É ato de polícia (consentimento), porém **vinculado**. O poder de polícia é discricionário em regra, não sempre.
+## Abuso de poder
+| Espécie | O que ocorre | Elemento viciado |
+| **Excesso** | Age **além** de sua competência | Competência |
+| **Desvio** | Age dentro da competência com **finalidade** diversa | Finalidade |
+Também pode ocorrer por **omissão**: o silêncio de quem tem o dever de agir. O particular se defende com petição, recurso, mandado de segurança ou ação judicial.
+> [exemplo] Um fiscal, que só podia notificar, interdita a loja: **excesso**. Um chefe, que podia remover, remove por vingança: **desvio**.
+? Um agente demite servidor quando a lei só lhe dá poder de advertir. Que vício há?
+! **Excesso de poder**: vício de competência.
+## Resumo
+- Delega-se o exercício; não se delegam normas, recursos e competência exclusiva.
+- Disciplinar pressupõe vínculo; polícia alcança particulares em geral.
+- Decreto regulamentar não inova contra a lei.
+- Ciclo: ordem, consentimento, fiscalização, sanção.
+- Excesso = competência. Desvio = finalidade.
+== QUESTOES
+Q esp | Furto e roubo | M | CP, art. 155, § 6º, II (Lei 15.397/2026)
+Sem violência ou ameaça, um homem subtraiu o celular deixado sobre a mesa de uma lanchonete. Pela redação vigente do Código Penal, a subtração desse tipo de aparelho é punida com
++ reclusão, de 4 a 10 anos, e multa. :: É a pena do § 6º, II, para celular e dispositivos semelhantes.
+- reclusão, de 1 a 4 anos, e multa. :: Era a pena do furto simples antes da Lei 15.397/2026.
+- reclusão, de 6 a 10 anos, e multa. :: É a pena básica do roubo, que exige violência ou grave ameaça.
+- detenção, de 6 meses a 2 anos, ou multa. :: É a pena do furto de coisa comum (art. 156).
+= Desde a Lei 15.397/2026, celular, computador e semelhantes têm previsão própria.
+Q esp | Furto e roubo | M | CP, art. 157, § 1º
+Um rapaz subtraiu, sem ser notado, produtos de uma loja. Já na calçada, ao ser abordado pelo segurança, desferiu-lhe socos para fugir com os objetos. A conduta configura
++ roubo impróprio. :: A violência ocorreu logo depois da subtração, para assegurar a posse e a impunidade.
+- roubo próprio. :: No próprio, a violência antecede ou acompanha a subtração.
+- furto qualificado pela destreza. :: A violência contra a pessoa afasta o furto.
+- extorsão. :: A vítima não foi obrigada a praticar ato para a vantagem.
+= O momento e a finalidade da violência definem o roubo impróprio.
+Q esp | Furto e roubo | A | CP, art. 157, §§ 2º e 2º-A
+Em dois roubos distintos, um agente ameaçou a vítima com uma faca; outro, com um revólver de uso permitido. As causas de aumento correspondem, respectivamente, a
++ um terço até metade e dois terços. :: Arma branca: § 2º, VII. Arma de fogo: § 2º-A, I.
+- dois terços e um terço até metade. :: A ordem dos aumentos está trocada.
+- dois terços em ambos os casos. :: Arma branca não gera aumento de dois terços.
+- dobro da pena em ambos os casos. :: O dobro se aplica à arma de fogo de uso restrito ou proibido.
+= Escala: arma branca, 1/3 a 1/2; arma de fogo permitida, 2/3; restrita ou proibida, dobro.
+Q esp | Furto e roubo | A | CP, art. 157, § 3º, II; Súmulas 603 e 610 do STF
+Durante um assalto, o agente matou a vítima, mas fugiu sem levar nada. Segundo a jurisprudência do Supremo Tribunal Federal, há
++ latrocínio consumado, julgado por juiz singular. :: Súmula 610 (consumação com a morte) e Súmula 603 (competência do juiz singular).
+- latrocínio tentado, por não ter havido subtração. :: A morte basta para a consumação.
+- homicídio qualificado, julgado pelo Tribunal do Júri. :: O latrocínio é crime contra o patrimônio.
+- roubo simples tentado, em concurso com lesão corporal. :: A morte decorrente da violência atrai o art. 157, § 3º, II.
+= A pena atual é de 24 a 30 anos de reclusão, além de multa.
+Q esp | Extorsão, dano e apropriação | M | CP, art. 159
+Criminosos levaram uma comerciante para um cativeiro e exigiram da família R$ 100 mil para soltá-la. O crime é o de
++ extorsão mediante sequestro. :: Privação da liberdade com exigência de resgate.
+- sequestro e cárcere privado, na forma simples. :: A finalidade de obter resgate especializa o tipo.
+- roubo com restrição da liberdade. :: Não houve subtração, mas exigência de preço pelo resgate.
+- constrangimento ilegal. :: Há tipo específico, mais grave.
+= Se durar mais de 24 horas, a pena passa a ser de 12 a 20 anos.
+Q esp | Extorsão, dano e apropriação | M | CP, art. 163, parágrafo único, III
+Um homem chutou e quebrou, de propósito, a porta de um posto de saúde municipal. O crime de dano, no caso, é
++ qualificado, por atingir patrimônio do Município. :: O inciso III abrange o patrimônio municipal.
+- simples, pois não houve uso de explosivo. :: O explosivo é apenas uma das qualificadoras.
+- atípico, pois bens públicos não são objeto de dano. :: A lei protege expressamente os bens públicos.
+- simples, e depende de queixa do prefeito. :: O dano qualificado contra bem público não depende de queixa.
+= É uma ocorrência típica do trabalho da guarda, que protege bens e instalações municipais.
+Q esp | Extorsão, dano e apropriação | A | CP, arts. 155, 168 e 171
+Uma pessoa emprestou de boa-fé sua furadeira a um vizinho, que, semanas depois, decidiu vendê-la como se fosse sua, recusando a devolução. O vizinho praticou
++ apropriação indébita, pois já tinha a posse lícita do bem. :: Inverteu o título da posse depois de recebê-la licitamente.
+- furto, pois subtraiu coisa alheia móvel. :: O bem lhe foi entregue; não houve subtração.
+- estelionato contra a dona, pois a enganou para receber o bem. :: Não havia fraude quando recebeu a furadeira.
+- receptação, pois manteve consigo coisa alheia. :: A receptação pressupõe crime anterior.
+= O dolo surgiu depois da posse: apropriação. Se a intenção já existisse e ele tivesse enganado a dona, seria estelionato.
+Q esp | Estelionato e receptação | A | CP, arts. 155 e 171
+Fingindo ser funcionário da operadora, um homem entrou em uma casa “para testar o roteador”. Enquanto a moradora buscava água, ele pegou joias e saiu. O crime é de
++ furto mediante fraude, pois a fraude serviu para reduzir a vigilância. :: A vítima não entregou as joias; ele as subtraiu.
+- estelionato, pois houve emprego de fraude. :: No estelionato, a própria vítima, enganada, entrega a vantagem.
+- roubo, pois ele entrou na casa sem direito. :: Não houve violência nem grave ameaça.
+- apropriação indébita, pois estava com as joias. :: Ele nunca teve a posse lícita delas.
+= Pergunta-chave: a vítima entregou ou o agente tirou?
+Q esp | Estelionato e receptação | M | CP, art. 171, § 2º-A (Lei 15.397/2026)
+Por mensagem falsa em rede social, um golpista convenceu a vítima a informar dados bancários e obteve dinheiro com fraude. A pena prevista para a fraude eletrônica é de reclusão, de
++ 4 a 8 anos, e multa. :: Art. 171, § 2º-A.
+- 1 a 5 anos, e multa. :: É a pena do estelionato na forma básica.
+- 2 a 6 anos, e multa. :: É a pena da receptação do caput do art. 180.
+- 6 a 10 anos, e multa. :: É a pena do roubo na forma básica.
+= Se o servidor usado estiver fora do país, há aumento de 1/3 a 2/3.
+Q esp | Estelionato e receptação | A | CP, art. 180, §§ 1º a 3º
+O dono de uma loja de peças comprou, para revenda, dezenas de motores sem nota e com numeração raspada, devendo saber que vinham de crime. A receptação é
++ qualificada, pelo exercício de atividade comercial. :: Art. 180, § 1º: reclusão de 3 a 8 anos, e multa.
+- culposa, por não haver certeza da origem. :: No exercício do comércio, “deve saber” configura a forma qualificada.
+- simples, pois a revenda não altera o tipo. :: A atividade comercial qualifica o crime.
+- atípica, enquanto não identificado o autor dos furtos. :: A receptação é punível mesmo se desconhecido o autor do crime anterior.
+= O comércio irregular ou clandestino, até em residência, é equiparado à atividade comercial.
+Q esp | Crimes entre familiares | A | STF, ADPFs 1185 e 1241; CP, arts. 181 e 182
+Em dezembro de 2026, sem violência, um homem de 30 anos furtou dinheiro da mãe, de 50 anos. Conforme a decisão do STF de novembro de 2026,
++ ele pode ser punido, pois a isenção do art. 181 foi afastada. :: O STF declarou que o artigo não foi recepcionado.
+- ele é isento de pena, por ser descendente da vítima. :: Era a regra do texto, afastada pelo STF.
+- ele só será punido se a mãe representar. :: O art. 182 também foi afastado e nem tratava de mãe.
+- ele é isento, porque a vítima tem menos de 60 anos. :: A idade só importava enquanto a isenção valia.
+= A decisão alcança os crimes patrimoniais entre familiares, sem distinção pelo sexo da vítima.
+Q esp | Isenções e ação penal | M | CP, art. 171 (Lei 15.397/2026)
+Depois da revogação do § 5º do art. 171 pela Lei 15.397/2026, a ação penal no crime de estelionato, em regra, é
++ pública incondicionada. :: Sem previsão de representação, aplica-se a regra geral do art. 100 do Código.
+- pública condicionada à representação da vítima. :: Era a regra do § 5º, hoje revogado.
+- privada, mediante queixa. :: Não há essa previsão para o estelionato.
+- pública condicionada à requisição do prefeito. :: Não existe tal condição.
+= A regra do Código é a ação incondicionada, salvo quando a lei dispuser de modo diverso.
+Q dir | Poderes administrativos | M | Doutrina
+A prefeitura multou uma empresa que atrasou a entrega de uniformes prevista em contrato firmado com o Município. A sanção decorre do poder
++ disciplinar, pelo vínculo específico entre a empresa e a Administração. :: O contrato cria sujeição especial.
+- de polícia, pois toda multa administrativa tem essa origem. :: O poder de polícia alcança particulares em geral, sem vínculo específico.
+- hierárquico, pois a empresa é subordinada ao prefeito. :: Contratada não integra a hierarquia administrativa.
+- regulamentar, pois o contrato explica a lei. :: O poder regulamentar edita normas gerais.
+= Antes de responder “polícia”, verifique se há contrato, matrícula ou outro vínculo especial.
+Q dir | Poderes administrativos | A | Lei 9.784/1999, art. 13
+Um diretor de órgão sujeito à Lei 9.784/1999 pretende delegar atribuições a um chefe de divisão. Poderá ser objeto de delegação
++ a assinatura de ofícios de rotina. :: Não está entre as vedações do art. 13.
+- a decisão de recursos administrativos. :: Vedada pelo art. 13, II.
+- a edição de atos de caráter normativo. :: Vedada pelo art. 13, I.
+- a matéria de competência exclusiva do órgão. :: Vedada pelo art. 13, III.
+= NO-RE-EX: normativos, recursos e exclusiva não se delegam.
+Q dir | Poderes administrativos | A | CF, art. 84, IV
+Uma lei municipal exigiu cadastro de vendedores ambulantes. Ao regulamentá-la, o decreto do prefeito criou taxa mensal que a lei não previa. O decreto é
++ inválido nesse ponto, pois não pode criar obrigação não prevista em lei. :: O regulamento serve à fiel execução da lei.
+- válido, pois o poder regulamentar permite completar livremente a lei. :: Completar não significa inovar criando cobrança.
+- válido, desde que o valor seja reduzido. :: O valor não supre a falta de lei.
+- inválido por inteiro, pois prefeito não pode editar decretos. :: Pode editar decretos para executar a lei.
+= Criar tributo ou obrigação exige lei. O decreto detalha como cumprir o que a lei já determinou.
+Q dir | Poder de polícia | M | Doutrina: ciclo de polícia
+A concessão de licença para funcionamento de um estabelecimento corresponde, no ciclo de polícia, à fase de
++ consentimento. :: É a anuência prévia do poder público.
+- ordem. :: É a norma que estabelece as limitações.
+- fiscalização. :: É a verificação do cumprimento das regras.
+- sanção. :: É a consequência imposta ao infrator.
+= Ordem → consentimento → fiscalização → sanção. O consentimento nem sempre existe.
+Q dir | Poder de polícia | A | STF, Tema 532
+De acordo com o Supremo Tribunal Federal, a aplicação de multas de trânsito por sociedade de economia mista municipal, de capital majoritariamente público, que preste exclusivamente serviço público em regime não concorrencial, é
++ possível, se houver delegação por meio de lei. :: É a tese do Tema 532.
+- impossível, pois só pessoas de direito público podem exercer polícia. :: O STF admitiu a delegação nessas condições.
+- possível, mediante simples contrato com qualquer empresa privada. :: Exige lei e entidade da administração indireta com as características indicadas.
+- impossível, pois o poder de polícia é exclusivo das polícias. :: A polícia administrativa é exercida por diversos órgãos.
+= A tese não alcança a fase de ordem de polícia, ligada à função de legislar.
+Q dir | Poder de polícia | M | Doutrina
+A diferença entre a polícia administrativa e a polícia judiciária está em que a primeira
++ incide sobre bens, direitos e atividades, enquanto a segunda apura infrações penais. :: É o critério usual de distinção.
+- só atua depois do dano, enquanto a segunda é sempre preventiva. :: A administrativa é predominantemente preventiva.
+- é exclusiva dos estados, enquanto a segunda é exclusiva da União. :: Ambas existem em esferas diversas.
+- aplica penas de prisão, enquanto a segunda aplica multas. :: A administrativa não aplica pena de prisão.
+= Fiscal de postura exerce polícia administrativa; delegado, polícia judiciária.
+Q dir | Abuso de poder | M | Doutrina
+Um agente cuja competência se limitava a emitir notificações determinou, por conta própria, a demolição de um muro. O vício é de
++ competência, na modalidade excesso de poder. :: Atuou além dos limites de sua atribuição.
+- finalidade, na modalidade desvio de poder. :: O enunciado não aponta fim ilícito, mas falta de atribuição.
+- motivo, pela teoria dos motivos determinantes. :: Não se discute motivo falso.
+- forma, por ausência de testemunhas. :: O problema central é a falta de poder para o ato.
+= Excesso: “foi além”. Desvio: “mirou outro fim”.
+Q dir | Abuso de poder | M | Doutrina; CF, art. 5º, LXIX
+Uma autoridade, obrigada por lei a decidir pedido de licença em 30 dias, permaneceu inerte por oito meses, sem justificativa. É correto afirmar que
++ a omissão pode caracterizar abuso de poder e ser questionada em juízo. :: O abuso pode ser comissivo ou omissivo.
+- só condutas ativas caracterizam abuso de poder. :: A inércia diante de dever legal também é abusiva.
+- o silêncio equivale sempre a deferimento do pedido. :: Só produz esse efeito quando a lei assim prevê.
+- a demora integra o mérito e não admite controle judicial. :: Havendo prazo legal, há questão de legalidade.
+= Mandado de segurança pode obrigar a autoridade a decidir.
+== CARDS
+esp | Pena do furto simples e do qualificado (Lei 15.397/2026)? => 1 a 6 anos; 2 a 8 anos. Reclusão e multa.
+esp | Furto de celular: pena? => Reclusão, 4 a 10 anos, e multa (art. 155, § 6º, II).
+esp | Pena do roubo e do latrocínio? => 6 a 10 anos; 24 a 30 anos. Reclusão e multa.
+esp | Roubo próprio x impróprio? => Próprio: violência antes ou durante. Impróprio: logo depois, para garantir posse ou impunidade.
+esp | Aumentos: arma branca, arma de fogo, arma restrita? => 1/3 até metade; 2/3; pena em dobro.
+esp | Roubo x extorsão? => Roubo: o agente toma. Extorsão: a vítima é obrigada a colaborar.
+esp | Extorsão mediante sequestro? => Sequestrar para obter resgate. 8 a 15 anos; mais de 24 horas: 12 a 20.
+esp | Furto mediante fraude x estelionato? => No furto, a fraude distrai e o agente subtrai. No estelionato, a vítima enganada entrega.
+esp | Dano contra bem municipal é simples ou qualificado? => Qualificado: detenção de 6 meses a 3 anos, e multa.
+esp | Dano culposo é crime no CP? => Não. Gera obrigação de indenizar.
+esp | Ação penal do estelionato hoje? => Pública incondicionada; o § 5º foi revogado pela Lei 15.397/2026.
+esp | Receptação: penas do caput e da qualificada? => 2 a 6 anos; 3 a 8 anos (comércio ou indústria).
+esp | A isenção de pena do art. 181 ainda vale? => Não. O STF a afastou em 18/11/2026 (ADPFs 1185 e 1241), junto com o art. 182.
+dir | O que não se delega (Lei 9.784, art. 13)? => Atos normativos, decisão de recursos e competência exclusiva.
+dir | Disciplinar x polícia? => Disciplinar: servidores e quem tem vínculo especial. Polícia: particulares em geral.
+dir | Fases do ciclo de polícia? => Ordem, consentimento, fiscalização e sanção.
+dir | Atributos do poder de polícia? => Discricionariedade, autoexecutoriedade e coercibilidade.
+dir | Excesso x desvio de poder? => Excesso: vício de competência. Desvio: vício de finalidade.

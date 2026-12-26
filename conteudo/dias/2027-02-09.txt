@@ -1,0 +1,283 @@
+== BLOCO esp | Revisão: crimes contra a pessoa (arts. 121 a 154-B)
+fonte: cp | Código Penal, arts. 121 a 154-B
+pontos: Homicídio; Feminicídio e vicaricídio; Lesão corporal; Periclitação; Honra; Liberdade; Domicílio e segredos; Ação penal
+youtube: crimes contra a pessoa revisão concurso; feminicídio crime autônomo e vicaricídio; calúnia difamação injúria diferença
+---
+Revisão por **decisão**: diante do fato, faça perguntas na ordem certa. Os textos legais já incluem as mudanças de 2025 e 2026.
+## 1. Alguém morreu: qual é o crime?
+1. A vítima era **mulher**, por violência doméstica ou menosprezo à condição feminina? **Feminicídio** (121-A), 20 a 40 anos.
+2. Foi morto alguém **ligado à mulher**, para fazê-la sofrer, em contexto doméstico? **Vicaricídio** (121-B), 20 a 40 anos.
+3. Mãe em **estado puerperal**, durante ou logo após o parto? **Infanticídio** (123), detenção de 2 a 6 anos.
+4. Queria apenas **ferir**, e a morte foi culposa? **Lesão seguida de morte** (129, § 3º), 4 a 12 anos.
+5. Agiu por imprudência, negligência ou imperícia? **Homicídio culposo**, detenção de 1 a 3 anos.
+6. Quis matar ou assumiu o risco? **Homicídio doloso**: simples, 6 a 20; qualificado, 12 a 30.
+> [atualizacao] Qualificadora nova: homicídio **nas dependências de instituição de ensino** (121, § 2º, X). Homicídio doloso no contexto de **organização criminosa ultraviolenta, grupo paramilitar ou milícia privada**: 20 a 40 anos (§ 2º-D, Lei 15.358/2026).
+| Qualificadora | Palavra-chave |
+| **Torpe** | Repugnante: matar por dinheiro |
+| **Fútil** | Banal: matar por causa de vaga |
+| **Meio cruel** | Fogo, veneno, asfixia |
+| **Recurso** | Emboscada, traição |
+| **Conexão** | Matar para ocultar outro crime |
+| **Agente de segurança** | Na função ou por causa dela |
+> [pegadinha] **Privilégio** (relevante valor ou violenta emoção **logo após** injusta provocação) **reduz** a pena de 1/6 a 1/3. Emoção que surge dias depois não serve.
+## 2. Houve lesão: qual é o grau?
+| Grau | Lembre | Pena |
+| **Leve** | O que não for grave | Detenção, 3 meses a 1 ano |
+| **Grave** (§ 1º) | **Mais de 30 dias**; **perigo** de vida; **debilidade** permanente; **aceleração** de parto | Reclusão, 1 a 5 |
+| **Gravíssima** (§ 2º) | Incapacidade **permanente** para o trabalho; doença **incurável**; **perda** de membro; **deformidade**; **aborto** | Reclusão, 2 a 8 |
+| **Doméstica** ou por **condição feminina** (§§ 9º e 13) | Lesão leve qualificada pelo contexto | Reclusão, 2 a 5 |
+> [compare] **Debilidade** é enfraquecer: grave. **Perda ou inutilização** é acabar com a função: gravíssima. Perder um olho, mantido o outro: debilidade da visão, grave.
+? A vítima ficou 28 dias sem poder exercer as ocupações habituais, sem outro resultado. A lesão é grave por isso?
+! Não. A lei exige **mais de 30 dias**.
+## 3. Perigo, abandono e omissão
+**Omissão de socorro** exige poder ajudar **sem risco pessoal**. Se houver risco, resta o dever de **chamar a autoridade**. **Abandono de incapaz** e **maus-tratos** hoje têm reclusão de **2 a 5 anos**.
+> [caso] O professor que tranca a criança sem comida como “castigo” não comete mera infração disciplinar: abusou de meio de correção e expôs a saúde a perigo (**maus-tratos**).
+## 4. Honra
+| | Calúnia | Difamação | Injúria |
+| O que atribui | **Fato** definido como **crime** | **Fato** desonroso | **Qualidade** negativa |
+| Precisa ser falso? | **Sim** | Não, em regra | Não se aplica |
+| Honra | Objetiva | Objetiva | Subjetiva |
+| Retratação isenta? | **Sim** | **Sim** | **Não** |
+Aumentos: **1/3** contra funcionário em razão da função ou diante de várias pessoas; **dobro** contra mulher por condição feminina; **triplo** em redes sociais.
+> [pegadinha] Ofender o guarda **na presença dele**, em razão da função, é **desacato** (331), e não injúria comum. Se a ofensa for à distância, pode ser crime contra a honra com aumento.
+## 5. Liberdade
+- **Constrangimento ilegal**: obriga a fazer ou não fazer algo.
+- **Ameaça**: promete mal injusto e grave. Representação, **salvo** contra mulher por condição feminina.
+- **Perseguição**: conduta **reiterada**. Um único ato não basta.
+- **Bullying**: multa. **Cyberbullying**: reclusão de 2 a 4 anos.
+- **Sequestro e cárcere privado**: privação da liberdade, **sem** exigência de resgate.
+- **Condição análoga à de escravo**: trabalho forçado, jornada exaustiva, condição degradante **ou** dívida. Basta **uma**.
+- **Tráfico de pessoas**: 4 a 8 anos; exige meio (violência, fraude, abuso) e finalidade.
+? Privar a vítima da liberdade e pedir dinheiro à família é cárcere privado?
+! Não. É **extorsão mediante sequestro** (159), crime contra o patrimônio.
+## 6. Casa e segredos
+“Casa” inclui compartimento **habitado**, quarto **ocupado** de hotel e escritório **fechado ao público**. Entrada sem consentimento: flagrante, desastre ou socorro, a qualquer hora; ordem judicial, **durante o dia**.
+**Invasão de dispositivo** (154-A): reclusão de 1 a 4 anos; não exige aparelho em rede. Representação, salvo contra a Administração Pública ou concessionária.
+> [caso] Marido abre o celular da esposa, com senha obtida às escondidas, para ler conversas. Pode haver invasão de dispositivo e violência psicológica, conforme as circunstâncias.
+## Resumo
+- Feminicídio e vicaricídio: 20 a 40 anos.
+- Lesão grave: mais de 30 dias; gravíssima: resultados permanentes, incluindo aborto.
+- Só calúnia e difamação admitem retratação.
+- Perseguição exige repetição.
+- Resgate leva ao crime de extorsão mediante sequestro.
+== BLOCO mat | Revisão: conjuntos, operações, regra de três e porcentagem
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Ordem das operações; Conjuntos numéricos; Diagramas; MMC e MDC; Decimais; Regra de três composta; Porcentagem; Problemas em etapas
+youtube: regra de três composta passo a passo; expressões numéricas com frações; problemas de porcentagem concurso
+---
+Resolva no papel. O objetivo é **velocidade com segurança**.
+## 1. Ordem das operações
+Parênteses → colchetes → chaves. Dentro deles: **potências e raízes**, depois **× e ÷** (da esquerda para a direita), por fim **+ e −**.
+> [passo] 40 − 3 × [2 + (12 ÷ 4)]^{2} ÷ 5
+> Parênteses: 12 ÷ 4 = 3. Colchetes: 2 + 3 = 5. Potência: 25. Depois: 3 × 25 = 75; 75 ÷ 5 = 15. Resultado: 40 − 15 = **25**.
+> [pegadinha] (−3)^{2} = 9, mas −3^{2} = −9. Sem parênteses, o sinal não entra na potência.
+## 2. Conjuntos numéricos
+ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ. **Racional** é o que se escreve como fração: 0,75; −2; 0,333... **Irracional**: √2, π.
+Toda dízima **periódica** é racional: 0,777... = 7/9; 0,2525... = 25/99.
+? √49 é irracional por ter raiz?
+! Não. √49 = 7, número natural.
+### Diagramas
+> [passo] Em 100 moradores: 60 usam ônibus; 45, bicicleta; 20 usam os dois. Só ônibus: 40. Só bicicleta: 25. Os dois: 20. Nenhum: 100 − 85 = **15**.
+Comece **sempre** pela interseção.
+## 3. MMC e MDC
+180 = 2² × 3² × 5; 168 = 2³ × 3 × 7.
+- **MDC**: fatores comuns, **menor** expoente: 2² × 3 = 12.
+- **MMC**: todos os fatores, **maior** expoente: 2³ × 3² × 5 × 7 = 2.520.
+> [compare] “Dividir em grupos iguais, o maior possível”: **MDC**. “Voltarão a coincidir”: **MMC**.
+## 4. Decimais e frações
+- 0,6 × 0,05 = **0,030**: some as casas decimais.
+- 4,5 ÷ 0,15 = 450 ÷ 15 = **30**: iguale as casas.
+- 2/3 ÷ 4/9 = 2/3 × 9/4 = **3/2**.
+Dividir por número entre 0 e 1 **aumenta** o resultado.
+## 5. Regra de três composta
+O edital pede regra de três **simples**. A composta aparece aqui como treino de problemas: pode ser resolvida em duas etapas simples.
+> [passo] 5 guardas distribuem 600 folhetos em 4 horas. Quantos folhetos 8 guardas distribuem em 3 horas?
+> Folhetos por guarda-hora: 600 ÷ (5 × 4) = 30. Total: 30 × 8 × 3 = **720**.
+Esse é o método da **unidade**: ache quanto rende **uma** pessoa em **uma** hora.
+> [passo] 6 pedreiros fazem 90 m de muro em 10 dias. Em quantos dias 9 pedreiros fazem 135 m?
+> Por pedreiro-dia: 90 ÷ 60 = 1,5 m. Nove fazem 13,5 m por dia. 135 ÷ 13,5 = **10 dias**.
+? Doze pessoas consomem 90 litros em 3 dias. Quanto 10 pessoas consomem em 6 dias?
+! 90 ÷ 36 = 2,5 L por pessoa-dia; 2,5 × 60 = **150 L**.
+## 6. Porcentagem
+| Pergunta | Conta |
+| Quanto é 35% de 240? | 0,35 × 240 = 84 |
+| 84 é quantos % de 240? | 84 ÷ 240 = 35% |
+| 84 é 35% de quanto? | 84 ÷ 0,35 = 240 |
+| De 80 para 100: variação? | 20 ÷ **80** = 25% |
+| De 100 para 80: variação? | 20 ÷ **100** = 20% |
+> [pegadinha] De 20% para 25% há aumento de 5 **pontos percentuais**, mas crescimento **relativo** de 25%.
+> [passo] 40% dos 200 inscritos são mulheres; 25% delas têm curso superior. Mulheres: 80; com superior: **20**, ou seja, 10% do total (0,4 × 0,25).
+## 7. Equação a partir da frase
+| Frase | Expressão |
+| O dobro de um número, mais 5 | 2x + 5 |
+| O dobro da soma de um número com 5 | 2(x + 5) |
+| Um terço do número | x/3 |
+| Três consecutivos | x, x + 1, x + 2 |
+> [caso] “Em 30 veículos, entre carros e motos, há 86 rodas.” Se todos fossem motos: 60 rodas. Faltam 26, e cada carro acrescenta 2: **13 carros** e 17 motos. Confira: 52 + 34 = 86.
+? O triplo de um número menos 7 é 20. Qual é o número?
+! 3x = 27; x = **9**.
+## Resumo
+- Potência antes de multiplicação; multiplicação antes de soma.
+- Diagrama: comece pela interseção.
+- MDC divide; MMC coincide.
+- Regra composta: rendimento de uma pessoa em uma unidade de tempo.
+- Variação percentual: divida pelo valor inicial.
+== QUESTOES
+Q esp | Homicídio | A | Código Penal, art. 121, § 2º, V
+Após furtar uma residência, o agente matou o vizinho que o reconheceu, para não ser denunciado. O homicídio é
++ qualificado, por visar à impunidade de outro crime. :: Art. 121, § 2º, V.
+- simples, porque o furto já estava consumado. :: A qualificadora alcança a impunidade do crime anterior.
+- privilegiado, por medo da prisão. :: Medo de ser preso não é relevante valor.
+- culposo, por falta de planejamento. :: Houve intenção de matar.
+= Não é latrocínio, pois a morte não decorreu da violência usada para subtrair.
+Q esp | Homicídio | A | Código Penal, art. 121, § 1º
+Ofendido por um colega, um homem foi para casa, planejou a vingança e o matou quatro dias depois. A causa de diminuição da violenta emoção
++ não se aplica, pois a reação não ocorreu logo em seguida. :: O § 1º exige proximidade.
+- aplica-se, pois houve ofensa anterior. :: Falta o requisito temporal.
+- aplica-se, com perdão judicial. :: O perdão é próprio do homicídio culposo.
+- não se aplica, pois só vale na lesão corporal. :: Existe também no homicídio.
+= O tempo para planejar afasta a reação imediata que a lei descreve.
+Q esp | Homicídio | M | Código Penal, art. 121, § 4º
+No homicídio culposo, é causa de aumento de pena de um terço
++ deixar de prestar socorro imediato à vítima. :: Art. 121, § 4º.
+- agir por motivo fútil. :: Motivo fútil qualifica o homicídio doloso.
+- usar emboscada. :: É recurso próprio do crime doloso.
+- ser primário. :: Primariedade não aumenta pena.
+= O mesmo parágrafo cita a fuga para evitar flagrante e a inobservância de regra técnica.
+Q esp | Feminicídio | A | Código Penal, art. 121-A, §§ 1º e 2º
+Uma mulher foi morta por desconhecido, durante roubo motivado apenas por dinheiro. O fato de a vítima ser mulher
++ não basta para o feminicídio, que exige razões da condição feminina. :: Art. 121-A, § 1º.
+- basta para o feminicídio, em qualquer crime. :: A lei exige contexto específico.
+- transforma o crime em vicaricídio. :: Esse crime atinge pessoa ligada à mulher.
+- torna o fato homicídio culposo. :: O roubo com morte tem tratamento próprio.
+= São razões: violência doméstica e familiar ou menosprezo e discriminação.
+Q esp | Lesão corporal | A | Código Penal, art. 129, §§ 1º e 2º
+Agressão dolosa causou aborto, resultado que o agente podia prever, pois conhecia a gravidez. A lesão é classificada, no § 2º do art. 129, como a que a doutrina chama de
++ gravíssima. :: O aborto está no § 2º, V.
+- grave. :: Aceleração de parto é que está no § 1º.
+- leve. :: O resultado agrava o tipo.
+- culposa. :: A agressão foi dolosa.
+= Aceleração de parto e aborto são resultados distintos.
+Q esp | Lesão corporal | M | Código Penal, art. 129, § 9º
+Um filho adulto agride o pai, causando-lhe hematomas. A lesão leve, nesse contexto familiar, é punida com
++ reclusão, de 2 a 5 anos. :: Art. 129, § 9º.
+- detenção, de 3 meses a 1 ano. :: É a pena da lesão leve comum.
+- multa, apenas. :: A lei prevê prisão.
+- reclusão, de 20 a 40 anos. :: É faixa de crimes com morte.
+= O § 9º protege ascendentes, inclusive homens.
+Q esp | Honra | A | Código Penal, arts. 138 a 140
+Assinale a situação que caracteriza difamação.
++ Contar a vizinhos que o colega foi trabalhar embriagado na terça-feira. :: É fato certo e desonroso, sem ser crime.
+- Afirmar, sabendo ser falso, que o colega furtou a caixa. :: Trata-se de é calúnia.
+- Chamar o colega de incompetente. :: Trata-se de é injúria.
+- Prometer agredir o colega na saída. :: Trata-se de é ameaça.
+= Difamação exige fato determinado, e não simples adjetivo.
+Q esp | Honra | M | Código Penal, arts. 140 e 143
+Antes da sentença, o autor de uma injúria apresentou retratação completa. Segundo o art. 143 do Código Penal, a retratação
++ não o isenta de pena, pois o artigo trata de calúnia e difamação. :: Injúria ficou de fora.
+- isenta-o de pena, como em todos os crimes contra a honra. :: A regra não alcança a injúria.
+- converte o crime em contravenção. :: Não há essa conversão.
+- obriga a vítima a retirar a queixa. :: A lei não impõe isso à vítima.
+= Na injúria, a lei prevê perdão em caso de provocação ou retorsão imediata.
+Q esp | Liberdade pessoal | A | Código Penal, art. 148
+Um homem trancou a ex-sócia em um quarto por seis horas para assustá-la, sem pedir vantagem. O crime é
++ sequestro e cárcere privado. :: Privou a liberdade, sem exigir preço.
+- extorsão mediante sequestro. :: Falta a finalidade de vantagem como resgate.
+- violação de domicílio. :: O núcleo foi a privação da liberdade.
+- omissão de socorro. :: Houve ação contra a vítima.
+= Se durasse mais de quinze dias, a forma seria qualificada.
+Q esp | Liberdade pessoal | M | Código Penal, art. 149-A
+O crime de tráfico de pessoas, previsto no Código Penal,
++ pode ter como finalidade a adoção ilegal. :: Art. 149-A, IV.
+- só ocorre com saída do país. :: A saída é causa de aumento.
+- só tem mulheres como vítimas. :: Qualquer pessoa pode ser vítima.
+- só ocorre para exploração sexual. :: Há cinco finalidades.
+= Remoção de órgãos, trabalho escravo e servidão também são finalidades.
+Q esp | Domicílio | A | Código Penal, art. 150; Constituição, art. 5º, XI
+Às 23h, guardas ouvem gritos de socorro e veem, pela janela, um homem agredindo a companheira. A entrada na casa sem autorização é
++ lícita, por haver flagrante e necessidade de socorro. :: CF, art. 5º, XI.
+- ilícita, por falta de ordem judicial. :: Flagrante e socorro dispensam ordem.
+- ilícita, pois só se entra de dia. :: O limite do dia vale para a ordem judicial.
+- lícita apenas se o agressor consentir. :: O consentimento não é necessário aqui.
+= Registre os sinais objetivos que justificaram o ingresso.
+Q esp | Segredos e dispositivos | A | Código Penal, art. 154-A, § 3º
+Um invasor obteve o controle remoto não autorizado do computador de um particular. Em comparação com a invasão simples, esse resultado
++ leva à pena de reclusão de 2 a 5 anos, e multa. :: Art. 154-A, § 3º.
+- afasta o crime, se não houve prejuízo econômico. :: O prejuízo não é elemento necessário.
+- reduz a pena à metade. :: A situação é mais grave.
+- altera o crime para furto. :: Não houve subtração de coisa móvel.
+= A obtenção de comunicações privadas também qualifica o crime.
+Q mat | Operações | A |
+O valor de 50 − 2 × [3 + (20 ÷ 5)]^{2} ÷ 7 é
++ 36. :: 7² = 49; 2 × 49 ÷ 7 = 14; 50 − 14.
+- 336. :: Subtraiu antes de multiplicar.
+- 48. :: Ignorou a potência e a ordem.
+- 22. :: Dobrou indevidamente o termo subtraído.
+= Resolva de dentro para fora e deixe a subtração por último.
+Q mat | Conjuntos | A |
+Em 120 inscritos, 70 fizeram o curso A, 50 fizeram o curso B e 25 fizeram os dois. O número dos que fizeram apenas um curso é
++ 70. :: 45 + 25 = 70.
+- 95. :: É o total dos que fizeram pelo menos um.
+- 120. :: Somou 70 e 50 sem tratar a interseção.
+- 25. :: É o total dos que fizeram os dois.
+= “Apenas um” exclui a interseção: 70 − 25 = 45 e 50 − 25 = 25.
+Q mat | MMC e MDC | M |
+Há 84 lanternas e 126 pilhas reservas para montar o maior número de kits iguais, sem sobras. Quantos kits serão formados?
++ 42. :: MDC(84, 126) = 42.
+- 252. :: Trata-se de é o MMC.
+- 21. :: É divisor comum, mas não o maior.
+- 14. :: É divisor comum, mas não o maior.
+= Cada kit terá duas lanternas e três pilhas.
+Q mat | Regra de três composta | A |
+Quatro impressoras produzem 2.400 folhas em 3 horas. Seis impressoras iguais, em 5 horas, produzem
++ 6.000 folhas. :: 200 por impressora-hora × 30.
+- 3.600 folhas. :: Considerou apenas as impressoras.
+- 4.000 folhas. :: Considerou apenas as horas.
+- 2.160 folhas. :: Tratou uma das grandezas como inversa.
+= Encontre o rendimento de uma impressora em uma hora: 200 folhas.
+Q mat | Porcentagem | A |
+Em uma cidade, 30% dos moradores têm entre 15 e 29 anos, e 40% deles trabalham. A parcela dos moradores que são jovens e trabalham é de
++ 12%. :: 0,30 × 0,40 = 0,12.
+- 70%. :: Somou as porcentagens.
+- 10%. :: Subtraiu uma da outra.
+- 35%. :: Calculou a média.
+= “40% deles” incide apenas sobre o grupo de jovens.
+Q mat | Porcentagem | M |
+O número de atendimentos passou de 160 para 200. O aumento percentual foi de
++ 25%. :: 40 ÷ 160 = 0,25.
+- 20%. :: Dividiu por 200, o valor final.
+- 40%. :: Confundiu diferença absoluta com percentual.
+- 80%. :: É a razão entre 160 e 200.
+= A base da variação percentual é sempre o valor inicial, aqui 160.
+Q mat | Problemas | A |
+Em um estacionamento há carros e motos, num total de 40 veículos e 124 rodas. O número de motos é
++ 18. :: 22 carros (88 rodas) e 18 motos (36 rodas).
+- 22. :: É o número de carros.
+- 20. :: Daria 120 rodas.
+- 16. :: Daria 128 rodas.
+= Se todos fossem motos, seriam 80 rodas; as 44 restantes indicam 22 carros.
+Q mat | Frações | M |
+O resultado de 3/4 ÷ 0,5 + 1/4 é
++ 1,75. :: 0,75 ÷ 0,5 = 1,5; mais 0,25.
+- 1. :: Somou antes de dividir.
+- 0,625. :: Multiplicou por 0,5 em vez de dividir.
+- 1,5. :: Esqueceu de somar um quarto.
+= Dividir por meio é o mesmo que multiplicar por dois.
+== CARDS
+esp | Matar para ocultar outro crime? => Homicídio qualificado pela conexão (121, § 2º, V).
+esp | Privilégio no homicídio: redução? => De 1/6 a 1/3.
+esp | Lesão grave por incapacidade: quantos dias? => Mais de 30.
+esp | Aceleração de parto x aborto? => Grave (§ 1º) x gravíssima (§ 2º).
+esp | Debilidade x perda de membro? => Grave x gravíssima.
+esp | Retratação vale para quais crimes? => Calúnia e difamação, antes da sentença.
+esp | Honra ofendida em rede social? => Pena em triplo.
+esp | Sequestro x extorsão mediante sequestro? => Sem resgate x com exigência de vantagem.
+esp | Um único ato configura perseguição? => Não. Exige reiteração.
+esp | Vicaricídio? => Matar pessoa ligada à mulher para fazê-la sofrer; 20 a 40 anos.
+esp | Invadir computador e assumir o controle remoto? => Invasão qualificada: 2 a 5 anos e multa.
+mat | Por onde começar o diagrama de conjuntos? => Pela interseção.
+mat | 84 é 35% de quanto? => 84 ÷ 0,35 = 240.
+mat | Regra de três composta: atalho? => Rendimento de uma pessoa em uma hora.
+mat | −3² e (−3)²? => −9 e 9.
+mat | 0,2525... em fração? => 25/99.
+mat | Ponto percentual? => Diferença simples entre duas porcentagens.

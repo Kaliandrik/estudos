@@ -1,0 +1,323 @@
+== BLOCO esp | CF, arts. 18 a 31 e 37 a 41
+fonte: cf88 | Constituição Federal, arts. 18 a 31 (organização do Estado) e 37 a 41 (Administração Pública)
+fonte: ec142 | EC 142/2026 (alterou arts. 22, 23, 24 e 40)
+pontos: Entes federativos e vedações; Competências da União, comuns e concorrentes; Municípios: lei orgânica, Câmara e competências; Concurso, cargos e acumulação; Responsabilidade civil do Estado; Mandato eletivo, estabilidade e aposentadoria
+youtube: competências da união artigos 21 a 24 macete; município na constituição artigos 29 a 31; artigo 37 constituição comentado; estabilidade do servidor público artigo 41; acumulação de cargos públicos
+---
+Este bloco reúne quem faz o quê na Federação e as regras que você viverá como servidor. A técnica é separar **listas** (competências) de **regras com número** (prazos, percentuais, idades).
+## Arts. 18 e 19: entes e proibições
+São entes autônomos: **União, estados, Distrito Federal e municípios**. **Brasília** é a Capital Federal. Territórios integram a União.
+| Mudança | O que exige |
+| Estados: fusão, divisão, anexação (§ 3º) | Plebiscito da população diretamente interessada + **lei complementar** do Congresso |
+| Municípios: criação, incorporação, fusão, desmembramento (§ 4º) | **Lei estadual**, no período de **lei complementar federal**, após Estudos de Viabilidade e **plebiscito** |
+O art. 19 veda a **todos** os entes: (I) estabelecer, subvencionar ou embaraçar cultos, ou manter com eles dependência ou aliança, **ressalvada a colaboração de interesse público**, na forma da lei; (II) **recusar fé a documentos públicos**; (III) criar **distinções entre brasileiros** ou preferências entre si.
+> [caso] Um guarda recusa uma certidão emitida por cartório de outro estado “porque é de fora”. Violou o art. 19, II.
+## Arts. 21 a 24: quem faz e quem legisla
+| Artigo | Natureza | De quem | Palavra de prova |
+| **21** | Administrativa (fazer) | União, **exclusiva**, indelegável | Verbos: manter, emitir, declarar guerra |
+| **22** | Legislativa | União, **privativa**, delegável aos estados por lei complementar em questões específicas | “Legislar sobre” |
+| **23** | Administrativa, **comum** | União, estados, DF **e municípios** | Zelar, cuidar, proteger, combater |
+| **24** | Legislativa, **concorrente** | União, estados e DF | “Legislar concorrentemente” |
+Exemplos que caem:
+- **Art. 21**: emitir moeda; defesa nacional; polícia marítima, aeroportuária e de fronteiras; organizar a segurança pública do **DF**.
+- **Art. 22**: direito **penal, civil, processual, eleitoral, do trabalho** e comercial; **trânsito e transporte**; desapropriação; diretrizes e bases da educação.
+- **Art. 23**: guarda da Constituição e do patrimônio público; saúde; meio ambiente; **educação para a segurança do trânsito**.
+- **Art. 24**: direito **tributário, financeiro, penitenciário, econômico e urbanístico**; orçamento; educação; proteção à infância e à juventude.
+> [importante] No concorrente, a União faz **normas gerais** e os estados **suplementam**. Sem lei federal, o estado legisla plenamente. Vindo depois a lei federal geral, ela **suspende a eficácia** da estadual no que for contrária (não a revoga).
+> [pegadinha] O **município não está no art. 24**, mas pode **suplementar** a legislação federal e estadual no que couber (art. 30, II). E “trânsito”: **legislar** é privativo da União (22, XI); **educar** é comum (23, XII).
+> [atualizacao] A EC 142/2026 deu à União a competência privativa sobre **normas gerais da atividade de inteligência** (22, XXXI), retirou do inciso XXII a polícia ferroviária federal e incluiu itens de segurança pública e defesa social nos arts. 23 e 24.
+? Um município pode criar um crime de “perturbação de praça pública” por lei local?
+! Não. Direito penal é competência **privativa da União** (art. 22, I). O município pode criar infrações **administrativas**.
+## Arts. 25 a 31: estados e municípios
+**Estados** têm a competência **reservada ou residual**: o que a Constituição não lhes veda (25, § 1º). Exploram o **gás canalizado** (§ 2º) e criam regiões metropolitanas por lei complementar (§ 3º).
+**Municípios**:
+- **Lei orgânica**: **dois turnos**, intervalo mínimo de **dez dias**, **dois terços** da Câmara, que a **promulga** (o prefeito não sanciona).
+- Mandato de **quatro anos**. Segundo turno só com **mais de 200 mil eleitores**.
+- Vereadores: imunidade por opiniões, palavras e votos **no exercício do mandato e na circunscrição do Município**. Não têm imunidade processual.
+- Prefeito é julgado pelo **Tribunal de Justiça** (29, X).
+- Iniciativa popular local: **5% do eleitorado**.
+- Número máximo de vereadores: 9 até 15 mil habitantes; **11** para mais de 15 mil até 30 mil; 13 para mais de 30 mil até 50 mil.
+**Art. 30**, competências do município: assuntos de **interesse local**; suplementar leis; tributos próprios; distritos; **transporte coletivo** (caráter essencial); educação infantil e ensino fundamental; saúde; uso do solo; patrimônio histórico local.
+**Art. 31**, fiscalização: **controle externo** pela **Câmara**, com auxílio dos Tribunais de Contas; **controle interno** do Executivo. O **parecer prévio** sobre as contas do prefeito só deixa de prevalecer por **dois terços** da Câmara. As contas ficam **60 dias** por ano à disposição do contribuinte. É vedado **criar** tribunal de contas **municipal**; a EC 139/2026 passou a vedar também a **extinção** dos tribunais de contas existentes.
+A intervenção (arts. 34 a 36) está fora do intervalo do edital.
+## Art. 37: as regras de entrada e de permanência
+- **Acesso**: brasileiros que preencham requisitos legais e **estrangeiros, na forma da lei**.
+- **Concurso**: para cargo **e** emprego. Validade de **até** 2 anos, prorrogável **uma vez, por igual período**.
+- **Cargo em comissão**: livre nomeação e exoneração. **Função de confiança**: **exclusiva** de servidor efetivo. Ambos **só** para direção, chefia e assessoramento.
+- **Greve** nos limites de **lei específica**; associação sindical livre. O STF **veda a greve** a policiais civis e a todos os servidores que atuem diretamente na segurança pública (Tema 541), entendimento aplicado às guardas municipais.
+- **Temporários**: lei define os casos de excepcional interesse público.
+### Acumulação (XVI e XVII)
+Regra: proibida. Exceções, com **compatibilidade de horários** e respeito ao teto:
+1. **Dois cargos de professor**.
+2. **Um cargo de professor com outro de qualquer natureza**.
+3. **Dois cargos ou empregos privativos de profissionais de saúde**, com profissões regulamentadas.
+> [atualizacao] A alínea “b” dizia “professor com outro **técnico ou científico**”. A **EC 138/2025** trocou por “outro **de qualquer natureza**”. Questões antigas trazem a redação anterior.
+### Parágrafos que mais caem
+- **§ 4º** Improbidade: **suspensão** dos direitos políticos, **perda** da função, **indisponibilidade** dos bens e **ressarcimento**, sem prejuízo da ação penal.
+- **§ 6º** Responsabilidade civil **objetiva** das pessoas de direito público e das privadas prestadoras de serviço público pelos danos de seus agentes a terceiros, com **regresso** contra o agente em caso de **dolo ou culpa**.
+- **§ 13** **Readaptação** por limitação física ou mental, com habilitação e escolaridade exigidas, mantida a remuneração de origem.
+> [caso] Uma viatura municipal, em serviço, atinge uma moto parada. A vítima cobra do **município**, provando dano e nexo, sem precisar provar culpa. O município só recupera o valor do motorista se provar **dolo ou culpa** dele.
+## Arts. 38 a 41
+**Mandato eletivo (38)**:
+| Mandato | O que acontece |
+| Federal, estadual ou distrital | Afasta-se do cargo |
+| **Prefeito** | Afasta-se; **escolhe** a remuneração |
+| **Vereador** | Com horário compatível, **acumula** as duas; sem compatibilidade, segue a regra do prefeito |
+**Subsídio (39, § 4º)**: parcela única para membro de Poder, detentor de mandato, ministros e secretários. A remuneração do servidor não pode **incorporar** vantagem temporária ou de função (39, § 9º).
+**Previdência própria (40)**: contributiva e solidária, para cargo efetivo. **Compulsória** aos **75** anos (LC 152/2015). Comissionado exclusivo fica no **Regime Geral**. No município, a idade da voluntária é definida por **emenda à Lei Orgânica**.
+**Estabilidade (41)**: **três anos** de efetivo exercício + **avaliação especial** de desempenho por comissão. O estável só perde o cargo por:
+1. **sentença judicial transitada em julgado**;
+2. **processo administrativo** com ampla defesa;
+3. **avaliação periódica** de desempenho, na forma de **lei complementar**, com ampla defesa.
+O art. 169, § 4º, traz ainda a perda por excesso de despesa com pessoal.
+Demissão invalidada: **reintegração**; o ocupante estável volta ao cargo de origem **sem indenização**, é aproveitado ou posto em **disponibilidade** (remuneração **proporcional ao tempo de serviço**).
+? Servidor aprovado em concurso, com dois anos de exercício, já é estável?
+! Não. São **três anos** e avaliação especial. O concurso dá efetividade; a estabilidade vem depois.
+## Resumo
+- 21 e 22 são da União; 23 é de todos; 24 não inclui municípios.
+- Lei orgânica: 2 turnos, 10 dias, 2/3, promulgada pela Câmara.
+- Contas do prefeito: parecer cai só com 2/3.
+- Função de confiança: só efetivo. Concurso: até 2 anos + igual período.
+- Professor + outro cargo de qualquer natureza (EC 138/2025).
+- Responsabilidade do Estado é objetiva; a do agente depende de dolo ou culpa.
+- Estabilidade: 3 anos + avaliação.
+== BLOCO info | Sistemas operacionais, arquivos e backup
+fonte: https://support.microsoft.com/pt-br/windows | Suporte oficial do Windows 11
+fonte: https://help.ubuntu.com/ | Documentação oficial do Ubuntu
+pontos: Hardware, software e memória; Funções do sistema operacional; Windows 11: Explorador e atalhos; Ubuntu: diretórios e comandos; Arquivos, pastas e extensões; Backup completo, incremental e diferencial; Recuperação contra desastres
+youtube: Windows 11 para concursos explorador de arquivos atalhos; Ubuntu Linux comandos básicos concurso; backup completo incremental diferencial; arquitetura de computadores memória RAM ROM concurso
+---
+Abra o Windows enquanto lê. Informática se aprende fazendo: a cada atalho citado, teste.
+## Arquitetura: o que há dentro
+- **CPU (processador)**: executa instruções. Contém a **Unidade de Controle**, a **Unidade Lógica e Aritmética** e **registradores**.
+- **RAM**: memória de trabalho, **volátil** (perde o conteúdo sem energia).
+- **ROM**: não volátil; tradicionalmente guarda o firmware. Hoje a **UEFI** substitui a BIOS clássica e costuma ficar em memória flash.
+- **Cache**: pequena e muito rápida, entre a CPU e a RAM.
+- **Armazenamento**: HD (magnético, com partes móveis) e SSD (eletrônico, mais rápido).
+Velocidade, da maior para a menor: **registradores > cache > RAM > SSD > HD**. O custo por gigabyte segue a mesma ordem.
+> [pegadinha] Documento aberto e não salvo está na **RAM**. Faltou luz, perdeu. Salvar é copiar para o armazenamento permanente.
+Medidas: 1 byte = 8 bits. KB, MB, GB, TB crescem de 1.024 em 1.024 na convenção binária usada em provas.
+## O sistema operacional
+É o **software básico** que gerencia hardware, memória, processos, arquivos e usuários e serve de base aos aplicativos. **Kernel** é o núcleo; **shell** é a interface com o usuário (linha de comando ou gráfica).
+| Critério | Windows 11 | Ubuntu Linux |
+| Licença | Proprietária (Microsoft) | Livre, código aberto (Canonical mantém) |
+| Raiz dos arquivos | Letras de unidade (C:\) | Uma só raiz: / |
+| Maiúsculas em nomes | Em regra, não diferencia | **Diferencia**: Foto.txt ≠ foto.txt |
+| Administrador | Conta de administrador | **root**, com uso de sudo |
+| Interface | Menu Iniciar centralizado | GNOME |
+| Sistema de arquivos típico | NTFS | ext4 |
+## Windows 11 na prática
+Atalhos que mais aparecem:
+| Atalho | Efeito |
+| Win + E | Abre o Explorador de Arquivos |
+| Win + D | Mostra a área de trabalho |
+| Win + L | **Bloqueia** o computador |
+| Win + I | Configurações |
+| Win + V | Histórico da área de transferência |
+| Win + Z | Layouts de ajuste (snap) |
+| Win + Shift + S | Captura de parte da tela |
+| Alt + Tab | Alterna janelas |
+| Ctrl + Shift + Esc | Gerenciador de Tarefas |
+| F2 | Renomeia |
+| Shift + Delete | Exclui **sem passar pela Lixeira** |
+### Arrastar arquivos no Explorador
+- Dentro da **mesma unidade**: **move**.
+- Entre **unidades diferentes**: **copia**.
+- Com **Ctrl**: força copiar. Com **Shift**: força mover.
+> [passo] Teste seguro: crie a pasta *Estudo*, coloque um arquivo de texto e arraste-o para outra pasta no C:. Ele sai da origem. Agora arraste com Ctrl: surge uma cópia.
+**Nomes no Windows** não aceitam: \ / : * ? " < > e a barra vertical. **Extensão** indica o formato: .docx, .xlsx, .pdf, .jpg, .exe, .zip. Mudar a extensão pelo nome **não converte** o arquivo.
+? Um arquivo apagado de um pendrive vai para a Lixeira do Windows?
+! Em regra, **não**. Itens excluídos de unidades removíveis são apagados diretamente.
+## Ubuntu na prática
+Diretórios: **/home** (arquivos dos usuários), **/etc** (configurações), **/bin** (programas essenciais), **/var** (dados variáveis, como logs), **/root** (pasta do administrador), **/tmp** (temporários).
+| Comando | Função |
+| pwd | Mostra o diretório atual |
+| ls | Lista o conteúdo (ls -a inclui ocultos) |
+| cd | Muda de diretório |
+| mkdir / rmdir | Cria / remove diretório vazio |
+| cp / mv / rm | Copia / **move ou renomeia** / remove |
+| cat | Exibe conteúdo de arquivo |
+| chmod / chown | Altera permissões / dono |
+| sudo | Executa como administrador |
+| apt | Instala e atualiza pacotes |
+> [pegadinha] No Linux não há comando “ren”: **mv** renomeia. Arquivo cujo nome começa com **ponto** fica oculto.
+## Backup e recuperação
+**Backup** é cópia para restaurar em caso de perda. Sincronização não substitui: se você apaga um arquivo sincronizado, a exclusão pode se propagar.
+| Tipo | O que copia | Para restaurar | Espaço |
+| **Completo** (full) | Tudo | Só o último completo | Maior |
+| **Diferencial** | O que mudou desde o último **completo** | Completo + **último** diferencial | Cresce a cada dia |
+| **Incremental** | O que mudou desde o **último backup** de qualquer tipo | Completo + **todos** os incrementais, em ordem | Menor |
+> [exemplo] Completo no domingo; incrementais de segunda a quinta. Falha na sexta: restauram-se domingo + segunda + terça + quarta + quinta. Se fossem diferenciais: domingo + quinta.
+**Regra 3-2-1**: três cópias, em dois tipos de mídia, uma fora do local. **Recuperação contra desastres** é o plano para voltar a operar após incêndio, ataque ou pane:
+- **RPO**: quanto de **dados** se aceita perder (define a frequência do backup).
+- **RTO**: em quanto **tempo** o serviço deve voltar.
+No Windows 11: **Histórico de Arquivos**, **Windows Backup** e **pontos de restauração** (estes recuperam sistema e configurações, e não documentos pessoais).
+? A empresa aceita perder no máximo uma hora de dados. Isso é RPO ou RTO?
+! **RPO**. A pergunta é sobre dados perdidos, não sobre o tempo parado.
+## Resumo
+- RAM é volátil; cache é mais rápida que a RAM.
+- Windows: arrastar na mesma unidade move; entre unidades copia.
+- Linux: raiz /, diferencia maiúsculas, mv renomeia, sudo dá poder de root.
+- Diferencial olha para o último completo; incremental, para o último backup.
+- RPO = dados; RTO = tempo.
+== QUESTOES
+Q esp | Repartição de competências | M | CF, art. 22, I
+A Câmara de um município aprovou lei criando o “crime de dano a jardim público”, com pena de detenção. A lei é
++ inconstitucional, pois legislar sobre direito penal é competência privativa da União. :: Art. 22, I. O município poderia prever infração administrativa.
+- constitucional, pois a proteção do patrimônio público é competência comum. :: A competência comum é administrativa e não autoriza criar crimes.
+- constitucional, pois se trata de assunto de interesse local. :: Interesse local não alcança matéria privativa da União.
+- inconstitucional, pois só a lei estadual pode criar crimes. :: Estados também não legislam sobre direito penal, salvo delegação do art. 22, parágrafo único.
+= A proteção do bem público pode ser feita por multa e reparação, sem criação de crime.
+Q esp | Repartição de competências | A | CF, arts. 22, XI, e 23, XII
+Um município lançou campanha escolar de educação para a segurança do trânsito e, na mesma lei, alterou os limites nacionais de pontuação da carteira de habilitação. Quanto à competência constitucional, o município
++ podia promover a campanha, mas não alterar as regras de pontuação. :: Educação para o trânsito é comum; legislar sobre trânsito é privativo da União.
+- podia adotar as duas medidas, pois trânsito é assunto de interesse local. :: Legislar sobre trânsito cabe à União.
+- não podia adotar nenhuma delas, pois toda matéria de trânsito é federal. :: O art. 23, XII, inclui os municípios na política de educação para o trânsito.
+- podia alterar a pontuação, mas a campanha dependia do estado. :: A solução inverte as competências.
+= Separe “fazer” (art. 23) de “legislar” (art. 22).
+Q esp | Repartição de competências | A | CF, art. 24, §§ 1º a 4º
+Na falta de lei federal sobre certo tema de competência concorrente, um estado editou norma completa. Anos depois, a União aprovou lei de normas gerais em sentido contrário em um dos pontos. Nesse ponto, a lei estadual
++ tem a eficácia suspensa. :: É o efeito previsto no § 4º do art. 24.
+- é automaticamente revogada. :: Lei federal não revoga lei estadual; apenas suspende sua eficácia no que contrariar.
+- prevalece, por ser anterior e específica. :: As normas gerais federais supervenientes se impõem.
+- é nula desde a edição, por falta de competência. :: O estado exerceu competência plena enquanto não havia norma federal.
+= A diferença entre suspender e revogar importa: se a lei federal for revogada, a estadual pode voltar a produzir efeitos.
+Q esp | Municípios | M | CF, art. 29, caput
+O processo de aprovação da Lei Orgânica do Município exige
++ dois turnos, intervalo mínimo de dez dias e voto de dois terços da Câmara, que a promulga. :: É a regra do caput do art. 29.
+- dois turnos, voto de três quintos da Câmara e sanção do prefeito. :: Três quintos é o quórum de emenda à CF, e não há sanção.
+- turno único, maioria absoluta e promulgação pelo prefeito. :: São dois turnos, e quem promulga é a Câmara.
+- dois turnos, voto de dois terços e aprovação da Assembleia Legislativa. :: A Assembleia não participa do processo.
+= A lei orgânica respeita a Constituição Federal e a estadual, mas é obra exclusiva da Câmara.
+Q esp | Municípios | A | CF, art. 31, § 2º
+O Tribunal de Contas emitiu parecer prévio pela rejeição das contas do prefeito. Para que o parecer deixe de prevalecer, é necessário(a)
++ decisão de dois terços dos membros da Câmara Municipal. :: Art. 31, § 2º.
+- decisão da maioria simples dos vereadores presentes. :: O quórum é qualificado e calculado sobre os membros da Câmara.
+- decreto do próprio prefeito, ouvido o controle interno. :: O prefeito não julga as próprias contas.
+- sentença do Tribunal de Justiça do Estado. :: O julgamento político das contas cabe à Câmara, e não ao TJ.
+= O parecer não é mera sugestão: só cai por dois terços dos membros.
+Q esp | Municípios | M | CF, art. 30
+Entre as atribuições expressamente conferidas aos Municípios pela Constituição está
++ organizar e prestar o serviço de transporte coletivo local, de caráter essencial. :: É o que prevê o art. 30, V.
+- explorar os serviços locais de gás canalizado. :: Cabe aos estados (art. 25, § 2º).
+- organizar e manter as polícias civil e militar. :: São órgãos estaduais; no DF, mantidos pela União.
+- executar a polícia marítima, aeroportuária e de fronteiras. :: Compete à União (art. 21, XXII).
+= Transporte coletivo local pode ser prestado diretamente ou por concessão ou permissão.
+Q esp | Regras do art. 37 | M | CF, art. 37, V
+Para chefiar um setor, a prefeitura quer designar pessoa sem vínculo efetivo. Segundo a Constituição, ela poderá ocupar
++ cargo em comissão, mas não função de confiança. :: A função de confiança é exclusiva de ocupante de cargo efetivo.
+- função de confiança, mas não cargo em comissão. :: A ordem está invertida.
+- tanto cargo em comissão quanto função de confiança. :: Quem não é efetivo não pode exercer função de confiança.
+- apenas cargo efetivo, mediante livre nomeação. :: Cargo efetivo exige concurso.
+= Tanto a função quanto o cargo em comissão se destinam somente a direção, chefia e assessoramento.
+Q esp | Regras do art. 37 | A | CF, art. 37, XVI, b (EC 138/2025)
+Havendo compatibilidade de horários e respeito ao teto, um guarda municipal concursado foi aprovado para o cargo de professor da rede estadual. De acordo com a redação atual da Constituição, a acumulação é
++ permitida, pois um cargo de professor pode somar-se a outro de qualquer natureza. :: É a redação da alínea “b” após a EC 138/2025.
+- proibida, pois o cargo de guarda não é técnico nem científico. :: Essa exigência foi retirada pela EC 138/2025.
+- permitida, desde que os dois cargos pertençam ao mesmo ente. :: A Constituição não exige que sejam do mesmo ente.
+- proibida, pois só profissionais de saúde podem acumular cargos. :: Há três hipóteses, e duas envolvem professor.
+= Atenção a questões antigas, que usam a expressão “técnico ou científico”.
+Q esp | Regras do art. 37 | M | CF, art. 37, § 6º
+Durante uma ronda, um servidor municipal dirigiu a viatura em alta velocidade sem necessidade e destruiu a banca de um ambulante. Para obter a indenização do Município, o ambulante deve comprovar
++ o dano e o nexo com a atuação do agente, sem necessidade de provar culpa. :: A responsabilidade do Estado é objetiva.
+- o dolo do condutor, sem o qual o Município não responde. :: Dolo ou culpa interessam à ação de regresso contra o agente.
+- a condenação penal prévia do servidor. :: A responsabilidade civil não depende de condenação penal.
+- a existência de contrato entre ele e o Município. :: A responsabilidade alcança danos a terceiros, sem exigir contrato.
+= Depois de indenizar, o Município pode cobrar do servidor se provar dolo ou culpa.
+Q esp | Servidores: mandato, estabilidade e aposentadoria | M | CF, art. 38, III
+Um guarda municipal foi eleito vereador, e as sessões da Câmara não coincidem com sua escala. Nessa situação, ele
++ exercerá as duas atividades e receberá ambas as remunerações. :: Havendo compatibilidade de horários, acumula (art. 38, III).
+- será afastado do cargo e receberá apenas o subsídio de vereador. :: O afastamento só ocorre se não houver compatibilidade.
+- exercerá as duas atividades, mas escolherá uma remuneração. :: A escolha de remuneração vale quando há afastamento.
+- perderá o cargo efetivo com a posse no mandato. :: O mandato não extingue o vínculo efetivo.
+= Sem compatibilidade, aplica-se a regra do prefeito: afasta-se e opta pela remuneração.
+Q esp | Servidores: mandato, estabilidade e aposentadoria | A | CF, art. 41, § 2º
+Um servidor estável foi demitido, e a vaga foi ocupada por outra servidora, também estável. Anos depois, sentença judicial invalidou a demissão. Consequentemente, ele será
++ reintegrado, e ela será reconduzida ao cargo de origem, sem direito a indenização. :: É uma das soluções do art. 41, § 2º, ao lado do aproveitamento e da disponibilidade.
+- reintegrado, e ela será exonerada por perda da estabilidade. :: A ocupante estável não perde a estabilidade.
+- aproveitado em outro cargo, pois a vaga já está preenchida. :: O reintegrado volta ao cargo; o aproveitamento é solução para a ocupante.
+- indenizado, sem retorno ao cargo por ele ocupado. :: A invalidação da demissão gera reintegração.
+= Demissão invalidada → reintegração. Quem ocupava a vaga → recondução, aproveitamento ou disponibilidade.
+Q esp | Servidores: mandato, estabilidade e aposentadoria | M | CF, art. 41, caput e § 4º
+A aquisição da estabilidade pelo servidor nomeado para cargo efetivo em virtude de concurso depende de
++ três anos de efetivo exercício e avaliação especial de desempenho favorável. :: Art. 41, caput e § 4º.
+- dois anos de efetivo exercício e novo concurso interno. :: O prazo é de três anos, e não há concurso interno.
+- aprovação no concurso e posse, sem exigência de tempo. :: A posse não gera estabilidade.
+- três anos de efetivo exercício, dispensada qualquer avaliação. :: A avaliação por comissão é condição obrigatória.
+= Não confunda efetividade (característica do cargo) com estabilidade (garantia de permanência do servidor).
+Q info | Arquitetura e sistema operacional | M | 
+Uma servidora digitava um relatório ainda não salvo quando faltou energia e o computador desligou. O trecho se perdeu porque estava na
++ memória RAM, que é volátil. :: Sem energia, seu conteúdo desaparece.
+- memória ROM, que é apagada a cada desligamento. :: A ROM não é volátil.
+- unidade SSD, que depende de energia para guardar dados. :: O SSD preserva os dados sem energia.
+- Lixeira, que é esvaziada quando o sistema desliga. :: A Lixeira guarda itens excluídos, e não textos em edição.
+= Salvar transfere os dados da RAM para o armazenamento permanente.
+Q info | Arquitetura e sistema operacional | M | 
+Entre as opções a seguir, a que ordena corretamente as memórias da mais rápida para a mais lenta é
++ registradores, cache, RAM, SSD e HD. :: É a hierarquia clássica de memória.
+- cache, registradores, RAM, HD e SSD. :: Registradores superam a cache, e o SSD supera o HD.
+- RAM, cache, registradores, SSD e HD. :: A RAM é mais lenta que cache e registradores.
+- registradores, RAM, cache, HD e SSD. :: A cache é mais rápida que a RAM.
+= Quanto mais perto da CPU, mais rápida, menor e mais cara por unidade de armazenamento.
+Q info | Windows e Ubuntu | M | 
+No Explorador de Arquivos do Windows 11, um usuário arrastou, sem apertar tecla alguma, um arquivo da pasta C:\Dados para a pasta C:\Arquivo. O resultado padrão é que o arquivo foi
++ movido, pois origem e destino estão na mesma unidade. :: Na mesma unidade, arrastar move.
+- copiado, pois arrastar sempre mantém o original. :: A cópia é padrão entre unidades diferentes.
+- transformado em atalho na pasta de destino. :: Atalho resulta de arrastar com Alt ou do menu do botão direito.
+- excluído da origem e enviado à Lixeira. :: Não há exclusão; o arquivo apenas muda de pasta.
+= Para copiar na mesma unidade, arraste segurando Ctrl.
+Q info | Windows e Ubuntu | M | 
+Ao sair para o intervalo, o servidor deve impedir o uso de sua sessão no Windows 11 sem fechar os programas abertos. O atalho adequado é
++ Windows + L. :: Bloqueia a sessão e mantém os programas em execução.
+- Windows + D. :: Apenas mostra a área de trabalho.
+- Alt + F4. :: Fecha a janela ativa.
+- Windows + E. :: Abre o Explorador de Arquivos.
+= L vem de Lock (bloquear). É hábito básico de segurança em repartição.
+Q info | Windows e Ubuntu | A | 
+No terminal do Ubuntu, dentro da pasta em que está o arquivo relatorio.txt, o comando que o renomeia para final.txt é
++ mv relatorio.txt final.txt :: O mv move ou renomeia arquivos.
+- cp relatorio.txt final.txt :: Cria uma cópia e mantém o original.
+- cat relatorio.txt final.txt :: Exibe conteúdos; não renomeia.
+- mkdir relatorio.txt final.txt :: Cria diretórios, e não renomeia arquivos.
+= Renomear é “mover” o arquivo para outro nome no mesmo diretório.
+Q info | Windows e Ubuntu | A | 
+Um usuário salvou, na mesma pasta do Ubuntu, os arquivos Escala.txt e escala.txt. O sistema
++ manteve os dois, pois diferencia maiúsculas de minúsculas. :: Para o Linux, são nomes distintos.
+- substituiu o primeiro pelo segundo, por terem o mesmo nome. :: Os nomes são diferentes para o sistema.
+- recusou o segundo, pois nomes devem começar por maiúscula. :: Não existe essa exigência.
+- ocultou o segundo, por começar com letra minúscula. :: Ficam ocultos os nomes iniciados por ponto.
+= No Windows, com a configuração padrão, os dois nomes entrariam em conflito.
+Q info | Backup e recuperação | A | 
+Um órgão faz backup completo aos domingos e diferencial de segunda a sábado. Após pane na quinta-feira, antes da cópia do dia, os conjuntos necessários à restauração mais recente são
++ o completo de domingo e o diferencial de quarta. :: O último diferencial contém tudo o que mudou desde o completo.
+- o completo de domingo e os diferenciais de segunda, terça e quarta. :: Esse encadeamento é próprio do incremental.
+- apenas o diferencial de quarta. :: Sem o completo, falta o que não mudou na semana.
+- apenas o completo de domingo. :: Perder-se-iam as mudanças de segunda a quarta.
+= Diferencial: completo + último. Incremental: completo + todos os seguintes.
+Q info | Backup e recuperação | M | 
+No plano de recuperação de desastres, a direção definiu que o sistema de ocorrências deve voltar a funcionar em até quatro horas após uma pane. Esse limite corresponde ao
++ RTO, objetivo de tempo de recuperação. :: Mede quanto tempo o serviço pode ficar parado.
+- RPO, objetivo de ponto de recuperação. :: Mede a perda máxima de dados aceitável.
+- backup incremental, realizado a cada quatro horas. :: O enunciado trata do tempo de retorno, não da técnica de cópia.
+- ponto de restauração, criado pelo Windows. :: É recurso do sistema, e não meta de continuidade.
+= T de tempo: RTO. P de ponto (até onde os dados voltam): RPO.
+== CARDS
+esp | Art. 21 x art. 22? => 21: União faz (exclusiva, administrativa). 22: União legisla (privativa, delegável por lei complementar).
+esp | Art. 23 x art. 24? => 23: comum, administrativa, inclui municípios. 24: concorrente, legislativa, União, estados e DF.
+esp | Lei federal geral posterior faz o quê com a lei estadual contrária? => Suspende a eficácia no que for contrária; não revoga.
+esp | Requisitos da Lei Orgânica municipal? => Dois turnos, intervalo mínimo de 10 dias, dois terços da Câmara, que a promulga.
+esp | Quórum para derrubar o parecer prévio das contas do prefeito? => Dois terços dos membros da Câmara.
+esp | Quem julga o prefeito, segundo o art. 29, X? => O Tribunal de Justiça.
+esp | Prazo de validade do concurso? => Até dois anos, prorrogável uma vez por igual período.
+esp | Quem pode exercer função de confiança? => Só ocupante de cargo efetivo.
+esp | Hipóteses de acumulação de cargos? => Dois de professor; um de professor com outro de qualquer natureza; dois privativos de profissionais de saúde. Com horário compatível.
+esp | Responsabilidade civil do Estado e do agente? => Estado: objetiva. Agente: regressiva, com dolo ou culpa.
+esp | Consequências da improbidade no art. 37, § 4º? => Suspensão dos direitos políticos, perda da função, indisponibilidade dos bens e ressarcimento.
+esp | Servidor eleito prefeito? => Afasta-se do cargo e pode optar pela remuneração.
+esp | Estabilidade: quais condições? => Três anos de efetivo exercício em cargo efetivo e avaliação especial de desempenho.
+info | RAM x ROM? => RAM: volátil, de trabalho. ROM: não volátil, tradicionalmente com o firmware.
+info | Arrastar arquivo entre unidades diferentes no Windows? => Copia. Na mesma unidade, move.
+info | Win + L, Win + E, Win + D? => Bloquear; Explorador; área de trabalho.
+info | Comando do Linux para mover ou renomear? => mv
+info | Diferencial x incremental? => Diferencial: mudanças desde o último completo. Incremental: desde o último backup de qualquer tipo.
+info | RPO x RTO? => RPO: perda de dados aceitável. RTO: tempo máximo para voltar.

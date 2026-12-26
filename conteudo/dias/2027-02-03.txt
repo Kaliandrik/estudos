@@ -1,0 +1,307 @@
+== BLOCO esp | Lei 7.716/1989: crimes de racismo
+fonte: lei7716 | Lei 7.716/1989, com alterações
+fonte: cf88 | Constituição, arts. 3º, IV, 4º, VIII, e 5º, XLII
+fonte: cp | Código Penal, art. 140, § 3º
+pontos: Mandado constitucional; Cinco critérios do art. 1º; Injúria racial; Condutas de impedir acesso; Art. 20 e internet; Aumentos de pena; Efeitos da condenação; Decisões do STF; Flagrante
+youtube: lei 7716 atualizada injúria racial lei 14532; racismo imprescritível inafiançável; lei do racismo artigo por artigo
+---
+> [lei] Constituição, art. 5º, XLII: a prática do racismo é crime **inafiançável e imprescritível**, sujeito à pena de **reclusão**, nos termos da lei.
+O repúdio ao racismo também orienta as **relações internacionais** do Brasil (art. 4º, VIII), e promover o bem de todos, sem preconceito, é **objetivo** da República (art. 3º, IV).
+> [compare] **Racismo**: inafiançável **e imprescritível**. **Tortura, tráfico, terrorismo e hediondos**: inafiançáveis e insuscetíveis de graça ou anistia, mas a Constituição **não** os chama de imprescritíveis. **Ação de grupos armados** contra a ordem constitucional: inafiançável e imprescritível.
+## O que a lei protege (art. 1º)
+Discriminação ou preconceito de **raça, cor, etnia, religião ou procedência nacional**.
+> [pegadinha] O texto da lei **não** cita sexo, idade ou deficiência. Esses temas têm outras normas. Mas o **STF** (ADO 26 e MI 4.733, 2019) determinou aplicar a Lei 7.716 à **homofobia e à transfobia**, até que o Congresso legisle.
+## Injúria racial (art. 2º-A)
+> [lei] Injuriar alguém, ofendendo a **dignidade ou o decoro**, em razão de **raça, cor, etnia ou procedência nacional**: reclusão, de **2 a 5 anos**, e multa. Aumento de **metade** se praticado por **2 ou mais pessoas**.
+A **Lei 14.532/2023** retirou essa injúria do Código Penal e a trouxe para a Lei do Racismo. Efeitos: é inafiançável, imprescritível e de ação pública **incondicionada**. Antes, o STF já a tratava como espécie de racismo (HC 154.248, 2021).
+| | Injúria racial | Racismo do art. 20 |
+| Alvo | **Pessoa** determinada | **Grupo**, coletividade ou discriminação em geral |
+| Exemplo | Ofender um vizinho com termo racista | Publicar que “pessoas de tal origem não prestam” |
+| Pena básica | 2 a 5 anos e multa | 1 a 3 anos e multa |
+| Artigo | **2º-A** | **20** |
+> [pegadinha] A injúria por **religião**, ou pela condição de **pessoa idosa ou com deficiência**, continua no **CP, art. 140, § 3º**: reclusão, de 1 a 3 anos, e multa. O art. 2º-A **não** lista religião.
+? Torcedor chama o goleiro por expressão racista. Qual é o crime principal: art. 2º-A ou art. 20?
+! **Art. 2º-A**, porque a ofensa atinge pessoa determinada em razão da cor.
+## Impedir acesso, serviço ou direito (arts. 3º a 14)
+| Conduta discriminatória | Pena de reclusão |
+| Impedir acesso a **cargo público** ou obstar promoção (3º) | 2 a 5 anos |
+| Negar **emprego** privado, benefício ou igualdade no trabalho (4º) | 2 a 5 anos |
+| Recusar acesso a **comércio** (5º) | 1 a 3 anos |
+| Recusar aluno em **escola**, pública ou privada (6º) | **3 a 5 anos** |
+| Recusar **hospedagem** (7º) | **3 a 5 anos** |
+| Restaurante ou bar (8º); esporte e diversão (9º); salão e barbearia (10) | 1 a 3 anos |
+| **Entrada social**, elevador ou escada (11) | 1 a 3 anos |
+| **Transporte** público (12) | 1 a 3 anos |
+| **Forças Armadas** (13) | 2 a 4 anos |
+| Impedir **casamento** ou convivência familiar e social (14) | 2 a 4 anos |
+> [exemplo] Para guardar: **escola e hotel** são os mais altos, **3 a 5**. **Trabalho** (público e privado) é **2 a 5**. **Forças Armadas e casamento**, **2 a 4**. O restante, em regra, **1 a 3**.
+Na **escola**, se a vítima tem **menos de 18 anos**, aumenta-se **1/3**.
+> [caso] O porteiro manda uma moradora negra usar o elevador de serviço, embora outros visitantes usem o social. Ele diz: “São ordens do síndico”. Há indícios do art. 11. O guarda preserva imagens, identifica testemunhas e a origem da ordem e encaminha à polícia judiciária. “Cumpri ordem” não apaga crime manifesto.
+## Praticar, induzir ou incitar (art. 20)
+Pena básica: reclusão, de **1 a 3 anos**, e multa.
+- **Símbolos nazistas**, com fim de **divulgação do nazismo** (§ 1º): 2 a 5 anos e multa.
+- Por **meios de comunicação, redes sociais ou internet** (§ 2º): 2 a 5 anos e multa.
+- Em atividade **esportiva, religiosa, artística ou cultural** destinada ao público (§ 2º-A): 2 a 5 anos e **proibição de frequentar** esses locais por **3 anos**.
+- **Obstar, impedir ou empregar violência** contra manifestação ou prática **religiosa** (§ 2º-B): mesmas penas do *caput*, sem prejuízo da pena da violência.
+Nos casos do § 2º, o juiz pode mandar **recolher material** e **interditar páginas**, mesmo **antes do inquérito**.
+> [pegadinha] A suástica exige a finalidade de **divulgar o nazismo**. Aparecer em livro de história não configura o crime.
+### Aumentos de pena
+| Situação | Aumento |
+| Contexto ou intuito de **descontração, diversão ou recreação** (20-A) | 1/3 até metade |
+| Praticado por **funcionário público** no exercício da função ou a pretexto dela, nos arts. 2º-A e 20 (20-B) | 1/3 até metade |
+| Injúria por **2 ou mais** pessoas (2º-A) | Metade |
+> [importante] “Foi só brincadeira” não é defesa: é **causa de aumento** (racismo recreativo).
+? Um servidor em serviço faz piada racista sobre um cidadão. Que aumentos podem ser discutidos?
+! Os dos arts. **20-A** (descontração) e **20-B** (funcionário público).
+## Como interpretar (art. 20-C)
+O juiz considera discriminatório o tratamento que cause **constrangimento, humilhação, vergonha, medo ou exposição indevida** e que **usualmente não se daria a outros grupos**. Pergunta prática: “eu faria isto com qualquer pessoa, na mesma situação?”.
+A **vítima** deve estar acompanhada de **advogado ou defensor público** em todos os atos processuais (art. 20-D).
+### Efeitos da condenação (arts. 16 e 18)
+- **Perda do cargo** ou função, para o servidor.
+- **Suspensão** do funcionamento do estabelecimento por até **3 meses**.
+Eles **não são automáticos**: a sentença deve declará-los **com motivação**.
+> [compare] Na **tortura** (Lei 9.455/1997), a perda do cargo decorre **automaticamente** da condenação, segundo a jurisprudência dominante. No racismo, a lei diz expressamente que não.
+## Na ocorrência
+1. Cesse a situação e **separe** as partes.
+2. Pergunte à vítima **quais palavras** foram usadas e registre **entre aspas**.
+3. Identifique **testemunhas** e preserve vídeos, mensagens e links.
+4. Em flagrante, **conduza** à delegacia. A **autoridade policial não arbitra fiança**.
+5. Não proponha “aperto de mão” no lugar do registro. A ação é incondicionada.
+> [caso] Num terreiro, vizinhos chutam objetos e gritam para encerrar a cerimônia. É possível discutir o § 2º-B, além de dano e outros crimes. A guarnição garante o **culto**, não encerra a cerimônia “para evitar confusão”. Se houver reclamação de som, trata-se em separado, com critério igual para qualquer religião.
+? A abordagem policial motivada só pela cor da pele é válida?
+! Não. O STF (HC 208.240, 2024) fixou que a busca deve ter **indícios objetivos**, sem se basear em raça, sexo, orientação sexual, cor ou aparência física.
+## Resumo
+- Racismo: inafiançável, imprescritível, reclusão.
+- Lei: raça, cor, etnia, religião e procedência nacional; STF incluiu homotransfobia.
+- Injúria racial: art. 2º-A, 2 a 5 anos, pessoa determinada.
+- Escola e hotel: 3 a 5 anos.
+- Internet e nazismo: 2 a 5 anos.
+- Brincadeira aumenta a pena; perda do cargo não é automática.
+== BLOCO dir | Constituição: Município e Administração Pública (arts. 18, 19, 29 a 31 e 37 a 41)
+fonte: cf88 | Constituição atualizada até a EC 142/2026
+pontos: Autonomia; Vedações do art. 19; Lei orgânica; Competências municipais; Controle; Concurso; Acumulação; Mandato eletivo; Estabilidade e retorno ao cargo
+youtube: município na constituição artigos 29 a 31; administração pública artigo 37 a 41 constituição; acumulação de cargos emenda 138 2025
+---
+## Federação (arts. 18 e 19)
+União, Estados, DF e **Municípios** são **autônomos**. **Soberana** é a República. **Territórios** integram a União e não são entes autônomos.
+| Mudança | Exige |
+| **Estados** se dividem ou se juntam | **Plebiscito** + **lei complementar** do Congresso |
+| **Municípios** são criados ou se juntam | Período definido em lei complementar **federal** + **estudo de viabilidade** + **plebiscito** + **lei estadual** |
+É **vedado** a todos: manter **relação de dependência ou aliança com igreja**, ressalvada a **colaboração de interesse público**; **recusar fé** a documento público; criar **distinções entre brasileiros**.
+> [caso] A guarda organiza o trânsito de uma procissão e, na semana seguinte, o de um evento evangélico. Isso não viola a laicidade: é serviço público, com critério igual para todos.
+## O Município (arts. 29 a 31)
+**Lei orgânica**: votada em **dois turnos**, intervalo mínimo de **10 dias**, aprovada por **2/3** da Câmara, que a **promulga**. O prefeito **não** sanciona.
+- Mandato de **4 anos**; posse do prefeito em **1º de janeiro**.
+- **Segundo turno** só em Municípios com **mais de 200 mil eleitores**.
+- Subsídio de prefeito, vice e secretários: **lei** de iniciativa da **Câmara**. O dos vereadores: fixado pela Câmara **para a legislatura seguinte**.
+- Vereador é **inviolável** por opiniões, palavras e votos, **no exercício do mandato e na circunscrição do Município**.
+- O prefeito é julgado pelo **Tribunal de Justiça**. A Súmula 702 do STF restringe isso aos crimes da Justiça comum estadual.
+- **Iniciativa popular**: **5%** do eleitorado.
+> [exemplo] Vereadores: até **9** em Município de até 15.000 habitantes; até **11** entre 15.001 e 30.000. A lei orgânica fixa o número dentro do **limite máximo**.
+### Competências (art. 30)
+Legislar sobre assunto de **interesse local**; **suplementar** leis federais e estaduais; instituir tributos; organizar **serviços locais**, como o **transporte coletivo**, de caráter **essencial**; manter **educação infantil e ensino fundamental**; atender à **saúde**; ordenar o **solo urbano**; proteger o patrimônio local.
+### Controle (art. 31)
+- **Externo**: **Câmara**, com auxílio do Tribunal de Contas do **Estado** ou dos órgãos municipais onde houver.
+- **Interno**: sistema do próprio **Executivo**.
+- O **parecer prévio** só cai por **2/3** da Câmara.
+- Contas à disposição do contribuinte por **60 dias** ao ano.
+- **Vedada** a criação de tribunal de contas **municipal** novo.
+> [atualizacao] A **EC 139/2026** acrescentou que é vedada também a **extinção**, a criação ou a instalação dos tribunais de contas citados no § 1º.
+? A Câmara, por maioria simples, rejeitou o parecer do Tribunal de Contas. Vale?
+! Não. São necessários **dois terços** dos membros.
+## Administração (arts. 37 a 41)
+**LIMPE**: legalidade, impessoalidade, moralidade, publicidade e eficiência.
+- **Concurso**: validade de **até 2 anos**, prorrogável **uma vez, por igual período**.
+- **Função de confiança**: só servidor **efetivo**. **Cargo em comissão**: admite pessoa de fora, com percentual mínimo de carreira. Ambos só para **direção, chefia e assessoramento**.
+- **Greve**: lei específica. Atenção: o STF (Tema 541) **veda** greve a policiais civis e a quem atua diretamente na segurança pública.
+- **Teto** no Município: subsídio do **prefeito**.
+- **Publicidade** institucional: educativa, informativa ou de orientação; **sem promoção pessoal**.
+- **Responsabilidade** (§ 6º): **objetiva** do Estado; regresso contra o agente com **dolo ou culpa**.
+### Acumulação remunerada (inciso XVI)
+Só com **compatibilidade de horários**:
+1. dois cargos de **professor**;
+2. um de professor com **outro de qualquer natureza**;
+3. dois de **profissionais de saúde**, com profissões regulamentadas.
+> [atualizacao] A **EC 138/2025** trocou “professor com outro **técnico ou científico**” por “professor com outro **de qualquer natureza**”. Assim, um guarda municipal pode, havendo horários compatíveis, acumular um cargo de professor. Gabaritos antigos podem dizer o contrário.
+### Servidor eleito (art. 38)
+| Mandato | Regra |
+| **Federal, estadual ou distrital** | Afasta-se |
+| **Prefeito** | Afasta-se; **escolhe** a remuneração |
+| **Vereador** | Horários compatíveis: **acumula**. Incompatíveis: afasta-se e escolhe |
+O tempo conta para tudo, **exceto promoção por merecimento**.
+### Estabilidade (art. 41)
+**3 anos** de efetivo exercício + **avaliação especial** por comissão. O estável perde o cargo por **sentença transitada em julgado**, **processo administrativo** com ampla defesa ou **avaliação periódica**, na forma de lei complementar.
+| Termo | Situação |
+| **Reintegração** | Demissão invalidada por sentença: volta |
+| **Recondução** | Quem ocupava a vaga, se estável, volta ao cargo anterior |
+| **Disponibilidade** | Cargo extinto: remuneração **proporcional** ao tempo de serviço |
+| **Aproveitamento** | Retorno de quem estava em disponibilidade |
+> [pegadinha] **Reversão** é o retorno do **aposentado**. **Readaptação** é a mudança por limitação de saúde. As duas não se confundem com reintegração.
+? Um guarda elegeu-se vereador, e os horários são compatíveis. Precisa largar o cargo?
+! Não. Exerce os dois e recebe por ambos.
+## Resumo
+- Município é autônomo, não soberano.
+- Lei orgânica: 2 turnos, 10 dias, 2/3, promulgação pela Câmara.
+- Parecer do Tribunal de Contas só cai por 2/3.
+- Professor + qualquer cargo, com horário compatível (EC 138).
+- Vereador pode acumular; prefeito se afasta e escolhe a remuneração.
+- Estabilidade: 3 anos e avaliação especial.
+== QUESTOES
+Q esp | Base constitucional | M | Constituição, art. 5º, XLII
+Segundo a Constituição, a prática do racismo constitui crime
++ inafiançável e imprescritível, sujeito a reclusão. :: Texto do art. 5º, XLII.
+- afiançável e imprescritível, sujeito a detenção. :: É inafiançável, com pena de reclusão.
+- inafiançável, com prescrição em vinte anos. :: É imprescritível.
+- sujeito somente a multa e retratação. :: A Constituição determina reclusão.
+= Imprescritível significa que a punição não se perde pela passagem do tempo.
+Q esp | Injúria racial | A | Lei 7.716/1989, art. 2º-A, incluído pela Lei 14.532/2023
+Durante discussão de trânsito, um condutor ofende a dignidade do outro com expressões ligadas à cor da pele. Em princípio, há crime de
++ injúria racial, previsto na Lei 7.716. :: Art. 2º-A: pessoa determinada.
+- injúria simples, previsto no Código Penal. :: O motivo racial leva à lei especial.
+- calúnia, previsto na Lei 7.716. :: Calúnia é imputar falsamente crime.
+- desobediência, previsto no Código Penal. :: Não há ordem legal descumprida.
+= Desde 2023, a pena é de reclusão de dois a cinco anos, além de multa.
+Q esp | Injúria racial | A | Lei 7.716/1989, art. 2º-A; Código Penal, art. 140, § 3º
+A ofensa à dignidade de alguém por meio de elementos referentes à sua religião enquadra-se, em princípio,
++ no art. 140, § 3º, do Código Penal. :: A injúria religiosa permaneceu no CP.
+- no art. 2º-A da Lei 7.716. :: Esse artigo não menciona religião.
+- no art. 13 da Lei 7.716. :: Trata de ingresso nas Forças Armadas.
+- em nenhuma norma penal. :: Há crime no Código Penal.
+= Discriminar o grupo religioso ou impedir o culto pode configurar o art. 20 da Lei 7.716.
+Q esp | Acesso e serviços | M | Lei 7.716/1989, arts. 6º e 7º
+Entre os crimes da Lei 7.716, têm pena de reclusão de três a cinco anos a recusa discriminatória de
++ aluno em escola e de hóspede em hotel. :: Arts. 6º e 7º.
+- cliente em bar e de usuário em transporte. :: A pena é de um a três anos.
+- acesso a elevador e a salão de beleza. :: A pena é de um a três anos.
+- ingresso nas Forças Armadas e de casamento. :: A pena é de dois a quatro anos.
+= Na escola, a vítima menor de dezoito anos gera aumento de um terço.
+Q esp | Acesso e serviços | M | Lei 7.716/1989, art. 11
+Por causa da cor, visitante é impedido de usar o elevador social de um edifício residencial. A conduta
++ configura crime, ainda que o prédio seja particular. :: Art. 11 inclui edifícios residenciais.
+- é permitida, se constar da convenção do condomínio. :: Norma privada não autoriza discriminação.
+- só é crime se o prédio for público. :: A lei cita edifícios públicos ou residenciais.
+- é mera infração de trânsito interno. :: Não há relação com trânsito.
+= Entradas sociais, elevadores e escadas de acesso estão no mesmo artigo.
+Q esp | Art. 20 | A | Lei 7.716/1989, art. 20, § 2º
+Em perfil aberto de rede social, alguém publica mensagem que incita a discriminação contra pessoas de certa procedência nacional. A pena prevista é de reclusão de
++ dois a cinco anos e multa. :: Art. 20, § 2º.
+- um a três anos e multa. :: É a pena básica do caput.
+- três a cinco anos, sem multa. :: É a faixa da escola e do hotel.
+- seis meses a um ano e multa. :: Não corresponde ao art. 20.
+= O uso de redes sociais foi incluído expressamente no § 2º pela Lei 14.532/2023.
+Q esp | Art. 20 | A | Lei 7.716/1989, arts. 20-A e 20-B
+Um servidor, no exercício da função, pratica o crime do art. 20 e diz que “era só piada”. A alegação de descontração
++ não exclui o crime e pode aumentar a pena. :: Previsão do art. 20-A.
+- exclui o crime, por falta de seriedade. :: A lei trata a recreação como agravamento.
+- transforma o fato em infração administrativa. :: O crime permanece.
+- reduz a pena pela metade. :: O efeito é de aumento, de um terço até a metade.
+= A condição de funcionário público é outra causa de aumento, prevista no art. 20-B.
+Q esp | Art. 20 | M | Lei 7.716/1989, art. 20, § 2º-B
+Um grupo invade cerimônia religiosa e, com empurrões, impede sua continuação. A Lei 7.716 prevê que
++ quem impede prática religiosa incorre nas penas do art. 20, além da pena da violência. :: Art. 20, § 2º-B.
+- só há crime se a religião for majoritária. :: A proteção alcança qualquer religião.
+- a violência absorve e afasta o crime da Lei 7.716. :: As penas se somam.
+- a conduta é lícita, se houver barulho. :: Reclamação de som não autoriza violência.
+= A liberdade de culto e a proteção dos locais estão no art. 5º, VI, da Constituição.
+Q esp | Efeitos | A | Lei 7.716/1989, arts. 16 e 18
+Quanto à perda do cargo do servidor condenado por crime da Lei 7.716, é correto afirmar que
++ depende de declaração motivada na sentença. :: Previsão do art. 18.
+- decorre automaticamente da condenação. :: O art. 18 diz o contrário.
+- é proibida pela lei. :: O art. 16 a prevê.
+- só pode ser aplicada pelo prefeito, por decreto. :: É efeito da condenação, declarado pelo juiz.
+= A suspensão do estabelecimento, por até três meses, segue a mesma exigência.
+Q esp | Decisões do STF | M | STF, ADO 26 e MI 4.733
+Em 2019, o STF decidiu que, até a edição de lei específica, a Lei 7.716 se aplica
++ à homofobia e à transfobia. :: Decisão na ADO 26 e no MI 4.733.
+- à discriminação por time de futebol. :: Não foi objeto da decisão.
+- a toda forma de crítica política. :: A decisão não criou esse crime.
+- à cobrança de dívida em público. :: Pode haver outra infração, mas não essa.
+= A liberdade religiosa de pregar suas convicções foi ressalvada, sem permitir discurso de ódio.
+Q esp | Atuação | A | Lei 7.716/1989, art. 2º-A; Constituição, art. 5º, XLII
+Em flagrante de injúria racial, com testemunhas, a vítima diz que aceita pedido de desculpas. A conduta adequada da guarnição é
++ conduzir o caso à polícia judiciária e registrar as expressões usadas. :: O crime é grave e de ação incondicionada.
+- liberar o autor, pois houve conciliação. :: A desculpa não desfaz o flagrante.
+- arbitrar fiança no local. :: O crime é inafiançável, e o guarda não arbitra fiança.
+- resumir o fato como “desentendimento”. :: Oculta dado essencial do crime.
+= Escreva as palavras entre aspas e indique quem as ouviu.
+Q esp | Atuação | A | STF, HC 208.240
+A respeito da busca pessoal sem mandado, o STF fixou que ela
++ exige indícios objetivos e não pode ser motivada pela cor da pele. :: Tese do HC 208.240.
+- pode basear-se na aparência, se o local for perigoso. :: A aparência física não serve de motivo.
+- é livre em operações com grande público. :: A fundada suspeita continua necessária.
+- depende da autorização da pessoa abordada. :: O critério é a fundada suspeita, e não a permissão.
+= A regra protege contra a discriminação e melhora a qualidade da prova.
+Q dir | Federação | M | Constituição, art. 18
+Na organização da República, os Municípios são entes
++ autônomos. :: Art. 18, caput.
+- soberanos. :: A soberania é da República Federativa.
+- subordinados hierarquicamente ao Estado. :: Não há hierarquia entre os entes.
+- sem capacidade de legislar. :: Legislam sobre interesse local.
+= Autonomia envolve organização, governo, administração e leis próprias.
+Q dir | Federação | A | Constituição, art. 19, I
+Um Município e uma entidade religiosa firmam, na forma da lei, colaboração para distribuir alimentos a qualquer pessoa necessitada. A Constituição
++ admite a colaboração de interesse público. :: Ressalva do art. 19, I.
+- proíbe qualquer contato entre Estado e igrejas. :: Há ressalva expressa.
+- exige que os beneficiados sigam a mesma religião. :: Isso violaria a igualdade.
+- permite que o Município adote religião oficial. :: O Estado é laico.
+= A vedação recai sobre dependência, aliança, subvenção ao culto ou embaraço.
+Q dir | Município | A | Constituição, art. 29, caput
+A lei orgânica municipal deve ser
++ votada em dois turnos e aprovada por dois terços da Câmara, que a promulga. :: Art. 29, caput.
+- votada em turno único e sancionada pelo prefeito. :: Não há sanção do prefeito.
+- aprovada por maioria simples da Assembleia Legislativa. :: A competência é da Câmara Municipal.
+- aprovada por plebiscito e promulgada pelo governador. :: O texto não prevê isso.
+= Entre os turnos, o intervalo mínimo é de dez dias.
+Q dir | Município | M | Constituição, art. 30, I
+Legislar sobre horário de funcionamento do comércio local é exemplo de competência
++ municipal, por ser assunto de interesse local. :: Art. 30, I; Súmula Vinculante 38.
+- privativa da União. :: O tema não está no art. 22 com esse alcance.
+- exclusiva do Estado. :: Trata-se de interesse local.
+- do Tribunal de Contas. :: Ele auxilia o controle, e não legisla.
+= A Súmula Vinculante 38 confirma a competência do Município nesse exemplo.
+Q dir | Município | A | Constituição, art. 31, § 2º
+O parecer prévio do Tribunal de Contas sobre as contas anuais do prefeito deixa de prevalecer por decisão de
++ dois terços dos membros da Câmara Municipal. :: Art. 31, § 2º.
+- maioria simples dos vereadores presentes. :: O quórum é qualificado.
+- decreto do próprio prefeito. :: Ele não pode afastar o controle.
+- um terço dos membros da Câmara Municipal. :: O número exigido é maior.
+= A regra dá força ao parecer técnico, sem retirar o julgamento da Câmara.
+Q dir | Administração | A | Constituição, art. 37, XVI, “b”, com a EC 138/2025
+Um guarda municipal foi aprovado para cargo público de professor, com horários compatíveis. Nas regras atuais, a acumulação remunerada
++ é permitida, pois se admite professor com cargo de qualquer natureza. :: Redação da EC 138/2025.
+- é proibida, porque o cargo de guarda não é técnico. :: Essa exigência deixou de existir.
+- é permitida, mesmo com horários incompatíveis. :: A compatibilidade é indispensável.
+- é proibida em qualquer hipótese. :: Há três exceções constitucionais.
+= Continua aplicável o teto remuneratório previsto no inciso XI.
+Q dir | Administração | M | Constituição, art. 38, II e III
+Servidor investido no mandato de prefeito
++ é afastado do cargo e pode optar pela remuneração. :: Art. 38, II.
+- acumula os dois cargos, se houver horário. :: Essa possibilidade é do vereador.
+- perde definitivamente o cargo efetivo. :: Há afastamento, e não perda.
+- continua no cargo, sem assumir o mandato. :: O exercício do mandato é compatível com o afastamento.
+= O tempo de afastamento conta para os efeitos legais, salvo promoção por merecimento.
+Q dir | Administração | A | Constituição, art. 41, § 2º
+Sentença invalidou a demissão de servidor estável. O retorno dele ao cargo chama-se
++ reintegração. :: Art. 41, § 2º.
+- reversão. :: É o retorno do aposentado.
+- readaptação. :: Decorre de limitação da capacidade física ou mental.
+- recondução. :: É a volta do ocupante da vaga ao cargo de origem.
+= Invalidada a demissão, procura-se restaurar a situação anterior.
+== CARDS
+esp | Racismo na Constituição? => Inafiançável, imprescritível e sujeito a reclusão.
+esp | Cinco critérios do art. 1º da Lei 7.716? => Raça, cor, etnia, religião e procedência nacional.
+esp | Injúria racial: artigo e pena? => Art. 2º-A; reclusão de 2 a 5 anos e multa.
+esp | Injúria por religião está em qual norma? => CP, art. 140, § 3º.
+esp | Recusar aluno ou hóspede: pena? => Reclusão de 3 a 5 anos.
+esp | Racismo pela internet: pena? => Reclusão de 2 a 5 anos e multa.
+esp | “Era brincadeira” produz qual efeito? => Aumento de 1/3 até metade (art. 20-A).
+esp | Perda do cargo na Lei 7.716 é automática? => Não: exige motivação na sentença.
+esp | Homofobia e transfobia: qual lei se aplica, segundo o STF? => Lei 7.716, até haver lei específica.
+dir | Aprovação da lei orgânica? => Dois turnos, 10 dias de intervalo, 2/3 da Câmara.
+dir | Quem julga o prefeito, em regra? => Tribunal de Justiça.
+dir | Derrubar parecer do Tribunal de Contas? => 2/3 da Câmara.
+dir | Professor pode acumular com qual cargo? => De qualquer natureza, com horário compatível (EC 138/2025).
+dir | Servidor eleito vereador com horário compatível? => Acumula cargo, mandato e remunerações.
+dir | Estabilidade? => 3 anos de efetivo exercício e avaliação especial.
+dir | Reintegração? => Retorno após invalidação da demissão por sentença.
+dir | Teto remuneratório no Município? => Subsídio do prefeito.

@@ -1,0 +1,288 @@
+== BLOCO esp | Lei 13.022/2014: Estatuto Geral das Guardas Municipais
+fonte: lei13022 | Lei 13.022/2014 (texto integral: 23 artigos)
+fonte: cf88 | Constituição Federal, art. 144, §§ 8º a 8º-B, 13 e 14
+fonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11841.htm | Decreto 11.841/2023 (regulamenta incisos do art. 5º)
+pontos: Natureza e princípios (arts. 1º a 3º); Competência geral e específicas (4º e 5º); Criação e efetivo (6º a 9º); Investidura e capacitação (10 a 12); Corregedoria e ouvidoria (13 e 14); Prerrogativas e vedações (15 a 19); Disposições finais
+youtube: lei 13.022 estatuto geral das guardas municipais comentado; competências das guardas municipais artigo 5; corregedoria e ouvidoria guarda municipal; efetivo da guarda municipal percentual população
+---
+Esta é a lei da sua futura carreira e tem só 23 artigos. **Leia a lei seca inteira hoje**, com este roteiro ao lado. Ela disciplina o § 8º do art. 144 da Constituição, que continua em vigor depois da EC 142/2026.
+## O que é a guarda (arts. 1º e 2º)
+Instituição de caráter **civil**, **uniformizada** e **armada conforme previsto em lei**, com função de **proteção municipal preventiva**, ressalvadas as competências da União, dos estados e do DF.
+> [pegadinha] “Caráter militar”, “função repressiva” e “obrigatoriamente armada” são trocas típicas. A guarda é **civil**, **preventiva** e armada **conforme previsto em lei**.
+## Princípios mínimos (art. 3º)
+1. Proteção dos **direitos humanos** fundamentais, do exercício da **cidadania** e das **liberdades públicas**.
+2. **Preservação da vida**, redução do sofrimento e diminuição das perdas.
+3. **Patrulhamento preventivo**.
+4. Compromisso com a **evolução social da comunidade**.
+5. **Uso progressivo da força**.
+> [importante] São **cinco**. A banca mistura princípio com competência. “Zelar pelos prédios públicos” é competência (art. 5º, I); “patrulhamento preventivo” é **princípio** (art. 3º, III).
+## Competência geral (art. 4º)
+Proteção de **bens, serviços, logradouros públicos municipais e instalações** do Município. Os bens incluem os três tipos:
+| Tipo | Exemplo |
+| Uso **comum** | Praças, ruas |
+| Uso **especial** | Escola, posto de saúde, sede da prefeitura |
+| **Dominiais** | Terreno municipal sem destinação |
+Compare: a Constituição cita bens, serviços e instalações; a lei acrescenta **logradouros**.
+## Competências específicas (art. 5º)
+São 18 incisos. Agrupe por ideia:
+| Grupo | Conteúdo |
+| **Patrimônio** | Zelar por bens e prédios (I); prevenir, inibir pela presença e **coibir** infrações contra bens, serviços e instalações (II); proteger patrimônio ecológico, histórico, cultural, arquitetônico e ambiental (VII) |
+| **Pessoas** | Proteção sistêmica da **população que utiliza** bens e serviços municipais (III); pacificar conflitos que presenciar (V); **segurança escolar** (XVIII) |
+| **Integração** | Colaborar com órgãos de segurança (IV); defesa civil (VIII); sociedade civil (IX); convênios e consórcios (X); políticas sociais (XI); polícia administrativa e posturas (XII); prevenção primária à violência (XVI) |
+| **Trânsito** | Competências que lhe forem **conferidas**, em vias municipais, nos termos do CTB, ou mediante **convênio** (VI) |
+| **Ocorrências** | Atender emergências (XIII); em **flagrante**, encaminhar o autor ao **delegado**, **preservando o local** quando possível e sempre que necessário (XIV) |
+| **Outros** | Estudo de impacto de grandes empreendimentos (XV); grandes eventos e proteção de autoridades (XVII) |
+> [lei] Art. 5º, parágrafo único: se, nas hipóteses dos incisos XIII e XIV, comparecer órgão descrito no **caput do art. 144** da CF, a guarda **deverá prestar todo o apoio** à continuidade do atendimento.
+> [caso] Em ronda escolar, a guarda flagra tráfico no portão. Detém o autor, preserva o local e o encaminha ao delegado. Chegando a PM, a guarda **não abandona** a cena: presta apoio.
+> [atualizacao] O **Decreto 11.841/2023** regulamenta os incisos IV, XIII e XIV e o parágrafo único do art. 5º, sobre cooperação com os órgãos de segurança. Hoje também o art. 144 da CF, § 15, prevê condução do preso à autoridade competente por **todos os órgãos de segurança pública**.
+? Um guarda pode aplicar multa de trânsito?
+! Sim, se a competência de trânsito lhe for **conferida** (lei municipal ou convênio) e nos termos do CTB. O STF confirmou (Tema 472). Não é automático.
+## Criação e efetivo (arts. 6º a 9º)
+- O Município **pode** criar, **por lei**. A guarda é **subordinada ao chefe do Executivo municipal**.
+- **Limites máximos** de efetivo (art. 7º):
+| População | Efetivo máximo | Condição |
+| Até 50 mil | **0,4%** | – |
+| Mais de 50 mil e menos de 500 mil | **0,3%** | Não inferior ao do inciso I |
+| Mais de 500 mil | **0,2%** | Não inferior ao do inciso II |
+> [exemplo] Município com 15.000 habitantes: 0,4% × 15.000 = **60** guardas, no máximo.
+- Se a população **diminuir** no IBGE, o efetivo existente é **preservado** e ajustado nos termos de lei municipal.
+- Municípios **limítrofes** podem compartilhar a guarda por **consórcio público** (8º).
+- **Carreira única** e plano de cargos e salários, em lei municipal (9º).
+## Investidura e capacitação (arts. 10 a 12)
+Requisitos **básicos**: nacionalidade **brasileira**; gozo dos direitos políticos; quitação militar e eleitoral; **nível médio completo**; **18 anos**; aptidão **física, mental e psicológica**; **idoneidade moral** por investigação social e certidões. Lei municipal **pode** acrescentar outros.
+> [pegadinha] A lei diz “nacionalidade brasileira”, e não “brasileiro nato”. A escolaridade é **nível médio**. E 18 anos é idade para o **cargo**; 25 é a idade geral para **adquirir arma**, da qual os guardas são ressalvados (Lei 10.826/2003, art. 28).
+**Capacitação** específica, podendo adaptar a matriz da **Senasp**. O Município **pode** criar seu órgão de formação, consorciar-se ou, por convênio, usar órgão do Estado, que **não pode ser o mesmo destinado a forças militares**.
+## Controle (arts. 13 e 14)
+| Critério | Corregedoria | Ouvidoria |
+| Controle | **Interno** | **Externo** |
+| Quando | Efetivo **superior a 50** **ou** uso de **arma de fogo** | **Qualquer** número de servidores |
+| Função | Apurar infrações **disciplinares** | Receber reclamações, sugestões, elogios e denúncias; propor soluções |
+Corregedores e ouvidores têm **mandato**; a **perda** é decidida pela **maioria absoluta da Câmara**, por razão relevante prevista em lei municipal. Código de conduta **próprio**: é **vedado** regulamento disciplinar **militar**.
+> [importante] São controles distintos: a ouvidoria (lei), o **Ministério Público** (CF, art. 144, § 8º-B) e o **órgão colegiado** de controle social, que o Executivo **poderá** criar (13, § 1º).
+## Prerrogativas e vedações (arts. 15 a 19)
+- **Cargos em comissão** da guarda: providos por **membros efetivos** da carreira. Nos primeiros **4 anos**, pode ser dirigida por profissional de fora, preferencialmente com experiência em segurança.
+- Percentual mínimo para o **sexo feminino**, definido em **lei municipal**. Progressão em todos os níveis.
+- **Porte de arma** conforme a lei; suspende-se por **restrição médica, decisão judicial ou justificativa do dirigente**.
+- Telefone **153** e faixa exclusiva de rádio.
+- **Cela isolada** dos demais presos **antes** da condenação definitiva.
+- **Vedado** usar denominação **idêntica** à das forças militares em postos, graduações, títulos, uniformes, distintivos e condecorações.
+## Disposições finais (arts. 20 a 23)
+Representatividade em conselhos nacionais; uniforme **preferencialmente azul-marinho**; adaptação das guardas existentes em **2 anos**; podem-se usar nomes consagrados, como guarda civil e guarda metropolitana.
+? Uma guarda com 20 integrantes, todos desarmados, precisa de corregedoria? E de ouvidoria?
+! **Corregedoria**, pela lei, não: não passa de 50 nem usa arma de fogo. **Ouvidoria**, sim: vale para qualquer efetivo.
+## Resumo
+- Civil, uniformizada, armada conforme a lei, preventiva.
+- 5 princípios; 18 competências específicas.
+- 0,4% – 0,3% – 0,2%; carreira única; subordinação ao prefeito.
+- Médio completo, 18 anos, brasileiro.
+- Corregedoria: mais de 50 ou arma. Ouvidoria: sempre.
+- 4 anos de direção externa; 153; cela isolada; nada de nomes militares idênticos.
+== BLOCO mat | Regra de três simples
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Razão e proporção; Grandezas diretamente proporcionais; Grandezas inversamente proporcionais; Montagem da regra de três; Escala; Divisão proporcional
+youtube: regra de três simples direta e inversa concurso; razão e proporção; divisão em partes proporcionais; escala de mapa problemas
+---
+## Razão e proporção
+**Razão** é a comparação por divisão: 12 guardas para 3 viaturas = 12/3 = 4 guardas por viatura. **Proporção** é a igualdade de duas razões: a/b = c/d. Nela, **a × d = b × c** (produto dos meios igual ao dos extremos).
+> [exemplo] 3/5 = x/40 → 5x = 120 → x = 24.
+A **ordem** importa: a razão entre homens e mulheres não é a razão entre mulheres e homens.
+## Direta ou inversa?
+Pergunte: **se uma dobra, a outra dobra ou cai pela metade?**
+| Relação | Comportamento | Exemplos |
+| **Direta** | Uma dobra, a outra dobra | Quantidade e preço; distância e tempo (velocidade fixa); litros e quilômetros |
+| **Inversa** | Uma dobra, a outra cai à metade | Velocidade e tempo; trabalhadores e dias; torneiras e tempo |
+> [pegadinha] “Aumentar junto” não basta para ser proporcional. Idade e altura crescem, mas não na mesma razão. O enunciado precisa indicar **ritmo constante**.
+### Montagem segura
+1. Mesmas unidades na mesma coluna.
+2. Verifique a relação.
+3. **Direta**: multiplique cruzado. **Inversa**: multiplique **em linha** (os produtos são iguais).
+4. Estime: o resultado deve ser maior ou menor?
+> [passo] Direta. Uma viatura faz 180 km com 15 litros. Quantos litros para 300 km?
+> 180 km — 15 L
+> 300 km — x
+> 180x = 300 × 15 = 4.500 → x = **25 litros**. Mais distância, mais combustível: confere.
+> [passo] Inversa. Seis operários fazem uma obra em 20 dias. Oito operários, no mesmo ritmo, levam quanto?
+> 6 × 20 = 8 × x → 120 = 8x → x = **15 dias**. Mais gente, menos dias: confere.
+? A 60 km/h, um trajeto dura 2h30. A 75 km/h, quanto dura?
+! Inversa: 60 × 2,5 = 75x → x = **2 horas**.
+## Atenção às unidades
+2h30 = 2,5 h (e não 2,30). 45 min = 0,75 h. 1 m³ = 1.000 L. Converta **antes** de montar.
+> [exemplo] Uma torneira enche 18 L em 4 min. Em 1h10 enche? 1h10 = 70 min. 70 ÷ 4 = 17,5; 17,5 × 18 = **315 L**.
+## “A mais” e “restante”
+Leia se a pergunta é o **total** ou a **diferença**.
+> [exemplo] Dez guardas cobrem um evento em 6 turnos. Para concluir em 4 turnos: 10 × 6 = 4x → x = 15. São necessários **5 guardas a mais**.
+> [exemplo] Alimento para 30 abrigados por 12 dias. Depois de 2 dias, chegam 10 pessoas. Restam 10 dias para 30: 30 × 10 = 40x → x = **7,5 dias**. A conta usa o que **restou**.
+## Escala
+Escala 1:50.000 significa 1 cm no mapa = 50.000 cm reais = **500 m**. Se a distância no mapa é 7 cm, a real é 3.500 m = 3,5 km.
+## Divisão proporcional
+Para dividir em partes **diretamente proporcionais** a 2, 3 e 5: some (10), ache o valor de cada parte e multiplique.
+> [exemplo] R$ 4.000 proporcionalmente a 2, 3 e 5: 4.000 ÷ 10 = 400. Partes: 800, 1.200 e 2.000.
+**Inversamente** a 2 e 3: divida proporcionalmente a 1/2 e 1/3, isto é, a 3 e 2. R$ 500: 300 e 200. Quem tem o número menor recebe mais.
+? Uma equipe de 4 pessoas gasta 9 horas para catalogar um arquivo. Com 6 pessoas no mesmo ritmo, quantas horas?
+! Inversa: 4 × 9 = 6x → x = **6 horas**.
+## Resumo
+- Direta: multiplica cruzado. Inversa: produtos iguais em linha.
+- Converta unidades antes.
+- Estime se o resultado sobe ou desce.
+- Verifique se pedem total, diferença ou restante.
+- Escala 1:n → 1 unidade vale n da mesma unidade.
+== QUESTOES
+Q esp | Natureza e princípios | M | Lei 13.022/2014, art. 2º
+De acordo com o Estatuto Geral das Guardas Municipais, essas instituições são de caráter
++ civil, uniformizadas e armadas conforme previsto em lei, com função preventiva. :: Reproduz o art. 2º.
+- militar, uniformizadas e armadas, com função repressiva. :: A lei afirma o caráter civil e a função preventiva.
+- civil, desarmadas em qualquer hipótese, com função investigativa. :: Podem ser armadas conforme a lei e não têm função investigativa.
+- militar, subordinadas ao Governador do Estado. :: Subordinam-se ao chefe do Executivo municipal.
+= Quatro palavras do art. 2º: civil, uniformizada, armada conforme a lei, preventiva.
+Q esp | Natureza e princípios | M | Lei 13.022/2014, art. 3º
+Constitui princípio mínimo de atuação das guardas municipais, nos termos da Lei 13.022/2014,
++ o uso progressivo da força. :: Está no art. 3º, inciso V.
+- o auxílio na proteção de autoridades. :: É competência específica (art. 5º, XVII).
+- a contribuição em estudo de impacto na segurança local. :: É competência específica (art. 5º, XV).
+- a cooperação com órgãos de defesa civil. :: É competência específica (art. 5º, VIII).
+= São cinco princípios. As demais opções são verdadeiras, porém tratam de competências.
+Q esp | Natureza e princípios | A | Lei 13.022/2014, art. 3º, II e V
+Diante de um homem alterado, mas desarmado e já contido, um guarda continuou a aplicar golpes. A conduta contraria diretamente os princípios
++ do uso progressivo da força e da preservação da vida e redução do sofrimento. :: Cessada a resistência, a força deve cessar.
+- da carreira única e da progressão funcional. :: São regras de organização da carreira.
+- da subordinação ao Executivo e do controle externo. :: São regras de vinculação e fiscalização, não o ponto do caso.
+- do patrulhamento preventivo e da descentralização. :: O problema foi o excesso, e não a presença em ronda.
+= Força proporcional à resistência: quando ela termina, termina a justificativa.
+Q esp | Competências | M | Lei 13.022/2014, art. 4º, parágrafo único
+Para a proteção a cargo das guardas municipais, os bens do Município abrangem
++ os de uso comum, os de uso especial e os dominiais. :: É o texto do parágrafo único do art. 4º.
+- apenas os de uso especial, por terem servidores. :: A lei inclui os três tipos de bens públicos.
+- apenas os de uso comum, por serem abertos ao povo. :: Os de uso especial e os dominiais também são protegidos.
+- os públicos e os particulares situados no Município. :: A competência geral se refere a bens municipais.
+= Praça (comum), escola (especial) e terreno sem destinação (dominial) estão protegidos.
+Q esp | Competências | A | Lei 13.022/2014, art. 5º, XIV e parágrafo único
+Depois de deter em flagrante o autor de um furto em escola municipal, a guarda preservou o local. Em seguida, chegou uma equipe da polícia militar. Conforme a Lei 13.022/2014, a guarda deve
++ prestar todo o apoio à continuidade do atendimento. :: É dever expresso no parágrafo único do art. 5º.
+- retirar-se imediatamente, por ter cessado sua competência. :: A lei impõe apoio, e não abandono da ocorrência.
+- impedir a atuação da equipe, por ter chegado primeiro. :: A atuação é cooperativa.
+- instaurar inquérito antes de entregar o detido. :: A guarda não instaura inquérito; encaminha ao delegado.
+= Verbos do dispositivo: “poderá” colaborar; mas, comparecendo órgão do art. 144, “deverá” apoiar.
+Q esp | Competências | A | Lei 13.022/2014, art. 5º, VI
+Uma guarda municipal começou a autuar infrações de trânsito sem que a competência lhe tivesse sido atribuída por lei municipal ou convênio. Pela Lei 13.022/2014, a atuação é
++ irregular, pois exerce apenas as competências de trânsito que lhe forem conferidas. :: O inciso VI exige atribuição ou convênio.
+- regular, pois o trânsito é competência automática de toda guarda. :: A lei não confere essa competência de forma automática.
+- irregular, pois guardas nunca podem fiscalizar o trânsito. :: O STF admite a atribuição (Tema 472).
+- regular, desde que as vias sejam estaduais. :: O inciso se refere a vias e logradouros municipais, ou a convênio.
+= “Que lhes forem conferidas” é a expressão decisiva do inciso VI.
+Q esp | Efetivo e investidura | A | Lei 13.022/2014, art. 7º, I
+Em município com 14.000 habitantes, o efetivo da guarda municipal, segundo a Lei 13.022/2014, não poderá ser superior a
++ 56 guardas. :: 0,4% de 14.000 = 56.
+- 42 guardas. :: Usa 0,3%, percentual da faixa seguinte.
+- 28 guardas. :: Usa 0,2%, percentual de municípios com mais de 500 mil habitantes.
+- 140 guardas. :: Usa 1%, percentual inexistente na lei.
+= Até 50 mil habitantes: 0,4%. Calcule: 14.000 × 4 ÷ 1.000.
+Q esp | Efetivo e investidura | M | Lei 13.022/2014, art. 10
+Entre os requisitos básicos de investidura previstos na Lei 13.022/2014 está
++ o nível médio completo de escolaridade. :: Art. 10, IV.
+- a idade mínima de 21 anos. :: A idade mínima é 18 anos.
+- a condição de brasileiro nato. :: Exige-se nacionalidade brasileira, sem distinguir nato de naturalizado.
+- a experiência anterior em força militar. :: Não há essa exigência; o caráter é civil.
+= A lei municipal pode acrescentar requisitos, mas os básicos são nacionais.
+Q esp | Controle | A | Lei 13.022/2014, art. 13, I e II
+Uma guarda municipal tem 30 servidores e utiliza arma de fogo. De acordo com a Lei 13.022/2014, são exigidos
++ corregedoria e ouvidoria. :: O uso de arma impõe corregedoria; a ouvidoria é exigida em qualquer caso.
+- apenas ouvidoria, por não haver mais de 50 servidores. :: O uso de arma de fogo, por si, já exige corregedoria.
+- apenas corregedoria, por ser guarda armada. :: A ouvidoria independe do efetivo.
+- nenhum dos dois, até atingir 50 servidores. :: O número só interessa à corregedoria de guarda desarmada.
+= Corregedoria: mais de 50 ou arma de fogo. As condições são alternativas.
+Q esp | Controle | M | Lei 13.022/2014, art. 13, § 2º
+A perda do mandato do corregedor da guarda municipal, fundada em razão relevante e específica prevista em lei municipal, será decidida
++ pela maioria absoluta da Câmara Municipal. :: Art. 13, § 2º.
+- pelo prefeito, em ato discricionário. :: O mandato protege contra a exoneração livre.
+- por dois terços da Assembleia Legislativa. :: A Assembleia não participa.
+- pelo comandante da guarda, ouvida a ouvidoria. :: A decisão não cabe ao dirigente fiscalizado.
+= A mesma regra vale para o ouvidor. O mandato dá independência à fiscalização.
+Q esp | Prerrogativas e vedações | M | Lei 13.022/2014, art. 15, § 1º
+A direção da guarda municipal por profissional estranho aos seus quadros é admitida
++ nos primeiros quatro anos de funcionamento. :: Art. 15, § 1º.
+- a qualquer tempo, por livre escolha do prefeito. :: Fora do período inicial, os cargos em comissão são dos membros efetivos.
+- nos primeiros dois anos de funcionamento. :: Dois anos é o prazo de adaptação do art. 22.
+- somente se for oficial das forças armadas. :: A lei prefere experiência em segurança ou defesa social, sem exigir origem militar.
+= Dois prazos da lei: 4 anos (direção externa) e 2 anos (adaptação das guardas existentes).
+Q esp | Prerrogativas e vedações | M | Lei 13.022/2014, art. 19
+Uma lei municipal criou, na guarda, os postos de “capitão” e “coronel”, com insígnias iguais às da polícia militar. A previsão é
++ contrária à lei, que veda denominação idêntica à das forças militares. :: Art. 19: postos, graduações, títulos, uniformes, distintivos e condecorações.
+- válida, pois cada município define livremente sua hierarquia. :: A autonomia municipal respeita a norma geral federal.
+- válida, desde que a guarda seja armada. :: O armamento não altera a vedação.
+- contrária à lei, que proíbe qualquer hierarquia na guarda. :: A hierarquia existe; vedada é a denominação idêntica.
+= Coerência com o caráter civil: também se veda regulamento disciplinar militar (art. 14).
+Q mat | Razão e proporção | M | 
+Em um evento, a razão entre guardas e público previsto era de 3 para 250. Para 4.000 pessoas, o número de guardas deve ser
++ 48. :: 3/250 = x/4.000; x = 12.000 ÷ 250 = 48.
+- 12. :: Doze guardas atenderiam só 1.000 pessoas (4 grupos de 250).
+- 16. :: É o número de grupos de 250, sem multiplicar por 3.
+- 53. :: Não mantém a proporção: 3 × 4.000 é diferente de 250 × 53.
+= São 4.000 ÷ 250 = 16 grupos de 250 pessoas; cada grupo pede 3 guardas: 16 × 3 = 48.
+Q mat | Razão e proporção | A | 
+Uma verba de R$ 7.200,00 foi dividida entre três setores em partes diretamente proporcionais a 3, 4 e 5. A maior parte foi de
++ R$ 3.000,00. :: 7.200 ÷ 12 = 600; 600 × 5 = 3.000.
+- R$ 2.400,00. :: É a parte proporcional a 4.
+- R$ 1.800,00. :: É a parte proporcional a 3.
+- R$ 3.600,00. :: Supõe que a maior parte seja metade do total.
+= Some os índices (12), ache o valor da unidade (600) e multiplique.
+Q mat | Razão e proporção | M | 
+Em um mapa na escala 1:20.000, duas praças distam 6,5 cm. A distância real é de
++ 1.300 metros. :: 6,5 × 20.000 = 130.000 cm = 1.300 m.
+- 130 metros. :: Divide por 1.000 em vez de 100 ao passar de cm para m.
+- 13.000 metros. :: Divide por 10 ao converter cm em m.
+- 3.077 metros. :: Divide 20.000 por 6,5 em vez de multiplicar.
+= 1 cm no mapa vale 20.000 cm = 200 m; 6,5 × 200 = 1.300 m.
+Q mat | Regra de três direta | M | 
+Uma impressora produz 135 páginas em 9 minutos. Mantido o ritmo, em 1 hora e 20 minutos produzirá
++ 1.200 páginas. :: 135 ÷ 9 = 15 por minuto; 80 × 15 = 1.200.
+- 1.800 páginas. :: Usa 120 minutos em vez de 80.
+- 900 páginas. :: Considera apenas 1 hora.
+- 1.080 páginas. :: Usa 72 minutos, convertendo 1h20 como 1,2 hora.
+= 1h20 = 80 minutos. Grandezas diretas: mais tempo, mais páginas.
+Q mat | Regra de três direta | M | 
+Com 12 litros, um veículo percorre 138 km. Para percorrer 345 km nas mesmas condições, precisará de
++ 30 litros. :: 138 ÷ 12 = 11,5 km/L; 345 ÷ 11,5 = 30.
+- 28,75 litros. :: Usa 12 km por litro, confundindo litros com rendimento.
+- 25 litros. :: Com 25 litros, a 11,5 km por litro, só percorreria 287,5 km.
+- 42 litros. :: Soma os 12 litros iniciais ao resultado.
+= 345 é 2,5 vezes 138; logo, 2,5 × 12 = 30.
+Q mat | Regra de três inversa | M | 
+Doze voluntários montam cestas em 5 horas. Mantido o ritmo individual, 15 voluntários concluem o mesmo serviço em
++ 4 horas. :: 12 × 5 = 15 × x; x = 4.
+- 6 horas e 15 minutos. :: Trata as grandezas como diretamente proporcionais.
+- 3 horas. :: Não satisfaz a igualdade dos produtos: 15 × 3 = 45, e não 60.
+- 4 horas e 30 minutos. :: Não satisfaz a igualdade dos produtos: 15 × 4,5 ≠ 60.
+= Mais gente, menos tempo: relação inversa.
+Q mat | Regra de três inversa | A | 
+Uma obra seria feita por 8 pedreiros em 21 dias. Para concluí-la em 14 dias, no mesmo ritmo, devem ser contratados mais
++ 4 pedreiros. :: 8 × 21 = 14x; x = 12; 12 − 8 = 4.
+- 12 pedreiros. :: É o total necessário, e não o acréscimo.
+- 6 pedreiros. :: Daria 14 pedreiros, que concluiriam em 12 dias.
+- 2 pedreiros. :: Daria 10 pedreiros, que levariam 16,8 dias.
+= A pergunta “mais quantos” pede a diferença.
+Q mat | Regra de três inversa | A | 
+Um abrigo tem ração para 24 cães durante 30 dias. Após 6 dias, chegaram mais 8 cães. Mantido o consumo por animal, a ração restante durará
++ 18 dias. :: Restavam 24 dias para 24 cães: 24 × 24 = 32x; x = 18.
+- 22,5 dias. :: Usa 30 dias em vez dos 24 restantes.
+- 24 dias. :: Ignora a chegada dos cães.
+- 12 dias. :: Subtrai novamente os 6 dias já decorridos.
+= Separe o que já foi consumido e trabalhe com o restante.
+== CARDS
+esp | Natureza e função da guarda (art. 2º)? => Civil, uniformizada, armada conforme previsto em lei; proteção municipal preventiva.
+esp | Cinco princípios do art. 3º? => Direitos humanos, cidadania e liberdades; preservação da vida, redução do sofrimento e das perdas; patrulhamento preventivo; evolução social da comunidade; uso progressivo da força.
+esp | Competência geral da guarda? => Proteger bens, serviços, logradouros públicos municipais e instalações do Município.
+esp | Flagrante: o que diz o art. 5º, XIV? => Encaminhar o autor ao delegado, preservando o local do crime quando possível e sempre que necessário.
+esp | Efetivo máximo da guarda? => 0,4% até 50 mil; 0,3% entre 50 e 500 mil; 0,2% acima de 500 mil habitantes.
+esp | A quem se subordina a guarda? => Ao chefe do Poder Executivo municipal.
+esp | Escolaridade e idade mínimas? => Nível médio completo e 18 anos.
+esp | Quando a corregedoria é obrigatória? => Efetivo superior a 50 ou uso de arma de fogo.
+esp | E a ouvidoria? => Em qualquer guarda, seja qual for o efetivo.
+esp | Quem decide a perda do mandato do corregedor ou ouvidor? => A maioria absoluta da Câmara Municipal.
+esp | Por quanto tempo a guarda pode ser dirigida por alguém de fora? => Nos primeiros 4 anos de funcionamento.
+esp | Telefone e cor do uniforme? => 153; preferencialmente azul-marinho.
+esp | Quando se suspende o porte (art. 16)? => Restrição médica, decisão judicial ou justificativa do dirigente.
+mat | Direta ou inversa: velocidade e tempo? => Inversa.
+mat | Direta ou inversa: litros e quilômetros? => Direta.
+mat | Como resolver a inversa? => Igualar os produtos em linha: a × b = c × d.
+mat | Escala 1:20.000: 1 cm vale? => 20.000 cm = 200 m.
+mat | 2h30 em horas decimais? => 2,5 h.

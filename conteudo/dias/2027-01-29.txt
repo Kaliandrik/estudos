@@ -1,0 +1,318 @@
+== BLOCO esp | Convenção de Belém do Pará: violência contra a mulher
+fonte: belem | Decreto 1.973/1996 e texto da Convenção
+fonte: lei11340 | Lei Maria da Penha
+fonte: cedaw | Decreto 4.377/2002
+pontos: Datas e sistema; Conceito de violência; Três âmbitos; Direitos protegidos; Deveres imediatos; Medidas progressivas; Vulnerabilidades; Relatórios, parecer e petição; Comparação com CEDAW e Maria da Penha
+youtube: convenção de belém do pará decreto 1973 resumo; caso maria da penha comissão interamericana; diferença cedaw e belém do pará
+---
+A **Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher** foi concluída em **Belém do Pará, em 09/06/1994**. É tratado da **OEA**, promulgado pelo **Decreto 1.973, de 1º/08/1996**.
+> [compare] **CEDAW**: ONU, 1979, **discriminação**. **Belém do Pará**: OEA, 1994, **violência**. A violência é uma das formas mais graves de discriminação, por isso os dois tratados se completam.
+## O que é violência contra a mulher
+> [lei] Art. 1º: qualquer **ato ou conduta baseada no gênero** que cause **morte, dano ou sofrimento físico, sexual ou psicológico** à mulher, tanto na esfera **pública** como na esfera **privada**.
+**Gênero**, aqui, aponta para papéis e relações de poder construídos socialmente. O crime ocorre **por causa** dessa relação, e não apenas porque a vítima é mulher.
+> [exemplo] Assalto a uma loja em que a caixa é mulher: em princípio, sem base no gênero. Perseguição da ex-namorada “para que aprenda a obedecer”: baseada no gênero.
+### Três âmbitos (art. 2º)
+1. **Família, unidade doméstica ou relação interpessoal**: o agressor conviva, **ou tenha convivido**, ou não, na mesma casa. Inclui estupro, maus-tratos e abuso sexual.
+2. **Comunidade**: praticada por **qualquer pessoa**. Inclui estupro, tortura, tráfico de mulheres, prostituição forçada, sequestro e **assédio sexual** no trabalho, na escola e em serviços de saúde.
+3. **Estado**: **perpetrada ou tolerada** pelo Estado ou seus agentes, **onde quer que ocorra**.
+> [pegadinha] “**Tolerada**” é decisivo: o Estado pode responder também por **omissão**. E a Convenção vai **além da casa**, ao contrário do recorte da Lei Maria da Penha.
+> [caso] Uma mulher procura três vezes o posto para relatar perseguição. Nas três, ouve que “não há o que fazer”. A quarta procura ocorre depois de agressão grave. A recusa repetida, sem registro nem encaminhamento, é o tipo de **tolerância institucional** que a Convenção combate.
+? Assédio sexual cometido por chefe, no trabalho, sem laço familiar, entra na Convenção?
+! Sim: é violência na **comunidade**, art. 2º, “b”.
+## Direitos protegidos (arts. 3º a 6º)
+- Vida livre de violência, na esfera pública **e** privada.
+- Vida, integridade física, mental e moral, liberdade e segurança.
+- **Não ser submetida a tortura**; dignidade, com proteção à **família**.
+- Igual proteção da lei; recurso **simples e rápido** ao tribunal competente.
+- Associação, religião e **acesso às funções públicas** e às decisões.
+- Ser livre de **discriminação** e ser **educada sem padrões estereotipados** (art. 6º).
+A violência **impede e anula** o exercício dos demais direitos (art. 5º). Quem tem medo de sair de casa perde trabalho, estudo, saúde e participação política.
+## Deveres do Estado: dois ritmos
+| Art. 7º: **sem demora** | Art. 8º: **progressivamente** |
+| Abster-se de praticar violência e fazer que **agentes** cumpram isso | Promover o **conhecimento** e o respeito aos direitos |
+| Agir com o **devido zelo** para prevenir, investigar e punir | Modificar **padrões sociais e culturais** |
+| Incorporar **leis** penais, civis e administrativas | **Educar e treinar** o pessoal da Justiça e da **polícia** |
+| Medidas para que o agressor **deixe de perseguir e ameaçar** | Prestar serviços: **abrigos**, orientação familiar, cuidado dos filhos |
+| Mudar leis e práticas que **mantêm** a violência | Campanhas para a sociedade |
+| **Procedimentos justos e eficazes**, com proteção e julgamento | Programas de **reabilitação e capacitação** da mulher |
+| **Restituição, reparação** e compensação | Orientar a **mídia**, pesquisar e cooperar entre países |
+> [pegadinha] Investigar e punir com **devido zelo** é dever **sem demora** (art. 7º). Treinar agentes e criar serviços especializados estão entre as medidas **progressivas** (art. 8º). “Progressivo” não quer dizer “opcional”.
+> [importante] **Devido zelo** é a tradução brasileira de *devida diligência*: agir com seriedade, rapidez e método. No serviço: ouvir em lugar reservado, separar as partes, não perguntar “o que você fez para ele agir assim?”, registrar, preservar vestígio e encaminhar.
+### Vulnerabilidades (art. 9º)
+O Estado deve considerar, em especial, a situação da mulher por **raça ou origem étnica**, condição de **migrante, refugiada ou deslocada**, **gestação**, **deficiência**, menoridade, **idade avançada**, situação socioeconômica desfavorável, conflito armado ou **privação de liberdade**.
+## Mecanismos de proteção (arts. 10 a 12)
+| Instrumento | Quem | A quem |
+| **Relatórios** nacionais | Estados | **Comissão Interamericana de Mulheres** (CIM) |
+| **Parecer** sobre interpretação | Estados e a CIM | **Corte** Interamericana de Direitos Humanos |
+| **Petição** com denúncia | **Qualquer pessoa, grupo ou ONG** reconhecida em Estado da OEA | **Comissão** Interamericana de Direitos Humanos |
+A petição individual se refere à violação do **art. 7º**, isto é, aos deveres imediatos.
+> [pegadinha] Existem **duas comissões**: a de **Mulheres** (CIM), que recebe relatórios, e a de **Direitos Humanos** (CIDH), que recebe petições. E a pessoa **não** vai direto à Corte.
+### O caso que mudou a lei brasileira
+Maria da Penha Maia Fernandes, farmacêutica cearense, sofreu em **1983** duas tentativas de homicídio pelo então marido e ficou paraplégica. A demora do processo levou o caso à **Comissão Interamericana**. Em **2001** (Relatório 54/01), ela concluiu que o Brasil violou direitos e **foi tolerante** com a violência doméstica, inclusive em face do art. 7º de Belém do Pará. Em **2006**, veio a Lei 11.340.
+> [pegadinha] Quem analisou o caso foi a **Comissão**, não a Corte. A Comissão publica relatório com **recomendações**; quem profere **sentença** é a Corte.
+## Lado a lado
+| | CEDAW | Belém do Pará | Maria da Penha |
+| Origem | ONU | OEA | Lei brasileira |
+| Ano | 1979 | 1994 | 2006 |
+| Foco | Discriminação em todos os campos | Violência de gênero | Violência **doméstica e familiar** |
+| Âmbito | Público e privado | Família, comunidade e **Estado** | Casa, família e relação íntima de afeto |
+| Formas citadas | Em geral | Física, sexual, psicológica | Física, psicológica, sexual, patrimonial, moral e **vicária** |
+> [atualizacao] A violência **vicária** entrou na Lei Maria da Penha em 2026 (Lei 15.384). O tema será detalhado nos dias 1º e 2 de fevereiro.
+Os arts. 13 e 14 mantêm a **norma mais favorável**: a Convenção nunca reduz proteção maior.
+? Uma ONG brasileira quer denunciar o Estado por omissão grave na investigação de feminicídio. A quem apresenta a petição?
+! À **Comissão Interamericana de Direitos Humanos** (art. 12), observados os requisitos, como o esgotamento dos recursos internos e suas exceções.
+## Resumo
+- OEA, 1994; Decreto 1.973/1996.
+- Violência: baseada no gênero; física, sexual ou psicológica; pública ou privada.
+- Âmbitos: família, comunidade e Estado, por ação ou tolerância.
+- Art. 7º: sem demora. Art. 8º: progressivamente.
+- Relatório à CIM; parecer à Corte; petição à CIDH.
+- Maria da Penha: Comissão, Relatório 54/01.
+== BLOCO info | Segurança da informação
+fonte: https://cartilha.cert.br/ | Cartilha de Segurança para Internet, CERT.br
+pontos: Confidencialidade, integridade e disponibilidade; Malwares; Golpes; Senhas e autenticação em dois fatores; Criptografia e assinatura digital; Firewall e antivírus; Backup; Conduta no serviço público
+youtube: tipos de malware vírus worm trojan ransomware concurso; confidencialidade integridade disponibilidade autenticidade; backup completo incremental diferencial
+---
+Segurança não é só ter antivírus. É **proteger a informação** contra acesso, alteração e perda.
+## Os pilares
+| Pilar | Pergunta | Exemplo de quebra |
+| **Confidencialidade** | Só quem pode viu? | Foto de ocorrência vazada |
+| **Integridade** | Está completa e sem alteração indevida? | Relatório adulterado |
+| **Disponibilidade** | Está acessível quando preciso? | Sistema fora do ar |
+| **Autenticidade** | Quem diz ser é mesmo? | Mensagem de falso comandante |
+| **Não repúdio** | Dá para negar a autoria? | Ação feita com senha compartilhada |
+> [exemplo] Os três primeiros formam a sigla **CID**. Se um ransomware criptografa os arquivos, atinge a **disponibilidade**; se também os publica, quebra a **confidencialidade**.
+## Malware: programas maliciosos
+| Tipo | Marca que identifica |
+| **Vírus** | Precisa de **arquivo hospedeiro** e que ele seja **executado** |
+| **Worm** | Propaga-se **sozinho** pela rede, explorando falhas |
+| **Trojan** (cavalo de troia) | **Parece útil**, mas faz algo escondido |
+| **Ransomware** | Bloqueia ou cifra dados e pede **resgate** |
+| **Spyware** | **Espiona** e envia informações |
+| **Keylogger** | Registra **teclas** digitadas |
+| **Screenlogger** | Captura a **tela** |
+| **Adware** | Exibe **propaganda** |
+| **Bot / botnet** | Computador **controlado a distância** / rede deles |
+| **Backdoor** | Abre **retorno** do invasor |
+| **Rootkit** | **Esconde** a presença do invasor |
+> [pegadinha] Vírus × worm: o **worm não precisa** de hospedeiro nem de ação para se espalhar depois de ativo. Trojan **não se replica** por natureza.
+? Um funcionário baixa um “calendário grátis”. O programa funciona, mas também envia arquivos a um desconhecido. Que malware é?
+! **Trojan**, com comportamento de **spyware**. Uma ameaça pode reunir várias funções.
+## Golpes que miram a pessoa
+**Engenharia social** é manipular alguém para que entregue dados ou faça algo.
+- **Phishing**: mensagem falsa que **pesca** dados com link ou anexo. Quando é dirigida a alvo específico, chama-se *spear phishing*.
+- **Smishing**: por SMS. **Vishing**: por voz.
+- **Pharming**: desvia a **navegação** para site falso, mesmo com endereço digitado certo.
+- **Boato** (*hoax*): conteúdo falso que pede repasse.
+- **Spam**: mensagem **não solicitada**, enviada em massa. Nem todo spam é golpe.
+- **DoS / DDoS**: sobrecarrega o serviço até ele parar. No **DDoS**, o ataque parte de **vários** computadores.
+> [caso] Chega ao celular: “Seu CPF será bloqueado hoje. Regularize aqui”. Sinais: **urgência**, ameaça, link estranho e pedido de dados. Não clique. Abra o site oficial digitando o endereço e confira.
+> [pegadinha] O **cadeado** (HTTPS) mostra conexão **criptografada** com aquele site. Não prova que o site é honesto. Golpista também usa HTTPS.
+## Senhas e verificação
+Senha boa é **longa**, **única** por serviço e difícil de adivinhar. Uma frase com palavras sem relação funciona melhor que `Mucambo2027`. Um **gerenciador de senhas** ajuda a não repetir.
+**Autenticação em dois fatores** combina tipos diferentes:
+1. algo que você **sabe**: senha, PIN;
+2. algo que você **tem**: celular, token;
+3. algo que você **é**: digital, rosto.
+> [pegadinha] Senha **mais** PIN não são dois fatores: os dois são “algo que você sabe”.
+? A senha é forte, mas o servidor a emprestou ao colega para “adiantar o relatório”. Que pilares foram atingidos?
+! Confidencialidade, **autenticidade** e **não repúdio**: o sistema registrará uma pessoa como autora do ato de outra.
+## Criptografia e assinatura digital
+**Criptografia** embaralha o conteúdo para que só quem tem a chave leia.
+| Simétrica | Assimétrica |
+| **Uma** chave, a mesma para cifrar e decifrar | **Duas** chaves: pública e privada |
+| Mais rápida | Mais lenta |
+| Problema: combinar a chave com segurança | A pública pode ser divulgada |
+- Para **sigilo**: cifra-se com a chave **pública do destinatário**; ele abre com a **privada** dele.
+- Para **assinar**: usa-se a chave **privada do autor**; todos conferem com a **pública** dele.
+A **assinatura digital** garante **autenticidade, integridade e não repúdio**. Ela **não** esconde o conteúdo. O **resumo criptográfico** (*hash*) funciona como impressão digital do arquivo: uma pequena mudança produz outro resultado.
+> [compare] **Certificado digital** é o documento eletrônico que liga uma pessoa ou site à sua chave pública. **Assinatura digital** é o ato feito com a chave privada. Imagem de assinatura colada no arquivo não é nenhum dos dois.
+## Ferramentas de proteção
+- **Antivírus/antimalware**: detecta e remove. Precisa ficar **atualizado**.
+- **Firewall**: **filtra o tráfego** entre redes ou entre o computador e a rede. Não substitui o antivírus.
+- **Atualizações**: corrigem falhas exploradas por worms.
+- **VPN**: cria um túnel cifrado até outra rede. Não torna um site confiável.
+- **Conta sem privilégio de administrador**: reduz o estrago.
+### Cópias de segurança
+| Tipo | O que copia | Para restaurar |
+| **Completo** | Tudo | Só ele |
+| **Diferencial** | O que mudou desde o último **completo** | Completo + **último** diferencial |
+| **Incremental** | O que mudou desde o **último backup** de qualquer tipo | Completo + **todos** os incrementais |
+> [passo] Completo no domingo; falha na quinta, antes do backup do dia. Com **diferencial** diário: domingo + quarta. Com **incremental**: domingo + segunda + terça + quarta.
+Regra prática **3-2-1**: **3** cópias, em **2** tipos de mídia, com **1** fora do local. Se o pendrive de backup fica sempre ligado, o ransomware pode atingi-lo também.
+> [pegadinha] **Sincronizar** na nuvem não é igual a backup: se um arquivo é apagado ou cifrado, a mudança pode ser copiada para todos os aparelhos.
+## No serviço
+1. Bloqueie a tela ao sair: **Windows + L**.
+2. Não conecte pendrive achado.
+3. Não envie imagem de vítima por grupo de mensagens.
+4. Suspeita de infecção? **Desconecte da rede** e avise o setor técnico.
+5. Dados pessoais só para finalidade de serviço (LGPD, Lei 13.709/2018).
+? Durante o plantão, aparece uma tela pedindo pagamento para liberar arquivos. Qual é a primeira reação técnica adequada?
+! **Isolar** o equipamento da rede e comunicar o setor responsável. Pagar não garante a devolução.
+## Resumo
+- CID: confidencialidade, integridade, disponibilidade.
+- Vírus: hospedeiro. Worm: sozinho. Trojan: disfarce. Ransomware: resgate.
+- Phishing usa engano; pharming desvia a navegação.
+- Dois fatores: tipos **diferentes**.
+- Assinar: privada do autor. Sigilo: pública do destinatário.
+- Diferencial: desde o completo. Incremental: desde o último backup.
+== QUESTOES
+Q esp | Belém do Pará: conceito | M | Decreto 1.973/1996, Convenção, art. 1º
+De acordo com a Convenção de Belém do Pará, a violência contra a mulher
++ abrange dano físico, sexual ou psicológico, na esfera pública ou privada. :: Definição do art. 1º da Convenção.
+- abrange somente agressões físicas com lesão visível. :: Inclui o sofrimento psicológico e sexual.
+- ocorre somente dentro da residência do casal. :: Vale também para a esfera pública.
+- exige que a vítima seja casada com o agressor. :: O vínculo conjugal não é necessário.
+= O elemento que caracteriza a conduta é estar baseada no gênero.
+Q esp | Belém do Pará: conceito | A | Decreto 1.973/1996, Convenção, art. 2º, “c”
+Agente público presencia agressões contra detentas e nada faz. Segundo a Convenção, a situação é
++ violência tolerada pelo Estado. :: Art. 2º, “c”: perpetrada ou tolerada.
+- fato alheio ao tratado, que só alcança particulares. :: O Estado e seus agentes estão incluídos.
+- fato alheio ao tratado, por ocorrer em presídio. :: O texto diz “onde quer que ocorra”.
+- violência doméstica, por haver convivência no local. :: O âmbito aplicável é o do Estado.
+= A Convenção responsabiliza tanto a ação como a omissão.
+Q esp | Belém do Pará: conceito | M | Decreto 1.973/1996, Convenção, art. 2º, “b”
+Assédio sexual cometido em instituição de ensino, sem relação familiar entre os envolvidos,
++ é violência ocorrida na comunidade, prevista na Convenção. :: Art. 2º, “b”.
+- não é violência para a Convenção, por faltar laço familiar. :: A Convenção vai além da família.
+- só é violência se houver contato físico. :: Pode haver sofrimento sexual ou psicológico.
+- é tratado apenas pela CEDAW, por ser da ONU. :: Belém do Pará cita o assédio de forma expressa.
+= Trabalho, instituições educacionais e serviços de saúde são citados como exemplos.
+Q esp | Belém do Pará: conceito | A | Decreto 1.973/1996, Convenção, art. 2º; Lei 11.340/2006, art. 5º
+Comparando a Convenção de Belém do Pará e a Lei Maria da Penha, conclui-se que
++ a Convenção tem âmbito mais amplo, incluindo comunidade e Estado. :: A lei trata do contexto doméstico, familiar e afetivo.
+- a lei tem âmbito mais amplo, incluindo qualquer crime contra mulher. :: Ela exige o contexto do art. 5º.
+- as duas se restringem ao casamento civil. :: Nenhuma traz essa limitação.
+- a Convenção foi revogada pela lei, em 2006. :: O tratado continua vigente.
+= A própria Lei 11.340 afirma dar cumprimento aos tratados sobre o tema.
+Q esp | Belém do Pará: deveres | M | Decreto 1.973/1996, Convenção, art. 7º, “b”
+Agir com o devido zelo para prevenir, investigar e punir a violência é dever que o Estado assume
++ sem demora. :: O art. 7º reúne os deveres imediatos.
+- progressivamente, sem data. :: É a lógica das medidas do art. 8º.
+- apenas depois de condenação internacional. :: O dever nasce do tratado.
+- apenas se houver verba federal específica. :: O texto não traz essa condição.
+= “Devido zelo” corresponde à devida diligência das autoridades.
+Q esp | Belém do Pará: deveres | A | Decreto 1.973/1996, Convenção, art. 8º
+Entre as medidas que os Estados adotarão de forma progressiva está
++ promover a educação e o treinamento do pessoal da polícia. :: Art. 8º, “c”.
+- abster-se de praticar violência contra a mulher. :: É dever imediato, art. 7º, “a”.
+- investigar e punir a violência com o devido zelo. :: É dever imediato, art. 7º, “b”.
+- assegurar que agentes públicos não pratiquem violência. :: É dever imediato, art. 7º, “a”.
+= Progressividade se aplica a programas e serviços, e não à proibição de violência.
+Q esp | Belém do Pará: deveres | M | Decreto 1.973/1996, Convenção, art. 9º
+Ao definir as medidas de proteção, os Estados levarão especialmente em conta a mulher
++ gestante, migrante ou com deficiência, entre outras condições. :: Exemplos do art. 9º.
+- maior de 21 anos, com emprego formal. :: Não corresponde às vulnerabilidades citadas.
+- casada, excluídas as solteiras. :: Não há essa distinção.
+- nacional, excluídas as estrangeiras. :: Migrantes e refugiadas são citadas.
+= O texto também cita raça, idade, pobreza e privação de liberdade.
+Q esp | Belém do Pará: mecanismos | A | Decreto 1.973/1996, Convenção, art. 12
+Uma organização não governamental brasileira legalmente reconhecida pode denunciar violação do art. 7º por meio de petição
++ à Comissão Interamericana de Direitos Humanos. :: Destinatária indicada no art. 12.
+- à Corte Interamericana de Direitos Humanos. :: O particular não apresenta caso direto à Corte.
+- à Comissão Interamericana de Mulheres. :: Ela recebe os relatórios dos Estados.
+- ao Comitê da CEDAW, por força da Convenção de Belém. :: Trata-se de sistema da ONU.
+= O mesmo direito é dado a qualquer pessoa ou grupo de pessoas.
+Q esp | Belém do Pará: mecanismos | A | Decreto 1.973/1996, Convenção, art. 11
+Parecer sobre a interpretação da Convenção de Belém do Pará pode ser solicitado à Corte Interamericana
++ pelos Estados Partes e pela Comissão Interamericana de Mulheres. :: Legitimados indicados no art. 11.
+- por qualquer pessoa que tenha sofrido violência. :: A pessoa pode apresentar petição à Comissão.
+- somente pelo Secretário-Geral da ONU. :: O tratado é da OEA.
+- pelos municípios, por decisão da câmara. :: Não há essa previsão.
+= Parecer consultivo esclarece o sentido da norma; não julga denúncia individual.
+Q esp | Caso Maria da Penha | M | Comissão Interamericana de Direitos Humanos, Relatório 54/01
+O relatório internacional que apontou tolerância do Brasil no caso Maria da Penha foi elaborado
++ pela Comissão Interamericana de Direitos Humanos. :: Relatório 54/01, de 2001.
+- pela Corte Interamericana, em sentença de 2006. :: O caso não foi sentenciado pela Corte.
+- pelo Comitê CEDAW, em 1979. :: Data e órgão incorretos.
+- pelo Tribunal Penal Internacional, em 2001. :: Ele julga pessoas por crimes internacionais.
+= As recomendações influenciaram a criação da Lei 11.340, de 2006.
+Q esp | Atuação profissional | A | Decreto 1.973/1996, Convenção, arts. 4º, “e”, e 7º, “b”
+Mulher relata ameaça do ex-companheiro. A atuação que melhor cumpre o “devido zelo” é
++ ouvi-la em local reservado, registrar, avaliar o risco e encaminhar. :: Protege e viabiliza a apuração.
+- pedir que volte quando houver agressão física. :: Ameaça já exige atendimento.
+- ligar para o agressor, para ouvir os dois juntos. :: Pode aumentar o risco e constranger a vítima.
+- recomendar reconciliação antes do registro. :: Substitui a proteção por pressão indevida.
+= Atendimento negligente também pode configurar tolerância do Estado.
+Q esp | CEDAW e Belém | M | Decretos 1.973/1996 e 4.377/2002
+Assinale a correspondência correta.
++ CEDAW, ONU, discriminação; Belém do Pará, OEA, violência. :: Origem e foco corretos.
+- CEDAW, OEA, violência; Belém do Pará, ONU, discriminação. :: Tudo invertido.
+- CEDAW, OEA, discriminação; Belém do Pará, OEA, trabalho. :: Origem da CEDAW e tema de Belém errados.
+- CEDAW, ONU, refúgio; Belém do Pará, ONU, violência. :: Tema da CEDAW e origem de Belém errados.
+= A cidade brasileira ajuda a lembrar o sistema regional americano.
+Q info | Pilares | M |
+Um relatório foi alterado por pessoa não autorizada. O princípio diretamente violado foi a
++ integridade. :: Garante que o dado não foi modificado indevidamente.
+- disponibilidade. :: Diz respeito ao acesso quando necessário.
+- compatibilidade. :: Não é um pilar da segurança.
+- portabilidade. :: Trata de levar dados de um serviço a outro.
+= Se alguém apenas lesse sem permissão, a violação seria da confidencialidade.
+Q info | Malware | M |
+Programa que se propaga pela rede, explorando falhas, sem precisar de arquivo hospedeiro, é o
++ worm. :: Propagação autônoma é sua marca.
+- vírus. :: Depende de hospedeiro executado.
+- adware. :: Exibe propaganda.
+- keylogger. :: Registra o que é digitado.
+= Manter o sistema atualizado reduz as falhas exploradas por esse tipo de código.
+Q info | Malware | A |
+Ao abrir a planilha anexada a um e-mail, os arquivos ficaram ilegíveis e surgiu um pedido de pagamento. A ameaça e a reação inicial adequada são
++ ransomware; desconectar o equipamento da rede e avisar o suporte. :: Contém o avanço e preserva a resposta técnica.
+- spyware; pagar rapidamente para recuperar os dados. :: O tipo está errado, e pagar não dá garantia.
+- phishing; ligar o disco de backup imediatamente. :: O backup pode ser atingido também.
+- worm; reenviar o anexo aos colegas para teste. :: Espalharia a ameaça.
+= O phishing foi o possível meio de entrada; o efeito descrito é de ransomware.
+Q info | Golpes | M |
+Mensagem que imita um banco e pede que o usuário clique em um link para informar a senha é exemplo de
++ phishing. :: Fraude que pesca dados por engano.
+- firewall. :: É um mecanismo de proteção.
+- backup. :: É cópia de segurança.
+- hash. :: É um resumo criptográfico.
+= Confira sempre pelo canal oficial, sem usar o link recebido.
+Q info | Autenticação | A |
+Há autenticação em dois fatores quando o acesso exige
++ senha e código gerado no celular do usuário. :: Algo que sabe e algo que tem.
+- senha e resposta a uma pergunta secreta. :: Os dois são algo que a pessoa sabe.
+- senha digitada duas vezes. :: Repetição não cria outro fator.
+- digital do polegar e digital do indicador. :: Ambas são algo que a pessoa é.
+= Os fatores precisam ser de naturezas diferentes.
+Q info | Criptografia | A |
+João quer enviar mensagem que somente Ana consiga ler, usando criptografia assimétrica. Ele deve cifrá-la com
++ a chave pública de Ana. :: Só a chave privada de Ana abrirá a mensagem.
+- a chave privada de Ana. :: João não deve ter acesso a ela.
+- a própria chave pública. :: Só o próprio João conseguiria abrir.
+- a própria chave privada. :: Serve à assinatura, e qualquer um poderia conferir.
+= Para assinar, João usaria a própria chave privada.
+Q info | Backup | A |
+Fez-se backup completo no domingo e incremental a cada noite, de segunda a quinta. Na sexta pela manhã, o disco falhou. Para restaurar tudo, são necessários
++ o completo e os quatro incrementais. :: Cada incremental guarda só as mudanças de um dia.
+- o completo e somente o incremental de quinta. :: Seria suficiente se fossem diferenciais.
+- somente o incremental de quinta. :: Falta a base completa.
+- somente o completo de domingo. :: Perderia as alterações da semana.
+= A economia de espaço do incremental cobra mais etapas na restauração.
+Q info | Ferramentas | M |
+A função principal do firewall é
++ controlar o tráfego de rede conforme regras definidas. :: Permite ou bloqueia conexões.
+- criar cópias automáticas dos arquivos. :: É função do backup.
+- corrigir erros de digitação em documentos. :: É função do corretor ortográfico.
+- acelerar a conexão com a internet. :: Ele não aumenta a velocidade contratada.
+= Firewall e antivírus têm funções diferentes e devem ser usados em conjunto.
+== CARDS
+esp | Convenção de Belém do Pará: organização, ano e decreto? => OEA, 1994, Decreto 1.973/1996.
+esp | Três âmbitos da violência? => Família ou relação interpessoal, comunidade e Estado.
+esp | O Estado responde só por ação? => Não: também pela violência tolerada.
+esp | Art. 7º e art. 8º: ritmos? => Sem demora e progressivamente.
+esp | Petição individual vai para quem? => Comissão Interamericana de Direitos Humanos.
+esp | Relatórios nacionais vão para quem? => Comissão Interamericana de Mulheres.
+esp | Quem pode pedir parecer à Corte? => Estados Partes e a CIM.
+esp | Caso Maria da Penha: Comissão ou Corte? => Comissão, Relatório 54/01.
+esp | Foco da CEDAW e de Belém do Pará? => Discriminação e violência.
+info | O que significa CID? => Confidencialidade, integridade e disponibilidade.
+info | Vírus ou worm: qual precisa de hospedeiro? => Vírus.
+info | Ransomware? => Bloqueia ou cifra dados e pede resgate.
+info | Cadeado do navegador garante site honesto? => Não. Indica conexão criptografada.
+info | Senha + PIN são dois fatores? => Não: ambos são algo que se sabe.
+info | Assinar digitalmente usa qual chave? => A privada do autor.
+info | Diferencial ou incremental: qual copia desde o último completo? => Diferencial.
+info | Primeira reação ao ransomware? => Desconectar da rede e avisar o suporte.
+info | Atalho para bloquear a tela? => Windows + L.

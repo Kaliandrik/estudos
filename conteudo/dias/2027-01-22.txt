@@ -1,0 +1,328 @@
+== BLOCO esp | Decreto 592/1992: Pacto de Direitos Civis e Políticos
+fonte: dec592 | Decreto 592/1992 e texto do Pacto
+fonte: cf88 | Constituição, art. 5º
+pontos: Datas; Garantia imediata; Suspensão e direitos intocáveis; Vida e pena de morte; Tortura; Prisão e juiz; Defesa e presunção de inocência; Expressão; Reunião; Voto; Comitê
+youtube: pacto internacional direitos civis e políticos resumo; PIDCP decreto 592 questões; audiência de custódia pacto internacional
+---
+Este é o Pacto das **liberdades** e do **processo justo**. Para um guarda, é quase um manual: abordagem, prisão, uso da força, manifestação e tratamento do detido passam por ele.
+## Datas e deveres (arts. 1º a 3º)
+Foi adotado pela ONU em **1966**, teve a adesão do Brasil em 24/01/1992, vigora para o país desde **24/04/1992** e foi promulgado pelo **Decreto 592**, de **6 de julho de 1992**.
+O Estado deve **respeitar e garantir** os direitos a todos que estejam em seu **território** e sob sua **jurisdição**, sem discriminação. A proteção alcança também o **estrangeiro**.
+> [lei] A pessoa que teve direito violado deve ter **recurso efetivo**, mesmo que a violência tenha sido praticada por quem agia **no exercício de funções oficiais** (art. 2º, item 3).
+Isso significa que a farda não afasta a responsabilidade. Ouvidoria, corregedoria e Judiciário precisam ser caminhos reais.
+## Situação excepcional: o que pode ser suspenso (art. 4º)
+Só em situação que **ameace a existência da nação**, **proclamada oficialmente**, na **estrita medida** necessária e sem discriminação apenas por raça, cor, sexo, língua, religião ou origem social. A suspensão é comunicada aos demais Estados por meio do **Secretário-Geral da ONU**.
+**Nunca** podem ser suspensos:
+| Direito | Art. |
+| Vida | 6 |
+| Proibição da **tortura** e de tratamento cruel | 7 |
+| Proibição da **escravidão** e da **servidão** | 8, itens 1 e 2 |
+| Proibição de prisão por **dívida contratual** | 11 |
+| **Legalidade penal** e irretroatividade | 15 |
+| **Personalidade jurídica** | 16 |
+| Pensamento, consciência e **religião** | 18 |
+> [pegadinha] **Reunião**, **circulação** e **expressão** não estão nessa lista. A banca costuma incluí-las como “intocáveis”.
+? Em calamidade grave, uma autoridade diz que é possível “relaxar” a proibição da tortura para obter informação. Pode?
+! Não. A proibição da tortura **nunca** é suspensa, nem em guerra ou calamidade.
+## Vida e integridade (arts. 6º a 8º)
+Ninguém pode ser privado **arbitrariamente** da vida. O Pacto **não proíbe** a pena de morte de forma absoluta: onde ela existir, vale só para os **crimes mais graves**, por sentença **definitiva** de tribunal competente. Não se impõe por crime praticado por **menor de 18 anos** nem se aplica a mulher **grávida**. O condenado pode pedir **indulto ou comutação**.
+No Brasil, a Constituição proíbe a pena de morte, **salvo em guerra declarada** (art. 5º, XLVII).
+**Tortura** e tratamento cruel, desumano ou degradante são proibidos. Também se proíbe **experiência médica** sem livre consentimento.
+**Trabalho forçado** é proibido. O Pacto não considera como tal, entre outros: serviço militar, serviço em **emergência ou calamidade** e **obrigações cívicas normais**.
+## Prisão: cinco direitos (arts. 9º a 11)
+1. Só por **motivos** e **procedimentos** previstos em lei.
+2. Ser informado das **razões** da prisão **no ato** e, sem demora, das acusações.
+3. Ser levado **sem demora** à presença do **juiz**, ou de autoridade habilitada por lei a exercer função judicial.
+4. Pedir a um tribunal que examine a **legalidade** da prisão.
+5. Ter **reparação**, se a prisão for ilegal.
+A prisão **preventiva** não deve ser a regra geral.
+> [caso] Um guarda detém em flagrante um homem que quebrava a porta de uma escola. Diz o **motivo**, usa só a força necessária, preserva a integridade, comunica e conduz logo à **delegacia**. Rodar com a pessoa pela cidade “para dar um susto” é ilegal e pode caracterizar crime.
+> [compare] **Audiência de custódia**: é a apresentação do preso ao juiz em até **24 horas**. O prazo vem do **CPP** (art. 310), e não do Pacto, que diz apenas “sem demora”.
+Quem está preso deve ser tratado com **humanidade**. Processados ficam separados de **condenados**; jovens, de **adultos**. A pena busca a **reforma e a reabilitação moral**.
+**Prisão por dívida** (art. 11): ninguém é preso **apenas** por não cumprir obrigação **contratual**.
+> [atualizacao] A Constituição ainda menciona o depositário infiel (art. 5º, LXVII), mas a **Súmula Vinculante 25** considera ilícita essa prisão. Restou a do **devedor voluntário e inescusável de pensão alimentícia**.
+? O comerciante exige que o guarda prenda um cliente que não pagou as parcelas da televisão. O que responder?
+! Não há prisão por dívida contratual. Ele deve buscar a cobrança pelos meios civis. Se houve fraude desde o começo, isso é outra questão, a ser apurada.
+## Circulação e expulsão (arts. 12 e 13)
+Quem está **legalmente** no território circula e escolhe onde morar; todos podem **sair** de qualquer país. Restrições exigem **lei** e motivo como segurança, ordem, saúde ou direitos alheios. O estrangeiro em situação legal só é expulso por decisão **conforme a lei**, com possibilidade de defesa, salvo razões imperativas de segurança nacional.
+## Processo justo (arts. 14 e 15)
+Toda pessoa tem direito a tribunal **competente, independente e imparcial** e, se acusada:
+- **presunção de inocência**, até prova legal da culpa;
+- saber da acusação **em língua que compreenda**;
+- tempo e meios para a defesa, com defensor de sua escolha ou **gratuito**;
+- julgamento **sem demora indevida**;
+- **intérprete gratuito**;
+- interrogar testemunhas;
+- **não depor contra si** nem se confessar culpada;
+- **recorrer** a instância superior;
+- não ser julgada **duas vezes** pelo mesmo fato, depois de sentença definitiva;
+- **indenização** por erro judiciário comprovado, nas condições do art. 14.
+**Legalidade penal**: ninguém é condenado por fato que não era crime quando praticado. Lei posterior com pena **mais leve** beneficia o réu.
+> [pegadinha] “O suspeito que ficou calado confessou.” Errado. O silêncio não é confissão e não pode prejudicar a defesa.
+## Vida privada, expressão e manifestação (arts. 16 a 22)
+- **Personalidade jurídica**: ser reconhecido como sujeito de direitos em qualquer lugar.
+- **Vida privada**: proteção contra ingerência **arbitrária ou ilegal** na família, no domicílio, na correspondência e na honra.
+- **Religião**: a liberdade de **ter** a crença não sofre coerção; a de **manifestá-la** admite limites legais e necessários.
+- **Expressão**: ninguém é molestado por suas **opiniões**. A expressão traz responsabilidades e aceita restrições **previstas em lei** e **necessárias**.
+- **Proibidas por lei**: propaganda em favor da **guerra** e apologia do ódio que incite **discriminação, hostilidade ou violência**.
+- **Reunião pacífica** e **associação**: restringíveis só por lei e por necessidade numa sociedade democrática.
+> [exemplo] Uma manifestação pacífica critica a Prefeitura. A Guarda organiza o trânsito e protege todos, inclusive os manifestantes. O **conteúdo** da crítica não é motivo para dispersar.
+## Família, criança, voto e minorias (arts. 23 a 27)
+- Casamento exige **consentimento livre e pleno**.
+- Criança: **registro** imediato, **nome** e direito a adquirir **nacionalidade**.
+- Cidadão: participar dos assuntos públicos, **votar e ser eleito** por voto **secreto** e sufrágio **universal e igualitário**, e ter acesso às funções públicas.
+- Minorias étnicas, religiosas ou linguísticas: vida cultural, religião e língua próprias.
+| Titular | Direitos |
+| **Toda pessoa** | Vida, integridade, defesa, crença, expressão |
+| **Todo cidadão** | Voto, candidatura, acesso à função pública |
+## Comitê de Direitos Humanos (arts. 28 a 45)
+São **18 membros**, que atuam a **título pessoal**, com mandato de **4 anos** e possibilidade de reeleição. Não há mais de **1** nacional do mesmo Estado. O quórum é de **12**, e as decisões são tomadas por maioria dos presentes. O Comitê examina relatórios dos Estados.
+> [compare] Comitê de Direitos Humanos: criado por **este Pacto**, com peritos. Conselho de Direitos Humanos: órgão da **ONU** formado por Estados. Corte Interamericana: tribunal da **OEA**.
+? Os membros do Comitê representam os governos que os indicaram?
+! Não. São nacionais dos Estados, mas exercem a função **a título pessoal**.
+## Resumo
+- Pacto das liberdades: respeitar e garantir, também a estrangeiros.
+- Nunca se suspendem: vida, vedação de tortura e escravidão, dívida, legalidade penal, personalidade e crença.
+- Preso: motivo na hora, juiz sem demora, dignidade sempre.
+- Silêncio não é confissão; intérprete é gratuito.
+- Protesto pacífico é protegido; incitação ao ódio é proibida.
+- Comitê: 18 membros, 4 anos, a título pessoal.
+== BLOCO info | Comunicação digital e computação em nuvem
+fonte: https://support.google.com/docs | Ajuda oficial dos editores do Google
+fonte: https://support.microsoft.com/pt-br/office | Suporte oficial do Microsoft Office
+fonte: https://cartilha.cert.br/ | CERT.br: Cartilha de Segurança para Internet
+pontos: WhatsApp; Telegram; Skype; Discord; Conceito de nuvem; IaaS, PaaS e SaaS; Nuvem pública, privada e híbrida; Google, Amazon e Microsoft; Sincronização e backup
+youtube: computação em nuvem iaas paas saas concurso; google drive onedrive diferença; verificação em duas etapas whatsapp como ativar
+---
+## Aplicativos de comunicação
+O edital cita **WhatsApp, Telegram, Skype e Discord**. Pense no uso típico de cada um:
+| Aplicativo | Característica marcante |
+| **WhatsApp** | Conta ligada ao **número de telefone**; mensagens e ligações com criptografia de ponta a ponta |
+| **Telegram** | Mensagens guardadas **na nuvem**; grupos muito grandes, canais e nome de usuário |
+| **Skype** | Chamadas de voz e vídeo; serviço **encerrado** pela Microsoft em **maio de 2025** |
+| **Discord** | Organizado em **servidores**, com **canais** de texto e de voz |
+> [atualizacao] O Skype para consumidores foi desativado em **5 de maio de 2025**, com transição para o **Microsoft Teams**. Como o edital ainda o cita, a prova pode perguntar sua **finalidade**: mensagens e chamadas pela internet.
+**Criptografia de ponta a ponta**: só quem envia e quem recebe consegue ler o conteúdo. No **WhatsApp** ela é padrão nas conversas pessoais. No **Telegram**, vale apenas nos **chats secretos** entre duas pessoas; as conversas comuns têm criptografia entre aparelho e servidor.
+> [pegadinha] Criptografia não protege contra quem **já tem acesso ao celular**, nem contra **print**, nem contra o golpe em que a própria vítima envia dados.
+Grupo × canal × lista:
+- **grupo**: vários participantes conversam;
+- **canal**: poucos publicam para muitos seguidores;
+- **lista de transmissão**: uma pessoa envia, e cada destinatário recebe **como mensagem individual**, sem ver os demais.
+### Clonagem e verificação em duas etapas
+O golpista tenta ativar a conta em outro aparelho e pede à vítima o **código de seis dígitos** recebido por SMS. Quem passa o código entrega a conta.
+> [passo] Proteção: 1) nunca informe código recebido por SMS; 2) ative a **confirmação em duas etapas**, com PIN próprio; 3) revise os **aparelhos conectados**; 4) desconfie de pedido urgente de dinheiro e ligue para a pessoa.
+? Um “funcionário do suporte” liga e pede o código que acabou de chegar por SMS para “cancelar uma invasão”. O que fazer?
+! Não informar. É golpe de **engenharia social**: o código permitiria registrar a conta no aparelho do golpista.
+## O que é computação em nuvem
+É o uso, **pela internet**, de recursos como armazenamento, servidores e programas que ficam em **centros de dados** de um provedor. A nuvem não é mágica nem sem lugar: são computadores de outra empresa, bem organizados.
+Características essenciais:
+- **autosserviço sob demanda**: o usuário contrata sem intervenção humana;
+- **amplo acesso** pela rede, em vários aparelhos;
+- **compartilhamento** de recursos entre clientes;
+- **elasticidade**: aumenta ou reduz rapidamente;
+- **serviço medido**: paga-se conforme o uso.
+### IaaS, PaaS e SaaS
+| Modelo | O que se recebe | Exemplo | Imagem para lembrar |
+| **IaaS**: infraestrutura | Servidores, rede, armazenamento | Amazon EC2, Azure Virtual Machines, Google Compute Engine | Alugar a cozinha vazia |
+| **PaaS**: plataforma | Ambiente para criar e executar aplicativos | Google App Engine, Azure App Service | Cozinha equipada |
+| **SaaS**: software | Programa pronto, pelo navegador | Gmail, Google Docs, Microsoft 365 | Prato pronto |
+Quanto mais perto do **SaaS**, menos o usuário administra. No IaaS, o cliente cuida do sistema operacional e dos programas; o provedor cuida das máquinas físicas.
+> [pegadinha] **Gmail é SaaS**, mesmo que você só use pelo celular. **Google Drive** entrega armazenamento **como aplicativo pronto** ao usuário final: em prova, trate-o como **SaaS**.
+? Uma prefeitura aluga máquinas virtuais e instala nelas seu próprio sistema operacional e banco de dados. Qual é o modelo?
+! **IaaS**. Ela recebeu infraestrutura e administra o restante.
+### Pública, privada, comunitária e híbrida
+- **Pública**: do provedor, aberta a diversos clientes.
+- **Privada**: exclusiva de uma organização, em sede própria ou de terceiros.
+- **Comunitária**: de organizações com interesses comuns.
+- **Híbrida**: combina duas ou mais, mantendo-as integradas.
+“Pública” não significa que qualquer pessoa vê seus arquivos. Significa que a **infraestrutura** atende clientes em geral; cada conta tem acesso próprio.
+## Google, Amazon e Microsoft
+| | Armazenamento pessoal | Editores | Plataforma de nuvem |
+| **Google** | Google Drive | Documentos, Planilhas, Apresentações | Google Cloud |
+| **Microsoft** | OneDrive | Word, Excel, PowerPoint (Microsoft 365) | Azure |
+| **Amazon** | Amazon Photos e similares | — | AWS (S3 para armazenar, EC2 para servidores) |
+### Compartilhar com o acesso certo
+- **Leitor**: só vê.
+- **Comentador**: vê e comenta.
+- **Editor**: altera.
+“Qualquer pessoa com o link” é prático, mas o link pode ser **repassado**. Para dados pessoais, compartilhe apenas com contas determinadas e **revogue** o acesso quando terminar.
+> [caso] Uma equipe precisa preencher a mesma escala. Em vez de enviar dez versões por e-mail, usa uma planilha na nuvem com **edição simultânea** e **histórico de versões**. Se alguém apagar uma linha, recupera-se a versão anterior.
+### Sincronizar não é fazer backup
+**Sincronizar** mantém os locais **iguais**. Se você apagar um arquivo no computador, ele some também da nuvem e vai para a lixeira. **Backup** é cópia **separada**, que permite restaurar.
+> [importante] Vale para este site: ele salva o seu progresso neste computador. Use **Exportar** de vez em quando e guarde o arquivo em **outro** lugar.
+## Vantagens e riscos
+| Vantagem | Risco ou cuidado |
+| Acesso de vários lugares | Depende de **internet** |
+| Trabalho em equipe | Compartilhamento indevido |
+| Crescimento rápido | Custo inesperado |
+| Menos equipamento próprio | Dependência do fornecedor |
+A segurança é **compartilhada**: o provedor protege a infraestrutura; o usuário cuida da **senha**, das **permissões** e da verificação em duas etapas.
+? “Está na nuvem, então nunca se perde.” Avalie.
+! Falso. Pode haver exclusão pelo usuário, invasão da conta, falha ou encerramento do serviço. Cópia em mais de um lugar continua necessária.
+## Resumo
+- WhatsApp usa número; Telegram guarda na nuvem; Discord usa servidores e canais; Skype foi encerrado em 2025.
+- Código de SMS não se passa a ninguém.
+- IaaS: máquinas; PaaS: ambiente para criar; SaaS: programa pronto.
+- Nuvem híbrida combina tipos diferentes.
+- Drive é Google; OneDrive é Microsoft; AWS é Amazon.
+- Sincronizar não substitui backup.
+== QUESTOES
+Q esp | Suspensão e direitos intocáveis | A | Decreto 592/1992, Pacto, art. 4º
+Durante situação excepcional oficialmente proclamada, qual destes direitos NÃO pode ser suspenso, segundo o Pacto?
++ Liberdade de consciência e de religião. :: Art. 18 está entre os que não admitem suspensão.
+- Liberdade de circulação no território. :: Art. 12 não está na lista de intocáveis.
+- Direito de reunião pacífica. :: Art. 21 não está na lista de intocáveis.
+- Liberdade de expressão. :: Art. 19 não está na lista de intocáveis.
+= Decore a lista: arts. 6, 7, 8 (itens 1 e 2), 11, 15, 16 e 18.
+Q esp | Suspensão e direitos intocáveis | M | Decreto 592/1992, Pacto, art. 2º, item 3
+Uma pessoa sofreu violência de agente público em serviço. O Pacto determina que o Estado garanta
++ recurso efetivo, ainda que o autor agisse em função oficial. :: É a regra do art. 2º, item 3, alínea “a”.
+- recurso efetivo, exceto se o autor agisse em função oficial. :: O texto diz exatamente o contrário.
+- indenização, somente se o agente confessar o fato. :: Não há essa condição.
+- punição imediata do agente, sem direito de defesa. :: Todo acusado tem direito a defesa.
+= Funções oficiais aumentam a responsabilidade, e não a impunidade.
+Q esp | Vida e integridade | M | Decreto 592/1992, Pacto, art. 6º
+Sobre a pena de morte, o Pacto
++ admite-a apenas nos crimes mais graves e a veda por crime de menor de 18 anos. :: Art. 6º, itens 2 e 5.
+- proíbe-a de modo absoluto em todos os países signatários. :: O texto impõe limites, mas não a proíbe totalmente.
+- admite-a para qualquer crime, se prevista em lei nacional. :: Limita-se aos crimes mais graves.
+- admite-a para mulher grávida, após o nascimento do filho. :: O Pacto não faz essa autorização.
+= No Brasil, a Constituição só a ressalva em caso de guerra declarada.
+Q esp | Vida e integridade | A | Decreto 592/1992, Pacto, art. 8º, item 3
+Para o Pacto, NÃO constitui trabalho forçado
++ o serviço exigido em calamidade que ameace o bem-estar da comunidade. :: Exceção prevista no art. 8º.
+- o trabalho exigido por credor para quitar dívida particular. :: É forma de exploração, incompatível com o Pacto.
+- o serviço doméstico imposto a imigrante sob ameaça. :: Caracteriza trabalho forçado.
+- o trabalho sem saída, imposto por retenção de documentos. :: Viola a liberdade da pessoa.
+= Serviço militar e obrigações cívicas normais também são exceções.
+Q esp | Prisão e tratamento do preso | M | Decreto 592/1992, Pacto, art. 9º, item 2
+No momento da prisão, a pessoa deve ser informada
++ das razões da prisão e, sem demora, das acusações contra ela. :: Art. 9º, item 2.
+- das razões da prisão, mas somente quando chegar ao presídio. :: A informação é dada no momento da prisão.
+- das acusações, apenas se pedir por escrito. :: O dever não depende de pedido.
+- do nome da vítima e do endereço das testemunhas. :: O Pacto não prevê isso, que poderia gerar risco.
+= Informar o motivo é também medida que reduz a tensão da ocorrência.
+Q esp | Prisão e tratamento do preso | A | Decreto 592/1992, Pacto, art. 9º, item 3; CPP, art. 310
+Quanto à apresentação da pessoa presa ao juiz, assinale a alternativa correta.
++ O Pacto diz “sem demora”, e o CPP fixa até 24 horas para a audiência. :: As duas normas se completam.
+- O Pacto fixa o prazo de 24 horas, repetido pelo CPP. :: O tratado não traz número de horas.
+- O Pacto dispensa a apresentação, se houver confissão. :: A confissão não afasta a garantia.
+- O Pacto só exige a apresentação depois da condenação. :: A garantia é logo após a prisão.
+= A audiência de custódia permite avaliar legalidade, necessidade da prisão e maus-tratos.
+Q esp | Prisão e tratamento do preso | M | Decreto 592/1992, Pacto, art. 11; Súmula Vinculante 25
+Uma pessoa deixou de pagar três prestações de um empréstimo contratado regularmente. A prisão por esse único motivo é
++ incabível, pois se trata de obrigação contratual. :: Art. 11 do Pacto.
+- cabível, se o contrato tiver previsão expressa. :: O contrato não pode autorizar prisão.
+- cabível, por se equiparar a depositário infiel. :: Até a prisão do depositário infiel é ilícita.
+- cabível, se a dívida superar um salário mínimo. :: O valor não altera a regra.
+= Resta, no Brasil, a prisão civil por dívida de pensão alimentícia, nas condições constitucionais.
+Q esp | Processo justo | M | Decreto 592/1992, Pacto, art. 14, item 3
+Um acusado estrangeiro não compreende português. O Pacto lhe assegura
++ intérprete gratuito durante o julgamento. :: Art. 14, item 3, alínea “f”.
+- intérprete, desde que pague os honorários. :: A assistência é gratuita.
+- tradução feita pelo próprio acusador. :: Violaria a garantia de defesa.
+- julgamento apenas em seu país de origem. :: Não há essa previsão.
+= Ele também deve ser informado da acusação em língua que compreenda.
+Q esp | Processo justo | A | Decreto 592/1992, Pacto, art. 15
+Ana praticou fato punido com 4 anos. Antes do fim do caso, nova lei reduziu a pena para 2 anos. Conforme o Pacto,
++ ela deve beneficiar-se da pena mais leve. :: Art. 15, item 1.
+- aplica-se a pena de 4 anos, vigente no dia do fato. :: Lei posterior mais leve beneficia a pessoa.
+- aplica-se a média das duas penas. :: Não existe essa solução.
+- o processo é nulo, pois a lei mudou. :: A mudança não anula o processo.
+= A pena mais grave criada depois do fato, ao contrário, nunca retroage.
+Q esp | Expressão e reunião | A | Decreto 592/1992, Pacto, arts. 19 e 20
+Durante ato público, um orador conclama os presentes a agredir moradores de certa religião. O Pacto trata essa conduta como
++ incitação que deve ser proibida por lei. :: Art. 20, item 2.
+- opinião protegida, sem qualquer limite. :: A expressão traz deveres e não cobre incitação à violência.
+- ato permitido, se a reunião foi comunicada. :: A comunicação não legitima a incitação.
+- infração apenas se a agressão ocorrer. :: A própria incitação já deve ser proibida.
+= Criticar ideias ou autoridades é diferente de incitar violência contra pessoas.
+Q esp | Voto e direitos do cidadão | M | Decreto 592/1992, Pacto, art. 25
+Entre os direitos que o Pacto atribui especificamente ao cidadão está o de
++ votar e ser eleito em eleições periódicas, por voto secreto. :: Art. 25, alínea “b”.
+- não ser submetido a tortura. :: Direito de toda pessoa, inclusive não cidadã.
+- ter reconhecida sua personalidade jurídica. :: Direito de toda pessoa.
+- ser presumido inocente. :: Direito de toda pessoa acusada.
+= Repare no titular: “toda pessoa”, “toda criança” ou “todo cidadão”.
+Q esp | Comitê de Direitos Humanos | A | Decreto 592/1992, Pacto, arts. 28 a 32
+Os membros do Comitê de Direitos Humanos
++ são dezoito e exercem as funções a título pessoal. :: Art. 28, itens 1 e 3.
+- são dezoito e votam segundo instruções de seus governos. :: Atuam a título pessoal.
+- são quinze, com mandato de nove anos. :: Número e mandato não correspondem ao Pacto.
+- são um para cada Estado que ratificou o Pacto. :: O número é fixo.
+= O mandato é de quatro anos, permitida a reeleição.
+Q info | Aplicativos de comunicação | M |
+Para enviar o mesmo aviso a vários contatos no WhatsApp, de modo que cada um receba mensagem individual e não veja os demais, usa-se
++ lista de transmissão. :: Envia separadamente a cada contato.
+- grupo com todos os contatos. :: Os participantes veem uns aos outros.
+- arquivamento de conversas. :: Só organiza as conversas.
+- chamada de vídeo coletiva. :: Reúne as pessoas ao mesmo tempo.
+= Em geral, o destinatário precisa ter o número do remetente salvo para receber a transmissão.
+Q info | Aplicativos de comunicação | A |
+A respeito da criptografia de ponta a ponta, assinale a alternativa correta.
++ No Telegram, ela não é padrão nas conversas comuns. :: Aplica-se aos chats secretos entre duas pessoas.
+- No WhatsApp, ela impede que o destinatário tire print. :: O destinatário tem acesso ao conteúdo.
+- Ela dispensa o bloqueio de tela do aparelho. :: Quem acessa o aparelho pode ler as mensagens.
+- Ela garante que o remetente é quem diz ser. :: Contas podem ser tomadas ou falsas.
+= A criptografia protege o caminho da mensagem, e não substitui os demais cuidados.
+Q info | Aplicativos de comunicação | M |
+No Discord, a organização típica das conversas ocorre por meio de
++ servidores, que contêm canais de texto e de voz. :: É a estrutura característica do serviço.
+- pastas, que contêm arquivos e subpastas. :: Descreve um sistema de arquivos.
+- caixas de entrada, separadas por marcadores. :: Descreve o correio eletrônico.
+- planilhas, divididas em linhas e colunas. :: Descreve um editor de planilhas.
+= Nesse contexto, “servidor” é um espaço da comunidade, e não uma máquina física do usuário.
+Q info | Modelos de nuvem | A |
+Uma equipe quer desenvolver e publicar um aplicativo sem administrar o sistema operacional nem os servidores. O modelo mais adequado é
++ PaaS. :: Oferece ambiente pronto para criar e executar aplicações.
+- IaaS. :: O cliente administraria o sistema operacional.
+- SaaS. :: Entrega um programa pronto para uso.
+- Nuvem privada. :: É modelo de implantação, não de serviço.
+= Lembre: infraestrutura, plataforma e software são níveis crescentes de serviço pronto.
+Q info | Modelos de nuvem | M |
+O uso do Gmail pelo navegador, sem instalar ou manter servidores, é exemplo de
++ SaaS. :: Programa pronto, fornecido como serviço.
+- PaaS. :: Serve para desenvolver aplicações.
+- IaaS. :: Oferece máquinas, rede e armazenamento.
+- intranet. :: É rede interna de uma organização.
+= O usuário só utiliza; o provedor cuida do programa e da infraestrutura.
+Q info | Modelos de nuvem | M |
+Uma organização mantém dados sensíveis em nuvem própria e usa nuvem de provedor comercial para o site, com integração entre as duas. Trata-se de nuvem
++ híbrida. :: Combina nuvens de tipos diferentes, integradas.
+- pública. :: Só parte da estrutura é pública.
+- comunitária. :: Não há grupo de organizações com fim comum.
+- privada. :: Só parte da estrutura é privada.
+= A combinação integrada é o que define o modelo híbrido.
+Q info | Compartilhamento e backup | A |
+Um arquivo estava em pasta sincronizada com a nuvem. O usuário o excluiu do computador. Em regra, na nuvem o arquivo
++ também será excluído, podendo ficar na lixeira por certo tempo. :: A sincronização replica a exclusão.
+- permanecerá intacto, porque toda nuvem é um backup. :: Sincronização não equivale a cópia independente.
+- será bloqueado, até o usuário informar a senha. :: Não é esse o comportamento.
+- será enviado por e-mail aos demais usuários. :: Não existe esse envio automático.
+= Mantenha cópia separada dos arquivos importantes.
+Q info | Compartilhamento e backup | M |
+Um supervisor quer que os colegas leiam uma escala no Google Drive e deixem sugestões, sem alterar o conteúdo. A permissão adequada é
++ comentador. :: Permite ver e comentar, sem editar.
+- editor. :: Permite alterar o conteúdo.
+- leitor. :: Não permite comentar.
+- proprietário. :: Daria controle total do arquivo.
+= Conceda sempre a menor permissão que resolva a tarefa.
+== CARDS
+esp | Pacto de Direitos Civis e Políticos: decreto? => Decreto 592, de 6 de julho de 1992.
+esp | Direitos que nunca se suspendem (PIDCP)? => Vida, vedação de tortura, de escravidão e servidão e de prisão por dívida contratual, legalidade penal, personalidade jurídica e crença.
+esp | Reunião e expressão podem ser suspensas em situação excepcional? => Sim, nos limites do art. 4º.
+esp | O PIDCP proíbe totalmente a pena de morte? => Não. Limita aos crimes mais graves e protege menores de 18 e grávidas.
+esp | Quem é preso deve saber o quê, na hora? => As razões da prisão.
+esp | O Pacto fixa 24 horas para a audiência de custódia? => Não. Diz “sem demora”; as 24 horas vêm do CPP.
+esp | Silêncio do acusado equivale a confissão? => Não.
+esp | Número de membros e mandato do Comitê de Direitos Humanos? => 18 membros, 4 anos, reeleição possível.
+esp | O que o PIDCP manda proibir por lei? => Propaganda de guerra e apologia do ódio que incite discriminação, hostilidade ou violência.
+esp | Votar é direito de toda pessoa ou de todo cidadão? => De todo cidadão.
+info | IaaS? => Infraestrutura: servidores, rede e armazenamento.
+info | PaaS? => Plataforma para criar e executar aplicações.
+info | SaaS? => Programa pronto, usado pela internet.
+info | Nuvem da Microsoft, da Amazon e do Google? => Azure, AWS e Google Cloud.
+info | Sincronização é backup? => Não. A exclusão também é replicada.
+info | Criptografia de ponta a ponta no Telegram? => Só nos chats secretos.
+info | O que aconteceu com o Skype? => Foi encerrado em maio de 2025; a transição foi para o Teams.
+info | Código de seis dígitos por SMS: pode informar ao suporte? => Nunca.

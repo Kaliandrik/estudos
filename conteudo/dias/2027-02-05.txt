@@ -1,0 +1,331 @@
+== BLOCO esp | Estatuto da Juventude II: art. 30 ao fim
+fonte: lei12852 | Lei 12.852/2013
+fonte: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm | Texto oficial no Planalto
+pontos: Transporte interestadual; Meio ambiente; Segurança pública e justiça; SINAJUVE; Competências da União, Estados e Municípios; Conferências; Conselhos de juventude; Limites dos conselhos
+youtube: vagas gratuitas jovem baixa renda ônibus interestadual; sistema nacional de juventude sinajuve competências; conselho municipal de juventude atribuições
+---
+Hoje você termina a lei. A parte final tem duas metades: **direitos** (arts. 30 a 38) e **organização** (arts. 39 a 48).
+## Território e mobilidade (arts. 31 a 33)
+O jovem tem direito a **moradia, circulação e equipamentos públicos**, no campo e na cidade.
+> [lei] Art. 32: no transporte coletivo **interestadual**, reservam-se, **por veículo**, **2 vagas gratuitas** para jovens de **baixa renda** e, **depois de esgotadas**, **2 vagas com desconto mínimo de 50%**.
+| Pergunta | Resposta |
+| Vale em ônibus **municipal**? | Não por este artigo: ele fala em **interestadual** |
+| Vale para todo jovem? | Não: só de **baixa renda** |
+| Quantas vagas ao todo? | **4**: duas gratuitas e duas com desconto |
+| O desconto pode ser maior? | Sim: 50% é o **mínimo** |
+> [compare] A **pessoa idosa** também tem 2 vagas gratuitas no interestadual, com regra própria: renda **individual** de até 2 salários mínimos, e desconto de 50% para as que excederem. No jovem, a renda é **familiar**.
+? Um jovem de baixa renda chega ao guichê; as duas vagas gratuitas já foram ocupadas. O que ainda pode pedir?
+! Uma das **duas vagas com desconto** de, no mínimo, 50%, nos termos do regulamento.
+Além disso, a União **envidará esforços** para ampliar o transporte **subsidiado** (art. 33). Isso é diretriz, não gratuidade imediata em qualquer ônibus.
+## Sustentabilidade (arts. 34 a 36)
+O jovem tem **direito** ao meio ambiente equilibrado e o **dever** de defendê-lo. A educação ambiental ocorre em **todos os níveis de ensino**. Políticas ambientais devem estimular a participação e o trabalho sustentável, no meio rural e urbano.
+## Segurança pública e acesso à justiça (arts. 37 e 38)
+É a parte mais ligada ao cargo.
+> [lei] Art. 37: todos os jovens têm direito de viver em **ambiente seguro, sem violência**, com garantia da **incolumidade física e mental**.
+Diretrizes das políticas de segurança voltadas aos jovens:
+1. **Integração** com as demais políticas de juventude.
+2. **Prevenção e enfrentamento** da violência.
+3. **Estudos, estatísticas** e avaliação periódica.
+4. **Prioridade** para jovens em **risco, vulnerabilidade** e **egressos** do sistema penitenciário.
+5. Acesso efetivo à **Defensoria Pública**.
+6. Acesso à justiça para o jovem **com deficiência**, com **adaptações processuais**.
+> [pegadinha] “Priorizar ações para jovens em situação de risco” é oferecer **proteção e oportunidades**. **Não** é vigiar mais quem é pobre, nem presumir suspeita.
+> [caso] A guarda mapeia furtos perto de uma escola. Um colega propõe revistar todos os alunos de boné. A proposta viola a igualdade e dispensa a fundada suspeita. Alternativa alinhada ao art. 38: iluminação, horário de ronda, conversa com a escola, dados sobre os casos e encaminhamento de jovens em risco.
+? Que órgão o Estatuto cita, de modo expresso, para garantir a defesa do jovem que não pode pagar advogado?
+! A **Defensoria Pública** (art. 38, V).
+## O SINAJUVE (arts. 39 a 44)
+O **Sistema Nacional de Juventude** reúne os entes da Federação. Composição, organização, competência, funcionamento e **financiamento** são definidos em **regulamento** (Decreto 9.306/2018).
+| Tarefa | União | Estado | Município |
+| Sinajuve | **Coordena e mantém**; fixa diretrizes | Coordena no âmbito estadual | Coordena no âmbito **municipal** |
+| Plano | **Nacional**, com os demais entes e a sociedade | Estadual, conforme o nacional | Municipal, conforme o **nacional e o estadual** |
+| Conferência | Nacional | Estadual | Municipal |
+| Intervalo | **Máximo de 4 anos** | **Máximo de 4 anos** | **Máximo de 4 anos** |
+| Normas complementares | Diretrizes gerais | Âmbito estadual **e municipal** | Âmbito municipal |
+| Dinheiro | **Financia** com os demais e presta suplementação | **Cofinancia** | **Cofinancia** |
+O **DF** reúne as competências dos Estados e dos Municípios. Os Municípios podem formar **consórcios públicos** (Lei 11.107/2005).
+> [passo] Para acertar competências: procure o **verbo**. **Formular** a Política Nacional, **elaborar** o Plano Nacional e **prestar suplementação** financeira? União. “Conforme os planos Nacional **e Estadual**”? Município.
+> [pegadinha] Intervalo “**máximo**” de 4 anos: a conferência pode ocorrer antes. Trocar por “mínimo” torna a frase falsa.
+? O Município está desobrigado de criar programas de juventude, porque a União coordena o sistema?
+! Não. Cabe a ele criar, desenvolver, manter e **cofinanciar** programas (art. 43).
+## Conselhos de juventude (arts. 45 a 47)
+> [lei] São órgãos **permanentes e autônomos, não jurisdicionais**, que tratam das políticas de juventude e da garantia dos direitos do jovem.
+“**Não jurisdicional**” significa que não julga nem condena.
+- **Composição**: participação da sociedade civil por critério, **no mínimo, paritário** com o poder público.
+- **Objetivos**: auxiliar na elaboração de políticas, propor cooperação, promover estudos e garantir participação.
+- **Atribuições**: encaminhar notícia de infração ao **Ministério Público** e casos à autoridade **judiciária**; **expedir notificações**; **solicitar** informações; **assessorar** o Executivo nos planos e na proposta orçamentária.
+| | Conselho de **Juventude** | Conselho **Tutelar** |
+| Lei | Estatuto da Juventude | ECA |
+| Público | Jovens de 15 a 29 | Crianças e adolescentes |
+| Papel | Política pública e participação | Atender **casos** e aplicar medidas de proteção |
+| Julga? | Não | Não |
+Sobre adolescentes de **15 a 18 anos**, quem delibera e controla as ações é o **conselho de direitos da criança e do adolescente** (art. 47).
+> [caso] Jovem de 22 anos relata agressão numa abordagem. O conselho de juventude pode receber a notícia e **encaminhá-la ao MP**. Não pode punir o agente. A corregedoria e a ouvidoria também devem ser acionadas.
+? O conselho de juventude pode requisitar a prisão de quem viola direitos do jovem?
+! Não. É órgão **não jurisdicional**. Encaminha a notícia aos órgãos competentes.
+### Vigência
+A lei entrou em vigor **180 dias** após a publicação oficial. A publicação ocorreu em agosto de 2013.
+## Resumo
+- Interestadual: 2 gratuitas + 2 com, no mínimo, 50% de desconto, por veículo.
+- Segurança: prevenir, integrar, medir e priorizar vulneráveis.
+- Defensoria Pública aparece de forma expressa.
+- Planos: nacional, estadual e municipal; conferências em até 4 anos.
+- Conselho: permanente, autônomo, não jurisdicional, no mínimo paritário.
+- De 15 a 18 anos: conselho de direitos da criança e do adolescente.
+== BLOCO info | Informática: consolidação geral
+fonte: https://cartilha.cert.br/ | Cartilha de Segurança para Internet, CERT.br
+fonte: https://support.microsoft.com/pt-br/office | Suporte do Microsoft Office
+pontos: Hardware e sistema; Arquivos e atalhos; Editor de texto; Planilhas; Redes e internet; E-mail e nuvem; Segurança; Comparações finais
+youtube: informática para concursos revisão geral; excel fórmulas mais cobradas; atalhos windows e word concurso
+---
+Esta é a última leitura completa de informática antes das revisões. O foco são as **trocas** que a banca faz.
+## 1. Computador e sistema
+| Item | Lembre |
+| **RAM** | Rápida e **volátil**: perde os dados sem energia |
+| **ROM** | Não volátil; guarda programas básicos do equipamento |
+| **SSD / HD** | Armazenamento permanente; o SSD não tem partes móveis |
+| **CPU** | Processa instruções |
+| Entrada | Teclado, mouse, scanner, microfone |
+| Saída | Monitor sem toque, impressora, caixa de som |
+| Entrada **e** saída | Tela sensível ao toque, multifuncional |
+**1 byte = 8 bits**. Para guardar arquivos usa-se **byte** (GB); para velocidade de internet, **bit** por segundo (Mbps).
+> [passo] Download de 100 MB a 40 Mbps: 100 × 8 = 800 Mb; 800 ÷ 40 = **20 segundos**, em condições ideais.
+**Sistema operacional** (Windows, Linux, Android) gerencia o equipamento. **Aplicativo** (Word, navegador) executa tarefas do usuário.
+### Arquivos
+- **Mover** no mesmo disco: arrastar. **Copiar**: Ctrl + arrastar.
+- **Shift + Delete**: exclui **sem** passar pela Lixeira.
+- Não se usam em nomes de arquivos do Windows: \ / : * ? " < > |
+- **.zip** compacta; **.pdf** preserva o visual; **.docx**, **.xlsx** e **.pptx** são do Office.
+| Atalho | Ação no Windows |
+| Windows + **E** | Explorador de Arquivos |
+| Windows + **L** | Bloquear |
+| Windows + **D** | Área de trabalho |
+| Alt + **Tab** | Alternar janelas |
+| Ctrl + Shift + **Esc** | Gerenciador de Tarefas |
+| Windows + Shift + **S** | Capturar parte da tela |
+> [pegadinha] **Ctrl + C** copia; **Ctrl + X** recorta. O arquivo recortado só sai da origem quando é **colado**.
+? O arquivo enviado à Lixeira já liberou o espaço no disco?
+! Não. O espaço só é liberado ao **esvaziar** a Lixeira ou excluir definitivamente.
+## 2. Editor de texto
+| Word em português | Ação |
+| Ctrl + **N** | Negrito |
+| Ctrl + **I** | Itálico |
+| Ctrl + **S** | Sublinhado |
+| Ctrl + **B** | Salvar |
+| Ctrl + **L** | Localizar |
+| Ctrl + **Z** / Ctrl + **Y** | Desfazer / refazer |
+> [pegadinha] No **Google Docs** e em programas com atalhos em inglês, **Ctrl + B** é **negrito**, e **Ctrl + S**, salvar. A banca costuma citar o programa: leia o nome.
+**Quebra de página** (Ctrl + Enter) leva o texto à página seguinte sem repetir Enter. **Estilos** padronizam títulos e permitem criar **sumário automático**. **Controlar alterações** registra o que cada pessoa mudou. **Mala direta** gera documentos personalizados a partir de uma lista.
+## 3. Planilhas
+Toda fórmula começa com **=**. A ordem é: parênteses, potência, multiplicação e divisão, soma e subtração.
+> [passo] =2+3*4^2 → 4² = 16; 3 × 16 = 48; 2 + 48 = **50**.
+| Símbolo | Significa | Exemplo |
+| **:** | **até** (intervalo) | A1:A5 → cinco células |
+| **;** | **e** (separa itens) | A1;A5 → duas células |
+| **$** | trava ao copiar | $A$1 |
+> [exemplo] =SOMA(A1:A3) soma três células. =SOMA(A1;A3) soma **duas**.
+- **=MÉDIA(B2:B6)**, **=MÁXIMO( )**, **=MÍNIMO( )**
+- **=CONT.VALORES( )** conta células **não vazias**; **=CONT.NÚM( )**, só **números**.
+- **=CONT.SE(C2:C20;"Trânsito")** conta as que atendem ao critério.
+- **=SE(B2>=7;"Apto";"Inapto")**: condição; se verdadeiro; se falso.
+### Referência relativa e absoluta
+> [passo] Em C2 há **=A2*$B$1**. Copiada para C5, três linhas abaixo: **=A5*$B$1**. A parte com $ não muda.
+Copiando de C2 para **D3** a fórmula **=A2+B$1**: coluna +1, linha +1 → **=B3+C$1**.
+? O que devolve =SE(MÉDIA(6;8)>=7;"Sim";"Não")?
+! A média é 7; 7 >= 7 é verdadeiro: **Sim**.
+**Erros**: **#DIV/0!** divisão por zero; **#NOME?** nome não reconhecido; **#REF!** referência inválida; **#####** coluna estreita, que não é erro de cálculo.
+## 4. Redes e internet
+| Sigla | Função |
+| **LAN / MAN / WAN** | Local / metropolitana / longa distância |
+| **IP** | Endereço do dispositivo |
+| **DNS** | Traduz **nome** em **IP** |
+| **DHCP** | **Distribui** endereços IP |
+| **HTTP / HTTPS** | Páginas; o S indica conexão protegida |
+| **FTP** | Transferência de arquivos |
+| **SMTP** | **Envia** e-mail |
+| **IMAP / POP3** | **Recebem**: IMAP sincroniza com o servidor; POP3 baixa as mensagens |
+**Internet**: rede pública mundial. **Intranet**: privada, da organização. **Extranet**: parte da rede liberada a parceiros autorizados.
+> [pegadinha] **Janela anônima** não esconde a navegação do provedor, do empregador nem dos sites. Só evita guardar histórico e cookies **naquele aparelho** após fechar.
+**Pesquisa**: aspas buscam a **expressão exata**; **-palavra** exclui; **site:gov.br** limita ao domínio; **filetype:pdf** limita ao tipo.
+## 5. E-mail e nuvem
+- **Para**: destinatário principal. **Cc**: cópia **visível**. **Cco**: cópia **oculta**.
+- **Responder a todos** não inclui quem estava em **Cco**.
+| Modelo | O que se contrata | Exemplo |
+| **IaaS** | Infraestrutura | Servidor virtual |
+| **PaaS** | Plataforma para desenvolver | Ambiente de aplicativos |
+| **SaaS** | Programa pronto | E-mail pela web |
+? Você envia e-mail a 40 participantes que não se conhecem. Onde coloca os endereços?
+! Em **Cco**, para não expor os contatos.
+## 6. Segurança em seis linhas
+- **Confidencialidade**: só quem pode vê. **Integridade**: sem alteração. **Disponibilidade**: acessível.
+- Vírus: hospedeiro. Worm: sozinho. Trojan: disfarce. Ransomware: resgate.
+- Phishing engana; pharming desvia.
+- Assinatura digital: chave **privada do autor**; garante autoria e integridade, não sigilo.
+- Backup incremental restaura com **todos**; diferencial, com o **último**.
+- Firewall filtra; antivírus procura e remove.
+> [caso] Antes de sair do plantão: salvar o relatório na pasta oficial, encerrar a sessão, retirar o pendrive com segurança e bloquear a tela. São quatro cuidados simples de disponibilidade, autenticidade e confidencialidade.
+## Resumo
+- Byte guarda; bit por segundo transmite.
+- Word em português: N negrito, S sublinhado, B salvar.
+- Dois-pontos é “até”; ponto e vírgula é “e”.
+- $ trava a referência.
+- SMTP envia; IMAP e POP3 recebem; DNS traduz nomes.
+- Cco oculta; janela anônima não é invisibilidade.
+== QUESTOES
+Q esp | Transporte | A | Lei 12.852/2013, art. 32
+No transporte coletivo interestadual, o Estatuto da Juventude reserva, por veículo, aos jovens de baixa renda,
++ duas vagas gratuitas e duas com ao menos 50%. :: Art. 32, I e II.
+- quatro vagas gratuitas, sem outra reserva. :: Apenas duas são gratuitas.
+- duas vagas gratuitas em ônibus municipal. :: O artigo trata do transporte interestadual.
+- dez por cento das vagas, com desconto de 30%. :: Quantidade e desconto não correspondem à lei.
+= O benefício se dirige ao jovem de baixa renda, conforme o regulamento.
+Q esp | Segurança | A | Lei 12.852/2013, art. 38
+Entre as diretrizes das políticas de segurança pública para os jovens está
++ priorizar ações para jovens em situação de risco. :: Art. 38, IV.
+- abordar preventivamente jovens de baixa renda. :: Seria discriminação, sem fundada suspeita.
+- restringir a circulação noturna de maiores de 18 anos. :: A lei não prevê toque de recolher.
+- impedir o acesso de egressos a programas públicos. :: A lei determina priorizá-los.
+= Prioridade, aqui, é inclusão e prevenção, em articulação com outras políticas.
+Q esp | Segurança | M | Lei 12.852/2013, art. 38, V
+O Estatuto da Juventude determina a promoção do acesso efetivo dos jovens
++ à Defensoria Pública. :: Previsão do art. 38, V.
+- ao porte de arma. :: Não há essa previsão.
+- ao foro privilegiado. :: Não há essa previsão.
+- à justiça militar, em qualquer caso. :: Não há essa previsão.
+= A diretriz considera as especificidades da condição juvenil.
+Q esp | SINAJUVE | M | Lei 12.852/2013, art. 41
+Formular e coordenar a execução da Política Nacional de Juventude é competência
++ da União. :: Previsão do art. 41, I.
+- dos Municípios. :: Eles coordenam o sistema no âmbito municipal.
+- dos conselhos tutelares. :: Atuam na proteção de crianças e adolescentes.
+- das entidades estudantis. :: Participam, mas não coordenam a política nacional.
+= A União também coordena e mantém o Sinajuve.
+Q esp | SINAJUVE | A | Lei 12.852/2013, art. 43, II
+O plano municipal de juventude deve ser elaborado
++ em conformidade com os planos nacional e estadual, com participação da sociedade. :: Art. 43, II.
+- de forma sigilosa, pela guarda municipal. :: A participação social é exigida.
+- somente depois de autorização do Tribunal de Justiça. :: Não existe essa condição.
+- pela União, sem participação do Município. :: O plano municipal cabe ao Município.
+= A participação dos próprios jovens recebe destaque na lei.
+Q esp | SINAJUVE | A | Lei 12.852/2013, arts. 41, V, 42, IV, e 43, IV
+As conferências de juventude devem ser realizadas com intervalo
++ máximo de quatro anos, nos três níveis. :: Nacional, estadual e municipal.
+- mínimo de quatro anos, somente em âmbito nacional. :: O intervalo é máximo, e há outros níveis.
+- de dez anos, nos Municípios. :: Prazo inexistente na lei.
+- anual, por decisão do Judiciário. :: A convocação cabe aos entes, com os conselhos.
+= A palavra “máximo” permite realizá-las antes, mas não depois do prazo.
+Q esp | Conselhos | M | Lei 12.852/2013, art. 45
+Os conselhos de juventude são órgãos
++ permanentes, autônomos e não jurisdicionais. :: Art. 45, caput.
+- temporários, vinculados à polícia. :: São permanentes e autônomos.
+- jurisdicionais, com poder de condenar. :: Não exercem função de juiz.
+- privados, sem relação com políticas públicas. :: Tratam das políticas de juventude.
+= Por não julgarem, encaminham infrações ao Ministério Público e casos ao Judiciário.
+Q esp | Conselhos | A | Lei 12.852/2013, art. 45, § 1º
+Quanto à composição dos conselhos de juventude, a participação da sociedade civil deve ser
++ no mínimo paritária com a do poder público. :: Art. 45, § 1º.
+- no máximo de um terço das vagas. :: O mínimo é a paridade.
+- vedada, para garantir a autonomia. :: A participação é obrigatória.
+- definida pelo comandante da guarda. :: A organização é prevista em lei.
+= “No mínimo” significa que a sociedade pode ter até mais representantes.
+Q esp | Conselhos | A | Lei 12.852/2013, art. 46
+É atribuição do conselho de juventude
++ levar ao Ministério Público notícia de infração. :: Previsão do art. 46, I.
+- determinar a prisão do responsável pela infração. :: Não tem esse poder.
+- julgar recursos em ações penais. :: Não é órgão do Judiciário.
+- aplicar medida socioeducativa. :: Cabe à autoridade judiciária.
+= Também pode expedir notificações e solicitar informações a autoridades.
+Q esp | Conselhos | A | Lei 12.852/2013, art. 47
+Em relação aos adolescentes de 15 a 18 anos, deliberar sobre as ações e controlá-las cabe
++ aos conselhos de direitos da criança e do adolescente. :: Previsão do art. 47.
+- somente aos conselhos de juventude. :: A lei preserva a atribuição dos outros conselhos.
+- somente às entidades estudantis. :: Elas não têm essa função.
+- às guardas municipais. :: A guarda não delibera sobre essa política.
+= É outro reflexo da prevalência da proteção integral.
+Q esp | Mobilidade | M | Lei 12.852/2013, art. 32
+Jovem de família com renda alta pede vaga gratuita em ônibus interestadual, invocando o Estatuto da Juventude. O pedido
++ contraria a lei, que protege o de baixa renda. :: Requisito do art. 32.
+- deve ser atendido, pois basta ter até 29 anos. :: A idade não é suficiente.
+- deve ser atendido, se ele for estudante. :: O artigo não usa esse critério.
+- deve ser atendido apenas em feriados. :: Não há essa condição.
+= Compare: a meia-entrada em eventos também contempla estudantes; essas vagas, não.
+Q esp | Meio ambiente | M | Lei 12.852/2013, arts. 34 e 35
+Quanto ao meio ambiente, o Estatuto reconhece ao jovem
++ direito e dever de defendê-lo, com educação ambiental em todos os níveis de ensino. :: Arts. 34 e 35.
+- direito, sem qualquer dever correspondente. :: O dever está expresso.
+- dever, limitado aos jovens da zona rural. :: Alcança todos os jovens.
+- educação ambiental só no ensino superior. :: Ocorre em todos os níveis.
+= A proteção alcança a presente e as futuras gerações.
+Q info | Planilhas | A |
+Na célula D2, a fórmula =B2*$C$1 foi copiada para D6. Em D6, aparecerá
++ =B6*$C$1. :: B2 acompanha as quatro linhas; C1 está travada.
+- =B2*$C$1. :: B2 é referência relativa e muda.
+- =B6*$C$5. :: Os cifrões impedem a mudança de C1.
+- =F2*$C$1. :: Mudou a linha, e não a coluna.
+= Conte o deslocamento: de D2 para D6 são quatro linhas e nenhuma coluna.
+Q info | Planilhas | M |
+Se A1=2, A2=4, A3=6 e A4=8, a fórmula =SOMA(A1;A4) retorna
++ 10. :: Soma somente A1 e A4.
+- 20. :: Seria o resultado de A1:A4.
+- 5. :: É a média de A1 a A4.
+- 12. :: Não corresponde a essas células.
+= Ponto e vírgula separa itens; dois-pontos indicam intervalo.
+Q info | Planilhas | A |
+A fórmula =SE(CONT.SE(A1:A4;">5")>=2;"Reforço";"Normal"), com A1=3, A2=6, A3=7 e A4=5, retorna
++ Reforço. :: Dois valores, 6 e 7, são maiores que 5.
+- Normal. :: A condição é verdadeira.
+- 2. :: É o resultado da contagem, e não da fórmula inteira.
+- #NOME?. :: As funções estão escritas corretamente.
+= Resolva de dentro para fora: conte, compare e escolha a resposta.
+Q info | Editor de texto | M |
+No Microsoft Word em português, o atalho Ctrl + N aplica
++ negrito. :: N de negrito.
+- sublinhado. :: Trata-se de é Ctrl + S.
+- itálico. :: Trata-se de é Ctrl + I.
+- salvamento do arquivo. :: Trata-se de é Ctrl + B.
+= Em programas com atalhos em inglês, o negrito costuma ser Ctrl + B.
+Q info | Redes | M |
+O serviço que traduz o nome de um site em endereço IP é o
++ DNS. :: Sistema de nomes de domínio.
+- DHCP. :: Distribui configurações de rede, como o IP.
+- SMTP. :: É usado para enviar e-mail.
+- FTP. :: É usado para transferir arquivos.
+= Sem o DNS, seria preciso digitar o número do servidor.
+Q info | E-mail | A |
+Bruno enviou mensagem com Ana em “Para”, Caio em “Cc” e Davi em “Cco”. Ao usar “Responder a todos”, Ana enviará a resposta a
++ Bruno e Caio. :: Davi não aparece para Ana.
+- Bruno, Caio e Davi. :: O destinatário oculto não é incluído.
+- Bruno, somente. :: Seria o efeito de “Responder”.
+- Caio e Davi. :: O remetente original também recebe.
+= Cópia oculta protege o endereço dos demais destinatários.
+Q info | Hardware | M |
+A memória que perde seu conteúdo quando o computador é desligado é a
++ RAM. :: É memória volátil.
+- ROM. :: Mantém o conteúdo.
+- memória do SSD. :: O armazenamento é permanente.
+- memória do pendrive. :: O armazenamento é permanente.
+= Por isso é necessário salvar o arquivo em uma unidade de armazenamento.
+Q info | Navegação | A |
+Sobre a janela anônima do navegador, é correto afirmar que
++ não impede que a rede da instituição registre os acessos. :: Ela atua sobre dados locais.
+- torna o usuário invisível na internet. :: O endereço continua visível a sites e provedores.
+- bloqueia automaticamente todos os vírus. :: Não é ferramenta de proteção contra malware.
+- criptografa todos os arquivos do computador. :: Não tem essa função.
+= Sua utilidade é não manter histórico e cookies no aparelho após o encerramento.
+== CARDS
+esp | Vagas do jovem de baixa renda no ônibus interestadual? => 2 gratuitas e 2 com desconto mínimo de 50%, por veículo.
+esp | Conferências de juventude: intervalo? => Máximo de 4 anos.
+esp | Quem coordena a Política Nacional de Juventude? => A União.
+esp | O plano municipal segue quais planos? => Nacional e estadual.
+esp | Conselho de juventude julga? => Não: é órgão não jurisdicional.
+esp | Participação da sociedade civil no conselho? => No mínimo paritária.
+esp | Órgão citado para o acesso do jovem à defesa? => Defensoria Pública.
+esp | Quem delibera sobre adolescentes de 15 a 18? => Conselhos de direitos da criança e do adolescente.
+info | SOMA(A1:A4) ou SOMA(A1;A4)? => Intervalo de quatro células; só duas células.
+info | $ na fórmula? => Trava linha ou coluna ao copiar.
+info | Word em português: Ctrl + B? => Salvar.
+info | SMTP? => Envio de e-mail.
+info | DHCP? => Distribui endereços IP.
+info | Shift + Delete? => Exclui sem passar pela Lixeira.
+info | 1 byte? => 8 bits.
+info | ##### na célula? => Coluna estreita.
+info | Mostrar só páginas de governo na busca? => site:gov.br

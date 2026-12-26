@@ -1,0 +1,291 @@
+== BLOCO esp | Penal: noções gerais e CP, arts. 121 a 137
+fonte: cp | Código Penal, arts. 121 a 137 (texto atualizado até a Lei 15.517/2026)
+pontos: Crime, dolo, culpa e tentativa; Homicídio e qualificadoras; Feminicídio e vicaricídio; Suicídio, infanticídio e aborto; Lesão corporal; Periclitação da vida, omissão de socorro e rixa
+youtube: crimes contra a pessoa artigos 121 a 137 atualizado 2026; feminicídio crime autônomo lei 14.994; vicaricídio artigo 121-B; lesão corporal grave e gravíssima diferença; omissão de socorro artigo 135
+---
+O edital pede “noções de Direito Penal” e estes artigos. Houve **muitas mudanças em 2024, 2025 e 2026**. Os números abaixo foram conferidos no texto oficial.
+## Noções que você precisa antes dos crimes
+**Crime**, na visão mais aceita, é fato **típico** (previsto em lei), **ilícito** (contrário ao Direito) e praticado por agente **culpável**.
+- **Doloso**: o agente quis o resultado ou **assumiu o risco** de produzi-lo (CP, art. 18, I).
+- **Culposo**: deu causa por **imprudência, negligência ou imperícia** (18, II). Só há crime culposo quando a lei **prevê**.
+- **Tentado**: iniciada a execução, não se consuma por circunstâncias **alheias** à vontade. Pena reduzida de **1/3 a 2/3** (art. 14).
+- **Excluem a ilicitude** (art. 23): estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. O **excesso** é punido.
+> [compare] **Dolo eventual**: prevê e aceita (“se acontecer, tudo bem”). **Culpa consciente**: prevê, mas confia que não ocorrerá.
+## Homicídio (art. 121)
+| Forma | Pena |
+| Simples | Reclusão, 6 a 20 anos |
+| Privilegiado (§ 1º) | Redução de **1/6 a 1/3** |
+| Qualificado (§ 2º) | Reclusão, 12 a 30 anos |
+| Por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia, no contexto do marco legal (§ 2º-D) | Reclusão, **20 a 40 anos** |
+| Culposo (§ 3º) | Detenção, 1 a 3 anos |
+**Privilégio**: relevante valor **social ou moral**, ou **domínio** de violenta emoção, **logo em seguida** a injusta provocação da vítima.
+**Qualificadoras**: torpe (inclui paga) (I); fútil (II); meio cruel, insidioso ou de perigo comum, como veneno, fogo, explosivo, asfixia e tortura (III); recurso que dificulte a defesa, como traição e emboscada (IV); ligação com outro crime (V); contra agentes de segurança, membros do Judiciário, MP, Defensoria, Advocacia Pública e oficiais de justiça, ou seus parentes, em razão da função (VII); arma de fogo de uso **restrito ou proibido** (VIII); vítima **menor de 14** (IX); **nas dependências de instituição de ensino** (X).
+> [importante] O inciso VII, “a”, alcança os agentes do **art. 144 da CF**. O crime deve ocorrer **no exercício da função ou em decorrência dela**. Matar um guarda em briga de vizinhos, sem relação com o cargo, não aciona essa qualificadora.
+> [compare] **Torpe** é repugnante (matar por dinheiro). **Fútil** é banal, desproporcional (matar por uma vaga na garagem).
+**Culposo**: aumento de 1/3 se houver inobservância de regra técnica, omissão de socorro imediato ou fuga do flagrante (§ 4º). O juiz pode conceder **perdão judicial** se as consequências atingirem o próprio agente de forma tão grave que a pena se torne desnecessária (§ 5º).
+## Feminicídio e vicaricídio
+> [atualizacao] Desde a **Lei 14.994/2024**, feminicídio é crime **autônomo** (art. 121-A), e não mais qualificadora. Pena: reclusão de **20 a 40 anos**. Os antigos incisos VI e §§ 2º-A e 7º do art. 121 foram revogados.
+**Feminicídio**: matar mulher por **razões da condição do sexo feminino**, isto é, com (I) violência doméstica e familiar ou (II) menosprezo ou discriminação à condição de mulher. Aumento de **1/3 até a metade**, entre outros casos: gestação, 3 meses após o parto ou vítima mãe ou responsável por criança, adolescente ou pessoa com deficiência; menor de 14 ou maior de 60; presença física ou **virtual** de descendente ou ascendente; descumprimento de medida protetiva.
+> [atualizacao] A **Lei 15.384/2026** criou o **vicaricídio** (art. 121-B): matar **descendente, ascendente, dependente, enteado ou pessoa sob responsabilidade direta da mulher**, com o **fim específico** de causar a **ela** sofrimento, punição ou controle, em contexto de violência doméstica. Pena: **20 a 40 anos**.
+> [caso] Um homem mata o próprio filho para fazer a ex-companheira sofrer. A vítima da morte é o filho; o alvo do sofrimento é a mulher. É **vicaricídio**, não feminicídio.
+? Todo homicídio de mulher é feminicídio?
+! Não. Exige-se razão da condição do sexo feminino. Mulher morta em assalto por estranho, sem esse contexto, não é vítima de feminicídio.
+## Suicídio, infanticídio e aborto
+- **Art. 122**: induzir, instigar ou auxiliar **suicídio ou automutilação**. É crime mesmo **sem resultado** (reclusão, 6 meses a 2 anos). Com lesão grave ou gravíssima, 1 a 3 anos; com morte, 2 a 6. A pena é **duplicada** por motivo egoístico, torpe ou fútil ou se a vítima for menor. Se a vítima é menor de **14** anos ou não pode resistir e ocorre morte, responde por **homicídio**.
+- **Art. 123, infanticídio**: a **mãe**, sob influência do **estado puerperal**, mata o próprio filho **durante o parto ou logo após**. Detenção, 2 a 6 anos.
+- **Aborto**: praticado ou consentido pela gestante (124); por terceiro **sem** consentimento (125: 3 a 10 anos) ou **com** (126: 1 a 4 anos). Não se pune o praticado **por médico** se não há outro meio de salvar a vida da gestante ou se a gravidez resulta de estupro, com consentimento (128). O STF afastou o crime na interrupção da gestação de feto **anencéfalo** (ADPF 54).
+## Lesão corporal (art. 129)
+| Natureza | Resultados |
+| **Leve** | Residual: o que não é grave nem gravíssimo. Detenção, 3 meses a 1 ano |
+| **Grave** (§ 1º), 1 a 5 anos | Incapacidade para ocupações habituais por **mais de 30 dias**; perigo de vida; **debilidade** permanente; **aceleração** de parto |
+| **Gravíssima** (§ 2º), 2 a 8 anos | Incapacidade **permanente** para o trabalho; enfermidade incurável; **perda ou inutilização** de membro, sentido ou função; deformidade permanente; **aborto** |
+| **Seguida de morte** (§ 3º), 4 a 12 anos | Dolo na lesão, culpa na morte (**preterdolo**) |
+> [pegadinha] **Debilidade** permanente = grave. **Perda** = gravíssima. Aceleração de parto (nasce antes) = grave. Aborto = gravíssima. O nome “gravíssima” vem da doutrina e já aparece em outros dispositivos do Código.
+**Violência doméstica** (§ 9º) e **contra a mulher por razões do sexo feminino** (§ 13): reclusão de **2 a 5 anos**. A lesão dolosa contra agentes do art. 144 em razão da função tem aumento de **1/3 a 2/3** (§ 12, I, redação da Lei 15.159/2025).
+## Perigo e omissão (arts. 130 a 137)
+| Crime | Ponto central | Pena básica |
+| Contágio venéreo (130) | Sabe ou deve saber que está contaminado; **representação** | Detenção, 3 meses a 1 ano, ou multa |
+| Contágio de moléstia grave (131) | **Fim** de transmitir | Reclusão, 1 a 4 anos, e multa |
+| Perigo para a vida (132) | Subsidiário: só se não houver crime mais grave | Detenção, 3 meses a 1 ano |
+| **Abandono de incapaz** (133) | Pessoa sob cuidado do agente | Reclusão, **2 a 5 anos** |
+| Abandono de recém-nascido (134) | Para ocultar **desonra própria** | Detenção, 6 meses a 2 anos |
+| **Omissão de socorro** (135) | Podia ajudar **sem risco pessoal** | Detenção, 1 a 6 meses, ou multa |
+| Condicionar atendimento emergencial (135-A) | Exigir cheque-caução, nota promissória, garantia ou formulário prévio | Detenção, 3 meses a 1 ano, e multa |
+| **Maus-tratos** (136) | Autoridade, guarda ou vigilância, com fim de educação, ensino, tratamento ou custódia | Reclusão, **2 a 5 anos** |
+| Rixa (137) | Participar, **salvo para separar** | Detenção, 15 dias a 2 meses, ou multa |
+> [atualizacao] A **Lei 15.163/2025** elevou as penas de abandono de incapaz e maus-tratos para **2 a 5 anos**; com lesão grave, 3 a 7; com morte, 8 a 14.
+**Omissão de socorro**: pena aumentada de **metade** com lesão grave e **triplicada** com morte. Não admite tentativa, por ser omissivo próprio.
+? Um pedestre vê uma pessoa se afogando, não sabe nadar e apenas liga pedindo socorro. Cometeu omissão?
+! Não. A lei não exige risco pessoal, e **pedir socorro à autoridade** cumpre o dever.
+## Resumo
+- Homicídio: simples 6-20; qualificado 12-30; culposo 1-3 (detenção).
+- Feminicídio (121-A) e vicaricídio (121-B): 20 a 40 anos, crimes autônomos.
+- Grave: mais de 30 dias, perigo de vida, debilidade, aceleração. Gravíssima: permanente, incurável, perda, deformidade, aborto.
+- Infanticídio: mãe + estado puerperal + durante ou logo após o parto.
+- Omissão de socorro: sem risco pessoal; pedir ajuda basta quando não se pode agir.
+== BLOCO port | Estrutura do texto, coesão e pontuação
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Parágrafo e progressão temática; Frase, oração e período; Coesão referencial e sequencial; Coerência; Vírgula: usos e proibições; Dois-pontos, ponto e vírgula, travessão e aspas
+youtube: uso da vírgula concurso regras; coesão e coerência textual conectivos; progressão temática; ponto e vírgula dois pontos travessão; frase oração período
+---
+## Como um texto avança
+**Parágrafo** é a unidade que desenvolve uma ideia central, geralmente anunciada no **tópico frasal**. **Progressão temática** é o equilíbrio entre retomar o que já foi dito (tema) e acrescentar algo novo (rema). Só repetir trava o texto; só acrescentar o torna desconexo.
+> [exemplo] *A guarda criou uma ronda escolar. **Essa ronda** ocorre na entrada e na saída das aulas. **Nesses horários**, o trânsito fica mais intenso.* Cada frase recupera a anterior e avança.
+## Frase, oração, período, enunciado
+- **Enunciado**: tudo o que se diz com sentido em uma situação. “Fogo!” é enunciado.
+- **Frase**: enunciado com sentido completo, **com ou sem verbo**. “Que calor!” é frase nominal.
+- **Oração**: estrutura organizada em torno de um **verbo** ou locução verbal.
+- **Período**: frase com uma ou mais orações. **Simples**: uma. **Composto**: duas ou mais.
+Conte as orações pelos **verbos ou locuções**: “Quando chegou, **vinha chovendo** e **estava** escuro” tem três.
+> [pegadinha] “Vai sair” e “foi visto” são **uma** locução verbal cada: contam uma oração.
+## Coesão: as amarras visíveis
+**Referencial** retoma ou antecipa termos: pronomes, sinônimos, hiperônimos, elipse.
+- **Anáfora** retoma: *O guarda chegou. **Ele** trouxe o relatório.*
+- **Catáfora** antecipa: *Só quero **isto**: respeito.*
+**Sequencial** liga ideias por conectivos:
+| Relação | Conectivos |
+| Adição | e, nem, não só... mas também, além disso |
+| Oposição | mas, porém, contudo, no entanto, todavia |
+| **Concessão** | embora, ainda que, mesmo que, apesar de |
+| Causa | porque, já que, visto que, como (no início) |
+| Consequência | tão... que, de modo que |
+| Conclusão | portanto, logo, por isso, pois (depois do verbo) |
+| Condição | se, caso, desde que |
+| Finalidade | para que, a fim de que |
+> [compare] **Embora** estivesse cansado, trabalhou. / Estava cansado, **mas** trabalhou. O sentido é próximo, porém muda o modo verbal: a concessiva pede **subjuntivo** (estivesse).
+## Coerência: o sentido de conjunto
+Um texto pode ter conectivos e ser incoerente: *Choveu muito, portanto a rua ficou seca.* Há coesão formal, mas a conclusão contradiz o mundo descrito. Também é possível ser coerente com poucos conectivos: *Sol. Praia. Sorvete. Férias.*
+? “Ele estudou muito, por isso foi reprovado.” Onde está o problema?
+! Na **coerência** entre as ideias: o conectivo de consequência não combina com o esperado. “Mas” ou “mesmo assim” ajustaria o sentido.
+## Vírgula: primeiro o que é proibido
+**Nunca** separe por vírgula, na ordem direta:
+1. **Sujeito e verbo**: errado: *Os guardas municipais, chegaram.*
+2. **Verbo e complemento**: errado: *Entregaram, os documentos.*
+3. **Nome e complemento ou adjunto**: errado: *a defesa, do patrimônio*.
+> [pegadinha] Sujeito longo não autoriza vírgula: “Os servidores que participaram do curso oferecido ontem **receberão** certificado”. Só há vírgulas em **par** se houver termo intercalado: “Os servidores, **segundo o edital**, receberão certificado”.
+### Quando usar
+- Separar **itens** de enumeração: rádio, colete, lanterna e apito.
+- Isolar **vocativo**: *Guarda, pode ajudar?*
+- Isolar **aposto explicativo**: *Mucambo, município cearense, ...*
+- Isolar **adjunto adverbial deslocado**, sobretudo longo: *No fim da tarde de ontem, choveu.* Se for curto, é facultativa: *Hoje(,) choveu.*
+- Isolar **expressões** como “isto é”, “por exemplo”, “aliás”.
+- Marcar **elipse** do verbo: *Ana prefere café; Beto, chá.*
+- Separar orações com **sujeitos diferentes** ligadas por “e” (admitida): *O sinal abriu, e os carros avançaram.*
+- Isolar oração **adjetiva explicativa**.
+### A vírgula que muda o sentido
+> [texto] *(1) Os guardas que fizeram o curso serão promovidos. (2) Os guardas, que fizeram o curso, serão promovidos.*
+Em (1), **restritiva**: só os que fizeram o curso. Em (2), **explicativa**: todos fizeram o curso e todos serão promovidos.
+## Outros sinais
+- **Dois-pontos**: anunciam enumeração, citação, explicação.
+- **Ponto e vírgula**: separa itens de lista e orações longas que já têm vírgulas.
+- **Travessão**: marca fala ou destaca um trecho, no lugar de vírgulas ou parênteses.
+- **Aspas**: citação, ironia, estrangeirismo, sentido especial.
+- **Reticências**: suspensão, hesitação, corte de citação.
+? “Não, espere.” e “Não espere.” dizem o mesmo?
+! Não. Com vírgula, pede-se que a pessoa **espere**. Sem vírgula, pede-se que **não espere**.
+## Resumo
+- Oração exige verbo; frase, não.
+- Coesão é a ligação; coerência é o sentido.
+- Mas = oposição; embora = concessão com subjuntivo.
+- Vírgula não separa sujeito de verbo nem verbo de complemento.
+- Restritiva (sem vírgula) limita; explicativa (com vírgulas) generaliza.
+== QUESTOES
+Q esp | Homicídio | M | CP, art. 121, § 2º, II
+Irritado porque o vizinho estacionou alguns centímetros sobre a faixa de sua garagem, um homem o matou. Considerando a desproporção do motivo, o homicídio é
++ qualificado pelo motivo fútil. :: Motivo banal e desproporcional caracteriza futilidade.
+- privilegiado pela violenta emoção. :: Exigiria injusta provocação e domínio de violenta emoção logo em seguida.
+- qualificado pela torpeza da recompensa. :: Não houve paga nem motivo repugnante dessa espécie.
+- culposo, por falta de planejamento. :: A ausência de planejamento não afasta o dolo.
+= Fútil é o insignificante; torpe é o vil, abjeto.
+Q esp | Homicídio | A | CP, art. 121, § 2º, VII, a
+Um guarda municipal de folga foi morto por homem que ele havia detido em serviço semanas antes. Apurou-se que o crime foi vingança pela detenção. A qualificadora relativa a agentes de segurança
++ incide, pois o crime ocorreu em decorrência da função. :: A lei alcança fatos no exercício da função ou em decorrência dela.
+- não incide, pois a vítima estava de folga. :: Estar de folga não impede, se o motivo é a função exercida.
+- incide em qualquer morte de agente, seja qual for o motivo. :: É necessário vínculo com a função.
+- não incide, pois guardas não atuam na segurança pública. :: O inciso remete ao art. 144 da CF, que trata das guardas no § 8º.
+= Pergunte: a condição funcional explica o crime? Aqui, explica.
+Q esp | Homicídio | M | CP, art. 121, § 5º
+Ao manobrar o carro na garagem sem a devida atenção, um pai atropelou e matou o próprio filho, ficando profundamente abalado. Em relação ao homicídio culposo, o juiz poderá
++ deixar de aplicar a pena, se as consequências tornarem a sanção desnecessária. :: É o perdão judicial do § 5º.
+- reduzir a pena de um sexto a um terço pelo valor moral. :: Essa redução se aplica ao homicídio doloso privilegiado.
+- aplicar a pena de reclusão de doze a trinta anos. :: É a pena do homicídio doloso qualificado.
+- dobrar a pena, por ser a vítima descendente do autor. :: Não há essa previsão para o homicídio culposo.
+= O perdão judicial é exclusivo das hipóteses legais e, aqui, do homicídio culposo.
+Q esp | Feminicídio e vicaricídio | M | CP, art. 121-A (Lei 14.994/2024)
+Depois da Lei 14.994/2024, o feminicídio passou a ser
++ crime autônomo, punido com reclusão de 20 a 40 anos. :: Está no art. 121-A do Código Penal.
+- qualificadora do homicídio, com reclusão de 12 a 30 anos. :: Era o regime anterior, revogado.
+- causa de aumento de pena da lesão corporal seguida de morte. :: Não corresponde ao tipo do art. 121-A.
+- crime previsto somente na Lei Maria da Penha. :: O tipo penal está no Código Penal.
+= O tipo exige matar mulher por razões da condição do sexo feminino.
+Q esp | Feminicídio e vicaricídio | A | CP, art. 121-B (Lei 15.384/2026)
+Inconformado com a separação, um homem matou a mãe de sua ex-companheira para fazê-la sofrer, no contexto de violência doméstica. De acordo com o Código Penal vigente, a conduta amolda-se ao
++ vicaricídio, pois atingiu ascendente da mulher com o fim de causar-lhe sofrimento. :: É o tipo do art. 121-B.
+- feminicídio contra a ex-companheira, na forma tentada. :: Ele não iniciou a execução da morte da ex-companheira.
+- homicídio privilegiado, pela violenta emoção da separação. :: A separação não é injusta provocação que gere o privilégio descrito.
+- homicídio simples, por não haver tipo específico. :: Há tipo próprio desde a Lei 15.384/2026.
+= No vicaricídio, mata-se uma pessoa ligada à mulher para atingi-la.
+Q esp | Suicídio, infanticídio e aborto | M | CP, art. 122
+Em rede social, um adulto instigou outro adulto capaz a praticar automutilação. A vítima procurou ajuda e não chegou a se ferir. Quanto ao art. 122 do Código Penal, a conduta
++ configura o crime, que não depende de lesão ou morte. :: O caput pune induzir, instigar ou auxiliar, sem exigir resultado.
+- é atípica, pois só há crime se a vítima morrer. :: Esse não é o regime vigente desde a Lei 13.968/2019.
+- é atípica, pois o artigo trata só de suicídio. :: A automutilação foi incluída em 2019.
+- configura lesão corporal culposa. :: A conduta é dolosa e tem tipo próprio.
+= O uso da internet ainda autoriza aumento de até o dobro (§ 4º).
+Q esp | Suicídio, infanticídio e aborto | A | CP, art. 123
+Sob a influência do estado puerperal, logo após o parto, uma mulher matou o próprio filho. A conduta configura
++ infanticídio, punido com detenção de 2 a 6 anos. :: Estão presentes todos os elementos do art. 123.
+- homicídio qualificado por vítima menor de 14 anos. :: A norma específica do infanticídio prevalece.
+- aborto provocado pela própria gestante. :: O aborto interrompe a gravidez antes do nascimento.
+- abandono de recém-nascido com resultado morte. :: Não houve abandono, mas ação de matar.
+= Sem a influência do estado puerperal, a tipificação seria de homicídio.
+Q esp | Lesão corporal | M | CP, art. 129, §§ 1º e 2º
+Em agressão dolosa, a vítima perdeu a visão de um dos olhos, mantendo a do outro, e passou a ter sua capacidade visual permanentemente reduzida. Considerando a visão como um todo, houve debilidade permanente de sentido, o que caracteriza lesão
++ grave. :: Debilidade permanente de membro, sentido ou função está no § 1º, III.
+- leve. :: O resultado permanente afasta a lesão leve.
+- gravíssima, por perda total do sentido. :: O sentido da visão não foi perdido, mas debilitado.
+- culposa. :: O enunciado informa que a agressão foi dolosa.
+= Perda ou inutilização do sentido seria gravíssima (§ 2º, III). Redução permanente é grave.
+Q esp | Lesão corporal | A | CP, art. 129, § 3º
+Um homem, com intenção apenas de machucar, empurrou outro, que caiu, bateu a cabeça e morreu, resultado que o agente não quis nem assumiu o risco de produzir. Trata-se de
++ lesão corporal seguida de morte. :: Dolo na lesão e culpa no resultado: crime preterdoloso.
+- homicídio culposo. :: Houve dolo inicial de lesionar.
+- homicídio doloso simples. :: O agente não quis nem aceitou a morte.
+- omissão de socorro com resultado morte. :: Houve ação agressiva, e não mera omissão.
+= A chave é a intenção: machucar, e não matar.
+Q esp | Perigo, omissão e rixa | M | CP, art. 135
+Um motorista encontra um ciclista ferido em estrada deserta. Tem celular com sinal e pode ajudar sem risco, mas segue viagem sem avisar ninguém. A conduta configura
++ omissão de socorro. :: Podia agir sem risco e não prestou nem pediu socorro.
+- abandono de incapaz. :: Exige que a vítima estivesse sob seu cuidado, guarda, vigilância ou autoridade.
+- lesão corporal culposa. :: Ele não causou os ferimentos.
+- fato atípico, por não ter causado o acidente. :: O dever de socorro do art. 135 não depende de ter causado o perigo.
+= Se o próprio condutor tivesse causado o acidente, haveria regras específicas do Código de Trânsito.
+Q esp | Perigo, omissão e rixa | A | CP, arts. 133 e 136 (Lei 15.163/2025)
+Uma cuidadora, responsável por idoso dependente, trancou-o sozinho por dois dias, sem ninguém para assisti-lo. Pelo texto vigente do Código Penal, o abandono de incapaz, em sua forma básica, é punido com
++ reclusão, de 2 a 5 anos. :: Pena fixada pela Lei 15.163/2025.
+- detenção, de 6 meses a 3 anos. :: Era a pena anterior do art. 133.
+- detenção, de 1 a 6 meses, ou multa. :: É a pena básica da omissão de socorro.
+- reclusão, de 8 a 14 anos. :: Aplica-se quando resulta morte.
+= Há ainda aumento de um terço se a vítima é maior de 60 anos (§ 3º, III).
+Q esp | Perigo, omissão e rixa | M | CP, art. 137
+Durante briga generalizada em um bar, um homem entrou no tumulto somente para afastar dois amigos que se agrediam. Em relação ao crime de rixa, ele
++ não responde, pois participou para separar os contendores. :: É a ressalva expressa do art. 137.
+- responde, pois toda participação no tumulto é punível. :: A lei exclui quem entra para separar.
+- responde por rixa qualificada, mesmo sem lesão grave. :: A forma qualificada exige morte ou lesão grave.
+- responde apenas se não chamou a polícia. :: Essa condição não existe no art. 137.
+= A intenção de separar os contendores afasta o crime de rixa.
+Q port | Estrutura e coesão | M | 
+No período “Quando o alarme disparou, os vigias correram e fecharam os portões”, há
++ três orações. :: Verbos: disparou, correram, fecharam.
+- duas orações. :: Deixa de contar uma das formas verbais.
+- quatro orações. :: Há somente três formas verbais.
+- uma oração. :: Um só verbo formaria período simples, o que não ocorre.
+= Cada verbo ou locução verbal organiza uma oração.
+Q port | Estrutura e coesão | M | 
+Leia: “O projeto é barato; no entanto, exige manutenção constante.” A expressão destacada pela posição após o ponto e vírgula pode ser substituída, sem mudança de sentido, por
++ todavia. :: Ambas expressam oposição.
+- portanto. :: Expressa conclusão.
+- visto que. :: Expressa causa.
+- além disso. :: Expressa adição.
+= “No entanto”, “contudo”, “porém”, “todavia” e “entretanto” formam o grupo adversativo.
+Q port | Estrutura e coesão | A | 
+Leia: “Chovia muito, mas o jogo foi mantido.” Preservam-se o sentido e a correção gramatical em
++ Embora chovesse muito, o jogo foi mantido. :: “Embora” pede subjuntivo e mantém o contraste.
+- Embora chovia muito, o jogo foi mantido. :: A concessiva com “embora” exige subjuntivo.
+- Como chovia muito, o jogo foi mantido. :: “Como” inicial introduz causa e altera a relação.
+- Chovia muito, de modo que o jogo foi mantido. :: Introduz consequência, e não contraste.
+= Adversativa e concessiva se aproximam no sentido, mas têm estruturas diferentes.
+Q port | Estrutura e coesão | M | 
+Leia: “O diretor elogiou a equipe. Esta, porém, preferiu dividir os méritos com os voluntários.” O pronome “Esta” retoma
++ a equipe. :: É o termo feminino singular mais próximo.
+- o diretor. :: O pronome feminino não concorda com “diretor”.
+- os voluntários. :: O termo aparece depois e está no plural.
+- os méritos. :: O termo é masculino plural e vem depois.
+= É um caso de anáfora: retomada de termo já mencionado.
+Q port | Pontuação | M | 
+Assinale a alternativa em que a pontuação está correta.
++ Os moradores do bairro, segundo o relatório, aprovaram a mudança. :: As vírgulas em par isolam o trecho intercalado.
+- Os moradores do bairro segundo o relatório, aprovaram a mudança. :: Falta a primeira vírgula, e a segunda separa sujeito de verbo.
+- Os moradores do bairro, aprovaram a mudança. :: Separa o sujeito do verbo.
+- Os moradores do bairro aprovaram, a mudança. :: Separa o verbo de seu complemento.
+= Intercalação pede duas vírgulas ou nenhuma, nunca uma só.
+Q port | Pontuação | A | 
+Compare: (1) “Os servidores que fizeram o curso receberão gratificação.” (2) “Os servidores, que fizeram o curso, receberão gratificação.” Conclui-se que
++ apenas em (2) se entende que todos os servidores fizeram o curso. :: As vírgulas tornam a oração explicativa.
+- apenas em (1) se entende que todos os servidores fizeram o curso. :: Sem vírgulas, a oração restringe o grupo.
+- as duas frases têm o mesmo sentido, com diferença de estilo. :: A pontuação altera o alcance da informação.
+- em (2) as vírgulas estão erradas, por separarem sujeito e verbo. :: Elas isolam uma oração intercalada, o que é correto.
+= Sem vírgula, restringe. Com vírgulas, explica algo válido para todos.
+Q port | Pontuação | M | 
+Em “Pedro levou o rádio; Lúcia, a lanterna”, a vírgula foi empregada para
++ marcar a omissão do verbo “levou”. :: É a vírgula da elipse (zeugma).
+- separar o vocativo “Lúcia” da frase. :: Lúcia é sujeito, e não alguém a quem se fala.
+- isolar aposto explicativo. :: “A lanterna” não explica “Lúcia”.
+- separar itens de uma enumeração. :: São duas orações paralelas, não uma lista simples.
+= Recomponha a frase: “Lúcia levou a lanterna”.
+Q port | Pontuação | M | 
+No aviso “Traga os seguintes documentos: identidade, CPF e comprovante de residência”, os dois-pontos
++ anunciam uma enumeração. :: Introduzem a lista dos documentos.
+- indicam a fala de um personagem. :: Não há discurso direto.
+- marcam interrupção do pensamento. :: Essa função é das reticências.
+- expressam ironia sobre o pedido. :: Ironia costuma ser marcada por aspas ou pelo contexto.
+= Dois-pontos anunciam o que vem: lista, citação ou explicação.
+== CARDS
+esp | Pena do homicídio simples, qualificado e culposo? => 6 a 20 anos; 12 a 30 anos; detenção de 1 a 3 anos.
+esp | Motivo torpe x fútil? => Torpe: repugnante, como matar por dinheiro. Fútil: banal, desproporcional.
+esp | Feminicídio: natureza e pena? => Crime autônomo (art. 121-A), reclusão de 20 a 40 anos.
+esp | O que é vicaricídio (art. 121-B)? => Matar pessoa ligada à mulher (descendente, ascendente, dependente, enteado...) para causar a ela sofrimento, punição ou controle, em violência doméstica. 20 a 40 anos.
+esp | Lesão grave: quatro resultados? => Incapacidade habitual por mais de 30 dias; perigo de vida; debilidade permanente; aceleração de parto.
+esp | Lesão gravíssima: cinco resultados? => Incapacidade permanente para o trabalho; enfermidade incurável; perda ou inutilização; deformidade permanente; aborto.
+esp | Elementos do infanticídio? => Mãe, estado puerperal, próprio filho, durante o parto ou logo após.
+esp | O art. 122 exige morte ou lesão? => Não. Induzir, instigar ou auxiliar suicídio ou automutilação já é crime.
+esp | Omissão de socorro: aumento da pena? => Metade com lesão grave; triplicada com morte.
+esp | Pena básica de abandono de incapaz e maus-tratos após a Lei 15.163/2025? => Reclusão, de 2 a 5 anos.
+esp | Dolo eventual x culpa consciente? => Dolo eventual: prevê e aceita. Culpa consciente: prevê e confia que não ocorrerá.
+esp | Redução do homicídio privilegiado? => De um sexto a um terço.
+port | Oração x frase? => Oração tem verbo. Frase tem sentido completo, com ou sem verbo.
+port | Coesão x coerência? => Coesão: ligação entre as partes. Coerência: sentido do conjunto.
+port | Embora x mas? => Embora: concessão, com subjuntivo. Mas: oposição, coordenada.
+port | Vírgula proibida entre quais termos? => Sujeito e verbo; verbo e complemento; nome e complemento ou adjunto.
+port | Oração adjetiva com vírgulas? => Explicativa: vale para todos. Sem vírgulas, restritiva.
+port | Anáfora x catáfora? => Anáfora retoma; catáfora antecipa.

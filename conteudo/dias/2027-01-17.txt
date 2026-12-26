@@ -1,0 +1,216 @@
+== BLOCO misto | Descanso ativo: consolidação leve da semana 4
+fonte: lei11343 | Lei de Drogas (11.343/2006)
+fonte: lei10741 | Estatuto da Pessoa Idosa (10.741/2003)
+fonte: lei12288 | Estatuto da Igualdade Racial (12.288/2010)
+pontos: Uso, tráfico e Tema 506; Pessoa idosa em números; Igualdade racial: conceitos; Classes e verbos; Lógica e geometria
+youtube: revisão lei de drogas questões comentadas; revisão estatuto da pessoa idosa questões; negação de proposições exercícios
+---
+> [importante] Hoje é dia de **descanso**. Este material é **opcional**: use-o só se quiser uns 40 minutos leves. Não fazer nada aqui **não** gera atraso nem prejudica a sua sequência.
+## 1. Drogas: o quadro que resolve a maioria das questões
+| Situação | Enquadramento | Consequência |
+| Trazer consigo para consumo próprio | Art. 28 | Advertência, serviços à comunidade ou medida educativa; **sem prisão** |
+| Maconha para uso próprio | Art. 28 + Tema 506 | Ilícito **não penal**; apreensão e notificação continuam |
+| Vender, guardar, transportar, oferecer | Art. 33 | 5 a 15 anos e multa |
+| Oferecer de graça, a pessoa do seu relacionamento, para juntos consumirem | Art. 33, § 3º | 6 meses a 1 ano, multa e medidas do art. 28 |
+| Duas ou mais pessoas associadas para traficar | Art. 35 | 3 a 10 anos e multa |
+Três ideias que a banca gosta de inverter:
+- A presunção de **40 gramas ou 6 plantas fêmeas** vale para **maconha** e é **relativa**: pode ser afastada por elementos concretos de tráfico, e quantidade maior também não prova tráfico sozinha.
+- “Descriminalizar” o porte para uso **não** é “liberar”: a substância é apreendida e a conduta segue ilícita.
+- “Tráfico” não exige venda. **Guardar** ou **transportar** já basta, se a finalidade não for o consumo próprio.
+? Um rapaz é encontrado com 15 g de maconha divididos em 30 porções, balança e anotações de cobrança. A quantidade inferior a 40 g impede a prisão por tráfico?
+! Não. A presunção de uso é **relativa**. Fracionamento, balança e registros de venda são elementos objetivos que podem afastá-la.
+## 2. Pessoa idosa: idades e prazos
+| Direito | Idade ou número |
+| Condição de pessoa idosa | **60** anos ou mais |
+| Gratuidade no transporte coletivo urbano e semiurbano | **65** anos |
+| Benefício de um salário mínimo da assistência social | **65** anos |
+| Prioridade especial entre idosos | **80** anos |
+| Vagas em estacionamento | **5%** |
+| Unidades em programas habitacionais | **3%** |
+| Vagas gratuitas no transporte interestadual | **2** por veículo, com renda de até 2 salários mínimos |
+> [pegadinha] O município **pode** estender a gratuidade do transporte à faixa de 60 a 65 anos, por lei local. A lei federal não obriga. Atenção à diferença entre “é assegurada” e “a legislação local poderá dispor”.
+Nos crimes: a ação penal é sempre **pública incondicionada**; retenção de cartão (art. 104) tem pena de 6 meses a 2 anos; a exposição a perigo (art. 99) passou para 2 a 5 anos em 2025.
+## 3. Igualdade racial em cinco conceitos
+- **Discriminação racial**: distinção que **anula ou restringe** direitos.
+- **Desigualdade racial**: situação **injustificada de diferenciação** de acesso.
+- **População negra**: quem se **autodeclara** preto ou pardo.
+- **Políticas públicas**: ações do **Estado** no cumprimento de suas atribuições.
+- **Ações afirmativas**: programas do Estado **e da iniciativa privada** para corrigir desigualdades.
+> [caso] O guarda não pode abordar alguém porque “parece suspeito” pela cor. Precisa conseguir narrar **o fato objetivo**: volume compatível com arma na cintura, fuga ao ver a equipe logo após um alerta de roubo com descrição de roupa e veículo.
+? Uma lei cria bolsas para reduzir a desigualdade racial no ensino técnico. Isso é discriminação racial proibida?
+! Não. É **ação afirmativa**, instrumento previsto no próprio Estatuto e admitido pelo STF.
+## 4. Português: classes e verbos
+- “**Mal**” é o contrário de “bem”; “**mau**”, de “bom”.
+- “Bastante” concorda quando significa “muitos”: *havia **bastantes** pessoas*. Fica invariável quando é advérbio: *estavam **bastante** cansadas*.
+- Futuro do subjuntivo: *quando eu **vir** a viatura* (ver); *quando eu **vier** ao posto* (vir).
+- “Haver” com sentido de existir e “fazer” indicando tempo ficam no **singular**: *houve falhas*; *faz dois anos*.
+- *Vendem-se motos* (motos são vendidas); *precisa-se de guardas* (há preposição: singular).
+## 5. Direito administrativo e informática
+- Cargo efetivo: concurso e estabilidade após **3 anos**. Cargo em comissão: direção, chefia e assessoramento.
+- **Encampação**: interesse público, lei autorizativa e indenização prévia. **Caducidade**: falha da concessionária. **Rescisão** judicial: falha do poder concedente.
+- **Cco** esconde os destinatários; **Cc** mostra. **Navegação privativa** não esconde do provedor nem do empregador.
+## 6. Lógica e geometria
+- Negação de “se P, então Q”: **P e não Q**. Equivalência: **se não Q, então não P**.
+- Negação de “todo”: **algum não**. Negação de “algum”: **nenhum**.
+- Ângulos do triângulo somam 180°; do quadrilátero, 360°.
+- Dobrou todos os lados? O perímetro **dobra**; a área **quadruplica** (assunto da próxima terça).
+## Resumo
+- Descansar também é estudar: a memória se organiza no sono.
+- Drogas: finalidade e circunstâncias definem o enquadramento.
+- Idoso: 60, 65 e 80 anos; 5% das vagas e 3% das moradias.
+- Racial: autodeclaração, ação afirmativa e abordagem por fato objetivo.
+== QUESTOES
+Q esp | Drogas: consolidação | M | Lei 11.343/2006, art. 28
+A respeito das consequências legais do porte de cocaína para consumo pessoal, é correto afirmar que
++ podem ser aplicadas advertência, prestação de serviços e medida educativa. :: São as três medidas do art. 28.
+- cabe detenção de até seis meses se houver reincidência específica. :: O art. 28 não prevê prisão, nem na reincidência.
+- a conduta tornou-se lícita com a decisão do STF no Tema 506. :: A tese do STF tratou apenas da maconha.
+- a única sanção possível é a multa fixada pela autoridade policial. :: Multa só serve para garantir o cumprimento, e cabe ao juiz.
+= Na reincidência, o prazo máximo das medidas passa de 5 para 10 meses; prisão não existe.
+Q esp | Drogas: consolidação | A | STF, RE 635.659 (Tema 506)
+Uma pessoa foi encontrada com 60 g de maconha. Não havia dinheiro, balança, embalagens ou qualquer sinal de comércio. Segundo a tese do STF,
++ o juiz pode reconhecer o uso próprio, se houver prova suficiente dessa condição. :: Quantidade acima do limite não impede a conclusão de uso.
+- o tráfico está provado, pois o limite de 40 g foi superado. :: Superar o limite não gera condenação automática.
+- a pessoa deve ser liberada com a droga, pois não havia comércio. :: A substância é apreendida em qualquer hipótese.
+- aplica-se a figura do tráfico privilegiado, por falta de provas. :: Essa figura pressupõe tráfico comprovado.
+= O número cria presunção relativa de uso até o limite; acima dele, analisa-se a prova.
+Q esp | Drogas: consolidação | M | Lei 11.343/2006, art. 23-A, § 3º
+Ausentes a família e o responsável legal, o pedido de internação involuntária de dependente químico pode partir de
++ servidor da área de saúde ou da assistência social. :: É a previsão legal, na falta absoluta de familiar.
+- guarda municipal que atendeu a ocorrência no local. :: Servidores da segurança pública foram excluídos pela lei.
+- qualquer vizinho que comprove a convivência com o usuário. :: A lei não prevê esse pedido por vizinho.
+- policial militar que tenha lavrado o termo circunstanciado. :: Também é servidor da segurança pública.
+= O guarda aciona a rede de saúde e assistência, mas não formula o pedido de internação involuntária.
+Q esp | Pessoa idosa: consolidação | M | Lei 10.741/2003, art. 39
+Lei federal, no transporte coletivo público urbano, assegura gratuidade
++ aos maiores de 65 anos, com documento que comprove a idade. :: Basta documento pessoal que faça prova da idade.
+- aos maiores de 60 anos, mediante carteira emitida pelo município. :: Entre 60 e 65, depende de legislação local.
+- aos maiores de 65 anos, desde que comprovem baixa renda. :: No transporte urbano não há exigência de renda.
+- aos maiores de 80 anos, inclusive nos serviços seletivos e especiais. :: Serviços seletivos e especiais são ressalvados.
+= Renda de até dois salários mínimos é critério do transporte interestadual, no art. 40.
+Q esp | Pessoa idosa: consolidação | A | Lei 10.741/2003, arts. 95 e 104
+O dono de uma mercearia retém o cartão do benefício de uma cliente idosa como garantia da dívida. Ela não quer “dar queixa”. O guarda deve compreender que
++ há crime de ação penal pública incondicionada, que não depende dela. :: Art. 104 combinado com o art. 95.
+- a retenção é lícita, se a dívida for reconhecida por escrito. :: Reter o cartão para assegurar dívida é justamente a conduta típica.
+- sem representação da vítima, nada pode ser comunicado. :: Os crimes do Estatuto não dependem de representação.
+- o caso é apenas cível e deve ser levado ao Procon. :: Existe tipo penal específico.
+= O pagamento da dívida deve ser buscado pelos meios legais, nunca pela retenção do cartão.
+Q esp | Pessoa idosa: consolidação | M | Lei 10.741/2003, art. 3º, § 2º
+Em fila de atendimento prioritário estão pessoas de 62, 70 e 83 anos, sem urgência de saúde. Pela lei, deve ser atendida primeiro a de
++ 83 anos, em razão da prioridade especial. :: Maiores de 80 têm preferência em relação às demais pessoas idosas.
+- 62 anos, se tiver chegado antes das outras. :: A prioridade especial supera a ordem de chegada entre idosos.
+- 70 anos, por ter mais de 65 anos. :: A faixa de 65 anos trata de outros direitos.
+- 62, 70 ou 83 anos, por livre escolha do atendente. :: A ordem decorre da lei.
+= Na saúde, a prioridade especial dos maiores de 80 cede apenas em caso de emergência.
+Q esp | Igualdade racial: consolidação | M | Lei 12.288/2010, art. 1º, parágrafo único, IV
+No Estatuto da Igualdade Racial, integra a população negra quem
++ se autodeclara preto ou pardo, conforme o quesito usado pelo IBGE. :: A lei adota a autodeclaração.
+- é reconhecido por laudo genético de ancestralidade africana. :: A lei não exige exame genético.
+- se autodeclara preto, excluídos os pardos. :: Pardos integram o conceito legal.
+- é identificado como negro pelo agente público que o atende. :: O critério legal é a declaração da própria pessoa.
+= A definição legal abrange também quem adota autodefinição análoga.
+Q esp | Igualdade racial: consolidação | A | STF, HC 208.240; CPP, art. 244
+Assinale a justificativa capaz de sustentar uma busca pessoal sem mandado.
++ Volume com formato de arma, visível sob a camisa do abordado. :: É dado objetivo, verificável e ligado à posse de arma.
+- Aparência incomum para o bairro, na avaliação do agente. :: É impressão subjetiva e discriminatória.
+- Cor da pele semelhante à de suspeitos recentes. :: Raça e cor não podem motivar a busca.
+- Nervosismo genérico, sem qualquer outra circunstância. :: Impressão isolada e subjetiva não demonstra fundada suspeita.
+= A fundada suspeita precisa ser anterior à busca e poder ser descrita no registro da ocorrência.
+Q esp | Drogas: consolidação | A | Lei 11.343/2006, art. 33, § 3º
+Durante um encontro, Rafael ofereceu, uma única vez e sem cobrar, um cigarro de maconha à namorada, para fumarem juntos. A conduta corresponde
++ à figura do uso compartilhado, menos grave que o tráfico. :: Oferta eventual, sem lucro, a pessoa do relacionamento, para consumo conjunto.
+- ao tráfico comum, porque a lei pune o verbo “oferecer”. :: Há regra especial para essa situação.
+- ao induzimento ao uso, que exige oferta gratuita. :: Induzir é convencer outra pessoa; o caso tem tipo próprio.
+- ao porte para consumo pessoal, sem outra consequência. :: A oferta a outra pessoa vai além do porte próprio.
+= Faltando um dos requisitos, como a ausência de lucro, volta-se à regra geral do tráfico.
+Q esp | Igualdade racial: consolidação | M | Lei 12.288/2010, art. 24
+Um grupo de religião de matriz africana realiza culto em imóvel particular, sem excesso de ruído. Vizinhos pedem que a Guarda encerre a cerimônia “por incômodo religioso”. A equipe deve
++ assegurar o livre exercício do culto e orientar os solicitantes. :: A liberdade de culto é protegida e não há infração.
+- encerrar a cerimônia até a apresentação de alvará do templo. :: O pedido não aponta infração, e o culto é livre.
+- retirar os objetos religiosos visíveis da rua. :: O uso de objetos de culto é direito protegido.
+- exigir que o grupo transfira o culto para local isolado. :: Seria tratamento discriminatório.
+= Regras gerais, como as de ruído, valem para todos os credos, sem discriminação.
+Q port | Português: consolidação | M |
+Assinale a frase em que todas as formas verbais estão corretas.
++ Quando você vir o supervisor, avise-o do ocorrido. :: Futuro do subjuntivo de “ver”: vir.
+- Quando você ver o supervisor, avise-o do ocorrido. :: “Ver” é infinitivo; a frase pede futuro do subjuntivo.
+- Se ele manter a calma, a equipe intervirá melhor. :: O correto é “mantiver”.
+- Se o motorista propor acordo, registre-o por escrito. :: O correto é “propuser”.
+= Derivados seguem os verbos primitivos: tiver, mantiver; puser, propuser; vier, intervier.
+Q port | Português: consolidação | A |
+Em “Os guardas saíram bastante cansados, pois enfrentaram bastantes problemas”, as palavras destacadas “bastante” e “bastantes” são, respectivamente,
++ advérbio e pronome indefinido. :: A primeira intensifica o adjetivo; a segunda determina “problemas” e concorda com ele.
+- pronome indefinido e advérbio. :: A ordem está invertida.
+- advérbio e advérbio flexionado. :: Advérbio não recebe plural.
+- adjetivo e substantivo. :: Nenhuma das duas exerce esses papéis na frase.
+= Troque por “muito”: “muito cansados” (invariável) e “muitos problemas” (variável).
+Q port | Português: consolidação | M |
+A concordância verbal está correta em:
++ Fazia três anos que não havia ocorrências ali. :: Os dois verbos são impessoais e ficam no singular.
+- Faziam três anos que não havia ocorrências ali. :: “Fazer”, indicando tempo, não vai ao plural.
+- Fazia três anos que não haviam ocorrências ali. :: “Haver”, no sentido de existir, não vai ao plural.
+- Faziam três anos que não haviam ocorrências ali. :: Os dois verbos deveriam estar no singular.
+= Com “existir”, a situação muda: “não existiam ocorrências”, pois esse verbo tem sujeito.
+Q port | Português: consolidação | A |
+A voz passiva analítica correspondente a “Aprovaram-se os novos uniformes” é
++ Os novos uniformes foram aprovados. :: Mantém o pretérito perfeito e o sujeito paciente.
+- Os novos uniformes eram aprovados. :: Muda o tempo para o pretérito imperfeito.
+- Os novos uniformes serão aprovados. :: Muda o tempo para o futuro.
+- Os novos uniformes aprovaram a todos. :: Muda o sentido e deixa a voz ativa.
+= Na passiva, o verbo “ser” assume o tempo do verbo original: aprovaram → foram aprovados.
+Q port | Português: consolidação | M |
+Completa corretamente a frase “O cidadão ........ -informado reagiu ........, embora não fosse ........” a sequência
++ mal, mal, mau. :: “Mal-informado” e “reagiu mal” são o contrário de bem; “mau”, de bom.
+- mau, mal, mal. :: O primeiro termo se opõe a “bem-informado”.
+- mal, mau, mau. :: “Reagiu” pede advérbio: mal.
+- mau, mau, mal. :: As três posições estão trocadas.
+= Teste os opostos: bem-informado, reagiu bem, não fosse bom.
+Q dir | Administração: consolidação | M | Lei 8.987/1995, arts. 37 e 38
+A concessionária abandonou o serviço de forma injustificada, e o poder concedente, após processo administrativo, extinguiu o contrato. Trata-se de
++ caducidade. :: Decorre da inexecução pela concessionária.
+- encampação. :: Exige motivo de interesse público e lei autorizativa.
+- anulação. :: Decorre de ilegalidade, e não de má execução.
+- reversão. :: É o retorno dos bens ao poder concedente, efeito da extinção.
+= A rescisão, em sentido próprio da lei, é buscada na Justiça pela concessionária.
+Q dir | Administração: consolidação | A | Constituição, art. 37, V
+Prefeito nomeia, para cargo em comissão, pessoa que apenas digitará documentos de rotina. O ato é irregular porque
++ cargos em comissão destinam-se a direção, chefia e assessoramento. :: Atividade burocrática exige servidor efetivo.
+- cargos em comissão só podem ser ocupados por servidores efetivos. :: Essa exclusividade é das funções de confiança.
+- cargos em comissão dependem de concurso público simplificado. :: São de livre nomeação e exoneração.
+- cargos em comissão são privativos de quem tem nível superior. :: A Constituição não faz essa exigência geral.
+= Função de confiança é exclusiva de efetivo; comissão admite pessoa de fora, no percentual legal.
+Q mat | Matemática: consolidação | A |
+A negação de “Se chover, então a ronda será suspensa” é
++ Chove e a ronda não é suspensa. :: Nega-se mantendo a primeira parte e negando a segunda.
+- Se não chover, a ronda não será suspensa. :: Essa é a inversa, e não a negação.
+- Se a ronda não for suspensa, não choveu. :: Essa é uma equivalência da frase original.
+- Não chove ou a ronda é suspensa. :: Também é equivalente à original.
+= A condicional só é falsa quando a condição acontece e a consequência não.
+Q mat | Matemática: consolidação | M |
+Um terreno retangular tem 25 m de frente e perímetro de 130 m. A outra dimensão mede
++ 40 m. :: 130 ÷ 2 = 65; 65 − 25 = 40.
+- 65 m. :: É a soma das duas dimensões.
+- 105 m. :: Subtraiu um único lado do perímetro.
+- 80 m. :: É a soma dos dois lados iguais restantes.
+= Confira: 2 × (25 + 40) = 2 × 65 = 130 metros.
+Q info | Informática: consolidação | M |
+Um servidor precisa enviar convite a 80 cidadãos sem revelar o endereço de nenhum deles aos outros. O campo adequado é
++ Cco. :: Os endereços em cópia oculta não aparecem para os demais.
+- Cc. :: Todos veem os endereços em cópia.
+- Para. :: Todos veem os destinatários principais.
+- Assunto. :: Campo destinado ao tema da mensagem.
+= Além de usar o recurso adequado, protege-se dado pessoal dos cidadãos.
+== CARDS
+esp | Existe prisão no art. 28 da Lei de Drogas? => Não, nem em caso de reincidência.
+esp | A presunção de 40 g vale para cocaína? => Não. A tese do Tema 506 trata da maconha (cannabis).
+esp | A presunção de uso do Tema 506 é absoluta? => Não. É relativa e cede diante de elementos concretos de tráfico.
+esp | Quais servidores não podem pedir internação involuntária? => Os da área de segurança pública.
+esp | Transporte urbano gratuito por lei federal: idade? => Mais de 65 anos.
+esp | Prioridade especial entre pessoas idosas? => Maiores de 80 anos.
+esp | Ação penal nos crimes do Estatuto da Pessoa Idosa? => Pública incondicionada.
+esp | Quem integra a população negra, segundo o Estatuto? => Quem se autodeclara preto ou pardo, ou adota autodefinição análoga.
+port | Futuro do subjuntivo de “ver”? => Quando eu vir.
+port | Haver, com sentido de existir, vai ao plural? => Não. É impessoal.
+dir | Caducidade ou encampação? => Caducidade: falha da concessionária. Encampação: interesse público.
+mat | Negação de “se P, então Q”? => P e não Q.
+info | Campo que oculta destinatários? => Cco (cópia oculta).

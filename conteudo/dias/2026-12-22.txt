@@ -1,0 +1,304 @@
+== BLOCO esp | Atos administrativos e prescrição
+fonte: lei9784 | Lei 9.784/1999, arts. 2º, 50, 53, 54 e 55 (motivação, anulação, revogação e convalidação)
+fonte: cf88 | Constituição Federal, art. 37, § 5º (prescrição e ressarcimento)
+fonte: https://www.planalto.gov.br/ccivil_03/decreto/antigos/d20910.htm | Decreto 20.910/1932 (prescrição contra a Fazenda Pública)
+pontos: Conceito de ato administrativo; Requisitos: competência, finalidade, forma, motivo e objeto; Atributos: PATI; Classificação e espécies; Anulação, revogação e convalidação; Prescrição e decadência
+youtube: requisitos do ato administrativo competência finalidade forma motivo objeto; atributos do ato administrativo PATI; anulação revogação e convalidação diferença; teoria dos motivos determinantes; prescrição e decadência administrativa
+---
+Um guarda autua um motorista estacionado em local proibido. O prefeito nomeia uma candidata aprovada em concurso. A prefeitura libera o alvará de uma lanchonete. São três **atos administrativos**: declarações da Administração que produzem efeitos jurídicos sobre alguém.
+## Conceito
+**Ato administrativo** é a manifestação **unilateral** de vontade do Estado, ou de quem lhe faça as vezes, sob **regime de direito público**, que visa a produzir efeitos jurídicos (adquirir, resguardar, transferir, modificar, extinguir ou declarar direitos, ou impor obrigações), sujeita ao controle do Judiciário.
+| Situação | O que é | Por quê |
+| Nomeação de servidor | Ato administrativo | Declaração unilateral, regime público |
+| Contrato de fornecimento | Contrato administrativo | É bilateral |
+| Varrer uma praça | Fato administrativo (ato material) | Execução física, sem declaração de vontade |
+| Prefeitura aluga imóvel como inquilina | Ato da Administração regido, em grande parte, pelo direito privado | Não usa prerrogativas públicas típicas |
+| Morte de servidor | Fato jurídico com efeito administrativo | Evento natural que gera vacância |
+> [compare] **Atos da Administração** é o gênero: tudo o que a Administração pratica. **Atos administrativos** são só os praticados sob regime público. Concessionárias também praticam atos administrativos quando exercem função pública delegada.
+## Requisitos (elementos) do ato
+Memorize **COFIFOMOB**: competência, finalidade, forma, motivo e objeto.
+| Requisito | Pergunta | Regra | Vício típico |
+| **Competência** | Quem pode? | Vem da lei; irrenunciável; admite delegação e avocação nos limites legais | Excesso de poder; usurpação de função |
+| **Finalidade** | Para quê? | Sempre o interesse público e o fim previsto em lei | Desvio de finalidade |
+| **Forma** | Como se exterioriza? | Em regra escrita | Falta de forma essencial |
+| **Motivo** | Por quê? | Fato + fundamento jurídico | Motivo falso ou inexistente |
+| **Objeto** | O que produz? | Lícito, possível, determinado | Objeto ilegal ou impossível |
+**Competência, finalidade e forma são sempre vinculadas.** No ato discricionário, a margem de escolha (o **mérito**) está no **motivo** e no **objeto**.
+### Motivo não é motivação
+- **Motivo** é a situação de fato e de direito que leva ao ato.
+- **Motivação** é a **exposição escrita** desses motivos. Integra a forma. A Lei 9.784/1999, art. 50, exige motivação, entre outros casos, quando o ato nega, limita ou afeta direitos, impõe deveres ou sanções, decide concurso ou seleção, anula, revoga, suspende ou convalida outro ato. Ela deve ser explícita, clara e congruente.
+**Teoria dos motivos determinantes**: declarado o motivo, a validade do ato fica presa à sua veracidade, **mesmo que a lei não exigisse motivação**.
+> [caso] A lei permite exonerar ocupante de cargo em comissão sem explicar. O prefeito, porém, escreve: “exonero por faltas injustificadas”. Se as faltas não existiram, a exoneração é inválida. Se ele nada tivesse alegado, seria válida.
+? Um guarda é removido para outra unidade “por necessidade do serviço”, mas a mensagem do chefe revela que foi vingança. Qual requisito foi violado?
+! A **finalidade**. Remoção não serve para punir. Houve **desvio de finalidade** (ou desvio de poder), ainda que o chefe fosse competente para remover.
+## Atributos: PATI
+- **P**resunção de legitimidade e veracidade: o ato é tido como legal e os fatos como verdadeiros **até prova em contrário** (presunção relativa). Existe em **todos** os atos. Quem alega o vício deve prová-lo.
+- **A**utoexecutoriedade: a Administração executa diretamente, sem ordem judicial prévia. Só quando a **lei prevê** ou em **situação de urgência**. Não está em todos os atos.
+- **T**ipicidade: cada ato deve corresponder a uma figura definida em lei.
+- **I**mperatividade: impõe-se ao particular mesmo sem concordância. **Não existe** nos atos negociais (licença) nem nos enunciativos (certidão).
+> [pegadinha] A **multa** é o exemplo clássico contra a generalização: aplicar a multa é imperativo, mas **cobrá-la à força** de quem não paga exige, em regra, execução judicial. Portanto a cobrança da multa não é autoexecutória. Já guinchar o carro que bloqueia a saída de ambulâncias é.
+## Classificação que mais cai
+- Quanto à **liberdade**: **vinculado** (licença para construir, aposentadoria compulsória) ou **discricionário** (autorização de uso de praça para evento).
+- Quanto aos **destinatários**: **geral** (decreto que regula o trânsito na feira) ou **individual** (nomeação, mesmo de várias pessoas identificadas).
+- Quanto à **formação**: **simples** (vontade de um só órgão, singular ou colegiado), **complexo** (vontades de **dois ou mais órgãos** que se fundem em **um único ato**) e **composto** (um ato **principal** que depende de outro **acessório**, como aprovação ou homologação).
+- Quanto às **prerrogativas**: de **império**, de **gestão** e de **expediente**.
+### Espécies: NONEP
+| Espécie | Função | Exemplos |
+| **Normativos** | Regras gerais para aplicar a lei | Decreto regulamentar, regimento, resolução |
+| **Ordinatórios** | Disciplinam o funcionamento interno | Portaria, circular, ordem de serviço, ofício |
+| **Negociais** | Atendem a pedido do particular | Licença, autorização, permissão |
+| **Enunciativos** | Atestam ou opinam | Certidão, atestado, parecer, apostila |
+| **Punitivos** | Aplicam sanção | Multa, interdição, suspensão de servidor |
+> [compare] **Licença**: vinculada e, em regra, definitiva; cumpridos os requisitos, há direito a ela. **Autorização**: discricionária e precária; atende sobretudo ao interesse do particular.
+## Invalidação, revogação e convalidação
+A Administração controla os próprios atos: é a **autotutela** (Súmula 473 do STF; Lei 9.784/1999, art. 53).
+| Critério | Anulação | Revogação |
+| Fundamento | Ilegalidade | Conveniência e oportunidade |
+| Quem faz | Administração (de ofício ou provocada) **e** Judiciário (provocado) | Só a Administração que praticou o ato |
+| Atinge | Ato ilegal, vinculado ou discricionário | Ato legal, discricionário e eficaz |
+| Efeitos | **Ex tunc** (retroage) | **Ex nunc** (dali em diante) |
+| Prazo | 5 anos se favorável ao destinatário de boa-fé (art. 54) | Sem prazo, com limites materiais |
+**Não podem ser revogados**: atos vinculados, atos já consumados, atos que geraram direito adquirido, atos enunciativos e os que integram procedimento já encerrado.
+**Convalidação** (art. 55) é corrigir defeito **sanável**, com efeito retroativo, se não houver lesão ao interesse público nem prejuízo a terceiros. Em geral, são sanáveis a **competência** (se não for exclusiva) e a **forma** (se não for essencial). Vício de motivo, de finalidade e de objeto não se convalida.
+> [pegadinha] O Judiciário **anula**, não **revoga** ato de outro Poder. Mas, administrando a si mesmo, um tribunal pode revogar os **próprios** atos administrativos.
+Outras formas de extinção: **cassação** (o beneficiário descumpre as condições), **caducidade** (lei nova torna o ato incompatível) e **contraposição** (ato posterior de efeito oposto, como a exoneração em relação à nomeação).
+## Prescrição e decadência
+- **Prescrição** atinge a **pretensão** de exigir algo. **Decadência** atinge o **próprio direito** de agir, como o de anular.
+- **Particular contra a Fazenda**: as dívidas da União, estados e municípios prescrevem em **cinco anos** da data do fato (Decreto 20.910/1932, art. 1º). Em prestações sucessivas, prescrevem as parcelas à medida que vencem.
+- **Administração anulando ato favorável**: o direito **decai em cinco anos**, contados da data em que o ato foi praticado, **salvo comprovada má-fé** (Lei 9.784/1999, art. 54). Nos efeitos patrimoniais contínuos, conta-se do primeiro pagamento.
+- **Ilícitos que causam prejuízo ao erário**: a lei fixa os prazos de prescrição, “ressalvadas as respectivas ações de ressarcimento” (CF, art. 37, § 5º). O STF interpretou a ressalva de forma restrita: é imprescritível o ressarcimento fundado em ato **doloso de improbidade** (Tema 897); é **prescritível** a reparação por ilícito civil comum (Tema 666).
+> [lei] Lei 9.784/1999, art. 53: “A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.” Repare: **deve** anular, **pode** revogar.
+A Lei 9.784 é federal. O STJ admite sua aplicação subsidiária a estados e municípios sem lei própria (Súmula 633).
+? Uma gratificação ilegal foi concedida a servidor de boa-fé há sete anos, com pagamento mensal desde então. A Administração ainda pode anulá-la com base no art. 54?
+! Em regra, não. O prazo de cinco anos conta do **primeiro pagamento**, e não há má-fé.
+## Resumo
+- Requisitos: competência, finalidade, forma (vinculados) + motivo e objeto (onde mora o mérito).
+- Atributos: presunção de legitimidade em todos; autoexecutoriedade e imperatividade só em alguns.
+- Complexo = vários órgãos, um ato. Composto = principal + acessório.
+- Anular: ilegalidade, ex tunc, Administração ou Judiciário. Revogar: mérito, ex nunc, só a Administração.
+- Convalidar: competência não exclusiva e forma não essencial.
+- Cinco anos: dívidas da Fazenda (prescrição) e anulação de ato favorável de boa-fé (decadência).
+== BLOCO mat | Conjuntos numéricos: naturais, inteiros e racionais
+fonte: https://www.obmep.org.br/ | OBMEP: portal com material didático gratuito de matemática
+pontos: Naturais, inteiros e racionais; Inclusão entre conjuntos; Módulo, oposto e inverso; Fração, decimal e dízima; Comparação de racionais; Intervalos e problemas
+youtube: conjuntos numéricos naturais inteiros racionais concurso; dízima periódica fração geratriz; comparação de frações; números inteiros sinais problemas; módulo de um número
+---
+Hoje a meta é reconhecer a que conjunto um número pertence, comparar números de formatos diferentes e não errar sinal. Isso sustenta porcentagem, regra de três e estatística.
+## Os três conjuntos
+- **Naturais (N)**: 0, 1, 2, 3, ... Servem para contar. Adotamos o zero como natural; quando se quer excluí-lo, escreve-se N*.
+- **Inteiros (Z)**: ..., −3, −2, −1, 0, 1, 2, 3, ... Acrescentam os negativos.
+- **Racionais (Q)**: todo número que pode ser escrito como **a/b**, com a e b inteiros e **b ≠ 0**.
+Cada conjunto está contido no seguinte: **N ⊂ Z ⊂ Q**. Todo natural é inteiro e todo inteiro é racional (5 = 5/1). O contrário não vale: −2 é inteiro, mas não é natural; 1/2 é racional, mas não é inteiro.
+| Número | N | Z | Q | Observação |
+| 7 | sim | sim | sim | 7 = 7/1 |
+| −4 | não | sim | sim | negativo |
+| 0,25 | não | não | sim | 1/4 |
+| 0,333... | não | não | sim | dízima = 1/3 |
+| 12/3 | sim | sim | sim | vale 4 |
+| √2 | não | não | não | irracional: decimal infinito **sem** período |
+> [pegadinha] Olhe o **valor**, não a aparência. 12/3 está escrito como fração, mas vale 4, um natural. E √9 = 3 também é natural.
+## Inteiros: ordem, módulo e oposto
+Na reta, o número **à direita é maior**. Por isso −2 > −7.
+- **Módulo**: distância até o zero, nunca negativa. |−7| = 7 e |7| = 7.
+- **Oposto**: troca o sinal. O oposto de −7 é 7.
+- **Inverso**: troca numerador e denominador. O inverso de 3/4 é 4/3. O zero não tem inverso.
+### Regras de sinal
+| Operação | Regra | Exemplo |
+| Soma, sinais iguais | Some os módulos e mantenha o sinal | −3 + (−5) = −8 |
+| Soma, sinais diferentes | Subtraia os módulos e use o sinal do maior módulo | −9 + 4 = −5 |
+| Subtração | Some o oposto | 3 − (−6) = 3 + 6 = 9 |
+| Multiplicação e divisão | Sinais iguais dão +; diferentes dão − | (−6) × (−2) = 12; 15 ÷ (−3) = −5 |
+> [exemplo] Uma câmara fria está a −8 °C e sobe 5 °C, depois cai 3 °C. −8 + 5 = −3; −3 − 3 = **−6 °C**.
+? Qual é a diferença entre a maior e a menor temperatura de um dia em que o termômetro foi de −3 °C a 11 °C?
+! 11 − (−3) = 11 + 3 = **14 °C**. Diferença entre extremos é sempre maior menos menor.
+## Racionais: três roupas do mesmo número
+**De fração para decimal**: divida. 3/8 = 3 ÷ 8 = 0,375.
+**De decimal exato para fração**: tantas casas, tantos zeros. 0,45 = 45/100 = 9/20.
+**De dízima simples para fração**: período sobre tantos noves quantos forem os algarismos do período. 0,777... = 7/9; 0,2727... = 27/99 = 3/11.
+**Dízima composta**: chame de x e elimine o período. Para x = 0,1666...:
+> [passo] 10x = 1,666... e 100x = 16,666...
+> Subtraia: 100x − 10x = 16,666... − 1,666... → 90x = 15
+> x = 15/90 = **1/6**.
+### Como comparar frações
+1. **Mesmo denominador**: maior numerador, maior fração.
+2. **Denominadores diferentes**: reduza ao mesmo denominador ou transforme em decimal.
+3. **Multiplicação cruzada** (denominadores positivos): para 5/7 e 7/10, compare 5 × 10 = 50 com 7 × 7 = 49. Como 50 > 49, 5/7 é maior.
+> [pegadinha] Entre negativos a ordem se inverte: 3/4 > 1/2, mas **−3/4 < −1/2**.
+Comparando decimais, iguale as casas: 0,7 e 0,65 viram 0,70 e 0,65. Logo 0,7 é maior, embora 65 pareça maior que 7.
+> [exemplo] Ordene 0,6; 5/8; 2/3 e 0,59. Em decimais: 0,600; 0,625; 0,666...; 0,590. Ordem crescente: 0,59 < 0,6 < 5/8 < 2/3.
+Entre dois racionais diferentes sempre existe outro racional (a média deles, por exemplo). Entre dois inteiros consecutivos não há inteiro.
+## Fração de uma quantidade
+“De” indica multiplicação. 3/5 de 40 = 40 ÷ 5 × 3 = **24**.
+Para achar o total a partir da parte: se 2/7 do efetivo são 18 guardas, 1/7 são 9 e o total é 9 × 7 = **63**.
+? Um reservatório tinha 3/4 da capacidade. Gastou-se 1/3 do que havia. Que fração da capacidade restou?
+! Gastou-se 1/3 de 3/4 = 1/4. Restaram 3/4 − 1/4 = **1/2**. O erro comum é fazer 3/4 − 1/3.
+## Quantidade de inteiros em um intervalo
+De a até b, contando os dois extremos: **b − a + 1**. De −3 a 4: 4 − (−3) + 1 = 8 inteiros. Faça a conta sempre que o enunciado disser “inclusive”.
+## Resumo
+- N ⊂ Z ⊂ Q; classifique pelo valor simplificado.
+- Racional = fração de inteiros com denominador não nulo; decimais exatos e dízimas são racionais.
+- Subtrair é somar o oposto; em produto e quociente, sinais iguais dão positivo.
+- Para comparar, use decimal, denominador comum ou multiplicação cruzada; com negativos, inverta.
+- “Fração do que sobrou” se multiplica sobre o resto, não sobre o total.
+== QUESTOES
+Q esp | Requisitos do ato administrativo | M | Lei 9.784/1999, art. 2º, parágrafo único, III; doutrina
+O comandante de uma guarda municipal, competente para movimentar o efetivo, transferiu um servidor para posto distante logo após este testemunhar contra ele em sindicância. Provou-se que não havia necessidade de serviço e que a intenção era retaliar. O ato contém vício de
++ finalidade, pois a movimentação foi usada para fim diverso do interesse público. :: O desvio de finalidade ocorre quando o agente competente busca fim alheio ao previsto na lei.
+- competência, pois autoridade que é parte interessada perde a atribuição legal. :: O enunciado afirma que ele era competente; o problema está no fim buscado.
+- forma, pois toda movimentação de servidor exige prévia autorização judicial. :: Não existe exigência de autorização judicial para movimentar servidor.
+- objeto, pois a transferência de servidor é juridicamente impossível. :: A transferência é possível e lícita em tese; o que a contaminou foi o fim.
+= Autoridade competente que age por vingança comete desvio de poder, modalidade de abuso de poder ligada à finalidade. Já o excesso de poder se liga à competência.
+Q esp | Requisitos do ato administrativo | A | Doutrina: teoria dos motivos determinantes
+O prefeito exonerou ocupante de cargo em comissão e fez constar do ato, embora não estivesse obrigado, que a causa era o abandono do posto em determinada data. O ex-servidor comprovou que trabalhou normalmente naquele dia. Nessa situação, a exoneração é
++ inválida, porque o motivo declarado vincula o ato e se revelou falso. :: Aplica-se a teoria dos motivos determinantes.
+- válida, porque a exoneração de comissionado dispensa qualquer justificativa. :: A dispensa de motivação existe, mas, se o motivo é declarado, ele passa a vincular.
+- válida, porque a presunção de veracidade impede discutir os fatos alegados. :: A presunção é relativa e cede diante de prova em contrário.
+- inválida, porque cargo em comissão só se perde por processo administrativo. :: O cargo em comissão é de livre exoneração; não exige processo.
+= Quem não precisava motivar, mas motivou, fica preso à veracidade do que afirmou.
+Q esp | Requisitos do ato administrativo | M | Doutrina
+Sobre o mérito administrativo, é correto afirmar que ele corresponde à margem de avaliação de conveniência e oportunidade situada, nos atos discricionários, nos elementos
++ motivo e objeto. :: São os elementos que podem ter margem de escolha.
+- competência e forma. :: Competência e forma são tradicionalmente vinculadas à lei.
+- finalidade e motivo. :: O motivo pode ser discricionário, mas a finalidade é sempre vinculada.
+- objeto e competência. :: O objeto pode ser discricionário, mas a competência decorre da lei.
+= Mesmo no ato discricionário, competência, finalidade e forma são vinculadas. O juízo de mérito recai sobre o motivo e o objeto.
+Q esp | Atributos do ato administrativo | A | Doutrina
+Um município multou o dono de um terreno abandonado. Vencido o prazo sem pagamento, o fiscal quis entrar no estabelecimento do devedor e retirar mercadorias no valor da dívida. A conduta pretendida é
++ irregular, porque a cobrança forçada da multa depende, em regra, de execução judicial. :: A multa é imperativa, mas sua cobrança contra o devedor não é autoexecutória.
+- regular, porque todos os atos punitivos são dotados de autoexecutoriedade. :: O atributo depende de previsão legal ou urgência, e não alcança a cobrança de multa.
+- irregular, porque a multa administrativa não possui o atributo da imperatividade. :: A multa se impõe independentemente da concordância do infrator.
+- regular, porque a presunção de legitimidade equivale a uma decisão judicial. :: A presunção apenas inverte o ônus de provar o vício; não autoriza tomar bens.
+= É o exemplo clássico de ato sem autoexecutoriedade plena: o poder público inscreve o débito em dívida ativa e o cobra em juízo.
+Q esp | Atributos do ato administrativo | M | Doutrina
+Um morador contesta auto de infração afirmando que os fatos ali narrados não ocorreram, mas não apresenta nenhum elemento de prova. Em regra, o auto permanece válido em razão da
++ presunção de legitimidade e veracidade, que transfere ao interessado o ônus de provar o vício. :: A presunção é relativa e admite prova contrária, que não foi produzida.
+- presunção absoluta de veracidade, que torna os fatos descritos indiscutíveis. :: A presunção é relativa (juris tantum), não absoluta.
+- tipicidade, que proíbe o administrado de questionar atos previstos em lei. :: Tipicidade é a correspondência com figura legal; não impede questionamento.
+- autoexecutoriedade, que afasta o controle judicial do ato já praticado. :: Nenhum atributo afasta o controle do Judiciário (CF, art. 5º, XXXV).
+= O atributo está presente em todos os atos administrativos, mas nunca impede que o interessado prove o contrário.
+Q esp | Classificação e espécies | A | Doutrina
+Considere: (1) ato que só se aperfeiçoa com a conjugação das vontades de dois órgãos independentes, formando um ato único; (2) ato de uma autoridade cuja eficácia depende de homologação por outra, acessória. Tais atos são classificados, respectivamente, como
++ complexo e composto. :: No complexo as vontades se fundem; no composto há ato principal e acessório.
+- composto e complexo. :: A ordem está invertida em relação aos conceitos descritos.
+- simples e composto. :: O ato simples resulta da vontade de um só órgão.
+- complexo e simples. :: O segundo depende de ato acessório; por isso não é simples.
+= Palavra-chave do complexo: um só ato, vários órgãos. Do composto: dois atos, um principal e um instrumental.
+Q esp | Classificação e espécies | M | Doutrina
+Cumpridas todas as exigências da legislação urbanística, uma cidadã requereu alvará de licença para construir. O agente negou o pedido alegando que “não seria oportuno” haver mais uma obra na rua. A negativa é
++ ilegal, porque a licença é ato vinculado e os requisitos foram atendidos. :: Preenchidos os requisitos, há direito subjetivo à licença.
+- legal, porque a licença é ato discricionário e precário. :: Essas são características da autorização, não da licença.
+- legal, porque todo ato negocial depende de juízo de oportunidade. :: Há atos negociais vinculados, como a licença.
+- ilegal, porque apenas o Judiciário pode negar pedido de particular. :: A Administração pode negar quando faltarem requisitos legais.
+= Em ato vinculado não há espaço para conveniência e oportunidade.
+Q esp | Classificação e espécies | M | Doutrina
+A certidão de tempo de serviço, a portaria que distribui servidores em turnos e a interdição de um estabelecimento são, respectivamente, atos
++ enunciativo, ordinatório e punitivo. :: Certidão atesta; portaria organiza internamente; interdição sanciona.
+- normativo, enunciativo e negocial. :: Certidão não cria regra geral e interdição não atende a pedido do particular.
+- enunciativo, normativo e ordinatório. :: A portaria descrita organiza o serviço interno, e a interdição é sanção.
+- negocial, ordinatório e normativo. :: Certidão apenas declara situação existente; interdição não é regra geral.
+= Use NONEP: normativos, ordinatórios, negociais, enunciativos e punitivos.
+Q esp | Anulação, revogação e convalidação | M | Lei 9.784/1999, art. 53; Súmula 473 do STF
+A prefeitura autorizou validamente o uso de uma praça para feira mensal. Meses depois, sem qualquer ilegalidade, concluiu que o espaço seria mais útil a atividades esportivas. Para encerrar a autorização, o caminho adequado é a
++ revogação, com efeitos a partir de então. :: O ato era válido e discricionário; mudou apenas o juízo de conveniência.
+- anulação, com efeitos retroativos à data do ato. :: Anula-se ato ilegal, e o enunciado afirma que não havia ilegalidade.
+- convalidação, com correção do defeito de origem. :: Não havia defeito a corrigir, nem se pretende manter o ato.
+- revogação, que somente o Poder Judiciário pode declarar. :: A revogação cabe à própria Administração, não ao Judiciário.
+= Conveniência e oportunidade levam à revogação, que opera efeitos ex nunc.
+Q esp | Anulação, revogação e convalidação | A | Lei 9.784/1999, art. 55; doutrina
+Um chefe substituto assinou ato de rotina que cabia ao titular, sem que a lei tornasse a competência exclusiva. Não houve prejuízo a terceiros nem ao interesse público. O titular, ao retornar, pode
++ convalidar o ato, com efeitos retroativos, por ser sanável o vício. :: Vício de competência não exclusiva admite ratificação (art. 55).
+- apenas revogar o ato, pois vícios de competência nunca são corrigíveis. :: Competência não exclusiva é um dos vícios sanáveis, e revogação não trata de ilegalidade.
+- convalidar o ato, mas com efeitos somente dali em diante. :: A convalidação retroage à data do ato corrigido.
+- apenas pedir ao Judiciário que confirme o ato praticado. :: A própria Administração convalida seus atos, sem ordem judicial.
+= A convalidação preserva os efeitos já produzidos. Exige defeito sanável, ausência de lesão ao interesse público e de prejuízo a terceiros.
+Q esp | Prescrição e decadência | M | Lei 9.784/1999, art. 54
+Em entidade sujeita à Lei 9.784/1999, constatou-se que um benefício ilegal foi concedido a servidor de boa-fé há oito anos, com pagamentos mensais desde a concessão. Quanto à anulação do ato pela Administração, é correto dizer que o direito
++ decaiu, pois se passaram mais de cinco anos do primeiro pagamento. :: Art. 54, § 1º: nos efeitos patrimoniais contínuos, o prazo conta do primeiro pagamento.
+- subsiste, pois cada pagamento mensal reabre o prazo para anular. :: A lei fixa o primeiro pagamento como marco, e não cada parcela.
+- subsiste, pois atos ilegais podem ser anulados a qualquer tempo. :: A regra só é afastada se houver comprovada má-fé.
+- decaiu, pois o prazo legal para anular atos favoráveis é de dois anos. :: O prazo é de cinco anos, não de dois.
+= O art. 54 protege a segurança jurídica: cinco anos, salvo comprovada má-fé.
+Q esp | Prescrição e decadência | A | CF, art. 37, § 5º; STF, Temas 666 e 897
+Um motorista particular, por descuido, bateu em viatura municipal e causou prejuízo. Em outro caso, um agente público fraudou dolosamente pagamentos, praticando improbidade. Segundo a interpretação do STF sobre o art. 37, § 5º, da Constituição, a pretensão de ressarcimento é
++ prescritível no primeiro caso e imprescritível no segundo. :: Tema 666 (ilícito civil) e Tema 897 (improbidade dolosa).
+- imprescritível em ambos, pois o dano ao erário nunca prescreve. :: O STF afastou essa leitura ampla no Tema 666.
+- prescritível em ambos, pois a Constituição não faz ressalva. :: O § 5º contém ressalva, aplicada à improbidade dolosa.
+- imprescritível no primeiro caso e prescritível no segundo. :: A solução é exatamente a oposta.
+= A imprescritibilidade é exceção e foi restringida ao ressarcimento por ato doloso tipificado como improbidade.
+Q mat | Conjuntos numéricos | M | 
+Considere os números −5; 18/6; 0,4 e √3. A quantidade de números racionais e a quantidade de números inteiros nessa lista são, respectivamente,
++ 3 e 2. :: Racionais: −5, 18/6 e 0,4. Inteiros: −5 e 18/6 = 3.
+- 3 e 1. :: Esquece que 18/6 vale 3 e, portanto, é inteiro.
+- 4 e 2. :: Inclui √3, que é irracional.
+- 2 e 2. :: Deixa de contar 0,4 = 2/5, que é racional.
+= Simplifique antes de classificar: 18/6 = 3. A única raiz da lista, √3, tem decimal infinito sem período.
+Q mat | Conjuntos numéricos | M | 
+Assinale a afirmação verdadeira sobre os conjuntos dos números naturais (N), inteiros (Z) e racionais (Q).
++ Toda dízima periódica pertence a Q. :: Toda dízima periódica pode ser escrita como fração de inteiros.
+- Todo número racional pertence a Z. :: 1/2 é racional e não é inteiro.
+- A diferença entre dois naturais é sempre um natural. :: 3 − 8 = −5, que não é natural.
+- O inverso de um inteiro não nulo é sempre inteiro. :: O inverso de 2 é 1/2, que não é inteiro.
+= Um contraexemplo basta para derrubar cada afirmação falsa. Já 0,333... = 1/3 ilustra a verdadeira.
+Q mat | Números inteiros | M | 
+Às 4h, um termômetro marcava −6 °C. Até as 12h a temperatura subiu 15 °C e, depois, caiu 11 °C até a noite. A temperatura registrada à noite foi de
++ −2 °C. :: −6 + 15 = 9 e 9 − 11 = −2.
+- 2 °C. :: O módulo está certo, mas o sinal foi trocado: 9 − 11 é negativo.
+- −10 °C. :: Resulta de desconsiderar parte da subida ao somar os valores.
+- 20 °C. :: Resulta de somar 15 e 11 e subtrair 6, tratando a queda como alta.
+= Faça uma etapa por vez, com o sinal de cada variação: −6 + 15 = 9; 9 − 11 = −2.
+Q mat | Números inteiros | A | 
+Em uma lista de exercícios, pede-se o valor numérico da expressão x² − 3x + |x| para x = −4. O resultado correto é
++ 32. :: 16 + 12 + 4 = 32.
+- 24. :: Usa |−4| = −4, mas módulo nunca é negativo.
+- 8. :: Calcula −3 × (−4) como −12.
+- 0. :: Considera (−4)² = −16, ignorando que o quadrado é positivo.
+= Substitua com parênteses: (−4)² = 16; −3 × (−4) = +12; |−4| = 4. A soma é 32.
+Q mat | Números racionais | M | 
+Quatro patrulhas percorreram, do mesmo trajeto, as frações 3/5, 5/8, 7/12 e 0,61. A que percorreu a maior parte foi a que fez
++ 5/8 do trajeto. :: 5/8 = 0,625, o maior valor.
+- 3/5 do trajeto. :: 3/5 = 0,600.
+- 7/12 do trajeto. :: 7/12 ≈ 0,583, embora tenha o maior numerador.
+- 0,61 do trajeto. :: 0,610 é menor que 0,625.
+= Converta tudo para decimal com três casas: 0,600; 0,625; 0,583; 0,610.
+Q mat | Números racionais | A | 
+A fração irredutível equivalente à dízima 0,1666... somada a 0,333... resulta em
++ 1/2. :: 0,1666... = 1/6 e 0,333... = 1/3; a soma é 1/6 + 2/6 = 3/6.
+- 2/9. :: Resulta de somar numeradores e denominadores: (1+1)/(6+3).
+- 49/99. :: Trata a soma como se fosse uma dízima de período 49.
+- 5/9. :: Usa 2/9 como geratriz de 0,1666..., o que está incorreto.
+= Passe as dízimas para fração antes de somar. Confira: 0,1666... + 0,333... = 0,5.
+Q mat | Números racionais | A | 
+Um tanque estava com 5/6 de sua capacidade. Usou-se 2/5 do combustível existente e ainda restaram 60 litros. A capacidade total do tanque é de
++ 120 litros. :: Restaram 3/5 de 5/6 = 1/2 da capacidade; se 1/2 = 60, o total é 120.
+- 100 litros. :: É o volume que havia antes do uso (5/6 de 120), não a capacidade.
+- 150 litros. :: Resulta de dividir 60 por 2/5, usando a parte gasta.
+- 72 litros. :: Resulta de fazer 60 ÷ 5/6, ignorando o consumo.
+= Gastar 2/5 “do existente” deixa 3/5 do existente: 3/5 × 5/6 = 15/30 = 1/2.
+Q mat | Números inteiros | M | 
+A quantidade de números inteiros maiores que −4 e menores ou iguais a 7 é
++ 11. :: De −3 a 7, inclusive: 7 − (−3) + 1 = 11.
+- 12. :: Inclui o −4, que não satisfaz “maior que −4”.
+- 10. :: Exclui um dos extremos permitidos ou esquece o zero.
+- 3. :: Subtrai 4 de 7, sem considerar o sinal.
+= Os inteiros são −3, −2, −1, 0, 1, 2, 3, 4, 5, 6 e 7: três negativos, o zero e sete positivos.
+== CARDS
+esp | Quais são os cinco requisitos do ato administrativo? => Competência, finalidade, forma, motivo e objeto.
+esp | Quais requisitos são sempre vinculados? => Competência, finalidade e forma.
+esp | Onde está o mérito do ato discricionário? => No motivo e no objeto (conveniência e oportunidade).
+esp | Diferença entre motivo e motivação? => Motivo: fato e direito que justificam o ato. Motivação: a exposição escrita desses motivos.
+esp | O que diz a teoria dos motivos determinantes? => Declarado o motivo, a validade do ato depende de ele ser verdadeiro, mesmo que a motivação fosse dispensável.
+esp | O que significa PATI? => Presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade.
+esp | Ato complexo x ato composto? => Complexo: vontades de dois ou mais órgãos em um único ato. Composto: ato principal mais ato acessório.
+esp | Licença x autorização? => Licença é vinculada e, em regra, definitiva. Autorização é discricionária e precária.
+esp | Anulação: fundamento, autor e efeitos? => Ilegalidade; Administração ou Judiciário; ex tunc.
+esp | Revogação: fundamento, autor e efeitos? => Conveniência e oportunidade; só a Administração; ex nunc.
+esp | Que vícios admitem convalidação? => Competência não exclusiva e forma não essencial, sem lesão ao interesse público nem prejuízo a terceiros.
+esp | Prazo para anular ato favorável (Lei 9.784, art. 54)? => 5 anos da prática do ato, salvo comprovada má-fé. Pagamentos contínuos: conta do primeiro.
+esp | Prazo de prescrição das dívidas da Fazenda Pública? => 5 anos (Decreto 20.910/1932, art. 1º).
+esp | Qual ressarcimento ao erário é imprescritível, segundo o STF? => O fundado em ato doloso de improbidade (Tema 897).
+mat | Relação de inclusão entre N, Z e Q? => N ⊂ Z ⊂ Q.
+mat | O que define um número racional? => Poder ser escrito como a/b, com a e b inteiros e b ≠ 0.
+mat | Geratriz de 0,2727...? => 27/99 = 3/11.
+mat | Entre −3/4 e −1/2, qual é maior? => −1/2, porque está à direita na reta.
+mat | Quantos inteiros há de a até b, incluindo os extremos? => b − a + 1.
+mat | Quanto é 3/5 de 40? => 40 ÷ 5 × 3 = 24.

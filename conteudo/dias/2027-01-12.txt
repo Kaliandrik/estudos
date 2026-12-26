@@ -1,0 +1,313 @@
+== BLOCO esp | Lei de Drogas II: crimes, aumentos e procedimento (arts. 31 a 64)
+fonte: lei11343 | Lei 11.343/2006, arts. 31 a 64 (com a Lei 15.358/2026)
+fonte: cf88 | Constituição, arts. 5º, XLIII, e 243
+pontos: Tráfico (art. 33); Condutas equiparadas; Induzimento e uso compartilhado; Tráfico privilegiado; Associação, financiamento e informante; Aumentos dos arts. 40 e 40-A; Flagrante, laudo e destruição; Bens
+youtube: lei de drogas artigo 33 comentado; tráfico privilegiado requisitos; associação para o tráfico artigo 35; lei de drogas artigo 40 causas de aumento
+---
+## Tráfico de drogas (art. 33)
+São **18 verbos**, entre eles importar, produzir, adquirir, vender, oferecer, **ter em depósito, transportar, trazer consigo, guardar**, ministrar, **entregar a consumo ou fornecer**, **ainda que gratuitamente**. Pena: reclusão de **5 a 15 anos** e 500 a 1.500 dias-multa.
+> [importante] Não é preciso **vender** nem ter **lucro**. Quem guarda droga para o traficante responde por tráfico. Praticar vários verbos no mesmo contexto gera **um só** crime.
+**Mesma pena** (§ 1º):
+1. **Matéria-prima, insumo** ou produto químico destinado à preparação.
+2. **Semear, cultivar ou colher** plantas que sejam matéria-prima.
+3. **Usar local ou bem**, ou **consentir** que outro use, para o tráfico.
+4. Vender ou entregar droga a **agente policial disfarçado**, havendo **elementos razoáveis de conduta criminal preexistente** (Lei 13.964/2019).
+> [caso] O dono de um bar permite, sem receber nada, que um conhecido venda drogas no local. Responde nas penas do tráfico: art. 33, § 1º, III.
+### Figuras menos graves
+| Conduta | Requisitos | Pena |
+| **Induzir, instigar ou auxiliar** ao uso (§ 2º) | Sem fornecer a droga | Detenção, 1 a 3 anos |
+| **Uso compartilhado** (§ 3º) | **Eventual** + **sem lucro** + pessoa de seu **relacionamento** + consumo **conjunto** | Detenção, 6 meses a 1 ano |
+> [pegadinha] No uso compartilhado, os **quatro** requisitos são **cumulativos**. Se oferecer a desconhecido, com frequência ou por lucro, é **tráfico** do caput.
+O STF (ADI 4274) decidiu que o § 2º **não** impede manifestações e debates públicos pela mudança da lei, como marchas.
+? Um rapaz oferece um cigarro de maconha à namorada, uma vez, para fumarem juntos, sem cobrar. Há tráfico?
+! Não do caput. É o § 3º: eventual, sem lucro, pessoa de seu relacionamento e consumo conjunto.
+### Tráfico privilegiado (§ 4º)
+Redução de **1/6 a 2/3**, se o agente for: **primário**, de **bons antecedentes**, **não se dedicar** a atividades criminosas **e não integrar** organização criminosa. São requisitos **cumulativos**.
+- **Não é hediondo** (STF, HC 118.533; Lei de Execução Penal, art. 112, § 5º).
+- Pode haver **penas restritivas de direitos**: o STF afastou a vedação (HC 97.256).
+## Outros crimes
+| Artigo | Crime | Pena (reclusão) | Ponto-chave |
+| **34** | Maquinário e objetos para fabricar | 3 a 10 | Destinado a produzir ou transformar |
+| **35** | **Associação** para o tráfico | 3 a 10 | **Duas ou mais** pessoas |
+| **36** | **Financiar ou custear** | **8 a 20** | A **maior** pena da lei |
+| **37** | **Informante** | 2 a 6 | Colabora com grupo ou associação |
+| **38** | Prescrever ou ministrar **culposamente** | Detenção, 6 meses a 2 anos | Único crime **culposo** |
+| **39** | Conduzir **embarcação ou aeronave** após uso | Detenção, 6 meses a 3 anos | Exige dano **potencial** |
+> [compare] **Associação para o tráfico**: **2 ou mais** pessoas. **Associação criminosa** (CP, art. 288): **3 ou mais**. O texto do art. 35 diz “reiteradamente **ou não**”, mas os tribunais exigem **estabilidade e permanência** do vínculo: a reunião ocasional é concurso de pessoas.
+> [pegadinha] Dirigir **carro** sob efeito de drogas não é art. 39: é crime do **Código de Trânsito** (art. 306).
+## Aumento de 1/6 a 2/3 (art. 40)
+Vale para os arts. **33 a 37**:
+1. **Transnacionalidade**.
+2. Agente que se vale de **função pública** ou de missão de educação, poder familiar, guarda ou vigilância.
+3. Nas **dependências ou imediações** de presídios, **escolas**, hospitais, entidades, locais de espetáculo, unidades policiais, **transporte público** etc.
+4. **Violência, grave ameaça, arma de fogo** ou intimidação.
+5. Entre **estados** ou com o DF.
+6. Envolver ou visar **criança, adolescente** ou pessoa com entendimento diminuído.
+7. **Financiar ou custear** o crime.
+> [caso] Um guarda municipal vende drogas durante o serviço, perto de uma escola. Incidem hipóteses dos incisos II e III. O juiz fixa a fração com fundamento concreto; não é soma automática.
+> [atualizacao] A **Lei 15.358/2026** criou o **art. 40-A**: penas dos arts. 33 a 37 **em dobro** se o crime for praticado por integrante de **organização criminosa ultraviolenta, grupo paramilitar ou milícia privada**, no contexto dessa atuação. Se houver **arma de fogo**, aplica-se ainda o **concurso material** (soma de penas).
+? Qual a diferença entre o art. 40 e o art. 40-A?
+! O 40 aumenta de **1/6 a 2/3** por circunstâncias do crime. O 40-A aplica a pena **em dobro**, por vínculo com grupo ultraviolento, paramilitar ou milícia.
+**Colaboração voluntária** (art. 41): quem ajuda a identificar coautores e a recuperar produto do crime tem a pena reduzida de **1/3 a 2/3**.
+Na pena-base, **preponderam** a **natureza** e a **quantidade** da droga, a personalidade e a conduta social (art. 42).
+## Tratamento processual
+- O art. 44 diz que esses crimes são **inafiançáveis** e vedaria a **liberdade provisória** e as penas restritivas. O STF considerou inconstitucionais a vedação **automática** da liberdade provisória (HC 104.339) e da conversão em restritivas (HC 97.256). O juiz decide no caso concreto.
+- A Constituição mantém o tráfico **inafiançável** e insuscetível de **graça ou anistia** (art. 5º, XLIII). É **equiparado a hediondo**.
+### Flagrante e prova
+| Etapa | Regra |
+| Comunicação ao juiz | **Imediata**; vista ao MP em 24 horas |
+| **Laudo de constatação** | Basta para o flagrante; perito oficial ou, na falta, **pessoa idônea** |
+| **Laudo definitivo** | Em regra, necessário para condenar |
+| Destruição, com flagrante | Juiz certifica o laudo em 10 dias; delegado destrói em **15 dias**, com MP e autoridade sanitária |
+| Destruição, sem flagrante | Incineração em até **30 dias** da apreensão |
+| **Inquérito** | **30 dias** preso; **90 dias** solto; o juiz pode **duplicar** |
+> [caso] O guarda encontra um pacote suspeito em uma praça e um homem o reivindica. Ele preserva o local, isola o material sem abrir ou misturar, registra quem achou e onde, e apresenta tudo à **autoridade policial**. Isso mantém a **cadeia de custódia**.
+### Bens e terras
+- Plantação ilícita: o delegado a destrói **imediatamente**, com amostra para exame (art. 32). As terras são **expropriadas**, **sem indenização** (CF, art. 243), assim como as de trabalho escravo.
+- Veículos e objetos usados no tráfico, **habitualmente ou não**, são apreendidos (art. 61).
+## Resumo
+- Tráfico: 5 a 15 anos, ainda que gratuito.
+- Uso compartilhado: quatro requisitos juntos.
+- Privilegiado: quatro requisitos, 1/6 a 2/3, não hediondo.
+- Associação: 2 ou mais. Financiar: 8 a 20. Informante: 2 a 6.
+- Art. 40: 1/6 a 2/3. Art. 40-A: dobro.
+- Inquérito: 30 e 90 dias, duplicáveis.
+== BLOCO mat | Noções de lógica: proposições e conectivos
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: O que é proposição; Conectivos e tabela-verdade; Condicional; Negações; Equivalências; Quantificadores; Argumentos válidos e diagramas
+youtube: proposições lógicas concurso; tabela verdade conectivos; negação de proposições de Morgan; equivalência condicional contrapositiva; todo algum nenhum diagramas lógicos
+---
+## Proposição
+É uma **declaração** que pode ser **verdadeira (V)** ou **falsa (F)**, mas não as duas.
+| É proposição | Não é |
+| Fortaleza é capital do Ceará. | Feche a porta! (ordem) |
+| 7 é número par. (F) | Que horas são? (pergunta) |
+| Todo guarda é servidor. | x + 3 = 10 (sentença aberta) |
+## Conectivos
+| Nome | Símbolo | Leitura | Regra |
+| **Negação** | ~p | não p | Inverte o valor |
+| **Conjunção** | p ∧ q | p **e** q | V só se **as duas** V |
+| **Disjunção** | p ∨ q | p **ou** q | F só se **as duas** F |
+| **Disjunção exclusiva** | p ⊻ q | **ou** p **ou** q | V se **só uma** V |
+| **Condicional** | p → q | **se** p, **então** q | F só em **V → F** |
+| **Bicondicional** | p ↔ q | p **se e somente se** q | V se valores **iguais** |
+### Tabela-verdade
+| p | q | p ∧ q | p ∨ q | p → q | p ↔ q |
+| V | V | V | V | V | V |
+| V | F | F | V | **F** | F |
+| F | V | F | V | V | F |
+| F | F | F | F | V | V |
+Número de linhas: **2^{n}**, em que n é a quantidade de proposições simples. Três proposições: 8 linhas.
+> [importante] A condicional é uma **promessa**. “Se chover, levo guarda-chuva.” Só é quebrada se **chover** e eu **não** levar. Se não chover, nada foi violado.
+? “Se 2 é ímpar, então 5 é par.” V ou F?
+! F → F = **V**. O começo falso torna a condicional verdadeira.
+### Condição suficiente e necessária
+Em p → q: p é **suficiente** para q; q é **necessária** para p.
+> [exemplo] “Se é guarda municipal, então é agente público.” Ser guarda é suficiente para ser agente público. Ser agente público é necessário para ser guarda, mas não basta.
+## Negações: troque com cuidado
+| Afirmação | Negação |
+| p **e** q | ~p **ou** ~q |
+| p **ou** q | ~p **e** ~q |
+| **Se** p, **então** q | p **e** ~q |
+| **Todo** A é B | **Algum** A **não** é B |
+| **Algum** A é B | **Nenhum** A é B |
+| **Nenhum** A é B | **Algum** A é B |
+> [passo] Negue “O guarda fez a ronda e registrou o fato”.
+> Negue cada parte: não fez; não registrou.
+> Troque **e** por **ou**: “O guarda **não** fez a ronda **ou não** registrou o fato”.
+> [pegadinha] A negação da condicional **não começa com “se”**. “Se chove, a rua alaga” → “Chove **e** a rua **não** alaga”.
+> [pegadinha] A negação de “todo” não é “nenhum”. Para desmentir “todos os guardas chegaram”, basta **um** que não chegou.
+? Negue “Nenhum servidor faltou”.
+! “**Algum** servidor faltou” (pelo menos um).
+## Equivalências
+Dizem o **mesmo** com outras palavras. As duas da condicional:
+1. **Contrapositiva**: p → q equivale a **~q → ~p** (inverte **e** nega).
+2. **Regra do “ou”** (nega a primeira, mantém a segunda): p → q equivale a **~p ∨ q**.
+> [exemplo] “Se estudo, então passo.”
+> Contrapositiva: “Se **não passo**, então **não estudo**.”
+> Com OU: “**Não estudo ou passo**.”
+> [pegadinha] “Se não estudo, então não passo” **não** é equivalente (só negou). “Se passo, então estudo” também não (só inverteu).
+## Argumentos
+Um argumento é **válido** quando a conclusão **decorre obrigatoriamente** das premissas.
+| Forma | Exemplo | Válido? |
+| p → q; p; logo q | Se chove, alaga. Choveu. Alagou. | Sim |
+| p → q; **~q**; logo **~p** | Não alagou. Não choveu. | Sim |
+| p → q; **q**; logo p | Alagou. Choveu. | **Não**: pode ter outra causa |
+| p → q; **~p**; logo ~q | Não choveu. Não alagou. | **Não** |
+> [passo] Problema em cadeia: “Se Ana vai, Beto vai. Se Beto vai, Caio fica. Caio não ficou.”
+> Caio não ficou → Beto não foi.
+> Beto não foi → **Ana não foi**.
+Comece pela informação **certa** e volte pela contrapositiva.
+### Todo, algum, nenhum: diagramas
+- **Todo A é B**: o círculo A fica **dentro** de B. Não garante que todo B seja A.
+- **Algum A é B**: os círculos têm **interseção**.
+- **Nenhum A é B**: círculos **separados**.
+> [exemplo] “Todo guarda é servidor. Algum servidor é médico.” Pode-se concluir que algum guarda é médico? **Não.** O servidor médico pode não ser guarda.
+? “Todo guarda é servidor. João não é servidor.” O que se conclui?
+! **João não é guarda**: quem está fora do círculo maior está fora do menor.
+## Resumo
+- E: as duas V. OU: basta uma. Se-então: F só em V → F.
+- Negar E vira OU, e vice-versa. Negar “se p, então q”: p e não q.
+- Todo ↔ algum não. Nenhum ↔ algum.
+- Contrapositiva: inverte e nega.
+- Afirmar a consequência não prova a causa.
+== QUESTOES
+Q esp | Tráfico e figuras do art. 33 | M | Lei 11.343/2006, art. 33
+Um homem guardou em casa, a pedido de um amigo e sem receber nada, droga que seria distribuída a terceiros, sabendo do conteúdo e do destino. Sua conduta
++ configura tráfico, pois guardar droga nessas condições é punível ainda que gratuitamente. :: “Guardar” é verbo do art. 33.
+- é atípica, pois ele não vendeu nem recebeu vantagem. :: O tipo dispensa venda e lucro.
+- configura porte para consumo pessoal, pois não houve venda. :: A droga se destinava a terceiros.
+- configura uso compartilhado, por se tratar de favor a um amigo. :: Faltam os requisitos do § 3º, como o consumo conjunto.
+= O art. 33 tem muitos verbos; qualquer deles basta.
+Q esp | Tráfico e figuras do art. 33 | A | Lei 11.343/2006, art. 33, § 3º
+Configura a forma menos grave do art. 33, § 3º, a conduta de quem
++ oferece droga, eventualmente e sem lucro, à amiga, para juntos a consumirem. :: Reúne os quatro requisitos.
+- oferece droga gratuitamente a desconhecidos em uma festa. :: Falta o relacionamento.
+- vende droga a preço de custo a colegas próximos. :: A venda leva ao caput.
+- entrega droga ao irmão para que ele a consuma sozinho. :: Falta a finalidade de consumo conjunto.
+= Eventual + sem lucro + pessoa do relacionamento + consumo conjunto.
+Q esp | Tráfico e figuras do art. 33 | A | Lei 11.343/2006, art. 33, § 4º
+A redução de pena do chamado tráfico privilegiado exige que o agente
++ seja primário, tenha bons antecedentes, não se dedique ao crime nem integre organização criminosa. :: Os quatro requisitos são cumulativos.
+- seja primário ou tenha bons antecedentes, bastando um dos dois requisitos. :: Não são alternativos.
+- confesse o fato, colabore com a investigação e devolva o lucro obtido. :: Essa não é a exigência do § 4º.
+- tenha vendido apenas uma vez, em pequena quantidade, a pessoa maior de idade. :: Não são esses os requisitos legais.
+= Redução de 1/6 a 2/3. Essa modalidade não é equiparada a crime hediondo.
+Q esp | Tráfico e figuras do art. 33 | M | Lei 11.343/2006, art. 33, § 1º, III
+A proprietária de um imóvel consentiu, sem cobrar, que ele fosse utilizado para o tráfico. Segundo a Lei de Drogas, ela
++ incorre nas mesmas penas do tráfico. :: É a conduta equiparada do inciso III.
+- responde só na esfera civil. :: A conduta é crime.
+- não responde, pois não recebeu dinheiro. :: A lei diz “ainda que gratuitamente”.
+- responde por induzimento ao uso. :: O tipo do § 2º é outro.
+= Usar o próprio local ou consentir que outro o use para o tráfico: mesma pena.
+Q esp | Outros crimes e aumentos | M | Lei 11.343/2006, art. 35
+Para a configuração da associação para o tráfico, a lei exige a participação de, no mínimo,
++ duas pessoas. :: “Associarem-se duas ou mais pessoas.”
+- três pessoas. :: É o número da associação criminosa do Código Penal.
+- quatro pessoas. :: É o número da organização criminosa da Lei 12.850/2013.
+- cinco pessoas. :: Não corresponde a nenhum desses tipos.
+= A jurisprudência exige vínculo estável e permanente.
+Q esp | Outros crimes e aumentos | M | Lei 11.343/2006, art. 36
+A maior pena privativa de liberdade cominada entre os crimes da Lei de Drogas é a de quem
++ financia ou custeia o tráfico. :: Reclusão de 8 a 20 anos.
+- pratica o tráfico do caput do art. 33. :: Reclusão de 5 a 15 anos.
+- se associa para o tráfico. :: Reclusão de 3 a 10 anos.
+- colabora como informante. :: Reclusão de 2 a 6 anos.
+= Sem considerar as causas de aumento, o financiador recebe a pena mais alta.
+Q esp | Outros crimes e aumentos | A | Lei 11.343/2006, art. 40, III
+Um homem vendeu drogas na calçada em frente a uma escola municipal. Além do crime de tráfico, incide
++ aumento de 1/6 a 2/3, por ser nas imediações de estabelecimento de ensino. :: É o inciso III do art. 40.
+- aumento de metade, desde que haja alunos comprando. :: A fração está errada, e o inciso não exige compra por alunos.
+- a pena em dobro, por atingir área escolar. :: O dobro está no art. 40-A, em hipótese diferente.
+- nenhum aumento, pois a venda ocorreu fora do prédio. :: O inciso abrange as imediações.
+= Dependências ou imediações: a proximidade já é suficiente.
+Q esp | Outros crimes e aumentos | A | Lei 11.343/2006, art. 40-A (Lei 15.358/2026)
+As penas dos arts. 33 a 37 da Lei de Drogas serão aplicadas em dobro quando o crime for praticado por integrante de
++ milícia privada, no contexto de sua atuação. :: É uma das hipóteses do art. 40-A.
+- torcida organizada, em dia de jogo. :: Não consta do dispositivo.
+- família com antecedentes criminais. :: Parentesco não é critério legal.
+- qualquer órgão público, em horário de serviço. :: A função pública é aumento do art. 40, II.
+= Também: organização criminosa ultraviolenta e grupo paramilitar.
+Q esp | Outros crimes e aumentos | A | Lei 11.343/2006, art. 40, II
+Um servidor, encarregado da guarda de drogas apreendidas, aproveitou-se da função para desviá-las e vendê-las. Quanto à Lei de Drogas, incide causa de aumento
++ de 1/6 a 2/3, por prevalecer-se da função pública. :: É a hipótese do inciso II do art. 40.
+- de 1/3, prevista para todo servidor efetivo. :: Não é essa a fração nem a condição.
+- em dobro, por ser servidor público. :: O art. 40-A não trata dessa condição.
+- inexistente, pois o cargo só interessa na esfera disciplinar. :: O uso da função agrava a resposta penal.
+= Exige-se que o agente se valha da função, e não apenas que tenha o cargo.
+Q esp | Procedimento | M | Lei 11.343/2006, art. 50, § 1º
+Para a lavratura do auto de prisão em flagrante por tráfico, é suficiente
++ laudo de constatação firmado por perito oficial ou, na falta, por pessoa idônea. :: É o texto do § 1º do art. 50.
+- declaração verbal do agente que efetuou a prisão. :: A lei exige laudo de constatação.
+- laudo definitivo assinado por dois peritos. :: O definitivo é produzido depois.
+- confissão assinada pelo preso. :: Não substitui o laudo.
+= O laudo de constatação prova, de início, a natureza e a quantidade da substância.
+Q esp | Procedimento | M | Lei 11.343/2006, art. 51
+No tráfico, o inquérito policial será concluído, se o indiciado estiver preso e se estiver solto, respectivamente, em
++ 30 e 90 dias. :: São os prazos do art. 51.
+- 10 e 30 dias. :: São os prazos gerais do Código de Processo Penal.
+- 15 e 45 dias. :: Não correspondem à Lei de Drogas.
+- 90 e 30 dias. :: A ordem está invertida.
+= O juiz pode duplicar os prazos, a pedido justificado, ouvido o Ministério Público.
+Q esp | Procedimento | A | Constituição, art. 243; Lei 11.343/2006, art. 32, § 4º
+As propriedades em que forem localizadas culturas ilegais de plantas psicotrópicas serão
++ expropriadas, sem indenização ao proprietário. :: É a regra do art. 243 da Constituição.
+- desapropriadas, com prévia e justa indenização. :: Não há indenização nesse caso.
+- leiloadas, com devolução de metade do valor. :: Não existe essa previsão.
+- interditadas por cinco anos e devolvidas. :: A medida é a perda da propriedade.
+= A regra constitucional também alcança a exploração de trabalho escravo.
+Q mat | Proposições e conectivos | M | 
+Considere p verdadeira e q falsa. É verdadeira a proposição
++ p ∨ q. :: Na disjunção, basta uma verdadeira.
+- p ∧ q. :: A conjunção exige as duas verdadeiras.
+- p → q. :: V → F é falsa.
+- p ↔ q. :: Os valores são diferentes.
+= Consulte a linha V F da tabela-verdade: só a disjunção é verdadeira nela.
+Q mat | Proposições e conectivos | A | 
+A proposição “Se o alarme tocar, então a equipe sairá” só será falsa se
++ o alarme tocar e a equipe não sair. :: É o único caso V → F.
+- o alarme não tocar e a equipe sair. :: F → V é verdadeira.
+- o alarme não tocar e a equipe não sair. :: F → F é verdadeira.
+- o alarme tocar e a equipe sair. :: V → V é verdadeira.
+= A promessa só é quebrada quando a condição ocorre e o resultado não.
+Q mat | Negação e equivalência | M | 
+A negação de “O portão está aberto e a luz está acesa” é
++ O portão não está aberto ou a luz não está acesa. :: Nega cada parte e troca “e” por “ou”.
+- O portão não está aberto e a luz não está acesa. :: Falta trocar o conectivo.
+- O portão está aberto ou a luz está acesa. :: Falta negar as partes.
+- Se o portão está aberto, a luz está acesa. :: Não é a negação da conjunção.
+= Pela lei de De Morgan, negar “p e q” resulta em “não p ou não q”.
+Q mat | Negação e equivalência | A | 
+A negação de “Se há denúncia, então há vistoria” é
++ Há denúncia e não há vistoria. :: Mantém a primeira, troca por “e” e nega a segunda.
+- Se não há denúncia, então não há vistoria. :: A negação de condicional não é outra condicional.
+- Não há denúncia e não há vistoria. :: A primeira parte não deve ser negada.
+- Se há vistoria, então há denúncia. :: É a recíproca, não a negação.
+= A negação de “se p, então q” é “p e não q”: ocorre a condição, mas não o resultado.
+Q mat | Negação e equivalência | A | 
+É logicamente equivalente a “Se o guarda está de serviço, então usa colete”:
++ Se não usa colete, então o guarda não está de serviço. :: É a contrapositiva: inverte e nega.
+- Se usa colete, então o guarda está de serviço. :: É a recíproca, que não equivale.
+- Se não está de serviço, então não usa colete. :: Apenas nega as partes, sem inverter.
+- O guarda está de serviço e não usa colete. :: É a negação da frase.
+= Outra equivalente: “Não está de serviço ou usa colete”.
+Q mat | Quantificadores e argumentos | M | 
+A negação de “Todos os postos foram vistoriados” é
++ Algum posto não foi vistoriado. :: Um único posto já desmente a frase.
+- Nenhum posto foi vistoriado. :: Vai além do necessário; não é a negação.
+- Algum posto foi vistoriado. :: É compatível com a afirmação original.
+- Todos os postos não foram vistoriados. :: Equivale a “nenhum”.
+= Para desmentir “todo A é B”, basta existir um A que não seja B.
+Q mat | Quantificadores e argumentos | A | 
+Se Lia trabalha, então Marcos folga. Se Marcos folga, então Nina viaja. Sabe-se que Nina não viajou. Logo,
++ Lia não trabalha. :: Nina não viaja → Marcos não folga → Lia não trabalha.
+- Marcos folga. :: Contraria a segunda condicional com “Nina não viajou”.
+- Lia trabalha. :: Levaria a “Nina viaja”, o que é falso.
+- nada se pode concluir sobre Lia. :: A contrapositiva permite a conclusão.
+= Volte a cadeia negando cada consequência.
+Q mat | Quantificadores e argumentos | A | 
+Sabe-se que todo fiscal é servidor e que algum servidor é músico. É correto concluir que
++ é possível que nenhum fiscal seja músico. :: O servidor músico pode não ser fiscal.
+- algum fiscal é músico. :: Não decorre das premissas.
+- todo servidor é fiscal. :: Inverte a primeira premissa.
+- nenhum músico é fiscal. :: Também não decorre; é apenas possível.
+= Desenhe os conjuntos: a interseção “servidor e músico” pode ficar fora de “fiscal”.
+== CARDS
+esp | Pena do tráfico (art. 33, caput)? => Reclusão, 5 a 15 anos, e 500 a 1.500 dias-multa.
+esp | Tráfico exige lucro? => Não. Vale “ainda que gratuitamente”.
+esp | Requisitos do uso compartilhado (§ 3º)? => Eventual, sem lucro, pessoa do relacionamento e consumo conjunto.
+esp | Requisitos do tráfico privilegiado? => Primário, bons antecedentes, não se dedicar ao crime e não integrar organização criminosa.
+esp | Redução do tráfico privilegiado? => De 1/6 a 2/3. Não é hediondo.
+esp | Associação para o tráfico x associação criminosa? => 2 ou mais; 3 ou mais.
+esp | Penas de financiar e de ser informante? => 8 a 20 anos; 2 a 6 anos.
+esp | Único crime culposo da Lei de Drogas? => Prescrever ou ministrar culposamente (art. 38).
+esp | Art. 40 x art. 40-A? => 1/6 a 2/3 por circunstâncias; dobro para organização ultraviolenta, paramilitar ou milícia.
+esp | Prazos do inquérito na Lei de Drogas? => 30 dias preso, 90 solto; duplicáveis pelo juiz.
+esp | Quem pode firmar o laudo de constatação? => Perito oficial ou, na falta, pessoa idônea.
+esp | Terra com plantação ilícita? => Expropriação sem indenização (CF, art. 243).
+mat | Quando a condicional é falsa? => Só em V → F.
+mat | Negação de “p e q”? => Não p ou não q.
+mat | Negação de “se p, então q”? => p e não q.
+mat | Contrapositiva de p → q? => ~q → ~p.
+mat | Negação de “todo A é B”? => Algum A não é B.
+mat | “Alagou, logo choveu” é válido? => Não. Afirmar a consequência não prova a causa.

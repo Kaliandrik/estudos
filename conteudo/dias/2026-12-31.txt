@@ -1,0 +1,293 @@
+== BLOCO esp | CP, arts. 312 a 327: crimes de funcionário público
+fonte: cp | Código Penal, arts. 312 a 327 (texto vigente)
+pontos: Conceito penal de funcionário público; Peculato: cinco formas; Concussão e corrupção passiva; Prevaricação e condescendência; Advocacia administrativa; Violência arbitrária e abandono; Sigilo funcional
+youtube: crimes contra a administração pública peculato concussão corrupção passiva; prevaricação e corrupção passiva privilegiada; peculato culposo reparação do dano; conceito de funcionário público artigo 327
+---
+Estes são os crimes que **você**, como servidor, pode cometer. A chave de quase toda questão está no **verbo** e no **motivo**.
+## Quem é funcionário público (art. 327)
+Para fins penais: quem, **embora transitoriamente ou sem remuneração**, exerce **cargo, emprego ou função pública**. São exemplos o jurado, o mesário e o estagiário de órgão público.
+**Equiparados** (§ 1º): quem atua em entidade **paraestatal** e quem trabalha para empresa **contratada ou conveniada** para executar **atividade típica** da Administração.
+**Aumento de 1/3** (§ 2º): ocupantes de cargo em comissão ou de função de direção ou assessoramento.
+> [importante] São crimes **próprios**: exigem a qualidade de funcionário. O **particular que ajuda**, conhecendo essa condição, também responde, porque a circunstância é **elementar** (art. 30).
+## Peculato (312 e 313)
+| Forma | Conduta | Exemplo |
+| **Apropriação** (312, 1ª parte) | Tem a **posse em razão do cargo** e se apropria | Guarda fica com dinheiro apreendido sob sua custódia |
+| **Desvio** (312, 2ª parte) | Tem a posse e dá destino diverso em proveito próprio ou alheio | Usa verba recebida para favorecer amigo |
+| **Furto** (§ 1º) | **Não tem a posse**, mas subtrai valendo-se da **facilidade** do cargo | Servidor usa o crachá para entrar e levar um projetor |
+| **Culposo** (§ 2º) | Por descuido, facilita crime de **outrem** | Esquece o depósito aberto, e levam as armas |
+| **Mediante erro de outrem** (313) | Recebe **por erro** no exercício do cargo e se apropria | Cidadão paga duas vezes, e ele guarda a segunda quantia |
+Penas: apropriação, desvio e furto, reclusão de **2 a 12 anos**, e multa; culposo, detenção de **3 meses a 1 ano**; por erro, reclusão de 1 a 4 anos, e multa.
+O bem pode ser **público ou particular**, desde que esteja sob a guarda da Administração.
+> [pegadinha] **Só no peculato culposo**: reparar o dano **antes** da sentença irrecorrível **extingue** a punibilidade; **depois**, reduz a pena pela **metade**. No peculato **doloso**, a reparação não extingue.
+? Um servidor leva para casa, sem intenção de devolver, um notebook particular de um cidadão, esquecido no balcão e guardado por ele na repartição. É peculato mesmo sendo bem particular?
+! Sim. O art. 312 inclui bem **público ou particular** de que tenha a posse em razão do cargo.
+### Sistemas de informação
+- **313-A**: funcionário **autorizado** insere dado falso ou altera dado correto, **com fim de vantagem ou dano**. Reclusão, 2 a 12 anos, e multa.
+- **313-B**: funcionário **modifica o sistema ou programa** sem autorização. Detenção, 3 meses a 2 anos, e multa.
+> [compare] 313-A atinge os **dados** (conteúdo). 313-B atinge o **sistema** (programa).
+**314**: extraviar, sonegar ou inutilizar documento de que tem a guarda. **315**: aplicar verba pública em fim **público diverso** do previsto em lei; não há proveito pessoal.
+## O quarteto que a banca troca
+| Crime | Verbo ou motivo | Pena |
+| **Concussão** (316) | **Exigir** vantagem indevida em razão da função | Reclusão, 2 a 12 anos, e multa |
+| **Corrupção passiva** (317) | **Solicitar, receber ou aceitar promessa** | Reclusão, 2 a 12 anos, e multa |
+| **Corrupção passiva privilegiada** (317, § 2º) | Cede a **pedido ou influência** de outrem, sem vantagem | Detenção, 3 meses a 1 ano, ou multa |
+| **Prevaricação** (319) | **Interesse ou sentimento pessoal** | Detenção, 3 meses a 1 ano, e multa |
+> [exemplo] Quatro guardas deixam de lavrar uma autuação:
+> (1) porque **exigiu** R$ 200: concussão.
+> (2) porque **pediu** um lanche em troca: corrupção passiva.
+> (3) porque o vereador **telefonou pedindo**: corrupção passiva privilegiada.
+> (4) porque o infrator é seu **amigo**: prevaricação.
+Concussão e corrupção passiva podem ocorrer **fora da função ou antes de assumi-la**, desde que **em razão dela**. São crimes **formais**: a concussão se consuma com a **exigência**; o recebimento é exaurimento.
+> [pegadinha] O particular que **paga por exigência** (concussão) é **vítima**. Quem **oferece ou promete** (333) pratica corrupção **ativa**. Pode haver passiva sem ativa: o agente solicita, e o cidadão recusa.
+**Excesso de exação** (316, § 1º): exigir **tributo** que sabe ou deveria saber indevido ou, quando devido, cobrar por meio **vexatório ou gravoso** não autorizado. Reclusão, 3 a 8 anos, e multa.
+**Facilitação de contrabando ou descaminho** (318): reclusão, 3 a 8 anos, e multa.
+## Omissões e favorecimentos
+- **Prevaricação imprópria** (319-A): diretor ou agente deixa de **impedir o acesso do preso a celular** ou rádio. Não exige motivo pessoal.
+- **Condescendência criminosa** (320): por **indulgência**, deixa de responsabilizar **subordinado** ou, sem competência, não comunica. Detenção, 15 dias a 1 mês, ou multa.
+- **Advocacia administrativa** (321): **patrocinar interesse privado** perante a Administração, valendo-se do cargo. Não é preciso ser advogado. Se o interesse for **ilegítimo**, pena maior.
+> [compare] Chefe não pune o subordinado **por pena dele**: condescendência. **Por amizade ou vingança**, para satisfazer sentimento pessoal: prevaricação. A palavra que decide é **indulgência** (tolerância, clemência).
+## Violência, abandono e sigilo
+- **Violência arbitrária** (322): violência no exercício da função ou a pretexto dela. Detenção, 6 meses a 3 anos, **além** da pena da violência.
+- **Abandono de função** (323): fora dos casos legais. Mais grave com **prejuízo público** e em **faixa de fronteira**.
+- **Exercício antecipado ou prolongado** (324): entrar antes de cumprir as exigências legais ou continuar **depois de saber oficialmente** que foi exonerado, removido, substituído ou suspenso.
+- **Violação de sigilo funcional** (325): revelar fato que deva ficar em segredo e de que tem ciência **em razão do cargo**. Inclui **emprestar senha**. Detenção, 6 meses a 2 anos, ou multa; com dano, reclusão de 2 a 6 anos, e multa.
+- **Sigilo de proposta** (326): hoje, em licitações, aplica-se o tipo específico do **art. 337-J**, incluído pela Lei 14.133/2021.
+> [caso] Uma guarda empresta sua senha do sistema de videomonitoramento a um amigo jornalista. Mesmo sem receber nada, responde pelo art. 325, § 1º, I.
+? Qual a diferença entre receber R$ 100 “de presente” para liberar um veículo e liberá-lo por medo de desagradar o deputado que pediu?
+! No primeiro caso há vantagem: **corrupção passiva**. No segundo, cede a pedido ou influência, sem vantagem: forma **privilegiada** (§ 2º).
+## Resumo
+- Funcionário público penal: mesmo temporário ou sem salário.
+- Peculato-furto: sem posse, com a facilidade do cargo.
+- Reparação extingue só o peculato culposo, antes da sentença irrecorrível.
+- Exigir = concussão. Solicitar ou receber = corrupção passiva. Pedido de outrem = privilegiada. Sentimento pessoal = prevaricação. Indulgência = condescendência.
+- Emprestar senha é crime.
+== BLOCO port | Variação linguística, tratamento e norma culta
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+fonte: https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica | Manual de Redação da Presidência da República
+pontos: Tipos de variação; Norma-padrão, norma culta e adequação; Formal x informal; Preconceito linguístico; Formas de tratamento; Propriedade lexical e parônimos
+youtube: variação linguística histórica regional social situacional; pronomes de tratamento redação oficial decreto 9758; parônimos e homônimos concurso; onde aonde mau mal porque
+---
+## Toda língua varia
+Ninguém fala igual em todas as situações. A variação é natural e tem causas:
+| Tipo | Causa | Exemplo |
+| **Histórica** (diacrônica) | Tempo | “Vossa mercê” → “você” |
+| **Regional** (diatópica) | Lugar | macaxeira, aipim, mandioca |
+| **Social** (diastrática) | Grupo, idade, profissão, escolaridade | gíria de jovens; jargão policial |
+| **Situacional** (diafásica) | Contexto, grau de formalidade | “Cadê o cara?” x “Onde está o suspeito?” |
+Quanto ao meio (**diamésica**), fala e escrita diferem: a fala é planejada na hora e conta com gestos; a escrita permite revisão. **Fala não é sinônimo de informal**: uma palestra pode ser formal, e um bilhete, informal.
+> [compare] **Gíria** é linguagem de grupo ou época, em geral informal. **Jargão** é vocabulário **técnico** de profissão: “QTH”, “petição inicial”. Fora do grupo, os dois podem impedir a compreensão.
+### Norma-padrão, norma culta e adequação
+**Norma-padrão** é o modelo ideal descrito pela gramática normativa. **Norma culta** é o uso real de falantes escolarizados em situações monitoradas. Muitas provas tratam as duas como próximas.
+O critério moderno não é “certo ou errado” em qualquer lugar, mas **adequado ou inadequado** à situação. Desprezar alguém por seu modo de falar é **preconceito linguístico**. Isso não elimina a exigência de norma culta em ofício, relatório e prova.
+> [pegadinha] A alternativa que diz “a variedade popular é inferior” ou “deve ser corrigida sempre” costuma estar errada. A que diz “cada variedade é adequada a certos contextos” costuma estar certa. E a que diz “por isso, qualquer registro serve em documento oficial” também está errada.
+> [texto] *— Ô, meu rei, tá ligado que a rua ali fechou?*
+> *— Bom dia. A Rua São José encontra-se interditada. Utilize a via lateral.*
+As duas frases informam o mesmo. Na primeira há marcas **regionais** (“meu rei”) e **informais** (“tá ligado”). A segunda é **formal**, própria de uma orientação oficial.
+? Trocar “a gente vai” por “nós vamos” em um relatório é mudança de quê?
+! De **registro**: da informalidade para a formalidade. O sentido se mantém. “A gente **vamos**” é que foge à concordância da norma culta.
+## Marcas de formalidade
+| Informal | Formal |
+| tá, pra, cê | está, para, você ou senhor |
+| ter (existir): “tem gente” | haver: “há pessoas” |
+| “me empresta” no início | “empreste-me” |
+| gírias, diminutivos afetivos | vocabulário preciso |
+| “aí”, “né”, “tipo” | conectivos: então, portanto |
+## Formas de tratamento
+Pronomes de tratamento levam verbo e possessivos na **3ª pessoa**: “Vossa Excelência **enviou seu** parecer”, nunca “vosso”.
+- **Vossa**: ao falar **com** a pessoa. **Sua**: ao falar **dela**.
+- O adjetivo concorda com o **sexo** da pessoa: “Vossa Excelência está **cansada**” (mulher).
+| Forma | Destinatário tradicional |
+| Vossa Excelência | Altas autoridades: chefes de Poder, juízes, parlamentares |
+| Vossa Senhoria | Demais autoridades e tratamento formal em geral |
+| Vossa Magnificência | Reitores |
+| Vossa Santidade | Papa |
+| Vossa Eminência | Cardeais |
+> [atualizacao] Na administração **federal**, o Decreto 9.758/2019 determinou o uso de “**senhor/senhora**” na comunicação entre agentes públicos e vedou formas como “Vossa Excelência”, “doutor” e “ilustríssimo”. A regra não se aplica automaticamente a municípios e tem exceções. Observe se o enunciado cita o decreto ou a tradição gramatical.
+## Propriedade lexical: a palavra exata
+| Par | Diferença |
+| **mal** / **mau** | contrário de bem / contrário de bom |
+| **onde** / **aonde** | lugar fixo / movimento (ir **a**) |
+| **há** / **a** | passado (“há dois dias”) / futuro ou distância (“daqui **a** dois dias”) |
+| **mas** / **mais** | porém / quantidade |
+| **descriminar** / **discriminar** | tirar o caráter de crime / distinguir, segregar |
+| **mandado** / **mandato** | ordem judicial / tempo de representação política |
+| **infligir** / **infringir** | aplicar pena / violar norma |
+| **ratificar** / **retificar** | confirmar / corrigir |
+| **flagrante** / **fragrante** | evidente, no ato / perfumado |
+| **eminente** / **iminente** | ilustre / prestes a ocorrer |
+| **ao encontro de** / **de encontro a** | a favor / contra |
+| **seção** / **sessão** / **cessão** | setor / reunião / ato de ceder |
+> [caso] No relatório: “O condutor **infringiu** a norma, e o juiz **infligiu**-lhe multa”. Trocar os verbos muda o sentido e compromete o documento.
+### Os quatro porquês
+- **Por que**: pergunta, ou “por qual motivo”, “pelo qual”.
+- **Por quê**: no **fim** da frase.
+- **Porque**: resposta, causa, explicação.
+- **Porquê**: substantivo, com artigo: “o **porquê** da demora”.
+? Complete: “Não sei ........ ele saiu, mas deve haver um .........”
+! “Não sei **por que** ele saiu, mas deve haver um **porquê**.”
+## Resumo
+- Variação: histórica, regional, social, situacional.
+- Critério: adequação à situação; preconceito linguístico não se justifica.
+- Tratamento: verbo e possessivo na 3ª pessoa; Vossa (com quem) e Sua (de quem).
+- Mandado = ordem; mandato = representação. Infringir = violar; infligir = aplicar.
+- Porquê com acento e junto é substantivo.
+== QUESTOES
+Q esp | Peculato e conceito de funcionário | M | CP, art. 312, § 1º
+Um servidor administrativo, sem a guarda de bens, usou o acesso que o crachá lhe dava para entrar no depósito e subtrair rádios da corporação. O crime é de
++ peculato-furto. :: Não tinha a posse, mas se valeu da facilidade do cargo.
+- peculato-apropriação. :: Essa forma exige posse do bem em razão do cargo.
+- peculato culposo. :: A conduta foi intencional.
+- furto simples comum. :: A facilidade proporcionada pela condição de funcionário especializa o crime.
+= Tem a posse? Apropriação ou desvio. Não tem, mas usa o cargo? Peculato-furto.
+Q esp | Peculato e conceito de funcionário | A | CP, art. 312, §§ 2º e 3º
+Por descuido, um guarda deixou destrancado o armário de equipamentos, e um terceiro furtou dois coletes. O guarda ressarciu o valor integral antes da sentença irrecorrível. Quanto ao peculato culposo, a reparação
++ extingue a punibilidade. :: É o efeito do § 3º quando a reparação precede a sentença irrecorrível.
+- reduz a pena pela metade. :: Esse efeito ocorre se a reparação for posterior à sentença irrecorrível.
+- não produz efeito penal. :: O § 3º prevê efeitos expressos.
+- converte o crime em infração administrativa. :: A lei fala em extinção da punibilidade, e não em conversão.
+= Antes: extingue. Depois: metade. E isso vale somente para a forma culposa.
+Q esp | Peculato e conceito de funcionário | M | CP, art. 327
+Para efeitos penais, considera-se funcionário público
++ o cidadão convocado como mesário em eleição. :: Exerce função pública transitória e sem remuneração.
+- apenas o servidor efetivo e estável. :: A lei não exige efetividade nem estabilidade.
+- apenas quem recebe dos cofres públicos. :: A remuneração é dispensável.
+- o empresário que paga tributos ao Município. :: Pagar tributo não é exercer função pública.
+= O art. 327 adota conceito amplo: transitório e sem remuneração também contam.
+Q esp | Concussão, corrupção e prevaricação | M | CP, art. 316
+Ao flagrar uma obra irregular, um agente disse ao proprietário: “Ou você me dá R$ 500, ou embargo tudo agora”. O proprietário recusou-se a pagar. O agente cometeu
++ concussão consumada, pois exigiu a vantagem. :: O crime se consuma com a exigência, independentemente do pagamento.
+- concussão tentada, pois não recebeu o valor. :: O recebimento é mero exaurimento.
+- corrupção passiva, pois pediu a vantagem. :: Houve exigência, e não simples solicitação.
+- prevaricação, pois agiu por interesse pessoal. :: A exigência de vantagem indevida configura crime específico.
+= Exigir é impor, com intimidação; solicitar é apenas pedir (art. 317).
+Q esp | Concussão, corrupção e prevaricação | A | CP, art. 317, § 2º
+Atendendo a telefonema de um influente empresário, e sem receber ou esperar vantagem, um servidor deixou de lavrar auto de infração que deveria lavrar. A conduta configura
++ corrupção passiva privilegiada. :: Cedeu a pedido ou influência de outrem, com infração de dever funcional.
+- prevaricação. :: Exige satisfazer interesse ou sentimento pessoal, e não o pedido alheio.
+- concussão. :: Nada foi exigido pelo servidor.
+- advocacia administrativa. :: Ele não patrocinou interesse privado perante a Administração; omitiu ato próprio.
+= Compare os motivos: pedido de outrem (317, § 2º) e sentimento próprio (319).
+Q esp | Concussão, corrupção e prevaricação | M | CP, art. 319
+Por antiga inimizade com o requerente, um servidor retardou indevidamente a expedição de uma certidão. Praticou
++ prevaricação. :: Retardou ato de ofício para satisfazer sentimento pessoal.
+- condescendência criminosa. :: Refere-se à falta de responsabilização de subordinado por indulgência.
+- corrupção passiva. :: Não houve vantagem, promessa ou pedido.
+- abandono de função. :: O servidor não abandonou o cargo.
+= Amizade, ódio, vingança e vaidade são sentimentos pessoais.
+Q esp | Concussão, corrupção e prevaricação | A | CP, arts. 317 e 333
+Um guarda solicitou R$ 100 para não registrar uma infração. A motorista recusou e o denunciou. É correto afirmar que
++ há corrupção passiva consumada, sem corrupção ativa. :: O pedido basta para consumar o crime do agente, e a motorista nada ofereceu.
+- há corrupção passiva tentada, por falta de pagamento. :: Solicitar já consuma o crime.
+- há corrupção ativa da motorista, por ter ouvido a proposta. :: Ela não ofereceu nem prometeu vantagem.
+- não há crime, pois a vantagem não foi entregue. :: A entrega não é necessária.
+= Corrupção passiva e ativa são crimes autônomos; um pode existir sem o outro.
+Q esp | Outros crimes funcionais | M | CP, art. 320
+Por pena do subordinado, que atravessava problemas familiares, um chefe competente deixou de instaurar o procedimento por infração praticada no cargo. O chefe praticou
++ condescendência criminosa. :: Agiu por indulgência em relação a subordinado.
+- prevaricação. :: O móvel narrado é a indulgência, que tem tipo específico.
+- concussão. :: Não houve exigência de vantagem.
+- violência arbitrária. :: Não houve violência.
+= Indulgência + subordinado + infração no exercício do cargo = art. 320.
+Q esp | Outros crimes funcionais | M | CP, art. 321
+Valendo-se do cargo, uma servidora passou a pressionar colegas de outro setor para acelerar o processo particular de um amigo comerciante. O crime é o de
++ advocacia administrativa. :: Patrocinou interesse privado perante a Administração, usando a condição de funcionária.
+- tráfico de influência. :: Exige vantagem a pretexto de influir em ato de funcionário.
+- exercício ilegal da advocacia. :: O tipo penal não se refere à profissão de advogado.
+- usurpação de função pública. :: Ela não exerceu função que não lhe pertencia.
+= O interesse pode até ser legítimo; se for ilegítimo, a pena é maior.
+Q esp | Outros crimes funcionais | A | CP, art. 325, § 1º, I
+Uma servidora emprestou sua senha de acesso ao banco de dados sigiloso do órgão a uma pessoa não autorizada, sem receber nada por isso. A conduta é
++ crime de violação de sigilo funcional. :: O § 1º, I, inclui o fornecimento e o empréstimo de senha.
+- fato atípico, pois não houve vantagem econômica. :: O tipo não exige vantagem.
+- crime de peculato, pois a senha é bem público. :: Não houve apropriação, desvio ou subtração de bem.
+- crime de inserção de dados falsos em sistema. :: Não se narra inserção ou alteração de dados.
+= Se resultar dano à Administração ou a outrem, a pena sobe para reclusão de 2 a 6 anos.
+Q esp | Outros crimes funcionais | A | CP, art. 324
+Mesmo depois de comunicado oficialmente de sua exoneração, um ex-chefe continuou a assinar autorizações, sem permissão. A conduta corresponde a
++ exercício funcional ilegalmente prolongado. :: Continuou no exercício após saber oficialmente da exoneração.
+- usurpação de função pública praticada por particular. :: O caso tem tipo próprio, ligado a quem foi exonerado e continua.
+- abandono de função. :: Ele fez o contrário: permaneceu.
+- desobediência. :: O tipo específico do art. 324 prevalece.
+= A ciência oficial é indispensável: sem ela, não há esse crime.
+Q esp | Outros crimes funcionais | A | CP, arts. 313-A e 313-B
+Um operador autorizado do sistema de multas excluiu registros corretos para beneficiar um conhecido. Em relação aos crimes contra sistemas de informação, a conduta corresponde ao art.
++ 313-A, pois atingiu dados com o fim de obter vantagem para outrem. :: O tipo inclui excluir indevidamente dados corretos.
+- 313-B, pois alterou o programa de informática. :: Não houve modificação do sistema, mas dos dados.
+- 154-A, pois invadiu dispositivo alheio. :: Era operador autorizado do sistema.
+- 315, pois deu destino diverso a verba pública. :: Não se trata de aplicação de verba.
+= Dados: 313-A (mais grave). Programa ou sistema: 313-B.
+Q port | Variação linguística | M | 
+Em “Lá no sítio chamam de jerimum o que aqui na cidade grande, no Sul, chamam de abóbora”, evidencia-se variação predominantemente
++ regional. :: A diferença de vocabulário decorre do lugar.
+- histórica. :: Não se comparam épocas diferentes da língua.
+- situacional. :: O fator não é o grau de formalidade.
+- técnica. :: Não há jargão profissional.
+= Jerimum e abóbora nomeiam a mesma coisa em regiões diferentes: variação diatópica.
+Q port | Variação linguística | M | 
+Um guarda usa gírias com os amigos e linguagem formal ao redigir um relatório. O comportamento demonstra
++ adequação do registro a cada situação comunicativa. :: O falante competente ajusta a linguagem ao contexto.
+- domínio insuficiente da norma culta. :: Ele a emprega quando é exigida.
+- erro, pois a gíria deve ser evitada em qualquer contexto. :: A gíria pode ser adequada na conversa informal.
+- variação histórica, pela mudança da língua no tempo. :: As duas formas são usadas na mesma época.
+= Trata-se de variação situacional, ou diafásica.
+Q port | Variação linguística | A | 
+Sobre a relação entre variedades linguísticas e norma culta, é correto afirmar que
++ as variedades são legítimas, embora certos contextos exijam a norma culta. :: Respeito à variação e adequação caminham juntos.
+- a variedade popular é incapaz de expressar ideias complexas. :: É uma visão preconceituosa, sem fundamento linguístico.
+- a norma culta deve ser usada em toda interação, inclusive familiar. :: O registro depende da situação.
+- por serem legítimas, todas servem igualmente a documentos oficiais. :: A comunicação oficial exige norma culta e impessoalidade.
+= Desconfie de alternativas absolutas nas duas direções.
+Q port | Tratamento e norma culta | M | 
+Assinale a frase redigida de acordo com a norma culta.
++ Vossa Excelência enviou seu parecer no prazo. :: Verbo e possessivo na terceira pessoa.
+- Vossa Excelência enviastes vosso parecer no prazo. :: Usa a segunda pessoa do plural.
+- Vossa Excelência enviou vosso parecer no prazo. :: O possessivo deve ser “seu”.
+- Sua Excelência, pode entrar na sala agora. :: Para falar com a autoridade, usa-se “Vossa”.
+= O pronome tem “Vossa”, mas a concordância é de terceira pessoa.
+Q port | Tratamento e norma culta | M | 
+A forma adequada para referir-se a uma autoridade ausente, em conversa com outra pessoa, está em:
++ Sua Excelência, o prefeito, chegará às nove horas. :: “Sua” é usado ao falar da autoridade.
+- Vossa Excelência, o prefeito, chegará às nove horas. :: “Vossa” se dirige à própria autoridade.
+- Vossa Excelência chegareis às nove horas. :: Erra a forma e a pessoa verbal.
+- Sua Excelência, o prefeito, chegarão às nove horas. :: O verbo deve ficar no singular.
+= Com quem falo: Vossa. De quem falo: Sua.
+Q port | Propriedade lexical | A | 
+Complete: “O juiz expediu o ........ de busca, e o réu, que havia ........ a lei, aguardou a decisão; havia risco ........ de fuga.” As palavras adequadas são, na ordem,
++ mandado, infringido, iminente. :: Ordem judicial; violado; prestes a ocorrer.
+- mandato, infligido, eminente. :: Mandato é representação; infligir é aplicar; eminente é ilustre.
+- mandado, infligido, iminente. :: “Infligido” significa aplicado, e não violado.
+- mandato, infringido, eminente. :: Mandato e eminente não cabem no contexto.
+= Associe: mandado manda; quem infringe rompe a norma; iminente está por vir.
+Q port | Propriedade lexical | M | 
+Há emprego correto das expressões destacadas pelo sentido em:
++ A proposta veio ao encontro do que pedíamos, e por isso a aprovamos. :: “Ao encontro de” significa a favor, em conformidade.
+- A proposta veio de encontro ao que pedíamos, e por isso a aprovamos. :: “De encontro a” significa contra; contradiz a aprovação.
+- Ele não sabe aonde está o documento. :: “Estar” não indica movimento; o correto é “onde”.
+- Saiu a dois dias e voltará daqui há uma semana. :: Passado pede “há”; futuro pede “a”.
+= Teste: se aprovamos, a proposta nos favoreceu, isto é, veio ao encontro.
+Q port | Propriedade lexical | M | 
+Assinale a alternativa que completa corretamente: “........ ele se atrasou? Ninguém entendeu o ........ da demora, mas acredita-se que foi ........ choveu.”
++ Por que, porquê, porque. :: Pergunta; substantivo com artigo; causa.
+- Porque, por quê, por que. :: A pergunta pede forma separada, e o artigo pede o substantivo.
+- Por que, por quê, porque. :: Depois do artigo “o”, usa-se “porquê”.
+- Por quê, porquê, por que. :: O acento em “por quê” cabe no fim da frase.
+= Artigo antes? Porquê. Causa? Porque. Pergunta no início? Por que.
+== CARDS
+esp | Quem é funcionário público para o CP? => Quem exerce cargo, emprego ou função pública, mesmo transitoriamente ou sem remuneração.
+esp | Peculato-apropriação x peculato-furto? => Apropriação: tem a posse em razão do cargo. Furto: não tem a posse, mas usa a facilidade do cargo.
+esp | Reparação do dano no peculato culposo? => Antes da sentença irrecorrível: extingue a punibilidade. Depois: reduz a pena à metade.
+esp | Concussão: verbo? => Exigir vantagem indevida em razão da função.
+esp | Corrupção passiva: verbos? => Solicitar, receber ou aceitar promessa.
+esp | Corrupção passiva privilegiada x prevaricação? => Privilegiada: cede a pedido ou influência de outrem. Prevaricação: interesse ou sentimento pessoal.
+esp | O que caracteriza a condescendência criminosa? => Indulgência com subordinado que cometeu infração no cargo.
+esp | Advocacia administrativa? => Patrocinar interesse privado perante a Administração, valendo-se do cargo.
+esp | Excesso de exação? => Exigir tributo indevido ou cobrar o devido por meio vexatório ou gravoso não autorizado.
+esp | 313-A x 313-B? => 313-A: dados falsos ou alterados, com fim de vantagem ou dano. 313-B: modificar o sistema sem autorização.
+esp | Emprestar senha de sistema público é crime? => Sim, violação de sigilo funcional (art. 325, § 1º, I).
+esp | Aumento do art. 327, § 2º? => Um terço para ocupante de cargo em comissão ou função de direção ou assessoramento.
+port | Quatro tipos de variação? => Histórica (tempo), regional (lugar), social (grupo) e situacional (contexto).
+port | Mandado x mandato? => Mandado: ordem judicial. Mandato: representação ou tempo de cargo eletivo.
+port | Infringir x infligir? => Infringir: violar norma. Infligir: aplicar pena.
+port | Ao encontro de x de encontro a? => A favor; contra.
+port | Porquê (junto, com acento)? => Substantivo, geralmente com artigo: “o porquê”.
+port | Vossa x Sua Excelência? => Vossa: falando com a pessoa. Sua: falando dela.

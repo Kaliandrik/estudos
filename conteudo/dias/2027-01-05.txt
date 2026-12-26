@@ -1,0 +1,287 @@
+== BLOCO esp | Estatuto do Desarmamento II: crimes e disposições finais (arts. 14 a 37)
+fonte: lei10826 | Lei 10.826/2003, arts. 14 a 37 (com a Lei 15.358/2026)
+fonte: https://portal.stf.jus.br/ | STF, ADI 3112 (pesquise pelo número do processo no portal)
+pontos: Porte ilegal (14); Disparo (15); Arma de uso restrito e proibido (16); Comércio ilegal e tráfico internacional (17 e 18); Aumentos de pena (19 a 21-A); Apreensão, réplicas e entrega voluntária; Banco Nacional de Perfis Balísticos
+youtube: crimes do estatuto do desarmamento artigos 14 a 18; arma com numeração raspada artigo 16; porte ilegal e disparo de arma de fogo; comércio ilegal e tráfico internacional de arma
+---
+Os crimes sobem em gravidade: posse (12) → porte e disparo (14 e 15) → uso restrito e equiparados (16) → comércio (17) → tráfico internacional (18). Fixe a **escada de penas**.
+| Artigo | Crime | Pena |
+| 12 | Posse irregular, uso permitido | Detenção, 1 a 3 |
+| 13 | Omissão de cautela | Detenção, 1 a 2 |
+| **14** | Porte ilegal, uso permitido | Reclusão, **2 a 4** |
+| **15** | Disparo | Reclusão, **2 a 4** |
+| **16** | Uso **restrito** e equiparados | Reclusão, **3 a 6** |
+| **16, § 2º** | Uso **proibido** | Reclusão, **4 a 12** |
+| **17** | Comércio ilegal | Reclusão, **6 a 12** |
+| **18** | Tráfico internacional | Reclusão, **8 a 16** |
+Todos têm multa, com uma peculiaridade: o § 2º do art. 16 só menciona a reclusão.
+## Porte ilegal (art. 14)
+Vários verbos: portar, deter, adquirir, fornecer, receber, **transportar**, ceder (**ainda que grátis**), **emprestar**, ocultar etc. Objeto: arma, **acessório ou munição** de uso permitido.
+- É crime de **perigo abstrato**: não exige risco concreto. Para o STJ, a arma **desmuniciada** e a **munição isolada** também configuram o crime, em regra; em casos muito excepcionais, há decisões que admitem insignificância para ínfima munição sem arma.
+- Arma **totalmente inapta** a disparar, comprovada por perícia: afasta-se o crime pela ausência de potencial.
+- Vários verbos no mesmo contexto: **um só crime**.
+## Disparo (art. 15)
+Disparar ou acionar munição em **lugar habitado ou adjacências**, em **via pública** ou em direção a ela, **desde que não tenha como finalidade outro crime**. É tipo **subsidiário**: se atira para matar, responde por homicídio, consumado ou tentado.
+> [caso] Na virada do ano, um homem atira para o alto em praça. Não fere ninguém. É **disparo de arma de fogo**. A “comemoração” não justifica.
+> [importante] O texto diz que o porte (14) e o disparo (15) são **inafiançáveis**, e o art. 21 veda a **liberdade provisória** nos arts. 16 a 18. O STF, na **ADI 3112**, declarou esses pontos **inconstitucionais**. Se o enunciado perguntar segundo o STF, cabe fiança ou liberdade provisória, conforme o caso.
+## Uso restrito e condutas equiparadas (art. 16)
+O caput reúne **posse e porte** de arma, acessório ou munição de uso **restrito**. Aqui **não importa** se a arma estava em casa ou na rua.
+O § 1º pune com a **mesma pena**, ainda que a arma seja de uso **permitido**:
+1. **Suprimir ou alterar** marca, numeração ou sinal.
+2. **Modificar** arma para torná-la equivalente a proibida ou restrita, ou para induzir autoridade, perito ou juiz a erro.
+3. Possuir, fabricar ou empregar **artefato explosivo ou incendiário**.
+4. Portar, possuir, adquirir, transportar ou fornecer arma com numeração **raspada, suprimida ou adulterada**.
+5. **Vender, entregar ou fornecer** arma, acessório, munição ou explosivo a **criança ou adolescente**.
+6. Produzir, **recarregar ou reciclar** munição ou explosivo sem autorização.
+> [pegadinha] Revólver calibre 38 (uso permitido) com numeração **raspada**, guardado em casa: **não** é art. 12. É **art. 16, § 1º, IV**. A numeração raspada “puxa” o crime para cima.
+**Uso proibido** (§ 2º): armas dissimuladas em objetos inofensivos, por exemplo. A posse ou o porte de arma de uso **proibido** é crime **hediondo** (Lei 8.072/1990), assim como o comércio ilegal e o tráfico internacional de armas.
+? Um homem entrega, de graça, uma caixa de munição a um adolescente de 15 anos. Qual artigo se aplica?
+! Art. **16, § 1º, V**. “Ainda que gratuitamente” está no texto, e a munição é objeto do tipo.
+## Comércio e tráfico (arts. 17 e 18)
+- **Comércio ilegal** (17): no exercício de **atividade comercial ou industrial**, inclusive clandestina ou em **residência**.
+- **Tráfico internacional** (18): importar, exportar ou favorecer entrada ou saída do território nacional **sem autorização**.
+- Nos dois, responde também quem vende ou entrega a **agente policial disfarçado**, se houver **elementos probatórios razoáveis de conduta criminal preexistente**.
+> [compare] Vender **uma** arma a um vizinho, sem habitualidade comercial: pode ser art. 14 (ceder, fornecer). Manter um “ponto” de venda: art. 17. Trazer do exterior: art. 18.
+## Aumentos de pena
+| Artigo | Aplica-se a | Aumento | Motivo |
+| **19** | 17 e 18 | **Metade** | Arma, acessório ou munição de uso **proibido ou restrito** |
+| **20** | 14 a 18 | **Metade** | Praticado por **integrante** dos órgãos e empresas dos arts. 6º, 7º e 8º, ou **reincidente específico** |
+| **21-A** | 12, 14 e 16 | **2/3** | Ligação com **tráfico de drogas** |
+> [atualizacao] O **art. 21-A** foi incluído pela **Lei 15.358/2026**: aumento de **dois terços** nos crimes dos arts. 12, 14 e 16 se houver concurso com crime da Lei de Drogas, ligação direta com o comércio de entorpecentes ou uso da arma para assegurá-lo.
+> [caso] Um guarda municipal, sem autorização, empresta sua arma particular a um primo. Além do crime do art. 14, incide o aumento de **metade** do art. 20, por integrar instituição do art. 6º.
+## Disposições gerais e finais
+- **Art. 23**: a classificação de armas (proibidas, restritas, permitidas, obsoletas) vem de **ato do chefe do Executivo federal**, por proposta do Comando do Exército.
+- **Art. 25**: armas apreendidas, após laudo e juntada, quando não interessarem mais à persecução, vão ao **Comando do Exército** em até **48 horas**, por decisão do juiz, para **destruição ou doação** a órgãos de segurança ou às Forças Armadas.
+- **Art. 26**: vedados fabricação, venda, comércio e importação de **brinquedos, réplicas e simulacros** que se confundam com armas, salvo instrução, adestramento ou coleção autorizada.
+- **Art. 28**: menor de **25 anos** não pode adquirir arma, com ressalvas.
+- **Arts. 31 e 32**: entrega **voluntária** à PF, com recibo e indenização; presume-se a **boa-fé** e extingue-se a punibilidade de eventual **posse irregular**.
+- **Art. 33**: multa de R$ 100 mil a R$ 300 mil à transportadora que facilite transporte irregular ou à empresa que faça publicidade estimulando uso indiscriminado.
+- **Art. 34**: eventos **fechados** com mais de **1.000** pessoas devem impedir a entrada de armados.
+- **Art. 34-A**: **Banco Nacional de Perfis Balísticos**, gerido pela unidade oficial de perícia criminal. Dados **sigilosos**; é vedada a comercialização.
+- **Art. 35**: a proibição do comércio de armas dependia do **referendo de outubro de 2005**. Foi **rejeitada**; por isso o comércio continua permitido, com controle.
+? Quem, espontaneamente, leva à Polícia Federal um revólver sem registro responde por posse irregular?
+! Não, nos termos do art. 32: presume-se a boa-fé e fica **extinta a punibilidade** da eventual posse irregular.
+## Resumo
+- 14 e 15: 2 a 4. 16: 3 a 6. Proibida: 4 a 12. 17: 6 a 12. 18: 8 a 16.
+- Numeração raspada: art. 16, mesmo em casa e com arma permitida.
+- Disparo é subsidiário.
+- ADI 3112 afastou a inafiançabilidade e a vedação à liberdade provisória.
+- Aumento: metade (integrante, reincidente, uso restrito no comércio); 2/3 com tráfico de drogas.
+- Apreendidas: Exército, em até 48 horas, por ordem do juiz.
+== BLOCO mat | Porcentagem
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Porcentagem como fração e decimal; Cálculo mental; Aumentos e descontos por fator; Variações sucessivas; Encontrar o valor inicial; Variação percentual e pontos percentuais
+youtube: porcentagem concurso aumentos e descontos sucessivos; fator multiplicativo porcentagem; valor original antes do desconto; pontos percentuais diferença
+---
+**Por cento** quer dizer “a cada cem”. 35% = 35/100 = 0,35. Tudo se resolve com três perguntas: **quanto é a parte, qual é a taxa ou qual é o total?**
+## Formas equivalentes
+| % | Fração | Decimal |
+| 10% | 1/10 | 0,10 |
+| 12,5% | 1/8 | 0,125 |
+| 20% | 1/5 | 0,20 |
+| 25% | 1/4 | 0,25 |
+| 50% | 1/2 | 0,50 |
+| 75% | 3/4 | 0,75 |
+### Cálculo rápido
+- **10%**: ande uma casa. 10% de 340 = 34.
+- **1%**: ande duas. 1% de 340 = 3,40.
+- Monte o resto: 17% de 340 = 34 + 17 (5%) + 6,80 (2%) = **57,80**.
+- Troca útil: 8% de 50 = 50% de 8 = 4.
+## As três perguntas
+> [exemplo] **Parte**: 30% de 250 = 0,30 × 250 = 75.
+> [exemplo] **Taxa**: 18 em 72 = 18/72 = 0,25 = 25%.
+> [exemplo] **Total**: 45 são 15% de quanto? 45 ÷ 0,15 = 300.
+Dica: quem vem depois de “**de**” é o total, a base de 100%.
+? De 160 candidatos, 104 foram aprovados na primeira fase. Qual o percentual de **reprovados**?
+! 160 − 104 = 56. 56/160 = 0,35 = **35%**. Leia sempre o que se pede.
+## Fator de multiplicação
+- **Aumento** de 15%: × **1,15**.
+- **Desconto** de 15%: × **0,85**.
+O valor final sai em uma conta. R$ 240 com 15% de desconto: 240 × 0,85 = R$ 204.
+### Sucessivos: multiplique os fatores
+> [passo] Um preço de R$ 200 sobe 20% e depois cai 20%.
+> 200 × 1,20 = 240; 240 × 0,80 = 192.
+> Fator total: 1,2 × 0,8 = 0,96 → queda de **4%**.
+> [pegadinha] Aumentar e diminuir a mesma porcentagem **não** volta ao início, porque a segunda taxa incide sobre outra base. E dois descontos de 10% somam **19%**, não 20%: 0,9 × 0,9 = 0,81.
+## Achar o valor inicial
+> [exemplo] Após 20% de desconto, um item custa R$ 96. 96 é 80% do original: 96 ÷ 0,80 = **R$ 120**.
+O erro comum é somar 20% de 96 (R$ 115,20). O desconto foi calculado sobre o preço **original**.
+? Depois de um reajuste de 5%, o salário ficou em R$ 2.625. Qual era?
+! 2.625 ÷ 1,05 = **R$ 2.500**.
+## Variação percentual
+Variação = (final − inicial) ÷ **inicial**.
+> [exemplo] As ocorrências caíram de 80 para 60: −20/80 = **−25%**. Se depois voltaram de 60 para 80: 20/60 ≈ **+33,3%**.
+**Pontos percentuais**: se uma taxa passa de 20% para 25%, subiu **5 pontos percentuais**, mas **25%** em termos relativos (5/20).
+## Porcentagem de porcentagem
+60% dos guardas são homens, e 25% deles têm curso superior: 0,60 × 0,25 = 0,15 = **15%** do total.
+> [exemplo] Em um grupo de 40 pessoas, 30% são mulheres. Entram mais 10 mulheres. Novo percentual: 12 + 10 = 22 em 50 = **44%**. Refaça a conta com a nova base.
+## Lucro sobre custo ou sobre venda
+Custo de R$ 80, venda por R$ 100: lucro de 20. Sobre o **custo**, 25%; sobre a **venda**, 20%. Leia a base pedida.
+? Um produto comprado por R$ 50 foi vendido com lucro de 30% sobre o custo. Por quanto?
+! 50 × 1,30 = **R$ 65**.
+## Resumo
+- Parte = taxa × total; total = parte ÷ taxa.
+- Aumento: 1 + i. Desconto: 1 − i.
+- Sucessivos: multiplique os fatores, não some as taxas.
+- Valor inicial: divida pelo fator.
+- Variação usa o valor inicial como base.
+- Ponto percentual não é porcentagem relativa.
+== QUESTOES
+Q esp | Porte, disparo e posse | M | Lei 10.826/2003, art. 14
+Um homem, sem autorização, transportava no porta-malas, desmuniciado, um revólver de uso permitido com numeração íntegra. Segundo a jurisprudência predominante do STJ, a conduta
++ configura porte ilegal, crime de perigo abstrato. :: Transportar é verbo do art. 14, e a falta de munição não afasta o crime, em regra.
+- é atípica, pois arma sem munição não oferece perigo. :: A jurisprudência dispensa prova de perigo concreto.
+- configura posse irregular, pois a arma estava guardada. :: O veículo em circulação não é residência nem local de trabalho de titular.
+- configura crime do art. 16, por estar oculta. :: A arma é de uso permitido e tem numeração íntegra.
+= O art. 14 pune transportar arma de uso permitido sem autorização. Pena: reclusão, de 2 a 4 anos, e multa.
+Q esp | Porte, disparo e posse | A | Lei 10.826/2003, art. 15; CP, art. 121
+Durante briga, um homem disparou contra o rival, com intenção de matá-lo, em via pública. Errou o alvo. Em relação ao crime do art. 15 do Estatuto do Desarmamento, é correto afirmar que
++ não se aplica, pois o disparo visava à prática de outro crime. :: O art. 15 é subsidiário; há tentativa de homicídio.
+- se aplica, pois o disparo ocorreu em via pública. :: O próprio tipo exclui o disparo com finalidade de outro crime.
+- se aplica em concurso com lesão corporal consumada. :: Não houve lesão.
+- não se aplica, pois ninguém foi ferido. :: O disparo, por si, não exige ferimento.
+= “Desde que essa conduta não tenha como finalidade a prática de outro crime.”
+Q esp | Porte, disparo e posse | A | STF, ADI 3112
+Ao julgar a ADI 3112, o Supremo Tribunal Federal considerou inconstitucional, no Estatuto do Desarmamento,
++ a proibição de fiança nos crimes dos arts. 14 e 15. :: Os parágrafos únicos desses artigos foram invalidados.
+- a exigência de registro das armas de fogo. :: O registro obrigatório permanece válido.
+- a idade mínima de 25 anos para aquisição. :: O STF manteve essa exigência.
+- a criminalização do comércio ilegal de armas. :: O art. 17 permanece em vigor.
+= Também caiu o art. 21, que vedava liberdade provisória nos arts. 16, 17 e 18.
+Q esp | Uso restrito e equiparados | M | Lei 10.826/2003, art. 16, § 1º, IV
+Em busca autorizada judicialmente, encontrou-se na residência de um homem uma pistola de uso permitido com a numeração raspada. A conduta amolda-se
++ ao art. 16, pela numeração suprimida. :: O § 1º, IV, equipara a conduta à arma de uso restrito.
+- ao art. 12, por estar no interior da residência. :: A numeração raspada afasta o tipo mais leve.
+- ao art. 14, por ser arma de uso permitido. :: Além de estar em casa, há tipo específico no art. 16.
+- ao art. 13, por falta de cautela com a arma. :: Nenhum menor ou pessoa com deficiência mental se apoderou dela.
+= Numeração raspada leva ao art. 16, seja a arma permitida, esteja ela em casa ou na rua. Pena: reclusão, de 3 a 6 anos, e multa.
+Q esp | Uso restrito e equiparados | A | Lei 10.826/2003, art. 16, § 1º, V
+Um comerciante entregou, sem cobrar, munição de uso permitido a um jovem de 16 anos. Ele responde
++ pelo art. 16, pois forneceu munição a adolescente. :: O tipo inclui o fornecimento gratuito a criança ou adolescente.
+- pelo art. 13, pois faltou com a cautela. :: Houve entrega intencional, e não descuido.
+- pelo art. 17, pois é comerciante. :: Não houve ato de comércio de munição, mas entrega gratuita a adolescente.
+- por nenhum crime, pois a munição era de uso permitido. :: O § 1º se aplica também a itens de uso permitido.
+= Esse tipo do Estatuto é posterior e específico para arma de fogo, munição e explosivo.
+Q esp | Uso restrito e equiparados | M | Lei 10.826/2003, art. 16, § 2º
+Se as condutas do art. 16 envolverem arma de fogo de uso proibido, a pena será de reclusão, de
++ 4 a 12 anos. :: É a pena do § 2º, incluído em 2019.
+- 3 a 6 anos. :: É a pena da arma de uso restrito.
+- 6 a 12 anos. :: É a pena do comércio ilegal.
+- 8 a 16 anos. :: É a pena do tráfico internacional.
+= Permitida < restrita < proibida. A posse ou o porte da proibida é crime hediondo.
+Q esp | Comércio, tráfico e aumentos | M | Lei 10.826/2003, art. 17, § 1º
+Em casa e de forma clandestina, um homem mantinha oficina na qual montava e vendia armas habitualmente, sem autorização. O crime é de
++ comércio ilegal de arma de fogo. :: O § 1º equipara a atividade clandestina exercida em residência.
+- posse irregular de arma de fogo. :: Havia atividade comercial, e não simples guarda.
+- tráfico internacional de arma de fogo. :: Não houve entrada ou saída do território nacional.
+- omissão de cautela. :: Não se trata de descuido com menor.
+= Pena: reclusão, de 6 a 12 anos, e multa.
+Q esp | Comércio, tráfico e aumentos | A | Lei 10.826/2003, art. 20
+Um integrante de guarda municipal foi condenado por porte ilegal de arma (art. 14). Em razão dessa condição, a pena é
++ aumentada da metade. :: O art. 20, I, alcança integrantes dos órgãos do art. 6º.
+- aumentada de dois terços. :: Esse aumento é do art. 21-A, ligado a drogas.
+- aplicada em dobro. :: A lei não prevê o dobro nesse caso.
+- mantida, por ser irrelevante o cargo. :: O cargo é causa expressa de aumento.
+= Também há aumento da metade para o reincidente específico (art. 20, II).
+Q esp | Comércio, tráfico e aumentos | A | Lei 10.826/2003, art. 21-A (Lei 15.358/2026)
+Um homem mantinha, sem autorização, revólver de uso permitido para proteger o ponto em que vendia drogas. Sobre o crime de arma incide aumento de
++ dois terços. :: Art. 21-A: artefato usado para assegurar o comércio de drogas.
+- metade. :: É o aumento dos arts. 19 e 20.
+- um terço. :: Não corresponde ao art. 21-A.
+- um sexto. :: Não há essa fração nesse dispositivo.
+= O aumento do art. 21-A vale para os crimes dos arts. 12, 14 e 16.
+Q esp | Disposições gerais | M | Lei 10.826/2003, art. 25
+Armas apreendidas que não interessem mais à persecução penal serão encaminhadas pelo juiz, em até 48 horas,
++ ao Comando do Exército, para destruição ou doação. :: É o destino previsto no art. 25.
+- à Polícia Federal, para leilão. :: A lei não prevê leilão no art. 25.
+- à prefeitura, para uso da guarda local. :: A doação segue procedimento próprio, com parecer do Exército.
+- ao antigo proprietário, em qualquer hipótese. :: Não há devolução automática.
+= Destinatários possíveis da doação: órgãos de segurança pública e Forças Armadas.
+Q esp | Disposições gerais | M | Lei 10.826/2003, art. 34
+A obrigação de evitar o ingresso de pessoas armadas em evento realizado em local fechado aplica-se aos promotores quando a aglomeração for superior a
++ 1.000 pessoas. :: É o número do art. 34.
+- 500 pessoas. :: A lei fixa número maior.
+- 5.000 pessoas. :: A obrigação começa bem antes.
+- 10.000 pessoas. :: Não é o limite legal.
+= Ressalvam-se os eventos garantidos pelo art. 5º, VI, da Constituição (cultos religiosos).
+Q esp | Disposições gerais | A | Lei 10.826/2003, art. 26
+Uma loja passou a vender ao público réplicas de pistola que se confundem com armas verdadeiras. Segundo o Estatuto, a venda é
++ vedada, salvo destinação a instrução, adestramento ou coleção autorizada. :: É a regra do art. 26 e de seu parágrafo único.
+- livre, pois réplicas não disparam. :: A vedação existe pela possibilidade de confusão.
+- livre para maiores de 25 anos. :: A idade do comprador não afasta a vedação.
+- vedada em qualquer hipótese, sem exceção. :: A lei traz exceções sob condições do Exército.
+= O simulacro não é arma de fogo para o aumento do roubo, mas sua venda comum é proibida.
+Q mat | Porcentagem básica | M | 
+Em uma operação com 240 veículos vistoriados, 15% apresentaram irregularidade. O número de veículos regulares foi de
++ 204. :: 85% de 240 = 204.
+- 36. :: É o número de veículos irregulares.
+- 225. :: Subtrai 15 unidades em vez de 15%.
+- 216. :: Corresponde a 90% do total.
+= A pergunta é sobre os regulares: 240 − 36 = 204.
+Q mat | Porcentagem básica | M | 
+Em um concurso, 42 dos 280 inscritos faltaram à prova. A taxa de faltosos foi de
++ 15%. :: 42 ÷ 280 = 0,15.
+- 42%. :: Confunde a quantidade com a porcentagem.
+- 85%. :: É a taxa de presentes.
+- 6,7%. :: Inverte a razão e desloca a vírgula: 280 ÷ 42 ≈ 6,67.
+= Taxa = parte ÷ total. A parte são os faltosos; o total, os inscritos.
+Q mat | Aumentos e descontos | M | 
+Uma jaqueta de R$ 180,00 teve desconto de 35%. O novo preço é
++ R$ 117,00. :: 180 × 0,65 = 117.
+- R$ 63,00. :: É o valor do desconto.
+- R$ 145,00. :: Subtrai R$ 35,00 em vez de 35%.
+- R$ 126,00. :: Aplica desconto de 30%.
+= Use o fator do que se paga: 100% − 35% = 65%, ou seja, 180 × 0,65.
+Q mat | Aumentos e descontos | A | 
+Um serviço teve aumento de 25% e, meses depois, desconto de 20% sobre o novo valor. Em relação ao preço inicial, o preço final
++ ficou igual. :: 1,25 × 0,80 = 1,00.
+- aumentou 5%. :: Soma e subtrai taxas de bases diferentes.
+- diminuiu 5%. :: Interpreta de forma invertida a diferença das taxas.
+- aumentou 45%. :: Soma as duas taxas.
+= Teste com R$ 100: sobe para 125; 20% de 125 é 25; volta a 100.
+Q mat | Aumentos e descontos | A | 
+Após desconto de 12%, um equipamento custou R$ 1.056,00. O preço sem desconto era
++ R$ 1.200,00. :: 1.056 ÷ 0,88 = 1.200.
+- R$ 1.182,72. :: Acrescenta 12% ao preço já reduzido.
+- R$ 1.068,00. :: Soma R$ 12,00 em vez de desfazer a porcentagem.
+- R$ 929,28. :: Aplica novo desconto de 12%.
+= O preço pago é 88% do original. Divida por 0,88.
+Q mat | Variação percentual | M | 
+As ocorrências em um bairro passaram de 125 para 95 no ano seguinte. A redução foi de
++ 24%. :: 30 ÷ 125 = 0,24.
+- 30%. :: Confunde a diferença absoluta com a taxa.
+- 31,6%. :: Divide pelo valor final, 95.
+- 76%. :: É a razão entre o valor final e o inicial.
+= A base é o valor inicial: (95 − 125) ÷ 125 = −0,24.
+Q mat | Variação percentual | A | 
+Em uma guarda com 50 integrantes, 20% eram mulheres. Após a posse de 10 novas integrantes mulheres, sem outras mudanças, o percentual feminino passou a ser de, aproximadamente,
++ 33,3%. :: 20 mulheres em 60 pessoas: 1/3.
+- 40%. :: Usa 20 mulheres sobre o total antigo de 50.
+- 30%. :: Soma 10 pontos sem recalcular a base.
+- 20%. :: Ignora a entrada das novas integrantes.
+= Tanto a parte (10 → 20) quanto o total (50 → 60) mudaram.
+Q mat | Variação percentual | A | 
+A taxa de desemprego de uma cidade passou de 8% para 10%. É correto afirmar que ela
++ subiu 2 pontos percentuais, o que equivale a aumento de 25%. :: 10 − 8 = 2 pontos; 2 ÷ 8 = 0,25.
+- subiu 2%, o que equivale a aumento de 2 pontos percentuais. :: A variação relativa não é de 2%.
+- subiu 20%, o que equivale a 2 pontos percentuais. :: Divide por 10, e não pela taxa inicial.
+- subiu 25 pontos percentuais. :: Confunde variação relativa com diferença de taxas.
+= Diferença entre taxas: pontos percentuais. Comparação com a inicial: porcentagem.
+== CARDS
+esp | Penas dos arts. 14 e 15? => Reclusão, 2 a 4 anos, e multa.
+esp | Pena do art. 16 (uso restrito) e do § 2º (proibido)? => 3 a 6 anos e multa; 4 a 12 anos. Reclusão.
+esp | Penas do comércio ilegal e do tráfico internacional? => 6 a 12 anos; 8 a 16 anos. Reclusão e multa.
+esp | Arma permitida com numeração raspada, em casa? => Art. 16, § 1º, IV.
+esp | Por que o art. 15 é subsidiário? => Só se aplica se o disparo não tiver como finalidade outro crime.
+esp | O que a ADI 3112 derrubou? => A inafiançabilidade dos arts. 14 e 15 e a vedação de liberdade provisória do art. 21.
+esp | Aumento do art. 20? => Metade: integrante dos órgãos dos arts. 6º, 7º e 8º ou reincidente específico (arts. 14 a 18).
+esp | Aumento do art. 21-A? => Dois terços, nos arts. 12, 14 e 16, se houver ligação com o tráfico de drogas (Lei 15.358/2026).
+esp | Fornecer munição a adolescente? => Art. 16, § 1º, V, mesmo de graça.
+esp | Destino das armas apreendidas? => Comando do Exército, em até 48 horas, para destruição ou doação, por ordem do juiz.
+esp | Entrega voluntária de arma sem registro? => Boa-fé presumida; extingue a punibilidade da posse irregular.
+esp | Quem gere o Banco Nacional de Perfis Balísticos? => A unidade oficial de perícia criminal. Dados sigilosos.
+mat | Fator de aumento de 15% e de desconto de 15%? => 1,15 e 0,85.
+mat | Dois descontos sucessivos de 10%? => 19% no total (0,9 × 0,9 = 0,81).
+mat | Como achar o preço antes do desconto? => Dividir o preço final pelo fator (1 − taxa).
+mat | Variação percentual: qual base? => O valor inicial.
+mat | De 8% para 10%: quanto subiu? => 2 pontos percentuais, ou 25% em termos relativos.

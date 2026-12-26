@@ -1,0 +1,317 @@
+== BLOCO esp | Estatuto da Pessoa Idosa II: proteção, entidades, acesso à Justiça e crimes (arts. 43 a 118)
+fonte: lei10741 | Lei 10.741/2003, arts. 43 a 118 (com a Lei 15.163/2025)
+pontos: Medidas de proteção; Quem aplica; Entidades de atendimento; Penalidades; Prioridade processual; Ministério Público; Crimes e penas; Lei 9.099 não se aplica
+youtube: crimes do estatuto da pessoa idosa artigos 95 a 108; estatuto do idoso medidas de proteção artigo 45; lei 15163 maus tratos idoso pena; retenção de cartão de idoso crime
+---
+## Medidas de proteção (arts. 43 a 45)
+Cabem quando direitos forem **ameaçados ou violados** por:
+1. ação ou omissão da **sociedade ou do Estado**;
+2. falta, omissão ou abuso da **família, curador ou entidade** de atendimento;
+3. sua **condição pessoal**.
+Quem determina: o **Ministério Público** ou o **Poder Judiciário, a requerimento** dele.
+> [compare] No ECA, o **Conselho Tutelar** aplica várias medidas. Aqui, é o **MP** ou o **juiz**, a pedido do MP. O terceiro motivo também muda: no ECA, “em razão de sua **conduta**”; aqui, “de sua **condição pessoal**”.
+**Medidas**: encaminhamento à família ou curador, com termo de responsabilidade; orientação e apoio; requisição de tratamento de saúde; inclusão em programa para dependência de drogas, da **própria pessoa ou de quem convive com ela** e lhe cause perturbação; abrigo em entidade; abrigo temporário.
+> [caso] Um senhor de 74 anos sofre ameaças do neto, dependente de drogas. O Ministério Público pode determinar a inclusão **do neto** em programa de tratamento, além de outras medidas para proteger o avô.
+## Entidades de atendimento (arts. 46 a 55)
+Governamentais ou não, inscrevem seus programas na **Vigilância Sanitária** e no **Conselho Municipal da Pessoa Idosa** (na falta, no Estadual ou Nacional).
+**Princípios** das instituições de longa permanência: preservar **vínculos familiares**; atendimento **personalizado** em pequenos grupos; **mesma instituição**, salvo força maior; participação comunitária; identidade e dignidade.
+**Obrigações** que mais caem: contrato escrito; visitas; assistência religiosa a quem desejar; comunicar **doença infectocontagiosa** à saúde; comunicar ao **Ministério Público** o **abandono** pela família.
+**Fiscalização**: Conselhos da Pessoa Idosa, Ministério Público, Vigilância Sanitária e outros previstos em lei.
+| Entidade **governamental** | Entidade **não governamental** |
+| Advertência | Advertência |
+| Afastamento **provisório** dos dirigentes | **Multa** |
+| Afastamento **definitivo** | Suspensão do **repasse** de verbas |
+| Fechamento ou interdição | Interdição ou suspensão |
+| – | **Proibição** de atendimento |
+> [pegadinha] **Multa** como penalidade do art. 55 só aparece na lista das **não governamentais**.
+## Infrações administrativas (arts. 56 a 58)
+Punem com multa: a entidade que descumpre o art. 50; o **profissional de saúde** ou responsável que **não comunica crime** contra pessoa idosa; e quem descumpre a **prioridade** de atendimento.
+## Acesso à Justiça (arts. 69 a 92)
+- **Prioridade processual** a partir de **60 anos**, em qualquer instância. Prova-se a idade e requer-se ao juiz. Os maiores de **80** têm prioridade **especial**.
+- Não acaba com a **morte**: estende-se ao cônjuge ou companheiro sobrevivente **maior de 60** (art. 71, § 2º).
+- Vale também na **Administração**, em prestadoras de serviço público e em bancos.
+- **Ministério Público**: propõe inquérito civil e ação civil pública, atua como substituto processual em situação de risco, inspeciona entidades com **livre acesso**. Se deveria intervir e não o faz, o processo é **nulo** (art. 77).
+- **Servidor deve** provocar o MP sobre fatos que ensejem ação civil; qualquer outra pessoa **pode** (art. 89).
+? O guarda, em serviço, verifica indícios de abandono em um abrigo. Levar o fato ao Ministério Público é opção ou dever?
+! **Dever**: para o servidor, a lei usa “deverá”.
+## Crimes: regras gerais (arts. 93 a 95)
+- Ação penal **pública incondicionada**.
+- **Não** se aplicam as imunidades dos arts. **181 e 182** do Código Penal: filho que furta do pai idoso **responde**.
+> [atualizacao] A **Lei 15.163/2025** mudou o art. 94: aos crimes do Estatuto **e** aos praticados com **violência contra a pessoa idosa**, **não se aplica a Lei 9.099/1995**, qualquer que seja a pena. Não cabem transação penal nem os demais benefícios daquela lei. Desconfie de material antigo que fala em “procedimento da Lei 9.099 até 4 anos”.
+## Crimes em espécie
+| Art. | Conduta | Pena |
+| **96** | **Discriminar**, dificultando banco, transporte, contrato; ou **humilhar** | Reclusão, 6 meses a 1 ano, e multa |
+| **97** | **Omissão de socorro** ou recusa de assistência | Detenção, 6 meses a 1 ano, e multa |
+| **98** | **Abandonar** em hospital ou entidade; não prover o básico, quando obrigado | Detenção, 6 meses a 3 anos, e multa |
+| **99** | **Expor a perigo**: condições degradantes, falta de alimento, trabalho excessivo | **Reclusão, 2 a 5 anos** |
+| **102** | **Apropriar-se** ou desviar proventos, pensão, bens | Reclusão, 1 a 4 anos, e multa |
+| **103** | Negar abrigo por **recusa de procuração** | Detenção, 6 meses a 1 ano, e multa |
+| **104** | **Reter cartão** ou documento para garantir dívida | Detenção, 6 meses a 2 anos, e multa |
+| **105** | Veicular imagem **depreciativa** ou injuriosa | Detenção, 1 a 3 anos, e multa |
+| **106** | **Induzir** pessoa **sem discernimento** a dar procuração | Reclusão, 2 a 4 anos |
+| **107** | **Coagir** a doar, contratar, testar ou dar procuração | Reclusão, 2 a 5 anos |
+| **108** | Lavrar ato notarial sem representação de quem não tem discernimento | Reclusão, 2 a 4 anos |
+| **109** | Impedir ou embaraçar promotor ou fiscal | Reclusão, 6 meses a 1 ano, e multa |
+> [atualizacao] A pena do **art. 99** era de detenção de 2 meses a 1 ano. A **Lei 15.163/2025** elevou para reclusão de **2 a 5 anos**; com lesão **grave**, **3 a 7**; com **morte**, **8 a 14**.
+### Distinções que decidem a questão
+- **96, § 3º**: negar crédito por **superendividamento** não é crime.
+- **96, § 2º**: aumento de **1/3** se a vítima está sob cuidados do agente.
+- **97**: aumenta-se a pena de **metade** com lesão grave; **triplica** com morte.
+- **102**: apropriar-se do rendimento. **104**: reter o **cartão** para garantir dívida.
+- **106**: vítima **sem discernimento**, induzida. **107**: vítima **coagida**, com ou sem discernimento.
+> [caso] Um mercadinho guarda o cartão do benefício de dona Alzira, 71 anos, até que ela pague a conta. É o **art. 104**, mesmo que ela tenha entregado o cartão “por confiança” e mesmo que a dívida exista.
+> [caso] A neta usa a aposentadoria do avô para comprar roupas, deixando-o sem remédios. **Art. 102**: desvio com aplicação diversa. Se ela o priva de cuidados a que é obrigada, pode haver também o art. 99.
+? Um filho furta R$ 3 mil da mãe de 66 anos. Ele é isento de pena por ser filho?
+! **Não.** O art. 95 do Estatuto já afastava a imunidade quando a vítima é idosa. Além disso, em **18/11/2026**, o STF (ADPFs 1185 e 1241) afastou os arts. 181 e 182 do Código Penal para **todos** os familiares.
+## Atuação do guarda
+1. Garantir segurança e **socorro**.
+2. Ouvir a pessoa idosa **em separado** do suspeito, com respeito e sem infantilizar.
+3. Preservar provas: cartões, bilhetes, medicamentos, condições do local.
+4. Encaminhar à autoridade **policial** se houver crime; comunicar MP ou Conselho da Pessoa Idosa.
+5. Acionar **saúde e assistência social**.
+O **Disque 100** recebe denúncias de violação de direitos humanos, inclusive contra a pessoa idosa.
+## Resumo
+- Medidas: MP ou juiz, a pedido do MP.
+- Crimes: ação incondicionada, sem imunidades familiares e sem Lei 9.099.
+- Art. 99 agora: 2 a 5; grave, 3 a 7; morte, 8 a 14.
+- Cartão retido: 104. Proventos desviados: 102.
+- Induzir quem não tem discernimento: 106. Coagir: 107.
+- Prioridade processual: 60; especial: mais de 80.
+== BLOCO port | Flexão nominal e verbal; verbos
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Plural de compostos e em -ão; Gênero; Grau; Tempos e modos; Futuro do subjuntivo; Verbos irregulares; Vozes; Particípios; Correlação verbal; Imperativo
+youtube: plural dos substantivos compostos; tempos e modos verbais concurso; futuro do subjuntivo ver e vir; vozes verbais transformação; verbo haver e fazer impessoal
+---
+## Flexão nominal
+### Plural
+| Terminação | Regra | Exemplos |
+| -ão | -ões (mais comum), -ães, -ãos | ações; **capitães, guardiães/guardiões**; **cidadãos, órgãos** |
+| -al, -el, -ol, -ul | -is | jornais, papéis, faróis |
+| -il tônico / átono | -is / -eis | fuzis; **projéteis, répteis** |
+| -s em paroxítonas | Invariável | os ônibus, os lápis |
+**Compostos**: varia o que é **substantivo, adjetivo ou numeral**; não varia **verbo, advérbio, prefixo**.
+| Composto | Plural | Motivo |
+| guarda-civil, guarda-noturno | guard**as**-civ**is** | Guarda = pessoa (substantivo) |
+| guarda-chuva, guarda-roupa | guarda-chuv**as** | Guarda = verbo |
+| pé **de** moleque, pôr do sol | p**és** de moleque | Só o primeiro varia, com preposição |
+| abaixo-assinado | abaixo-assinad**os** | Advérbio + particípio |
+| segunda-feira | segund**as**-feir**as** | Numeral + substantivo |
+> [pegadinha] A palavra **guarda** é o teste clássico: pessoa varia; verbo não. Pelo Acordo, “guarda municipal” se escreve em geral **sem** hífen, e o plural é **guardas municipais**.
+### Gênero que confunde
+**Masculinos**: o **dó**, o **grama** (peso), o **champanhe**, o **eclipse**. **Femininos**: a **alface**, a **cal**, a **omoplata**, a **agravante**, a **atenuante**.
+- **O** cabeça (líder) / **a** cabeça (parte do corpo); **o** capital (dinheiro) / **a** capital (cidade); **o** guarda (homem) / **a** guarda (instituição ou mulher).
+### Grau
+Superlativo: **sintético** (agilíssimo ou agílimo, libérrimo) e **analítico** (muito ágil). “Mais bom” cede lugar a **melhor**; mas “mais bem preparado” é correto antes de **particípio**.
+## Verbo: tempos e modos
+| Modo | Ideia | Exemplo |
+| **Indicativo** | Certeza | Ele **patrulha** |
+| **Subjuntivo** | Hipótese, desejo | Que ele **patrulhe** |
+| **Imperativo** | Ordem, pedido | **Patrulhe**! |
+| Tempo do indicativo | Uso | Exemplo |
+| Pretérito **perfeito** | Ação concluída | chegou |
+| Pretérito **imperfeito** | Hábito ou ação em curso | chegava |
+| **Mais-que-perfeito** | Anterior a outra passada | chegara, tinha chegado |
+| Futuro do **presente** | Posterior ao presente | chegará |
+| Futuro do **pretérito** | Hipótese ou posterior ao passado | chegaria |
+? “Quando a viatura chegou, o suspeito já fugira.” O que indica “fugira”?
+! **Mais-que-perfeito**: fugiu **antes** de a viatura chegar.
+### Futuro do subjuntivo: o campeão das provas
+Sai da 3ª pessoa do plural do pretérito perfeito, sem **-am**:
+| Verbo | Eles... | Quando eu... |
+| **ver** | viram | **vir** |
+| **vir** | vieram | **vier** |
+| **pôr** | puseram | **puser** |
+| **ter** (e deter, manter) | tiveram | **tiver**, **detiver**, **mantiver** |
+| **intervir** | intervieram | **intervier** |
+> [pegadinha] “Se você **ver** o suspeito” está errado: “Se você **vir** o suspeito, avise”. E “Quando ele **manter**” → “Quando ele **mantiver**”.
+### Derivados seguem o primitivo
+**Intervir** = vir: ele interv**eio** (não “interviu”). **Deter** = ter: ele det**eve**. **Rever** = ver: ele rev**iu**. **Repor** = pôr: ele rep**ôs**.
+**Cuidado**: **requerer** não segue “querer” no passado: ele **requereu**. **Prover** no passado: ele **proveu**.
+### Impessoais: só singular
+- **Haver** = existir ou tempo: “**Havia** muitas pessoas”; “**há** dois anos”.
+- **Fazer** = tempo: “**Faz** cinco dias”.
+- O auxiliar também não varia: “**Deve** haver problemas”.
+- **Existir** é pessoal: “**Existiam** muitas pessoas”; “**Devem** existir problemas”.
+## Vozes verbais
+| Voz | Exemplo |
+| **Ativa** | O guarda **deteve** o homem. |
+| **Passiva analítica** | O homem **foi detido** pelo guarda. |
+| **Passiva sintética** | **Detiveram-se** os homens. |
+| **Reflexiva** | O homem **se feriu**. |
+> [passo] Ativa → passiva: o **objeto direto** vira sujeito; o verbo **ser** assume o **tempo** do verbo original.
+> “A equipe **vistoriará** as praças” → “As praças **serão vistoriadas** pela equipe”.
+Só passa para a passiva, em regra, verbo com **objeto direto**.
+**Particípios duplos**: com **ter/haver**, o regular (tinha **entregado**, havia **prendido**); com **ser/estar**, o irregular (foi **entregue**, está **preso**). Só há uma forma padrão em **trazido** e **chegado**.
+### Correlação verbal
+| Se... | então... |
+| Se ele **vier** (futuro do subjuntivo) | **avisarei** (futuro do presente) |
+| Se ele **viesse** (imperfeito do subjuntivo) | **avisaria** (futuro do pretérito) |
+? Corrija: “Se eu soubesse, avisarei a todos.”
+! “Se eu **soubesse**, **avisaria**” ou “Se eu **souber**, **avisarei**”.
+**Imperativo**: tu **faze** (ou faz); você **faça**; não **faças** (tu). No negativo, todas as formas vêm do presente do subjuntivo. Não misture: “**Venha** (você) e traga **o seu** documento”.
+## Resumo
+- Guarda-chuvas (verbo) x guardas-civis (pessoa).
+- Se eu vir (ver); se eu vier (vir); se ele mantiver.
+- Interveio, deteve, requereu.
+- Haver (existir) e fazer (tempo): singular.
+- Passiva: objeto direto vira sujeito, com o mesmo tempo no verbo ser.
+- Soubesse – avisaria; souber – avisarei.
+== QUESTOES
+Q esp | Proteção e entidades | M | Lei 10.741/2003, art. 45
+As medidas específicas de proteção à pessoa idosa serão determinadas
++ pelo Ministério Público ou pelo Poder Judiciário, a requerimento daquele. :: É o texto do art. 45.
+- pelo Conselho Tutelar, com recurso ao juiz da infância. :: Esse conselho atua com crianças e adolescentes.
+- pela guarda municipal, com posterior homologação do prefeito. :: A guarda não tem essa competência.
+- pelo diretor da entidade de atendimento, em decisão fundamentada. :: A entidade não aplica essas medidas.
+= Fique atento à diferença em relação ao ECA.
+Q esp | Proteção e entidades | A | Lei 10.741/2003, art. 43, III
+As medidas de proteção ao idoso cabem, entre outras hipóteses, quando seus direitos forem ameaçados ou violados
++ em razão de sua condição pessoal. :: É o inciso III do art. 43.
+- somente por ato de familiares. :: Também por sociedade, Estado, curador ou entidade.
+- em razão da prática de ato infracional. :: O conceito é próprio de menores de 18 anos.
+- somente se houver interdição judicial. :: A interdição não é requisito.
+= No ECA, a terceira hipótese é a própria conduta; aqui, a condição pessoal.
+Q esp | Proteção e entidades | A | Lei 10.741/2003, art. 55
+Constitui penalidade prevista apenas para as entidades não governamentais de atendimento
++ a multa. :: Está no inciso II, “b”, e não na lista das governamentais.
+- a advertência. :: Aplica-se às duas espécies.
+- o afastamento definitivo dos dirigentes. :: Consta da lista das governamentais.
+- o fechamento de unidade. :: Consta da lista das governamentais.
+= Governamental: atinge o dirigente. Não governamental: atinge também dinheiro e repasses.
+Q esp | Acesso à Justiça | M | Lei 10.741/2003, art. 71
+A prioridade na tramitação dos processos judiciais é assegurada à pessoa com idade igual ou superior a
++ 60 anos. :: É a idade do caput do art. 71.
+- 65 anos. :: É a idade da gratuidade no transporte urbano.
+- 70 anos. :: Não é o parâmetro desta regra.
+- 80 anos. :: Acima dela, há prioridade especial entre os idosos.
+= A prioridade vale em qualquer instância e também na Administração Pública.
+Q esp | Acesso à Justiça | A | Lei 10.741/2003, art. 71, § 2º
+Com a morte da parte idosa que gozava de prioridade processual, o benefício
++ não cessa e se estende ao cônjuge ou companheiro sobrevivente maior de 60 anos. :: É a regra do § 2º.
+- cessa de imediato, por ser direito personalíssimo e intransferível. :: A lei prevê a extensão.
+- passa a qualquer herdeiro, sem limite de idade, até o fim do processo. :: Há requisito de vínculo e de idade.
+- só permanece se o juiz decretar segredo de justiça a pedido da família. :: Não há relação entre os temas.
+= O sobrevivente precisa ser cônjuge ou companheiro e ter mais de 60 anos.
+Q esp | Crimes: regras gerais | A | Lei 10.741/2003, art. 94, parágrafo único (Lei 15.163/2025)
+Após a Lei 15.163/2025, a Lei 9.099/1995, em relação aos crimes previstos no Estatuto da Pessoa Idosa,
++ não se aplica, independentemente da pena prevista. :: É a regra do parágrafo único do art. 94.
+- aplica-se integralmente aos crimes com pena de até 4 anos. :: Era tema da redação anterior.
+- aplica-se somente quando a vítima concordar. :: A lei não abre essa exceção.
+- não se aplica apenas aos crimes que resultem em morte. :: A vedação alcança todos os crimes do Estatuto.
+= A vedação atinge também crimes comuns praticados com violência contra pessoa idosa.
+Q esp | Crimes: regras gerais | M | Lei 10.741/2003, art. 95
+Os crimes definidos no Estatuto da Pessoa Idosa são de ação penal
++ pública incondicionada. :: É o que estabelece o art. 95.
+- pública condicionada à representação da vítima. :: A lei dispensa a representação.
+- privada, de iniciativa da vítima ou da família. :: Não é o que prevê a lei.
+- pública, condicionada à requisição do Conselho. :: Não há essa condição.
+= Também não se aplicam as imunidades dos arts. 181 e 182 do Código Penal.
+Q esp | Crimes em espécie | M | Lei 10.741/2003, art. 104
+O dono de uma mercearia reteve o cartão bancário em que um homem de 69 anos recebe a aposentadoria, para garantir o pagamento de dívida. A conduta
++ é crime, ainda que a dívida exista. :: O art. 104 pune a retenção para assegurar recebimento de dívida.
+- é lícita, se o cliente entregou o cartão. :: A entrega não afasta o tipo.
+- é apenas infração ao direito do consumidor. :: Há crime específico no Estatuto.
+- só é crime se houver saque indevido. :: O saque poderia configurar outro delito.
+= Pena: detenção, de 6 meses a 2 anos, e multa.
+Q esp | Crimes em espécie | A | Lei 10.741/2003, art. 99 (Lei 15.163/2025)
+Um cuidador, obrigado a prestar assistência, privou de alimentos e de cuidados indispensáveis uma pessoa idosa, que sofreu lesão corporal grave em consequência. A pena prevista é de reclusão de
++ 3 a 7 anos. :: É a forma do § 1º do art. 99.
+- 2 a 5 anos. :: É a pena do caput, sem o resultado grave.
+- 8 a 14 anos. :: É a pena se resulta morte.
+- 1 a 4 anos. :: Era a pena da redação anterior para a lesão grave.
+= Caput: 2 a 5. Lesão grave: 3 a 7. Morte: 8 a 14.
+Q esp | Crimes em espécie | A | Lei 10.741/2003, arts. 106 e 107
+Um sobrinho ameaçou a tia, lúcida, de 75 anos, para que ela lhe outorgasse procuração. O crime praticado é o de
++ coagir pessoa idosa a outorgar procuração. :: É o art. 107; houve ameaça.
+- induzir pessoa idosa sem discernimento. :: A vítima é lúcida e foi coagida.
+- reter documento da pessoa idosa. :: Não houve retenção de documento.
+- negar acolhimento por recusa de procuração. :: Esse tipo se refere a entidade de atendimento.
+= Sem discernimento + indução: art. 106. Coação: art. 107.
+Q esp | Crimes em espécie | M | Lei 10.741/2003, art. 96, § 3º
+Um banco negou crédito a cliente de 68 anos por estar superendividada, com critério igual para todos. Conforme o Estatuto, a negativa
++ não constitui crime, pois foi motivada por superendividamento. :: É a ressalva do § 3º do art. 96.
+- constitui crime, pois idosos têm direito a crédito. :: Não há direito absoluto ao crédito.
+- constitui crime, com aumento de um terço. :: O aumento supõe crime e vítima sob cuidados.
+- não constitui crime, pois bancos não são abrangidos pela lei. :: O caput menciona operações bancárias.
+= Haveria crime se a negativa fosse por motivo de idade, e não pela situação financeira.
+Q esp | Crimes em espécie | A | Lei 10.741/2003, arts. 97 e 98
+Uma família deixou o avô, de 82 anos, no hospital após a alta e não atendeu mais às ligações, embora obrigada a cuidar dele. A conduta corresponde ao crime de
++ abandono de pessoa idosa em hospital. :: É o art. 98 do Estatuto.
+- omissão de socorro a pessoa idosa. :: Esse tipo pressupõe perigo iminente ou recusa de assistência à saúde.
+- discriminação de pessoa idosa. :: Não se trata de impedir acesso por idade.
+- apropriação de rendimentos. :: Não há notícia de desvio de valores.
+= Pena: detenção, de 6 meses a 3 anos, e multa.
+Q port | Flexão nominal | M | 
+Assinale a alternativa em que os plurais estão corretos.
++ guarda-chuvas, segundas-feiras, abaixo-assinados :: Verbo e advérbio não variam; numeral e substantivo variam.
+- guardas-chuvas, segundas-feiras, abaixo-assinados :: “Guarda”, nesse composto, é verbo.
+- guarda-chuvas, segunda-feiras, abaixo-assinados :: O numeral também varia: “segundas-feiras”.
+- guarda-chuvas, segundas-feiras, abaixos-assinados :: “Abaixo” é advérbio invariável.
+= Identifique a classe de cada elemento antes de flexionar.
+Q port | Flexão nominal | M | 
+Os plurais de “cidadão”, “capitão” e “projétil” são, respectivamente,
++ cidadãos, capitães, projéteis. :: São as formas da norma-padrão.
+- cidadões, capitães, projéteis. :: “Cidadão” faz “cidadãos”.
+- cidadãos, capitões, projéteis. :: “Capitão” faz “capitães”.
+- cidadãos, capitães, projetis. :: “Projétil”, paroxítona, faz “projéteis”; “projetis” vem da variante oxítona “projetil”.
+= Paroxítona em -il: -eis. Oxítona em -il: -is.
+Q port | Tempos e modos | A | 
+Assinale a frase correta quanto à flexão dos verbos.
++ Se você vir o portão aberto, comunique a central. :: Futuro do subjuntivo de “ver”: vir.
+- Se você ver o portão aberto, comunique a central. :: “Ver” é infinitivo; falta o futuro do subjuntivo.
+- Quando ele manter a calma, conversaremos. :: O correto é “mantiver”.
+- Se ele intervir na discussão, registre o fato. :: O correto é “intervier”.
+= Ver → vir. Vir → vier. Manter → mantiver. Intervir → intervier.
+Q port | Tempos e modos | M | 
+Em “Ontem, o supervisor ........ na discussão e ........ os ânimos”, as formas corretas são
++ interveio e conteve. :: “Intervir” segue “vir”; “conter” segue “ter”.
+- interviu e conteve. :: “Intervir” não segue “ver”.
+- interveio e conteu. :: “Conter” faz “conteve”.
+- interviu e conteu. :: As duas formas estão incorretas.
+= Ele veio → interveio. Ele teve → conteve.
+Q port | Tempos e modos | A | 
+A correlação entre os tempos verbais está adequada em:
++ Se houvesse mais agentes, a ronda seria ampliada. :: Imperfeito do subjuntivo + futuro do pretérito.
+- Se houvesse mais agentes, a ronda será ampliada. :: Pede “seria”.
+- Se houver mais agentes, a ronda seria ampliada. :: Pede “será”.
+- Se havia mais agentes, a ronda fosse ampliada. :: Não há correlação adequada.
+= Dois pares possíveis: “se houvesse, seria” e “se houver, será”.
+Q port | Verbos impessoais | M | 
+Quanto à concordância do verbo, está correta a frase:
++ Devia haver muitos curiosos no local. :: “Haver” com sentido de existir é impessoal, e o auxiliar fica no singular.
+- Deviam haver muitos curiosos no local. :: O auxiliar não vai ao plural.
+- Haviam muitos curiosos no local. :: O correto é “havia”.
+- Fazem dois anos que ele ingressou. :: “Fazer” indicando tempo fica no singular.
+= Com “existir” seria: “Deviam existir muitos curiosos”.
+Q port | Vozes verbais | A | 
+Na passagem para a voz passiva analítica, “O agente entregará os documentos” resulta em
++ Os documentos serão entregues pelo agente. :: Mantém o futuro do presente no verbo “ser”.
+- Os documentos seriam entregues pelo agente. :: Muda o tempo para futuro do pretérito.
+- Os documentos foram entregues pelo agente. :: Muda o tempo para pretérito perfeito.
+- Os documentos são entregues pelo agente. :: Muda o tempo para presente.
+= O verbo “ser” assume o tempo do verbo da ativa.
+Q port | Vozes verbais | M | 
+O particípio está empregado conforme a norma-padrão em:
++ O agente tinha entregado o rádio antes do fim do turno. :: Com “ter”, usa-se a forma regular.
+- O agente tinha chego cedo ao posto. :: O particípio de “chegar” é “chegado”.
+- O agente tinha trago os documentos. :: O particípio de “trazer” é “trazido”.
+- O suspeito foi prendido pela equipe. :: Com “ser”, usa-se “preso”.
+= Ter/haver: entregado, prendido. Ser/estar: entregue, preso.
+== CARDS
+esp | Quem determina medidas de proteção à pessoa idosa? => Ministério Público ou Judiciário, a requerimento do MP.
+esp | Terceira hipótese de proteção no Estatuto e no ECA? => Pessoa idosa: condição pessoal. ECA: própria conduta.
+esp | A Lei 9.099 se aplica aos crimes do Estatuto? => Não, qualquer que seja a pena (Lei 15.163/2025).
+esp | Filho que furta do pai de 65 anos tem imunidade? => Não.
+esp | Penas do art. 99? => 2 a 5; lesão grave, 3 a 7; morte, 8 a 14 anos (reclusão).
+esp | Reter cartão por dívida? => Art. 104: detenção, 6 meses a 2 anos, e multa.
+esp | Desviar aposentadoria? => Art. 102: reclusão, 1 a 4 anos, e multa.
+esp | Art. 106 x art. 107? => Induzir quem não tem discernimento; coagir.
+esp | Prioridade processual e especial? => 60 anos; mais de 80.
+esp | Servidor que sabe de fato para ação civil? => Deve provocar o MP; os demais podem (art. 89).
+esp | Penalidade só das entidades não governamentais? => Multa, suspensão de repasse e proibição de atendimento.
+port | Futuro do subjuntivo de ver e vir? => Se eu vir; se eu vier.
+port | Passado de intervir, deter e requerer? => Interveio, deteve, requereu.
+port | Plural de guarda-chuva e guarda-civil? => Guarda-chuvas; guardas-civis.
+port | “Devia haver” ou “deviam haver” problemas? => Devia haver.
+port | Tinha entregado ou entregue? => Tinha entregado; foi entregue.
+port | “Se eu soubesse...” combina com? => Futuro do pretérito: avisaria.

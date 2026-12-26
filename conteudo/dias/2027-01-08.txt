@@ -1,0 +1,316 @@
+== BLOCO esp | ECA II: trabalho, prevenção, produtos, hospedagem e viagem (arts. 60 a 69 e 74 a 85)
+fonte: eca | Lei 8.069/1990, arts. 60 a 69 e 74 a 85 (texto vigente)
+fonte: cf88 | Constituição, art. 7º, XXXIII (idade mínima para o trabalho)
+pontos: Idade mínima e aprendizagem; Trabalhos proibidos; Trabalho educativo; Diversões e classificação; Vendas proibidas; Hospedagem; Viagem nacional; Viagem ao exterior
+youtube: ECA direito à profissionalização artigos 60 a 69; ECA autorização para viajar menor de 16 anos; ECA produtos proibidos artigo 81; trabalho do adolescente Constituição e ECA
+---
+Este bloco rende questões de **detalhe**: 10, 14, 16 e 18 anos aparecem em regras diferentes. Associe cada idade ao seu assunto.
+## Trabalho do adolescente
+O art. 60 do ECA proíbe trabalho a menores de 14 anos, “salvo na condição de aprendiz”. Esse texto é de 1990. A **Emenda 20/1998** mudou a Constituição, que hoje **prevalece**:
+| Idade | O que pode (CF, art. 7º, XXXIII) |
+| Menos de **14** | **Nenhum** trabalho, nem como aprendiz |
+| De **14** a menos de 16 | Só como **aprendiz** |
+| De **16** a menos de 18 | Trabalho comum, **exceto** noturno, perigoso ou insalubre |
+| **18** ou mais | Regra geral |
+> [pegadinha] Leia o comando. “Segundo a **literalidade** do art. 60 do ECA” pede o texto da lei. “Segundo a **Constituição**” ou um caso prático pede a tabela acima.
+**Aprendizagem** é formação técnico-profissional, com três princípios: **frequência obrigatória** ao ensino regular, atividade **compatível** com o desenvolvimento e **horário especial**. Ao aprendiz maior de 14 são assegurados direitos **trabalhistas e previdenciários** (art. 65). Ao adolescente com deficiência é assegurado **trabalho protegido** (art. 66).
+### Trabalhos vedados ao adolescente (art. 67)
+1. **Noturno**: das **22h às 5h**.
+2. **Perigoso, insalubre ou penoso**.
+3. Em **locais prejudiciais** à formação e ao desenvolvimento.
+4. Em horários e locais que **impeçam a escola**.
+A regra vale para empregado, aprendiz, **regime familiar**, aluno de escola técnica e assistido por entidade.
+> [caso] Um jovem de 17 anos trabalha como repositor das 14h às 22h, estudando de manhã. O horário termina **às 22h**: não invade o período noturno. Se ficar até 23h, viola o art. 67, I, mesmo que a família autorize.
+**Trabalho educativo** (art. 68): atividade em que as exigências **pedagógicas** prevalecem sobre o aspecto **produtivo**. Receber remuneração ou parte das vendas **não** desfigura o caráter educativo.
+? Um garoto de 13 anos pode ser contratado como aprendiz por uma oficina?
+! **Não.** A Constituição só admite aprendiz a partir dos **14 anos**. Além disso, oficina pode envolver atividade perigosa ou insalubre.
+## Prevenção: diversões e espetáculos (arts. 74 a 80)
+- O poder público **classifica** as diversões, informando natureza, faixa etária, locais e horários inadequados.
+- O responsável afixa a **classificação** em lugar visível, **à entrada**.
+- Crianças **menores de 10 anos** só ingressam e permanecem em locais de apresentação ou exibição **acompanhadas** dos pais ou responsável (art. 75, parágrafo único).
+- Revistas com material **impróprio**: **embalagem lacrada**, com advertência. Capa com mensagem pornográfica ou obscena: embalagem **opaca** (art. 78).
+- Publicação **infantojuvenil** não pode ter anúncio de bebida, tabaco, armas e munições (art. 79).
+- **Bilhar, sinuca e casas de jogos com apostas**: proibida a **entrada e a permanência** de crianças e adolescentes, com aviso ao público (art. 80).
+> [pegadinha] No bilhar explorado comercialmente, a presença dos pais **não** autoriza a entrada. O art. 80 não traz essa exceção.
+> [atualizacao] O STF, na **ADI 2404**, entendeu que a classificação indicativa de rádio e TV tem caráter de **recomendação**: afastou a punição por exibir programa em horário diverso do classificado. A classificação continua existindo.
+## Produtos proibidos (art. 81)
+É proibida a **venda** à criança ou ao adolescente de:
+1. **armas, munições e explosivos**;
+2. **bebidas alcoólicas**;
+3. produtos que possam causar **dependência**, ainda que por **uso indevido** (ex.: cola de sapateiro);
+4. **fogos**, exceto os de potencial **reduzido**, incapazes de causar dano físico em caso de uso indevido;
+5. **revistas impróprias** (art. 78);
+6. **bilhetes lotéricos** e equivalentes.
+> [importante] Vender, **fornecer, servir, ministrar ou entregar**, ainda que de graça, **bebida alcoólica** ou produto que cause dependência a criança ou adolescente é **crime** (art. 243 do ECA), punido com detenção de 2 a 4 anos e multa, se o fato não constitui crime mais grave. A **Lei 15.234/2025** aumenta a pena de **1/3 até a metade** se a vítima **consumir** o produto.
+O art. 243 fica **fora** dos intervalos do edital. Foi incluído por completar o art. 81 e pela utilidade na rua.
+> [caso] Em um evento, o guarda vê um adulto servir cerveja a uma adolescente de 16 anos. Não é preciso que tenha vendido. Há indício do crime do art. 243: proteger a jovem, cessar a conduta, identificar testemunhas e encaminhar à autoridade policial.
+## Hospedagem (art. 82)
+É proibida a hospedagem de criança ou adolescente em hotel, motel, pensão ou similar, **salvo** se **autorizado ou acompanhado** pelos **pais ou responsável**.
+? Uma jovem de 17 anos chega ao hotel com o namorado de 25, sem autorização dos pais. O hotel pode hospedá-la?
+! **Não.** O namorado não é responsável legal. É preciso autorização ou companhia dos pais ou responsável.
+## Viagem dentro do Brasil (art. 83)
+**Menor de 16 anos** não viaja para **fora da comarca** onde reside **desacompanhado** dos pais ou responsáveis **sem autorização judicial**.
+**Dispensa** a autorização judicial quando:
+- a comarca é **contígua**, na **mesma** unidade da Federação, **ou** na mesma **região metropolitana**;
+- está acompanhado de **ascendente** ou **colateral maior, até o 3º grau** (avós, irmãos, tios), com parentesco comprovado por documento;
+- está com pessoa **maior**, **expressamente autorizada** pelo pai, pela mãe ou pelo responsável.
+O juiz pode, a pedido dos pais, dar autorização válida por **2 anos**.
+> [atualizacao] Antes de 2019, a exigência só atingia a **criança**. A **Lei 13.812/2019** estendeu aos adolescentes **menores de 16 anos**. Quem tem 16 ou 17 pode viajar sozinho **no país**.
+> [pegadinha] **Primo** é colateral de **4º grau**: não entra na dispensa por parentesco. Poderia acompanhar com autorização expressa dos pais.
+## Viagem ao exterior (arts. 84 e 85)
+Aqui a regra vale para **toda criança ou adolescente (até 18)**:
+| Situação | Autorização judicial |
+| Com **ambos** os pais ou o responsável | Dispensada |
+| Com **um** dos pais, autorizado pelo outro, por documento com **firma reconhecida** | Dispensada |
+| Nascido no Brasil, com **estrangeiro residente no exterior** | **Exigida**, prévia e expressa |
+O **CNJ** regulamentou outras hipóteses por resolução, inclusive autorização extrajudicial. Para a prova, comece pelo texto do ECA.
+? Adolescente de 17 anos viaja sozinha de Fortaleza a São Paulo e, depois, quer ir sozinha a Lisboa. A regra é a mesma?
+! Não. No território nacional, aos 17, não precisa de autorização. Para o exterior, a exigência alcança até os 18 anos.
+## Resumo
+- Trabalho: 14 aprendiz; 16 comum; 18 noturno, perigoso ou insalubre (CF).
+- Noturno: 22h às 5h.
+- Menor de 10: acompanhado em espetáculos.
+- Bilhar e casas de jogos: entrada proibida.
+- Hotel: autorizado ou acompanhado pelos pais ou responsável.
+- Viagem nacional: menor de 16. Exterior: até 18.
+- Parente que acompanha: ascendente ou colateral maior até o 3º grau.
+== BLOCO info | Redes de computadores, endereçamento, Internet e intranet
+fonte: https://cartilha.cert.br/ | CERT.br: Cartilha de Segurança para Internet
+fonte: https://www.cgi.br/ | Comitê Gestor da Internet no Brasil
+pontos: Tipos de rede (PAN, LAN, MAN, WAN); Topologias; Equipamentos; Endereço IP, MAC e máscara; DNS e DHCP; Protocolos e portas; Internet, intranet e extranet; Diagnóstico
+youtube: redes de computadores LAN MAN WAN concurso; endereço IP IPv4 IPv6 explicado; hub switch roteador diferença; protocolos TCP IP HTTP DNS DHCP; internet intranet extranet
+---
+**Rede** é a ligação de dispositivos para trocar dados e compartilhar recursos (arquivos, impressora, Internet).
+## Tipos por alcance
+| Sigla | Alcance | Exemplo |
+| **PAN** | Pessoal, poucos metros | Celular e fone por Bluetooth |
+| **LAN** | Local: sala, prédio | Rede da sede da guarda |
+| **MAN** | Metropolitana: cidade | Unidades ligadas por fibra municipal |
+| **WAN** | Longa distância | Ligação entre estados; Internet |
+O **W** antes indica sem fio: **WLAN** é a rede local por Wi-Fi.
+> [pegadinha] **WLAN** não é WAN. A primeira é local sem fio; a segunda, de longa distância.
+## Topologias
+- **Estrela**: todos ligados a um ponto central. Se um cabo falha, só aquele computador para; se o centro falha, todos param. É a mais comum.
+- **Barramento**: um cabo compartilhado; rompimento afeta a rede.
+- **Anel**: cada um ligado ao seguinte, em círculo.
+- **Malha**: vários caminhos; mais tolerante a falhas.
+## Equipamentos
+| Equipamento | Função |
+| **Placa de rede** | Liga o computador à rede; tem endereço MAC |
+| **Hub** | Repete os dados a **todas** as portas (antigo) |
+| **Switch** | Envia ao **destinatário** certo, pelo endereço MAC |
+| **Roteador** | Liga **redes diferentes** e escolhe rotas, pelo endereço IP |
+| **Modem** | Converte o sinal para a linha do provedor |
+| **Ponto de acesso** | Cria a cobertura Wi-Fi |
+| **Repetidor** | Amplia o alcance do sinal |
+O aparelho do provedor geralmente reúne modem, roteador, switch e ponto de acesso.
+? Para ligar dez computadores da mesma sala com desempenho melhor que o do hub, qual equipamento usar?
+! **Switch**, que encaminha os dados só à porta de destino.
+## Endereçamento
+**Endereço MAC**: identificador da **placa** de rede, em 48 bits, escrito em hexadecimal (ex.: 00:1A:2B:3C:4D:5E). É usado na rede **local**.
+**Endereço IP**: identifica o dispositivo na **rede**.
+| Critério | **IPv4** | **IPv6** |
+| Tamanho | **32 bits** | **128 bits** |
+| Escrita | 4 números **decimais** de **0 a 255**, com pontos | 8 grupos **hexadecimais**, com dois-pontos |
+| Exemplo | 192.168.0.10 | 2001:db8::1 |
+O IPv6 nasceu do **esgotamento** dos endereços IPv4. O “::” abrevia, **uma única vez**, grupos seguidos de zeros.
+> [pegadinha] 192.168.10.**300** é inválido: cada parte vai só até **255**.
+**IPs privados**, para uso interno: 10.x.x.x; 172.16.x.x a 172.31.x.x; 192.168.x.x. Para sair à Internet, o roteador usa **NAT**, que traduz os privados em um IP **público**. **127.0.0.1** é a própria máquina (*localhost*).
+**Máscara de sub-rede**: separa a parte da **rede** da parte do **dispositivo**. Com 255.255.255.0 (ou /24), os três primeiros números indicam a rede.
+> [exemplo] Com máscara 255.255.255.0: 192.168.1.10 e 192.168.1.77 estão na mesma rede. 192.168.**2**.10 está em outra; é preciso roteador.
+**Gateway padrão**: o endereço do roteador, a “porta de saída” da rede.
+### DHCP e DNS
+- **DHCP**: distribui IP, máscara, gateway e DNS **automaticamente**.
+- **DNS**: traduz **nome** (www.gov.br) em **endereço IP**.
+> [caso] O navegador não abre sites pelo nome, mas o acesso a um serviço por IP funciona. A suspeita recai sobre o **DNS**.
+## Protocolos
+**Protocolo** é um conjunto de regras de comunicação. A Internet usa a pilha **TCP/IP**.
+| Protocolo | Função | Porta comum |
+| **HTTP / HTTPS** | Páginas; o S usa criptografia (TLS) | 80 / 443 |
+| **FTP** | Transferir arquivos | 21 |
+| **SMTP** | **Enviar** e-mail | 25, 587 |
+| **POP3** | Receber, em regra **baixando** ao computador | 110 |
+| **IMAP** | Receber, mantendo **sincronizado** no servidor | 143 |
+| **SSH** | Acesso remoto **seguro** | 22 |
+**TCP** confirma a entrega e reenvia o que se perde; **UDP** é mais rápido e não garante entrega (voz, vídeo ao vivo).
+? Qual a diferença prática entre TCP e UDP em um download e em uma chamada de voz?
+! O download precisa chegar **completo**: TCP. Na chamada, reenviar um som atrasado não ajuda: UDP.
+## Internet, intranet e extranet
+| Rede | Quem acessa |
+| **Internet** | Público mundial |
+| **Intranet** | Rede **interna** da organização, com as **mesmas tecnologias** da Internet |
+| **Extranet** | Parte da intranet aberta a **externos autorizados** (fornecedores, parceiros) |
+A intranet pode existir **sem** conexão com a Internet. O acesso externo seguro costuma usar **VPN**, um túnel criptografado.
+> [pegadinha] Internet não é o mesmo que **Web**. A Web (páginas) é **um serviço** da Internet, como o e-mail.
+**Endereço de um site (URL)**: https://www.exemplo.gov.br/noticias → protocolo, domínio e caminho. **.gov.br** é para governo; **.edu.br**, ensino superior; **.br**, Brasil.
+## Diagnóstico básico
+- **ipconfig** (Windows): mostra IP, máscara e gateway.
+- **ping**: testa se o destino responde e o tempo.
+- **tracert**: mostra o caminho até o destino.
+**Velocidade**: provedores usam **bits** por segundo (Mb/s); arquivos usam **bytes** (MB). 80 Mb/s ÷ 8 = **10 MB/s**, no máximo teórico.
+## Resumo
+- LAN local, MAN cidade, WAN longa distância; WLAN é local sem fio.
+- Switch: mesma rede (MAC). Roteador: redes diferentes (IP).
+- IPv4: 32 bits, 0 a 255. IPv6: 128 bits, hexadecimal.
+- DHCP dá o IP; DNS traduz o nome.
+- SMTP envia; POP3 e IMAP recebem.
+- Intranet: interna. Extranet: externos autorizados.
+== QUESTOES
+Q esp | Trabalho e aprendizagem | A | Constituição, art. 7º, XXXIII; Lei 8.069/1990, art. 60
+Uma empresa pretende contratar jovem de 15 anos para atividade administrativa diurna. De acordo com a Constituição Federal, a contratação
++ só é possível na condição de aprendiz. :: Entre 14 e 16 anos, só se admite a aprendizagem.
+- é possível como empregado comum, se houver autorização dos pais. :: A autorização dos pais não supre a idade mínima de 16 anos.
+- é proibida, inclusive na condição de aprendiz. :: O aprendiz é admitido a partir dos 14 anos.
+- é livre, pois a atividade não é noturna. :: A idade mínima geral continua aplicável.
+= Aprendiz: 14. Trabalho comum: 16. Noturno, perigoso ou insalubre: 18.
+Q esp | Trabalho e aprendizagem | M | Lei 8.069/1990, art. 67, I
+Para o ECA, trabalho noturno vedado ao adolescente é o realizado entre
++ 22 horas de um dia e 5 horas do dia seguinte. :: É a definição do art. 67, I.
+- 20 horas de um dia e 6 horas do dia seguinte. :: O intervalo não corresponde ao texto.
+- 18 horas de um dia e 5 horas do dia seguinte. :: O início está incorreto.
+- 22 horas de um dia e 7 horas do dia seguinte. :: O término está incorreto.
+= Grave: 22h às 5h, inclusive em regime familiar de trabalho.
+Q esp | Trabalho e aprendizagem | M | Lei 8.069/1990, art. 68
+Em programa social de trabalho educativo, os adolescentes recebem parte da venda dos produtos que fabricam. Conforme o ECA, essa participação
++ não desfigura o caráter educativo da atividade. :: É o que afirma o § 2º do art. 68.
+- transforma a atividade em emprego comum. :: O § 2º afasta essa conclusão automática.
+- é proibida, pois o trabalho educativo é gratuito. :: A lei admite remuneração.
+- só é admitida para maiores de 18 anos. :: O dispositivo trata de adolescentes.
+= O que define é a prevalência das exigências pedagógicas sobre o aspecto produtivo.
+Q esp | Diversões e produtos | M | Lei 8.069/1990, art. 75, parágrafo único
+Quanto ao ingresso em locais de apresentação ou exibição de espetáculos, o ECA exige que estejam acompanhadas dos pais ou responsável as crianças menores de
++ 10 anos. :: É a idade do parágrafo único do art. 75.
+- 12 anos. :: É o limite do conceito de criança, não desta regra.
+- 14 anos. :: É a idade mínima constitucional do aprendiz.
+- 16 anos. :: É o limite da regra de viagem nacional.
+= O espetáculo também precisa ser adequado à faixa etária.
+Q esp | Diversões e produtos | A | Lei 8.069/1990, art. 80
+Um pai levou o filho de 15 anos a um estabelecimento que explora comercialmente sinuca, e o funcionário impediu a permanência do jovem. Segundo o ECA, o funcionário agiu
++ corretamente, pois a lei veda a entrada e a permanência, sem ressalva para acompanhados. :: O art. 80 não prevê exceção pela presença dos pais.
+- incorretamente, pois a presença do pai autoriza a permanência. :: Essa ressalva não consta do art. 80.
+- incorretamente, pois a proibição atinge só crianças. :: A regra abrange crianças e adolescentes.
+- corretamente, mas somente se fosse depois das 22 horas. :: A vedação não depende de horário.
+= O estabelecimento também deve afixar aviso para orientação do público.
+Q esp | Diversões e produtos | M | Lei 8.069/1990, art. 81
+Constitui exceção à proibição de venda a crianças e adolescentes a venda de
++ fogos de potencial reduzido, incapazes de provocar dano físico mesmo se usados indevidamente. :: É a ressalva do inciso IV.
+- bebida alcoólica de baixo teor, quando consumida em festas familiares. :: O inciso II não faz ressalva.
+- bilhete lotérico de pequeno valor, desde que comprado em casa lotérica. :: O inciso VI não faz ressalva.
+- munição de arma de pressão ou de uso esportivo, com autorização dos pais. :: O inciso I proíbe a venda de munições sem essa exceção.
+= Só os fogos têm exceção expressa no art. 81.
+Q esp | Diversões e produtos | A | Lei 8.069/1990, art. 79
+Uma revista destinada ao público infantojuvenil pretende publicar anúncio de cerveja, com aviso de consumo moderado. O anúncio é
++ proibido, mesmo com o aviso. :: O art. 79 veda anúncios de bebidas alcoólicas nessas publicações.
+- permitido, porque o aviso orienta o leitor. :: O aviso não afasta a proibição.
+- permitido, se não houver fotografia. :: A vedação alcança também anúncios e legendas.
+- permitido, se a revista for lacrada. :: O lacre é regra do art. 78, para material impróprio.
+= O artigo veda ilustrações, fotografias, legendas, crônicas ou anúncios de bebidas alcoólicas, tabaco, armas e munições.
+Q esp | Hospedagem e viagem | M | Lei 8.069/1990, art. 82
+Um adolescente de 17 anos chegou sozinho a uma pousada, sem autorização. A hospedagem é
++ proibida, salvo autorização ou companhia dos pais ou responsável. :: É a regra do art. 82.
+- permitida, por ter mais de 16 anos. :: O limite de 16 anos é da viagem nacional, não da hospedagem.
+- permitida, se apresentar documento com foto. :: O documento não supre a autorização.
+- proibida, mesmo com autorização dos pais. :: A autorização afasta a proibição.
+= Viagem nacional: 16 anos. Hospedagem: alcança todo adolescente.
+Q esp | Hospedagem e viagem | A | Lei 8.069/1990, art. 83, § 1º, “b”, 1
+Uma menina de 11 anos viajará de Sobral a Teresina com a tia, irmã de sua mãe, maior de idade, que leva documentos comprovando o parentesco. Nesse caso, a autorização judicial é
++ dispensada, pois a tia é colateral de terceiro grau. :: A lei abrange colateral maior até o terceiro grau.
+- exigida, pois a viagem é para outro estado. :: O acompanhamento por parente dispensa a autorização também nesse caso.
+- exigida, pois só pais e avós podem acompanhar. :: A lei inclui colaterais até o terceiro grau.
+- dispensada, pois crianças não precisam dela no país. :: A regra geral exige para menores de 16 desacompanhados.
+= Irmão: 2º grau. Tio: 3º. Primo: 4º, fora dessa dispensa.
+Q esp | Hospedagem e viagem | M | Lei 8.069/1990, art. 83
+Com a Lei 13.812/2019, a exigência de autorização judicial para viagem nacional desacompanhada passou a alcançar também os adolescentes menores de
++ 16 anos. :: Antes, a exigência se restringia às crianças.
+- 14 anos. :: Não é a idade prevista.
+- 17 anos. :: Quem tem 16 já pode viajar sozinho no país.
+- 18 anos. :: Esse limite se relaciona à viagem ao exterior.
+= “Nenhuma criança ou adolescente menor de 16 (dezesseis) anos...”
+Q esp | Hospedagem e viagem | A | Lei 8.069/1990, art. 84, II
+Um pai viajará ao exterior com o filho de 9 anos, sem a mãe. A autorização judicial será dispensada se a mãe
++ autorizar expressamente, por documento com firma reconhecida. :: É a hipótese do inciso II do art. 84.
+- autorizar por mensagem de voz ao pai. :: A lei exige documento com firma reconhecida.
+- não se opuser até o embarque. :: O silêncio não equivale a autorização.
+- já tiver viajado antes com a criança. :: Viagem anterior não supre a exigência.
+= Com ambos os pais, dispensa. Com um, exige-se a autorização formal do outro.
+Q esp | Hospedagem e viagem | A | Lei 8.069/1990, art. 85
+Um estrangeiro domiciliado no exterior quer sair do Brasil com um adolescente aqui nascido. Segundo o ECA, a saída exige
++ prévia e expressa autorização judicial. :: É a regra específica do art. 85.
+- apenas passaporte válido do adolescente. :: O passaporte não substitui a autorização.
+- autorização do Conselho Tutelar. :: O Conselho não concede essa autorização.
+- comunicação posterior à Polícia Federal. :: A autorização deve ser prévia.
+= O objetivo é prevenir o tráfico e a retirada ilícita de crianças e adolescentes.
+Q info | Tipos de rede e equipamentos | M | 
+A rede que interliga os computadores de uma única sede administrativa, no mesmo prédio, é classificada como
++ LAN. :: Rede local, restrita a uma área pequena.
+- MAN. :: Abrange uma cidade.
+- WAN. :: Abrange grandes distâncias.
+- PAN. :: É a rede pessoal, de poucos metros.
+= Se a conexão for por Wi-Fi, fala-se em WLAN.
+Q info | Tipos de rede e equipamentos | M | 
+O equipamento cuja função principal é interligar redes diferentes, escolhendo o caminho dos pacotes pelo endereço IP, é o
++ roteador. :: Atua entre redes, com base no IP.
+- switch. :: Conecta dispositivos na mesma rede, em regra pelo MAC.
+- hub. :: Apenas repete os dados para todas as portas.
+- repetidor. :: Só amplia o alcance do sinal.
+= Switch: dentro da rede. Roteador: entre redes.
+Q info | Tipos de rede e equipamentos | A | 
+Em uma rede com topologia em estrela, o cabo que liga um dos computadores ao switch se rompeu. A consequência esperada é que
++ apenas esse computador perca a conexão. :: Cada equipamento tem ligação própria com o centro.
+- toda a rede pare de funcionar. :: Isso ocorreria com falha do equipamento central.
+- os dados passem pelo computador vizinho. :: Isso não ocorre na estrela simples.
+- os endereços IP sejam apagados. :: A falha do cabo não apaga configurações.
+= Falha em um ramo afeta um; falha no centro afeta todos.
+Q info | Endereçamento | M | 
+Assinale o endereço IPv4 válido.
++ 172.16.20.254 :: Quatro números entre 0 e 255.
+- 192.168.1.256 :: O último número passa de 255.
+- 10.0.0 :: Faltam números: são necessários quatro.
+- 2001:db8::1 :: É um endereço IPv6.
+= IPv4: 32 bits divididos em quatro grupos de 8 bits.
+Q info | Endereçamento | M | 
+Ao digitar www.exemplo.gov.br no navegador, o serviço que traduz esse nome em um endereço IP é o
++ DNS. :: Sistema de nomes de domínio.
+- DHCP. :: Distribui configurações de rede.
+- SMTP. :: Envia mensagens de e-mail.
+- FTP. :: Transfere arquivos.
+= DNS: nome para IP. DHCP: atribui IP ao dispositivo.
+Q info | Endereçamento | A | 
+Dois computadores têm máscara 255.255.255.0 e os endereços 192.168.5.20 e 192.168.6.20. Para que se comuniquem, é necessário
++ um roteador, pois estão em redes diferentes. :: Com essa máscara, os três primeiros números definem a rede.
+- apenas um switch, pois estão na mesma rede. :: O terceiro número é diferente: redes distintas.
+- trocar os dois endereços por IPv6. :: A versão não é o impedimento.
+- nada, pois o último número é igual. :: O último número identifica o dispositivo dentro da rede.
+= Compare os três primeiros números: 192.168.5 e 192.168.6 são redes diferentes.
+Q info | Protocolos e intranet | A | 
+Um servidor quer ler seus e-mails no computador e no celular, mantendo as mensagens sincronizadas no servidor. O protocolo de recebimento mais indicado é o
++ IMAP. :: Mantém as mensagens e pastas no servidor, sincronizando os aparelhos.
+- SMTP. :: É usado para enviar mensagens.
+- POP3. :: Em regra, baixa as mensagens para um dispositivo.
+- HTTP. :: Serve ao acesso de páginas, não é o protocolo de recebimento de e-mail.
+= SMTP envia; POP3 baixa; IMAP sincroniza.
+Q info | Protocolos e intranet | M | 
+A prefeitura liberou a fornecedores cadastrados o acesso, com senha, a uma parte de sua rede interna. Essa parte é denominada
++ extranet. :: É a extensão da intranet a externos autorizados.
+- internet. :: É a rede mundial de acesso público.
+- rede pessoal. :: É a rede de poucos metros, como Bluetooth.
+- intranet exclusiva. :: A intranet é interna; aqui há usuários externos.
+= Intranet: público interno. Extranet: externos autorizados.
+== CARDS
+esp | Idades para o trabalho na Constituição? => 14: aprendiz. 16: trabalho comum. 18: noturno, perigoso ou insalubre.
+esp | Trabalho noturno no ECA? => Das 22h às 5h.
+esp | Trabalho educativo? => Aquele em que o pedagógico prevalece sobre o produtivo; pode haver remuneração.
+esp | Criança de até que idade precisa de acompanhante em espetáculo? => Menor de 10 anos.
+esp | Adolescente pode entrar em sinuca comercial com o pai? => Não. O art. 80 não prevê exceção.
+esp | Exceção nos produtos do art. 81? => Fogos de potencial reduzido, incapazes de causar dano.
+esp | Fornecer bebida alcoólica de graça a adolescente? => Crime do art. 243 do ECA.
+esp | Hospedagem de adolescente? => Só autorizado ou acompanhado pelos pais ou responsável.
+esp | Viagem nacional desacompanhada: até que idade exige autorização judicial? => Menores de 16 anos (Lei 13.812/2019).
+esp | Que parentes podem acompanhar sem autorização? => Ascendentes ou colaterais maiores até o 3º grau, com prova do parentesco.
+esp | Viagem ao exterior só com um dos pais? => Autorização do outro com firma reconhecida.
+info | LAN, MAN, WAN? => Local, metropolitana, longa distância.
+info | Switch x roteador? => Switch liga dispositivos da mesma rede; roteador liga redes diferentes.
+info | IPv4 x IPv6? => 32 bits, decimal de 0 a 255; 128 bits, hexadecimal.
+info | DNS x DHCP? => DNS traduz nome em IP; DHCP distribui o IP automaticamente.
+info | SMTP, POP3 e IMAP? => SMTP envia; POP3 baixa; IMAP sincroniza.
+info | Intranet x extranet? => Interna; aberta a externos autorizados.

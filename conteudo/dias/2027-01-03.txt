@@ -1,0 +1,206 @@
+== BLOCO misto | Descanso ativo: consolidação leve da semana 2
+fonte: cp | Código Penal, arts. 121 a 183 e 312 a 337-A
+fonte: lei13022 | Lei 13.022/2014
+pontos: Quadro de penas atualizadas; Verbos dos crimes funcionais; Estatuto das Guardas em números; Português e matemática da semana
+youtube: revisão crimes contra a administração pública questões; revisão lei 13.022 questões comentadas
+---
+> [importante] Hoje é dia de **descanso**. Dormir, caminhar e ficar com a família fazem parte do plano. Este material é **opcional**: use-o só se quiser 40 minutos leves. Não fazer nada aqui **não** gera atraso.
+## 1. Código Penal: o que mudou e já vale para a prova
+| Crime | Pena vigente | Mudança |
+| Feminicídio (121-A) | 20 a 40 anos | Crime autônomo desde 2024 |
+| Vicaricídio (121-B) | 20 a 40 anos | Criado em 2026 |
+| Abandono de incapaz (133) e maus-tratos (136) | 2 a 5 anos | Lei 15.163/2025 |
+| Furto simples (155) | 1 a 6 anos | Lei 15.397/2026 |
+| Furto de celular (155, § 6º, II) | 4 a 10 anos | Lei 15.397/2026 |
+| Roubo (157) | 6 a 10 anos | Lei 15.397/2026 |
+| Latrocínio (157, § 3º, II) | 24 a 30 anos | Lei 15.397/2026 |
+| Estelionato (171) | 1 a 5 anos | Ação incondicionada |
+| Receptação (180) | 2 a 6 anos | Lei 15.397/2026 |
+> [pegadinha] Ao resolver questão antiga na internet, confira a **data**. O gabarito oficial de 2023 pode estar errado para a lei de hoje.
+## 2. Verbos que decidem
+- **Exige** → concussão. **Solicita, recebe, aceita promessa** → corrupção passiva.
+- **Cede a pedido** → corrupção passiva privilegiada. **Sentimento pessoal** → prevaricação.
+- **Indulgência** → condescendência criminosa. **Patrocina interesse** → advocacia administrativa.
+- **Oferece ou promete** → corrupção ativa. **Cobra para influir** → tráfico de influência.
+- **Violência contra ato legal** → resistência. **Não cumpre** → desobediência. **Menospreza** → desacato.
+? Um servidor recebe vantagem que ele não pediu nem exigiu, oferecida para deixar de multar. Qual é o crime dele?
+! **Corrupção passiva**: “receber” também é verbo do art. 317. Quem ofereceu pratica corrupção **ativa**.
+## 3. Furto, roubo e vizinhos
+Três perguntas resolvem quase tudo:
+1. Houve **violência ou grave ameaça**? Se sim, roubo ou extorsão.
+2. A vítima **entregou** por engano ou o agente **tirou**? Entregou: estelionato. Tirou: furto.
+3. O agente **já tinha a posse** lícita? Se sim, apropriação indébita. Se é servidor com posse pelo cargo, peculato.
+> [caso] O caixa de uma loja guarda para si dinheiro que recebeu dos clientes: tende a ser **apropriação indébita** ou furto, conforme a posse que exercia. O caixa de um **órgão público**, com posse em razão do cargo: **peculato**.
+## 4. Estatuto das Guardas em números
+- **5** princípios; **18** competências específicas.
+- **0,4% – 0,3% – 0,2%** de efetivo máximo.
+- **18** anos, nível **médio**.
+- Corregedoria: mais de **50** servidores **ou** arma de fogo.
+- Direção externa: até **4** anos. Adaptação: **2** anos. Telefone: **153**.
+## 5. Português e matemática em um minuto
+- Vírgula não separa sujeito do verbo, por mais longo que seja o sujeito.
+- Oração adjetiva **sem** vírgula restringe; **com** vírgula explica.
+- “Vossa Excelência **enviou seu**”: terceira pessoa.
+- Regra de três: mais trabalhadores, **menos** dias. É inversa: produtos iguais.
+- “Quantos **a mais**?” pede diferença, não total.
+? “Os guardas, que participaram do curso, serão promovidos.” Todos participaram?
+! Sim, segundo a frase. As vírgulas indicam explicação válida para todo o grupo.
+## Resumo
+- Descanse sem culpa; o plano já conta com este dia.
+- Penas de 2025 e 2026 estão valendo para a prova.
+- Verbo e motivo identificam os crimes funcionais.
+- Estatuto: decore os números, mas leia os artigos.
+== QUESTOES
+Q esp | Penal: consolidação | M | CP, arts. 155 a 171
+Uma mulher anunciou celular que não possuía, recebeu o pagamento por Pix e desapareceu. A conduta caracteriza
++ estelionato. :: A vítima, induzida em erro, entregou o dinheiro.
+- furto mediante fraude. :: Não houve subtração; houve entrega pela vítima.
+- apropriação indébita. :: A fraude antecedeu o recebimento.
+- receptação. :: Não há coisa proveniente de crime anterior.
+= Conforme o meio usado para obter os dados e enganar, pode incidir a forma eletrônica, mais grave.
+Q esp | Penal: consolidação | M | CP, art. 129, § 1º, I
+Em razão de agressão, a vítima ficou 40 dias sem poder realizar suas ocupações habituais, sem outra consequência. A lesão é de natureza
++ grave. :: Incapacidade para as ocupações habituais por mais de 30 dias.
+- leve. :: O prazo de 30 dias foi superado.
+- gravíssima. :: A incapacidade não foi permanente para o trabalho.
+- culposa. :: O enunciado descreve agressão.
+= “Ocupações habituais” inclui atividades de quem não trabalha, como estudar.
+Q esp | Penal: consolidação | A | CP, art. 121, § 2º, VII, e art. 14
+Um homem atirou contra um guarda em serviço, por causa da função, com intenção de matar, mas o disparo não atingiu ninguém. Trata-se de
++ tentativa de homicídio qualificado. :: Iniciou a execução, e o resultado não ocorreu por circunstância alheia.
+- disparo de arma de fogo, apenas. :: O disparo tinha a finalidade de matar, o que afasta o tipo subsidiário.
+- lesão corporal tentada. :: A intenção era matar.
+- fato atípico, por ausência de ferimento. :: A tentativa independe de lesão.
+= É a chamada tentativa branca, em que a vítima não é atingida.
+Q esp | Penal: consolidação | M | CP, art. 157, § 2º-A
+A causa de aumento de dois terços no roubo incide quando a ameaça é exercida com
++ emprego de arma de fogo de uso permitido. :: Art. 157, § 2º-A, I.
+- faca de cozinha. :: Arma branca gera aumento de um terço até metade.
+- arma de brinquedo. :: O simulacro não é arma de fogo.
+- gestos e palavras, sem objeto algum. :: Configura o roubo, sem esse aumento.
+= Arma restrita ou proibida leva à pena em dobro.
+Q esp | Administração: consolidação | M | CP, art. 317
+Uma servidora aceitou a promessa de um empresário de lhe pagar viagem para favorecê-lo em processo. A viagem nunca foi paga. Ela cometeu
++ corrupção passiva consumada. :: Aceitar promessa de vantagem já consuma o crime.
+- corrupção passiva tentada. :: O pagamento não é necessário para a consumação.
+- concussão. :: Não houve exigência.
+- prevaricação. :: O móvel foi a vantagem prometida.
+= Solicitar, receber ou aceitar promessa: basta um dos verbos.
+Q esp | Administração: consolidação | A | CP, arts. 30 e 312
+Um particular, ciente de que o amigo era servidor responsável pelo depósito, ajudou-o a desviar computadores públicos. Quanto ao peculato, o particular
++ responde como coautor ou partícipe, pois conhecia a condição do servidor. :: A qualidade de funcionário é elementar e se comunica (art. 30).
+- não responde, pois o crime é exclusivo de servidor. :: O crime próprio admite participação de particular.
+- responde apenas por furto simples. :: A elementar do peculato comunica-se a quem dela tem ciência.
+- responde por peculato culposo. :: Sua atuação foi intencional.
+= Se desconhecesse a condição do amigo, a solução seria outra.
+Q esp | Administração: consolidação | M | CP, arts. 329 a 331
+Avisado de que não podia entrar em área legalmente isolada, um homem ignorou a ordem e entrou, sem violência nem ofensa. Em tese, praticou
++ desobediência. :: Descumpriu ordem legal, sem violência.
+- resistência. :: Faltaram violência e ameaça.
+- desacato. :: Não houve menosprezo ao funcionário.
+- usurpação de função. :: Não exerceu função pública.
+= A ordem precisa ser legal, clara e emitida por autoridade competente.
+Q esp | Estatuto: consolidação | M | Lei 13.022/2014, art. 8º
+Dois municípios vizinhos pretendem usar, reciprocamente, os serviços de suas guardas. O instrumento previsto na Lei 13.022/2014 é o
++ consórcio público. :: Art. 8º, para municípios limítrofes.
+- decreto conjunto dos prefeitos, sem lei. :: A lei prevê consórcio público.
+- termo de cessão assinado pelo Governador. :: O Estado não é parte necessária.
+- contrato com empresa de segurança privada. :: Não corresponde ao compartilhamento da guarda.
+= A condição é que os municípios sejam limítrofes.
+Q esp | Estatuto: consolidação | A | Lei 13.022/2014, art. 7º, parágrafo único
+Novo censo do IBGE reduziu a população de um município, e o efetivo da guarda passou a superar o limite percentual. Segundo a lei, o efetivo existente será
++ preservado e ajustado à variação populacional, nos termos de lei municipal. :: É a garantia do parágrafo único do art. 7º.
+- imediatamente reduzido, com exoneração dos excedentes. :: A lei garante a preservação do efetivo.
+- transferido à polícia militar do estado. :: Não há essa previsão.
+- mantido de forma definitiva, sem qualquer ajuste. :: A lei prevê o ajuste à variação populacional.
+= Preserva-se quem já está; ajusta-se o futuro.
+Q esp | Estatuto: consolidação | M | Lei 13.022/2014, art. 18
+Preso preventivamente, um guarda municipal ainda não condenado em definitivo tem assegurado
++ o recolhimento à cela, isoladamente dos demais presos. :: Art. 18 da Lei 13.022/2014.
+- o cumprimento da prisão em casa, em qualquer caso. :: Não há garantia automática de prisão domiciliar.
+- o recolhimento em quartel do Exército. :: A lei não prevê essa forma de custódia.
+- a suspensão imediata do processo. :: A prerrogativa se refere ao local de custódia.
+= A garantia vale para a prisão anterior à condenação definitiva.
+Q port | Português: consolidação | M | 
+Assinale a frase pontuada corretamente.
++ Guardas, dirijam-se ao portão principal. :: A vírgula isola o vocativo.
+- Os guardas do turno da noite, dirigiram-se ao portão. :: Separa sujeito e verbo.
+- Os guardas dirigiram-se, ao portão principal. :: Separa verbo e complemento.
+- Dirijam-se guardas ao portão principal. :: O vocativo intercalado pede vírgulas.
+= Vocativo sempre se isola: no início, no meio ou no fim.
+Q port | Português: consolidação | M | 
+Em “Apesar de cansada, a equipe concluiu a ronda”, a expressão inicial estabelece relação de
++ concessão. :: O cansaço poderia impedir a conclusão, mas não impediu.
+- causa. :: O cansaço não motivou a conclusão da ronda.
+- condição. :: Não se apresenta hipótese.
+- finalidade. :: Não se indica objetivo.
+= Concessão: obstáculo que não impede o resultado.
+Q port | Português: consolidação | A | 
+Leia: “O juiz ratificou a decisão que muitos esperavam ver retificada.” Entende-se que o juiz
++ confirmou a decisão, embora muitos esperassem correção. :: Ratificar é confirmar; retificar é corrigir.
+- corrigiu a decisão, como muitos esperavam. :: Inverte o sentido de “ratificou”.
+- anulou a decisão, que ninguém queria manter. :: Não há referência a anulação.
+- adiou a decisão, que seria corrigida depois. :: Não há ideia de adiamento.
+= Associe retificar a “reto”, corrigir o que está torto.
+Q port | Português: consolidação | M | 
+A frase adequada a um ofício, quanto ao registro, é:
++ Solicitamos o envio dos documentos até sexta-feira. :: Linguagem clara, impessoal e formal.
+- Manda os papéis aí até sexta, por favor. :: Registro informal, próprio de conversa.
+- A gente tá precisando dos documentos pra sexta. :: Traz marcas da oralidade informal.
+- Vê se não esquece os documentos, hein. :: Tom coloquial e inadequado.
+= O conteúdo é parecido; o que muda é a adequação ao gênero.
+Q port | Português: consolidação | A | 
+Leia: “Como choveu, a partida foi adiada.” Preservando a relação de sentido, pode-se reescrever:
++ A partida foi adiada porque choveu. :: “Como” inicial tem valor causal.
+- A partida foi adiada, embora tivesse chovido. :: Introduz concessão.
+- A partida foi adiada para que chovesse. :: Introduz finalidade absurda.
+- Choveu porque a partida foi adiada. :: Inverte causa e consequência.
+= “Como” no início da frase, seguido de fato, costuma indicar causa.
+Q mat | Matemática: consolidação | M | 
+Uma equipe de 5 pessoas limpa uma praça em 6 horas. Com 3 pessoas no mesmo ritmo, o serviço levará
++ 10 horas. :: 5 × 6 = 3x; x = 10.
+- 3 horas e 36 minutos. :: Trata a relação como direta.
+- 8 horas. :: Apenas soma 2 horas pela ausência de 2 pessoas.
+- 12 horas. :: Não satisfaz 3x = 30.
+= Menos gente, mais tempo: a relação é inversa, e os produtos são iguais (5 × 6 = 3 × 10).
+Q mat | Matemática: consolidação | M | 
+Uma caixa tem 48 garrafas, e 5/8 são de água mineral sem gás. As demais, com gás, são
++ 18. :: 3/8 de 48 = 18.
+- 30. :: É a quantidade sem gás.
+- 6. :: É 1/8 do total.
+- 28. :: Erro na subtração 48 − 30.
+= A fração que resta é 1 − 5/8 = 3/8; então 48 ÷ 8 × 3 = 18 garrafas com gás.
+Q mat | Matemática: consolidação | A | 
+Pedro tinha certa quantia. Gastou metade e mais R$ 10,00; do que sobrou, gastou metade e ficou com R$ 35,00. A quantia inicial era
++ R$ 160,00. :: 35 × 2 = 70; 70 + 10 = 80; 80 × 2 = 160.
+- R$ 140,00. :: Ignora os R$ 10,00 gastos.
+- R$ 150,00. :: Soma os R$ 10,00 só no final.
+- R$ 80,00. :: Para na metade da quantia inicial.
+= Volte do fim ao começo, desfazendo cada gasto.
+Q info | Informática: consolidação | M | 
+Em uma planilha, B1 a B5 contêm, na ordem, 3; 9; 12; 7; 15. O resultado de =CONT.SE(B1:B5;">8") é
++ 3. :: São maiores que 8: 9, 12 e 15.
+- 36. :: É a soma desses valores, resultado próprio de SOMASE.
+- 5. :: É a quantidade total de números.
+- 2. :: Deixa de contar um dos valores.
+= CONT.SE conta células; SOMASE soma valores.
+Q info | Informática: consolidação | M | 
+No Windows 11, para excluir definitivamente um arquivo do disco sem enviá-lo à Lixeira, seleciona-se o arquivo e pressiona-se
++ Shift+Delete. :: Exclui sem passar pela Lixeira.
+- Delete. :: Em regra, envia para a Lixeira.
+- Ctrl+X. :: Recorta para mover.
+- F2. :: Renomeia o arquivo.
+= Use com cautela: a recuperação passa a depender de backup.
+== CARDS
+esp | Três perguntas para separar furto, roubo e estelionato? => Houve violência? A vítima entregou ou o agente tirou? Ele já tinha a posse lícita?
+esp | O particular pode responder por peculato? => Sim, se participa conhecendo a condição de funcionário do outro (art. 30).
+esp | Aceitar promessa de vantagem já consuma o quê? => Corrupção passiva.
+esp | Tentativa branca? => A execução começa, mas a vítima não é atingida.
+esp | Municípios limítrofes podem compartilhar a guarda como? => Por consórcio público (Lei 13.022/2014, art. 8º).
+esp | Se a população cair, o efetivo da guarda é reduzido na hora? => Não. É preservado e ajustado conforme lei municipal.
+port | Vocativo e vírgula? => O vocativo sempre fica isolado por vírgula.
+port | “Como” no início da frase indica? => Em geral, causa.
+port | Ratificar x retificar? => Confirmar; corrigir.
+mat | Problema com gastos sucessivos? => Resolva de trás para a frente.
+mat | Menos trabalhadores, mesmo serviço? => Mais tempo: grandezas inversas.
+info | CONT.SE x SOMASE? => CONT.SE conta células; SOMASE soma valores.

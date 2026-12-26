@@ -1,0 +1,225 @@
+== BLOCO misto | Simulado da semana 6: tratados e revisão
+fonte: cadh | Decreto 678/1992
+fonte: cedaw | Decreto 4.377/2002
+fonte: palermo | Decreto 5.015/2004
+fonte: belem | Decreto 1.973/1996
+fonte: cf88 | Constituição, arts. 12 a 16 e 231
+pontos: Tratados num quadro só; Quem faz o quê; Números; Constituição 12 a 16; Regência, crase e colocação; Segurança da informação; Medidas e gráficos
+youtube: simulado tratados internacionais direitos humanos concurso; revisão crase e colocação pronominal questões; revisão direitos políticos e nacionalidade
+---
+> [importante] **Roteiro de hoje**: 1) 25 minutos nesta síntese; 2) as 20 questões abaixo, em até 1 hora, sem consulta; 3) descanso; 4) um **simulado completo** na seção **Simulados**, com 40 questões e até 3 horas. Corrija tudo hoje, mas deixe o estudo dos erros mais difíceis para amanhã.
+## 1. Os tratados num quadro só
+| Documento | Sistema e ano | Natureza | Palavra-chave |
+| Declaração da **Criança** | ONU, 1959 | Declaração | Dez princípios |
+| Declaração dos **Povos Indígenas** | ONU, 2007 | Declaração | Consentimento livre, prévio e informado |
+| **CEDAW** | ONU, 1979 | Tratado | Discriminação; objeto **ou resultado** |
+| **Palermo** | ONU, 2000 | Tratado | **Cooperação**; 3 ou mais pessoas |
+| **Belém do Pará** | OEA, 1994 | Tratado | Violência; **tolerada** pelo Estado |
+| **Convenção Americana** | OEA, 1969 | Tratado | Comissão e Corte |
+> [passo] Diante de um enunciado, pergunte: **1.** É declaração ou tratado? **2.** ONU ou OEA? **3.** Qual é o verbo do tema: proteger, consultar, igualar, cooperar, prevenir violência ou garantir liberdade?
+### Decretos
+| Decreto | Tratado |
+| **678/1992** | Convenção Americana |
+| **1.973/1996** | Belém do Pará |
+| **4.377/2002** | CEDAW |
+| **5.015/2004** | Palermo |
+Os números crescem com o tempo: 678, 1.973, 4.377, 5.015. Isso ajuda a eliminar alternativas.
+## 2. Órgãos e números
+| Órgão | Membros | Mandato |
+| Comitê CEDAW | 23 | 4 anos |
+| Comissão Interamericana de Direitos Humanos | 7 | 4 anos |
+| Corte Interamericana | 7 | 6 anos |
+- Petição da pessoa: **Comissão**, em regra em **6 meses**, após esgotar os recursos internos.
+- Relatórios de Belém do Pará: **Comissão Interamericana de Mulheres**.
+- Relatórios da CEDAW: **1 ano** e depois a cada **4**.
+> [pegadinha] “A Corte recebeu a denúncia da vítima e recomendou mudanças” tem dois erros: a denúncia vai à **Comissão**, e é ela quem **recomenda**.
+? Que diferença existe entre “medida especial temporária” e “medida progressiva”?
+! A primeira é ação da **CEDAW** para acelerar a igualdade e que **termina** ao atingir o objetivo. A segunda é programa de **Belém do Pará** (art. 8º), implantado aos poucos, sem ser opcional.
+## 3. Indígenas e Constituição
+Terra tradicional: **propriedade da União**, **posse permanente e usufruto exclusivo** dos indígenas. Mineração: **Congresso autoriza**, comunidade é **ouvida**. Crime comum com vítima indígena: em regra, Justiça **estadual**; disputa sobre direitos indígenas: **federal**.
+## 4. Nacionalidade e direitos políticos
+- Nascido no Brasil é nato, salvo se um dos pais estrangeiros está **a serviço de seu país**.
+- Outra nacionalidade **não** retira a brasileira (EC 131/2023).
+- Idades: **18** vereador, **21** prefeito e deputado, **30** governador, **35** presidente e senador.
+- Prisão provisória suspende direitos políticos **durante o recolhimento** (EC 142/2026).
+- Lei que altera o processo eleitoral: vigora na publicação, mas não alcança eleição em **até um ano**.
+## 5. Português
+> [passo] **Crase**: troque por palavra masculina. Deu “ao”? Use “à”. Antes de verbo, de masculino e de “a” singular com plural: não use.
+> [passo] **Colocação**: atraiu, próclise; futuro sem atração, mesóclise; início de frase, ênclise.
+- *Prefiro agir **a** esperar.* *Obedeça **às** ordens legais.* *O edital **a que** me refiro.*
+- *Não **se** abrirá o portão.* *Abrir-**se**-á o portão.* *Tinham-**no** visto.*
+? “Aqueles que dirigiram-se a sede chegaram as 8h.” Corrija os três problemas.
+! *Aqueles que **se** dirigiram **à** sede chegaram **às** 8h.*
+## 6. Informática
+**Worm** anda sozinho; **vírus** precisa de hospedeiro; **trojan** finge ser útil; **ransomware** cobra resgate. Dois fatores exigem **tipos diferentes**. **Diferencial**: completo + último. **Incremental**: completo + todos.
+## 7. Matemática
+- 2,5 h = 2 h 30 min. 1 m³ = 1.000 L. 1 t = 1.000 kg.
+- Encontro de ciclos: **MMC**. Setor: 1% = **3,6°**.
+- Variação percentual: diferença ÷ **valor inicial**.
+> [exemplo] Plantão 24 × 72 no dia 5: próximos em 9, 13, 17... A diferença é sempre múltiplo de 4.
+? Um setor de 90° representa 30 pessoas. Quantas há no total?
+! 90° é 1/4 do círculo. Total: **120**.
+## Como corrigir
+Classifique cada erro: **não sabia**, **confundi** ou **li mal**. Erro por confusão pede quadro comparativo; erro por leitura pede treino de enunciado; falta de conhecimento pede voltar à leitura do dia. O site guarda as questões erradas no **Caderno de erros**.
+## Resumo
+- Declarações: 1959 e 2007. Tratados: CEDAW, Palermo, Belém e Pacto de São José.
+- Comissão recomenda; Corte sentencia.
+- Palermo: 3 pessoas; Lei 12.850: 4.
+- Preso provisório: direitos políticos suspensos no recolhimento.
+- Crase pelo teste do “ao”; pronome pela palavra atrativa.
+- Dois tipos de fator; dois tipos de backup parcial.
+== QUESTOES
+Q esp | Tratados: consolidação | A | Decretos 678/1992, 1.973/1996, 4.377/2002 e 5.015/2004
+Assinale a alternativa em que todos os documentos pertencem ao sistema da OEA.
++ Convenção Americana e Convenção de Belém do Pará. :: Ambas são interamericanas.
+- CEDAW e Convenção de Palermo. :: Ambas são da ONU.
+- Convenção Americana e CEDAW. :: A CEDAW é da ONU.
+- Convenção de Belém do Pará e Convenção de Palermo. :: Palermo é da ONU.
+= Separe o sistema global do regional antes de analisar órgãos e prazos.
+Q esp | Tratados: consolidação | M | Declaração da Criança, 1959; Declaração dos Povos Indígenas, 2007
+São declarações, e não tratados sujeitos a ratificação,
++ o texto da criança de 1959 e o texto dos povos indígenas de 2007. :: Ambos foram proclamados pela Assembleia Geral.
+- a CEDAW e a Convenção de Palermo. :: São tratados.
+- a Convenção sobre os Direitos da Criança e a Convenção 169 da OIT. :: São tratados.
+- o Pacto de São José e a Convenção de Belém do Pará. :: São tratados.
+= Declarações orientam a interpretação e influenciam as leis e os tratados.
+Q esp | Tratados: consolidação | A | Decreto 4.377/2002, Convenção, art. 1º; Decreto 1.973/1996, Convenção, art. 2º
+Uma norma interna, sem mencionar mulheres, acabou por excluí-las de quase todas as promoções. A análise que melhor aplica os tratados estudados é:
++ pode haver discriminação pelo resultado, mesmo sem intenção declarada. :: Conceito da CEDAW.
+- não há discriminação, pois a norma não cita o sexo. :: O efeito também importa.
+- só haveria discriminação se houvesse agressão física. :: Isso confunde discriminação com uma forma de violência.
+- a questão só pode ser examinada pela Corte Interamericana. :: Os órgãos nacionais devem garantir a igualdade.
+= “Objeto ou resultado” alcança tratamento aparentemente neutro com efeito excludente.
+Q esp | Tratados: consolidação | A | Decreto 5.015/2004, Convenção, art. 2º; Lei 12.850/2013, art. 1º, § 1º
+Três pessoas, em grupo estável, praticam crimes graves para lucrar em vários países. Considerado apenas o número de integrantes, o grupo
++ atende ao conceito de Palermo, mas não ao da Lei 12.850. :: Mínimos de três e de quatro.
+- atende ao conceito da Lei 12.850, mas não ao de Palermo. :: Os números foram invertidos.
+- atende aos dois conceitos. :: A lei brasileira exige quatro ou mais.
+- não atende a nenhum deles. :: Palermo se satisfaz com três.
+= Isso não impede o enquadramento em outros crimes da legislação brasileira.
+Q esp | Tratados: consolidação | M | Decreto 678/1992, Convenção, art. 44; Decreto 1.973/1996, Convenção, art. 12
+Vítima de violação de direitos humanos pretende acionar o sistema interamericano. Sua petição deve ser dirigida
++ à Comissão Interamericana de Direitos Humanos. :: É a porta de entrada para pessoas.
+- à Corte Interamericana de Direitos Humanos. :: Só recebe casos da Comissão e dos Estados.
+- ao Comitê da CEDAW. :: Pertence ao sistema da ONU.
+- à Comissão Interamericana de Mulheres. :: Recebe relatórios, e não essa petição.
+= Em regra, exige-se o esgotamento dos recursos internos e o prazo de seis meses.
+Q esp | Tratados: consolidação | A | Decreto 678/1992, Convenção, art. 27, item 2
+Entre os direitos abaixo, o que PODE ser suspenso em emergência, observados os limites da Convenção Americana, é
++ o direito de reunião. :: Não está na lista do art. 27, item 2.
+- o direito à integridade pessoal. :: Não admite suspensão.
+- a liberdade de consciência e de religião. :: Não admite suspensão.
+- o direito à nacionalidade. :: Não admite suspensão.
+= A suspensão deve ser temporária, necessária e sem discriminação.
+Q esp | Indígenas: consolidação | M | Constituição, art. 231, §§ 2º e 4º
+Uma empresa propõe comprar terra tradicionalmente ocupada por comunidade indígena. Conforme a Constituição, a compra
++ é inviável, porque essas terras são inalienáveis. :: Art. 231, § 4º.
+- é possível, se todos os moradores assinarem. :: O consentimento não afasta a inalienabilidade.
+- é possível, com licença da prefeitura. :: O Município não dispõe da terra.
+- é possível, depois de dez anos de posse da empresa. :: Os direitos indígenas são imprescritíveis.
+= As terras são da União, com usufruto exclusivo dos indígenas.
+Q esp | Criança: consolidação | M | Declaração da Criança, 1959, Princípio 9º; Constituição, art. 7º, XXXIII
+Assinale a afirmação correta sobre a idade mínima para o trabalho.
++ A Declaração de 1959 não fixa número; a Constituição, sim. :: Uma fala em idade conveniente; a outra define 16, ou 14 como aprendiz.
+- A Declaração de 1959 fixa 14 anos; a Constituição, 12. :: Nenhuma das partes está correta.
+- As duas fixam 18 anos para qualquer trabalho. :: Dezoito vale para o noturno, perigoso ou insalubre.
+- As duas permitem trabalho em qualquer idade, na família. :: Ambas protegem contra a exploração.
+= Questões de tratado costumam atribuir a ele números que só estão na lei brasileira.
+Q esp | Palermo: consolidação | M | Decreto 5.015/2004, Convenção, art. 2º, “g”
+O juiz decretou a perda definitiva de um imóvel comprado com produto do crime. Na linguagem de Palermo, houve
++ confisco. :: Privação de bens com caráter definitivo.
+- bloqueio. :: Tem natureza temporária.
+- entrega vigiada. :: É técnica de investigação.
+- extradição. :: Trata da entrega de pessoa.
+= Direitos de terceiros de boa-fé devem ser preservados.
+Q esp | Belém do Pará: consolidação | A | Decreto 1.973/1996, Convenção, arts. 7º e 8º
+Um município adia a investigação de agressões praticadas por seus agentes, alegando que suas obrigações são progressivas. O argumento
++ é inadequado: prevenir, investigar e punir é dever sem demora. :: Art. 7º, “b”.
+- é adequado, pois todos os deveres são progressivos. :: Só as medidas do art. 8º têm esse ritmo.
+- é adequado, pois a Convenção não alcança agentes públicos. :: Alcança violência perpetrada ou tolerada pelo Estado.
+- é inadequado, porque só a Corte pode investigar. :: A apuração cabe às autoridades nacionais.
+= Programas educativos podem avançar por etapas; a apuração não pode esperar.
+Q dir | Constituição: consolidação | A | Constituição, art. 12, I, “a”
+Nasceu em Brasília a filha de um diplomata chileno, em serviço no Brasil pelo Chile, e de mãe chilena. Pela regra do nascimento no território, ela
++ não é brasileira nata, em razão do serviço prestado pelo pai ao Chile. :: Exceção do art. 12, I, “a”.
+- é brasileira nata, porque basta nascer no Brasil. :: Há exceção para pais a serviço de seu país.
+- é brasileira naturalizada de forma automática. :: Não existe essa hipótese.
+- só será brasileira nata se for registrada em 30 dias. :: O registro não afasta a exceção.
+= A regra geral é o nascimento no território; a exceção exige serviço oficial do outro país.
+Q dir | Constituição: consolidação | M | Constituição, art. 14, § 1º; art. 15, III-A
+Está correto afirmar que o voto é
++ facultativo para quem tem mais de 70 anos. :: Art. 14, § 1º, II, “b”.
+- obrigatório para o analfabeto. :: É facultativo.
+- permitido ao estrangeiro residente. :: O estrangeiro não pode alistar-se.
+- garantido ao preso provisório, durante o recolhimento. :: A EC 142/2026 prevê suspensão nesse período.
+= Confira sempre a data da questão, por causa das emendas recentes.
+Q port | Regência e crase: consolidação | M |
+Assinale a frase inteiramente correta.
++ Os guardas assistiram à palestra e obedeceram às regras. :: Assistir (ver) a; obedecer a.
+- Os guardas assistiram a palestra e obedeceram as regras. :: Faltam as duas crases.
+- Os guardas assistiram à palestra e obedeceram as regras. :: Falta a crase em “às regras”.
+- Os guardas assistiram a palestra e obedeceram às regras. :: No sentido de ver, falta a crase em “à palestra”.
+= No masculino: assistiram ao debate e obedeceram aos regulamentos.
+Q port | Colocação: consolidação | A |
+A frase “Entregarão o prêmio à equipe”, com pronome no lugar de “o prêmio”, fica adequada em:
++ Entregá-lo-ão à equipe. :: Entregar + o + ão, em mesóclise.
+- Entregarão-no à equipe. :: Não há ênclise a verbo no futuro.
+- O entregarão à equipe. :: Começa com pronome átono.
+- Entregar-lhe-ão à equipe. :: “O prêmio” é objeto direto.
+= Com sujeito expresso, seria possível: “Eles o entregarão à equipe”.
+Q port | Regência: consolidação | A |
+Completa-se corretamente “O projeto ........ aspiramos é aquele ........ falamos ontem” com
++ a que; de que. :: Aspirar (desejar) a; falar de.
+- que; que. :: Faltam as preposições dos dois verbos.
+- de que; a que. :: As preposições foram trocadas.
+- a que; que. :: Falta a preposição de “falar de”.
+= Remonte a oração: aspiramos ao projeto; falamos dele ontem.
+Q info | Segurança: consolidação | M |
+Assinale o par corretamente relacionado.
++ Ransomware: pede resgate para liberar dados. :: É a característica principal.
+- Worm: depende sempre de arquivo hospedeiro. :: Essa é a característica do vírus.
+- Keylogger: exibe propagandas na tela. :: Registra teclas; propaganda é do adware.
+- Firewall: programa que se disfarça de útil. :: Essa é a descrição do trojan.
+= Associe cada nome a uma única ação e o quadro fica mais fácil.
+Q info | Segurança: consolidação | A |
+Há backup completo no sábado e diferencial todas as noites, de domingo a quarta. Na quinta pela manhã, o disco falha. A restauração exige
++ o completo e o diferencial de quarta. :: O último diferencial reúne tudo desde o completo.
+- o completo e todos os diferenciais. :: Seria a lógica do incremental.
+- somente o diferencial de quarta. :: Falta a base completa.
+- somente o completo de sábado. :: Perderia as mudanças posteriores.
+= Diferencial cresce a cada dia, mas simplifica a restauração.
+Q mat | Medidas: consolidação | A |
+Uma ronda leva 1 h 20 min, e a pausa entre rondas é de 25 min. Iniciada a primeira às 19h10, a terceira ronda termina às
++ 0h00. :: 3 × 80 + 2 × 25 = 290 min = 4 h 50 min.
+- 23h35. :: Contou só uma pausa.
+- 0h25. :: Contou três pausas.
+- 23h10. :: Não contou as pausas.
+= Entre três rondas existem apenas duas pausas.
+Q mat | Estatística: consolidação | M |
+Em uma pesquisa, 45 pessoas escolheram a opção A, 30 a opção B e 25 a opção C. No gráfico de setores, a opção B terá ângulo de
++ 108°. :: 30% de 360°.
+- 30°. :: Usou a frequência como ângulo.
+- 90°. :: Corresponde à opção C.
+- 162°. :: Corresponde à opção A.
+= O total é 100, portanto cada pessoa vale 3,6 graus.
+Q mat | Estatística: consolidação | A |
+As ocorrências caíram de 250 para 200 em um mês e, no mês seguinte, voltaram a 250. As variações percentuais foram, na ordem,
++ queda de 20% e aumento de 25%. :: 50/250 e 50/200.
+- queda de 20% e aumento de 20%. :: A segunda base é 200.
+- queda de 25% e aumento de 20%. :: As bases foram trocadas.
+- queda de 25% e aumento de 25%. :: A primeira base é 250.
+= A mesma diferença absoluta produz percentuais diferentes quando a base muda.
+== CARDS
+esp | Decretos em ordem: 678, 1.973, 4.377 e 5.015? => Convenção Americana, Belém do Pará, CEDAW e Palermo.
+esp | Quais tratados da semana são da OEA? => Convenção Americana e Belém do Pará.
+esp | Quem recomenda e quem sentencia? => Comissão recomenda; Corte sentencia.
+esp | Medida temporária da CEDAW: quando termina? => Ao alcançar os objetivos de igualdade.
+esp | Consentimento indígena: três qualidades? => Livre, prévio e informado.
+esp | Vedado suspender em emergência: reunião ou integridade? => Integridade.
+dir | Filho de diplomata estrangeiro a serviço, nascido no Brasil? => Não é brasileiro nato.
+dir | Idades 18, 21, 30 e 35? => Vereador; prefeito e deputado; governador; presidente e senador.
+port | “Entregarão o prêmio” com pronome, iniciando pelo verbo? => Entregá-lo-ão.
+port | O cargo ... aspiro? => A que aspiro.
+info | Restaurar com backup diferencial? => Completo + último diferencial.
+mat | Três rondas têm quantas pausas entre elas? => Duas.
+mat | Cai 20% e quer voltar ao valor: aumento de quanto? => 25%.

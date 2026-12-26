@@ -1,0 +1,303 @@
+== BLOCO esp | Direitos dos Povos Indígenas: a Declaração da ONU de 2007
+fonte: https://www.un.org/esa/socdev/unpfii/documents/DRIPS_pt.pdf | Declaração da ONU sobre os Direitos dos Povos Indígenas (texto em português, ONU)
+fonte: cf88 | Constituição, arts. 20, 22, 109, 129, 215, 231 e 232
+fonte: https://noticias.stf.jus.br/postsnoticias/stf-considera-inconstitucional-trecho-de-lei-que-institui-marco-temporal-para-terras-indigenas/ | STF, notícia do julgamento do marco temporal
+pontos: Duas denominações no edital; Natureza; Autodeterminação; Consentimento livre, prévio e informado; Terra; Cultura e educação; Limites; Constituição, arts. 231 e 232; Atuação municipal
+youtube: declaração das nações unidas direitos dos povos indígenas 2007; artigos 231 e 232 constituição indígenas; consulta prévia livre e informada
+---
+> [importante] O edital cita **duas** declarações: a “das **Nações Unidas** sobre os Direitos dos Povos Indígenas” e uma “Declaração **Universal** dos Direitos dos Povos Indígenas”. A primeira é a Resolução da ONU de **2007**. Não localizei outro instrumento oficial da ONU, em vigor, com o segundo nome; em textos comuns ele aparece como **sinônimo** do primeiro. Estude este texto para os dois itens e, se possível, confirme com a Consulpam.
+## O documento
+Foi adotada pela **Assembleia Geral da ONU** em **13 de setembro de 2007** (Resolução 61/295), com **voto favorável do Brasil**. Tem **46 artigos**. É **declaração**, sem o rito de ratificação dos tratados. O art. 43 a define como conjunto de **normas mínimas** para a **sobrevivência, a dignidade e o bem-estar** dos povos indígenas.
+> [compare] A **Convenção 169 da OIT** é **tratado** e obriga o Brasil. A Declaração de 2007 orienta a interpretação e reforça o mesmo caminho. Não troque uma pela outra.
+Os direitos são **individuais** (da pessoa) **e coletivos** (do povo). Esse é um traço marcante: o território, a língua e as instituições pertencem ao grupo.
+## Autodeterminação e autonomia (arts. 1º a 9º)
+- Pleno gozo dos direitos humanos, de forma **coletiva ou individual**.
+- **Igualdade** e proibição de discriminação pela origem ou identidade.
+- **Autodeterminação**: decidir livremente a condição política e o desenvolvimento.
+- **Autonomia ou autogoverno** em assuntos **internos e locais**.
+- Conservar as próprias instituições **e** participar, se quiserem, da vida do Estado.
+- **Nacionalidade**, vida, liberdade e integridade.
+- Proibição de **genocídio**, de **assimilação forçada** e de destruição da cultura.
+> [pegadinha] Autodeterminação **não** é direito de criar país separado. O **art. 46** impede usar a Declaração para romper a **integridade territorial** ou a **unidade política** dos Estados.
+? “O indígena que mora na cidade e usa celular deixa de ser indígena.” O que há de errado?
+! Identidade não depende de isolamento nem de aparência. Pertencer a um povo segue os costumes do grupo (arts. 9º e 33). A cultura muda, como todas.
+## A ideia central: consentimento livre, prévio e informado
+- **Livre**: sem pressão ou ameaça.
+- **Prévio**: **antes** da decisão.
+- **Informado**: com dados completos e compreensíveis.
+A consulta é de **boa-fé** e feita com as **instituições representativas** do próprio povo.
+| Situação | Regra | Art. |
+| Remoção de suas terras | **Vedada à força**; só com consentimento, acordo prévio de **indenização** e, se possível, **opção de regresso** | 10 |
+| Lei ou ato administrativo que os afete | Consulta para **obter o consentimento** | 19 |
+| Materiais perigosos em suas terras | Só com consentimento | 29 |
+| Projeto sobre terras e recursos | Consulta **antes** de aprovar | 32 |
+| Atividade militar | Vedada, salvo interesse público pertinente, acordo ou pedido deles | 30 |
+> [caso] Um município quer abrir estrada que cruza área usada por uma comunidade indígena. Mandar um ofício depois da obra iniciada **não é consulta**. O diálogo precisa acontecer antes, com quem a comunidade reconhece como representante. Além disso, há competências **federais** envolvidas.
+## Terra e meio ambiente (arts. 25 a 32)
+A Declaração reconhece a **relação espiritual** com a terra e o direito às terras que **tradicionalmente** possuem, ocupam ou utilizam. Se foram tomadas sem consentimento, cabe **reparação**: primeiro a restituição e, se não for possível, **indenização justa**, em regra com terras de igual qualidade.
+Protege também o **ambiente**, os conhecimentos tradicionais, as sementes, os medicamentos e a **propriedade intelectual** sobre esse patrimônio.
+## Cultura, educação, saúde e trabalho
+- Praticar tradições, cerimônias e religião; proteger **lugares sagrados** (arts. 11 e 12).
+- Manter línguas, histórias e **nomes próprios** (art. 13). O Estado deve garantir que sejam compreendidos em atos jurídicos e administrativos, com **intérprete**, se necessário.
+- Criar e controlar suas escolas, **em sua língua** (art. 14), sem perder o acesso à educação do Estado.
+- Ter seus **meios de informação** e acesso aos demais (art. 16).
+- Usar a **medicina tradicional** e também os serviços de saúde, sem discriminação (art. 24).
+- Proteção contra exploração no trabalho, em especial das crianças (art. 17).
+- Atenção particular a **idosos, mulheres, jovens, crianças e pessoas com deficiência** (art. 22).
+> [caso] Uma indígena que fala pouco português procura o posto após agressão. O guarda não ri do sotaque nem conclui que ela “não quer falar”. Busca intérprete de confiança, garante privacidade e registra com cuidado. Violência doméstica contra ela é protegida pela Lei Maria da Penha.
+? Em razão do costume, um grupo pretende punir uma pessoa com tortura. A Declaração permite?
+! Não. As práticas e sistemas jurídicos próprios são reconhecidos **em conformidade com os direitos humanos** (art. 34 e 46).
+## O que diz a Constituição brasileira
+> [lei] Art. 231: são reconhecidos aos indígenas sua **organização social, costumes, línguas, crenças e tradições**, e os direitos **originários** sobre as terras que **tradicionalmente ocupam**, competindo à **União** demarcá-las, proteger e fazer respeitar todos os seus bens.
+| Tema | Regra constitucional |
+| Propriedade das terras | São **bens da União** (art. 20, XI) |
+| Uso | **Posse permanente** e **usufruto exclusivo** dos indígenas sobre solo, rios e lagos |
+| Natureza | Terras **inalienáveis e indisponíveis**; direitos **imprescritíveis** |
+| Água e mineração | Só com autorização do **Congresso Nacional**, **ouvidas** as comunidades |
+| Remoção | Vedada, salvo catástrofe ou epidemia (**ad referendum** do Congresso) ou interesse da soberania (após **deliberação** do Congresso), com **retorno imediato** cessado o risco |
+| Processo | Índios, comunidades e organizações podem entrar em juízo; o **MP** intervém em todos os atos (art. 232) |
+| Legislar | Competência **privativa da União** (art. 22, XIV) |
+| Julgar disputa sobre direitos indígenas | **Justiça Federal** (art. 109, XI) |
+> [compare] **Usufruto** é usar e colher os frutos; **propriedade** é ser dono. A terra tradicional é da **União**, com uso exclusivo da comunidade.
+“Direitos **originários**” quer dizer anteriores à própria demarcação. Ela **declara** e delimita; não cria o direito como se fosse uma doação.
+> [atualizacao] O chamado **marco temporal** limitaria o direito às terras ocupadas em 05/10/1988. O STF **rejeitou** a tese em 2023 (Tema 1.031). A Lei 14.701/2023 a retomou, e, em **dezembro de 2025**, o Tribunal declarou **inconstitucional** esse trecho da lei (ADC 87 e ações conexas). Ainda havia embargos de declaração em julgamento em 2026; acompanhe o portal do STF.
+## O que faz um guarda municipal
+1. Atende e protege **qualquer pessoa**, indígena ou não, sem discriminação.
+2. Preserva o local e a integridade em caso de risco.
+3. Comunica os órgãos competentes: **Funai**, **Polícia Federal** e **Ministério Público Federal**, quando houver disputa por direitos indígenas ou crime ligado a ela.
+4. Não decide limite de terra nem faz despejo por conta própria.
+O termo adequado é **indígena** ou o nome do povo. “Índio” aparece no texto constitucional, mas hoje se prefere “indígena”. O nome da Funai é **Fundação Nacional dos Povos Indígenas**.
+> [pegadinha] Nem todo crime em que o autor ou a vítima é indígena vai para a Justiça Federal. A Súmula **140 do STJ** aponta a Justiça **estadual** para o crime comum em que o indígena figure como autor ou vítima. A Federal julga a disputa sobre **direitos indígenas**.
+? Um furto de celular teve como vítima um estudante indígena, sem ligação com terra ou direitos do grupo. Qual Justiça, em regra?
+! **Estadual** (Súmula 140 do STJ).
+## Resumo
+- Declaração da ONU: 13/09/2007, 46 artigos, normas mínimas.
+- Autodeterminação sem quebra da unidade do Estado.
+- Consentimento livre, prévio e informado; remoção forçada é vedada.
+- Constituição: terra da União, usufruto exclusivo, direitos originários.
+- Mineração: Congresso autoriza e comunidade é ouvida.
+- União legisla e demarca; crime comum, em regra, é da Justiça estadual.
+== BLOCO mat | Medidas II: massa, capacidade e tempo
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Quilograma e tonelada; Litro e seus múltiplos; Volume e capacidade; Horas, minutos e segundos; Operações com tempo; Passagem de meia-noite; Escalas e ciclos; Consumo e vazão
+youtube: unidades de massa e capacidade conversão; operações com horas minutos e segundos; problemas de tempo concurso raciocínio
+---
+## Massa: anda de 10 em 10
+| kg | hg | dag | **g** | dg | cg | mg |
+| 1.000 g | 100 g | 10 g | **1 g** | 0,1 g | 0,01 g | 0,001 g |
+**1 tonelada (t) = 1.000 kg**. Em alguns problemas rurais aparece a **arroba**, em geral de **15 kg**; use o valor dado no enunciado.
+> [passo] 2,35 kg em gramas: × 1.000 = **2.350 g**.
+> [passo] 480 mg em gramas: ÷ 1.000 = **0,48 g**.
+> [passo] 3,2 t em kg: × 1.000 = **3.200 kg**.
+No dia a dia dizemos “peso”, mas a balança indica **massa**.
+? Um caminhão suporta 4,5 t e já leva 2.850 kg. Quanto ainda cabe?
+! 4.500 − 2.850 = **1.650 kg**.
+## Capacidade: também de 10 em 10
+| kL | hL | daL | **L** | dL | cL | mL |
+| 1.000 L | 100 L | 10 L | **1 L** | 0,1 L | 0,01 L | 0,001 L |
+Pontes com volume: **1 dm³ = 1 L**; **1 m³ = 1.000 L**; **1 cm³ = 1 mL**.
+> [passo] Um galão de 5 L enche quantos copos de 200 mL? 5.000 ÷ 200 = **25**.
+> [passo] 0,75 m³ = 750 L.
+> [pegadinha] 1 litro de água tem massa próxima de **1 kg**, mas isso vale para a **água**. Um litro de óleo ou de areia tem outra massa.
+## Tempo: anda de 60 em 60
+**1 h = 60 min = 3.600 s**. **1 dia = 24 h = 1.440 min**. A base não é 10.
+> [pegadinha] **2,5 h não é 2 h 50 min**. É 2 h + 0,5 × 60 = **2 h 30 min**. E 1,75 h = 1 h 45 min; 0,1 h = 6 min.
+Para ir de minutos a horas decimais, divida por 60: 42 min = 42 ÷ 60 = **0,7 h**.
+### Somar
+> [passo] 3 h 47 min + 2 h 35 min. Horas: 5. Minutos: 82 = 1 h 22 min. Total: **6 h 22 min**.
+### Subtrair
+> [passo] 9 h 15 min − 6 h 40 min. Como 15 é menor que 40, empreste 1 h: 8 h 75 min − 6 h 40 min = **2 h 35 min**.
+### Multiplicar e dividir
+> [passo] 1 h 25 min × 4 = 4 h 100 min = **5 h 40 min**.
+> [passo] 7 h 30 min ÷ 5: transforme em minutos: 450 ÷ 5 = 90 min = **1 h 30 min**.
+### Atravessando a meia-noite
+Plantão das 19h20 às 6h50: até a meia-noite, 4 h 40 min; depois, 6 h 50 min. Total: **11 h 30 min**.
+? Uma ronda começa às 22h45 e dura 3 h 30 min. A que horas termina?
+! 22h45 + 1 h 15 min = meia-noite. Faltam 2 h 15 min. Termina às **2h15**.
+## Escalas e ciclos
+Em ciclos, o que manda é o **resto da divisão**.
+- **Escala 12 × 36**: trabalha 12 h e descansa 36 h. Ciclo de **48 h**: dia sim, dia não, no mesmo horário.
+- **Escala 24 × 72**: ciclo de **96 h**: um plantão a cada **4 dias**.
+> [passo] Quem está de plantão no dia 3, em 24 × 72, volta nos dias **7, 11, 15, 19, 23, 27 e 31**. Some 4 a cada vez.
+> [passo] Dia da semana: hoje é terça; que dia será daqui a 100 dias? 100 ÷ 7 = 14, resto **2**. Terça + 2 = **quinta**.
+**Encontro de ciclos**: use o **mínimo múltiplo comum**. Duas viaturas passam juntas às 8h, uma a cada 12 min e outra a cada 18 min. MMC(12, 18) = 36. Voltam a coincidir às **8h36**.
+? Um alarme toca a cada 40 min, e outro, a cada 1 h. Tocaram juntos às 10h. Quando tocarão juntos de novo?
+! MMC(40, 60) = 120 min. Às **12h**.
+## Consumo, vazão e velocidade
+Leia a unidade como uma instrução: **km/L** é km **dividido por** litro.
+> [passo] Viatura faz 9 km/L e rodará 252 km. Litros: 252 ÷ 9 = **28 L**.
+> [passo] Torneira enche 15 L por minuto. Um tanque de 1,8 m³ = 1.800 L. Tempo: 1.800 ÷ 15 = 120 min = **2 h**.
+> [passo] A 60 km/h, percorrer 45 km leva 45 ÷ 60 = 0,75 h = **45 min**.
+Para trocar km/h por m/s, divida por **3,6**: 72 km/h = **20 m/s**.
+> [caso] Um torneio de escolas vai distribuir 300 mL de água a cada uma de 240 crianças, duas vezes. Total: 300 × 240 × 2 = 144.000 mL = **144 L**. Com garrafões de 20 L: 144 ÷ 20 = 7,2; levam-se **8** garrafões.
+## Roteiro
+1. Escreva a unidade pedida.
+2. Iguale as unidades.
+3. Tempo decimal? Multiplique a parte decimal por 60.
+4. Embalagem ou viagem inteira? Arredonde para **cima** se nada puder faltar.
+## Resumo
+- 1 t = 1.000 kg; 1 kg = 1.000 g; 1 L = 1.000 mL.
+- 1 m³ = 1.000 L; 1 cm³ = 1 mL.
+- Tempo tem base 60: 2,5 h = 2 h 30 min.
+- Meia-noite: separe em duas partes.
+- Ciclos: resto da divisão; encontros: MMC.
+- km/h ÷ 3,6 = m/s.
+== QUESTOES
+Q esp | Declaração da ONU: natureza | M | Declaração da ONU sobre os Direitos dos Povos Indígenas, 2007, art. 43
+A Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas define os direitos nela reconhecidos como
++ normas mínimas para sobrevivência, dignidade e bem-estar desses povos. :: É a definição do art. 43 da Declaração.
+- limites máximos, que os Estados não podem ampliar. :: O art. 45 impede reduzir direitos presentes ou futuros.
+- regras provisórias, válidas até a integração à sociedade. :: A assimilação forçada é proibida.
+- recomendações apenas para países sem constituição escrita. :: A Declaração é universal.
+= Sendo patamar mínimo, a lei nacional pode oferecer proteção maior.
+Q esp | Declaração da ONU: natureza | A | Declaração de 2007, arts. 3º, 4º e 46
+A respeito da autodeterminação dos povos indígenas, é correto afirmar que
++ inclui autonomia em assuntos internos, sem autorizar o desmembramento do Estado. :: Arts. 4º e 46.
+- autoriza a criação de Estado independente, por simples declaração. :: O art. 46 afasta essa leitura.
+- significa isolamento obrigatório em relação à sociedade nacional. :: Eles podem participar plenamente, se quiserem.
+- depende de autorização de cada município onde vivam. :: A Declaração não prevê isso.
+= A mesma Declaração reconhece instituições próprias e participação na vida do Estado.
+Q esp | Consentimento e terras | M | Declaração de 2007, art. 10
+Quanto ao traslado de povos indígenas de suas terras, a Declaração
++ proíbe a remoção forçada e exige consentimento livre, prévio e informado. :: Regra do art. 10 da Declaração.
+- permite a remoção forçada, se houver indenização em dinheiro. :: A indenização não substitui o consentimento.
+- permite a remoção por decisão isolada do prefeito. :: Não há essa autorização.
+- proíbe qualquer mudança, mesmo a voluntária. :: Com consentimento, pode haver traslado.
+= O texto prevê ainda acordo de indenização justa e, quando possível, opção de regresso.
+Q esp | Consentimento e terras | A | Declaração de 2007, art. 19
+Órgão público aprovou ato que afeta comunidade indígena e, na semana seguinte, chamou-a para “tomar ciência”. A conduta contraria a Declaração porque
++ a consulta deve ser prévia e buscar o consentimento, de boa-fé. :: Regra do art. 19 da Declaração.
+- a consulta deve ser feita apenas após dez anos de vigência. :: Não existe esse prazo.
+- a consulta só é válida se for conduzida por juiz federal. :: A Declaração não faz essa exigência.
+- a comunidade não pode tratar de assuntos administrativos. :: Ela participa das decisões que a afetam.
+= “Dar ciência” de decisão já tomada não é o mesmo que consultar.
+Q esp | Cultura e serviços | M | Declaração de 2007, art. 24
+Em relação à saúde, a Declaração assegura aos povos indígenas
++ medicina tradicional e acesso aos serviços de saúde, sem discriminação. :: As duas garantias se somam.
+- medicina tradicional, com renúncia aos serviços públicos. :: Não há exigência de renúncia.
+- serviços públicos, com abandono das práticas tradicionais. :: Seria assimilação forçada.
+- atendimento somente dentro das terras demarcadas. :: O acesso não se limita à terra.
+= Preservar a cultura e receber serviços do Estado são direitos compatíveis.
+Q esp | Cultura e serviços | A | Declaração de 2007, art. 13, item 2; atuação profissional
+Numa ocorrência, uma vítima indígena demonstra não entender bem o português. A conduta mais adequada é
++ buscar interpretação adequada e confirmar a compreensão antes do registro. :: Garante que entenda e seja entendida.
+- registrar o que parecer provável e colher a assinatura. :: Pode produzir registro falso e prejudicar a vítima.
+- encerrar o atendimento por falta de comunicação. :: Nega o serviço em razão da língua.
+- exigir que ela volte com documento de tradutor pago. :: Cria barreira ao atendimento.
+= O apoio deve ser confiável: evite usar o possível agressor como intérprete.
+Q esp | Constituição e indígenas | M | Constituição, arts. 20, XI, e 231, § 2º
+As terras tradicionalmente ocupadas pelos indígenas são
++ bens da União, com usufruto exclusivo da comunidade. :: Arts. 20, XI, e 231, § 2º.
+- bens da comunidade, que pode vendê-las. :: São inalienáveis e pertencem à União.
+- bens do Município, com uso compartilhado. :: O Município não é o proprietário.
+- bens do Estado, com arrendamento permitido. :: Também não pertencem ao Estado.
+= A posse indígena é permanente e abrange as riquezas do solo, dos rios e dos lagos.
+Q esp | Constituição e indígenas | A | Constituição, art. 231, § 3º
+A pesquisa e a lavra de minérios em terra indígena dependem, conforme a Constituição, de
++ autorização do Congresso Nacional, ouvidas as comunidades afetadas. :: Art. 231, § 3º.
+- autorização do prefeito, ouvida a Câmara Municipal. :: A matéria não é municipal.
+- autorização da Funai, dispensada a oitiva da comunidade. :: A oitiva é exigida, e a autorização é do Congresso.
+- acordo entre a empresa e um representante da comunidade. :: Acordo particular não supre a exigência.
+= A comunidade tem ainda participação nos resultados da lavra, na forma da lei.
+Q esp | Constituição e indígenas | A | Constituição, art. 231, § 5º
+A remoção de grupo indígena em caso de catástrofe que ponha em risco a população
++ é admitida, ad referendum do Congresso, com retorno logo que cesse o risco. :: Art. 231, § 5º.
+- é admitida, de forma definitiva, por decreto municipal. :: O retorno é garantido, e a decisão não é municipal.
+- é vedada, mesmo com perigo imediato à vida. :: A Constituição abre a exceção.
+- depende de prévia venda das terras à União. :: As terras já pertencem à União.
+= A outra exceção é o interesse da soberania do País, após deliberação do Congresso.
+Q esp | Constituição e indígenas | M | Constituição, art. 22, XIV
+Legislar sobre populações indígenas é competência
++ privativa da União. :: Art. 22, XIV.
+- comum da União, dos Estados e dos Municípios. :: Trata-se de competência legislativa privativa.
+- exclusiva dos Municípios onde existam aldeias. :: O Município não pode legislar sobre o tema.
+- concorrente entre União e Estados. :: O tema não está no art. 24.
+= O Município continua obrigado a prestar serviços e a respeitar esses direitos.
+Q esp | Constituição e indígenas | A | Súmula 140 do STJ; Constituição, art. 109, XI
+Um indígena foi vítima de lesão corporal em bar, sem relação com disputa por terras ou direitos do grupo. Em regra, a competência é da
++ Justiça estadual, pois se trata de crime comum individual. :: Súmula 140 do STJ.
+- Justiça Federal, pois basta a vítima ser indígena. :: É preciso haver disputa sobre direitos indígenas.
+- Justiça Militar, por envolver população protegida. :: Não há relação com crime militar.
+- comunidade, com exclusão da Justiça brasileira. :: As práticas internas não afastam a jurisdição do Estado.
+= Se o crime decorre de disputa sobre direitos indígenas, a competência passa a ser federal.
+Q esp | Constituição e indígenas | M | Constituição, arts. 129, V, e 232
+Para defender seus direitos em juízo, os indígenas, suas comunidades e organizações
++ são partes legítimas, com intervenção do Ministério Público. :: Previsão do art. 232 da Constituição.
+- dependem sempre de representação pela Funai. :: Eles próprios podem ingressar em juízo.
+- dependem de autorização da União, dona das terras. :: Não existe essa exigência.
+- só podem agir por meio de sindicatos e partidos. :: A Constituição não limita assim.
+= Defender judicialmente os direitos indígenas é também função institucional do MP.
+Q mat | Massa e capacidade | M |
+Um depósito recebeu 48 sacos de 25 kg. A massa total, em toneladas, é
++ 1,2. :: 48 × 25 = 1.200 kg = 1,2 t.
+- 12. :: Dividiu por 100 em vez de 1.000.
+- 0,12. :: Dividiu por 10.000.
+- 120. :: Dividiu por 10.
+= De quilograma para tonelada, divide-se por 1.000.
+Q mat | Massa e capacidade | A |
+Um reservatório de 2,4 m³ está com 3/4 da capacidade. Com essa água é possível encher galões de 20 L em número de
++ 90. :: 2.400 × 3/4 = 1.800; 1.800 ÷ 20 = 90.
+- 120. :: Considerou o reservatório cheio.
+- 30. :: Usou apenas 1/4 da capacidade.
+- 9. :: Considerou 1 m³ igual a 100 L.
+= Converta metros cúbicos em litros antes de aplicar a fração.
+Q mat | Operações com tempo | M |
+Um curso teve três encontros de 2 h 35 min. A duração total foi de
++ 7 h 45 min. :: 6 h 105 min = 7 h 45 min.
+- 7 h 05 min. :: Somou o excedente dos minutos de forma incorreta.
+- 8 h 05 min. :: Transformou 105 min em 2 h 05 min.
+- 6 h 45 min. :: Esqueceu a hora formada pelos 60 minutos.
+= Tempo tem base 60: 105 minutos são 1 hora e 45 minutos.
+Q mat | Operações com tempo | A |
+Um guarda iniciou o plantão às 18h40 e o encerrou às 7h10 do dia seguinte. O plantão durou
++ 12 h 30 min. :: 5 h 20 min até meia-noite + 7 h 10 min.
+- 11 h 30 min. :: Resultado da subtração 18h40 − 7h10.
+- 13 h 30 min. :: Contou uma hora a mais.
+- 12 h 50 min. :: Errou a soma dos minutos.
+= Dividir em antes e depois da meia-noite evita a subtração invertida.
+Q mat | Operações com tempo | M |
+Uma atividade durou 3,4 horas, o que equivale a
++ 3 h 24 min. :: 0,4 × 60 = 24.
+- 3 h 40 min. :: Leu a parte decimal como minutos.
+- 3 h 04 min. :: Também leu a casa decimal como minutos.
+- 3 h 34 min. :: Não converteu a fração de hora.
+= Só a parte decimal é multiplicada por 60; a parte inteira já está em horas.
+Q mat | Ciclos | A |
+Na escala 24 × 72, um guarda trabalhou no dia 2 de março. Ele também estará de plantão no dia
++ 22 de março. :: 22 − 2 = 20, múltiplo de 4.
+- 20 de março. :: 18 não é múltiplo de 4.
+- 24 de março. :: 22 não é múltiplo de 4.
+- 28 de março. :: 26 não é múltiplo de 4.
+= O ciclo tem 96 horas, isto é, quatro dias. Verifique se a diferença é múltiplo de 4.
+Q mat | Ciclos | A |
+Três rondas saem juntas da base às 6h e retornam a ela, respectivamente, a cada 15, 20 e 30 minutos. Voltarão a encontrar-se na base, pela primeira vez, às
++ 7h. :: MMC(15, 20, 30) = 60 minutos.
+- 6h30. :: 30 não é múltiplo de 20.
+- 7h05. :: Somou 15 + 20 + 30 = 65.
+- 8h. :: 120 é múltiplo comum, mas não o menor.
+= O primeiro encontro exige o menor múltiplo comum dos três intervalos.
+Q mat | Consumo e vazão | M |
+Uma viatura consome 1 litro a cada 8,5 km. Para rodar 204 km, gastará
++ 24 litros. :: 204 ÷ 8,5 = 24.
+- 17 litros. :: Dividiu por 12.
+- 34 litros. :: Dividiu por 6.
+- 28 litros. :: Não confere: 28 × 8,5 = 238 km.
+= Confira pela operação inversa: 24 × 8,5 = 204 quilômetros.
+== CARDS
+esp | Declaração da ONU sobre Povos Indígenas: data? => 13 de setembro de 2007.
+esp | Autodeterminação autoriza separar parte do país? => Não (art. 46).
+esp | Três qualidades do consentimento? => Livre, prévio e informado.
+esp | De quem são as terras tradicionalmente ocupadas? => Da União, com usufruto exclusivo dos indígenas.
+esp | Quem demarca terras indígenas? => A União.
+esp | Mineração em terra indígena depende de quê? => Autorização do Congresso, ouvidas as comunidades.
+esp | Quem legisla sobre populações indígenas? => A União, privativamente.
+esp | Quem julga disputa sobre direitos indígenas? => A Justiça Federal.
+esp | Crime comum com vítima indígena, sem disputa de direitos do grupo? => Em regra, Justiça estadual (Súmula 140 do STJ).
+esp | Convenção 169 da OIT ou Declaração de 2007: qual é tratado? => A Convenção 169.
+mat | 1 tonelada? => 1.000 kg.
+mat | 2,5 horas em horas e minutos? => 2 h 30 min.
+mat | 1 cm³ em mL? => 1 mL.
+mat | Escala 24 × 72: intervalo entre plantões? => 4 dias.
+mat | Quando dois ciclos voltam a coincidir? => No MMC dos intervalos.
+mat | 72 km/h em m/s? => 20 m/s (divide por 3,6).
+mat | 42 minutos em horas decimais? => 0,7 h.

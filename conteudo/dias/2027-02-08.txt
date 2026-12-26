@@ -1,0 +1,277 @@
+== BLOCO esp | Revisão geral: Lei 13.022/2014 e art. 144 em situações reais
+fonte: lei13022 | Lei 13.022/2014, Estatuto Geral das Guardas Municipais
+fonte: cf88 | Constituição, arts. 144 e 144-A, com a EC 142/2026
+pontos: Quem faz o quê; Limites territoriais; Emergência e flagrante; Trânsito; Consórcio; Direção e carreira; Controle; SUSP na Constituição; Erros comuns
+youtube: questões comentadas lei 13022 guarda municipal; art 144 constituição questões comentadas emenda 142; susp sistema único de segurança pública
+---
+Primeiro dia da revisão. Em vez de reler a lei na ordem, você vai **decidir situações**. Tente responder cada caso **antes** de ler a solução.
+## Passo 1: a qual órgão pertence a tarefa?
+| Tarefa | Órgão competente |
+| Investigar furto comum | **Polícia Civil** |
+| Investigar roubo contra bem da União | **Polícia Federal** |
+| Patrulhar rodovia, ferrovia ou hidrovia federal | **PRF** |
+| Policiamento ostensivo e ordem pública no Estado | **Polícia Militar** |
+| Execução de defesa civil | **Bombeiros**, com colaboração da guarda |
+| Custódia e segurança em presídio | **Polícia penal** |
+| Proteger a praça, a escola e o posto municipal | **Guarda municipal** |
+> [pegadinha] “Polícia judiciária **da União**” é **exclusiva** da PF. As polícias civis fazem a apuração nos Estados, **ressalvada** a competência da União e **exceto** as infrações militares.
+## Passo 2: até onde vai a guarda?
+**Caso 1.** A guarda vê um homem quebrando a porta da creche municipal.
+> [caso] É bem municipal: competência direta (arts. 4º e 5º). Há flagrante de dano **qualificado**. A guarda interrompe a ação, prende, preserva o local e apresenta o autor à delegacia.
+**Caso 2.** Assalto a uma loja **particular**, em rua central, diante da equipe.
+> [caso] A guarda **pode e deve agir**. Qualquer do povo pode prender em flagrante; a lei prevê encaminhar o autor ao delegado; e o STF reconhece as ações de segurança urbana (Tema 656).
+**Caso 3.** O comandante manda a equipe passar três semanas **investigando** quem furtou a loja, com escuta e interrogatórios.
+> [caso] **Ilegal.** Investigação criminal é **polícia judiciária**. A guarda repassa as informações à Polícia Civil.
+**Caso 4.** O Município vizinho, **limítrofe**, pede a guarda por seis meses.
+> [caso] Municípios limítrofes podem usar, **reciprocamente**, os serviços da guarda, por **consórcio público** (art. 8º). Uma ordem verbal entre prefeitos não basta.
+? Por que o caso 2 é permitido e o caso 3 não?
+! No caso 2 há prevenção e **flagrante**. No caso 3 há **apuração** do crime, tarefa da polícia judiciária.
+## Passo 3: trânsito
+A guarda exerce as competências de trânsito **que lhe forem conferidas**, nos termos do Código de Trânsito ou por **convênio** com órgão estadual ou municipal. O STF, no **Tema 472**, admitiu que a guarda **fiscalize e aplique multas** de trânsito.
+> [importante] Dois elementos na resposta: a guarda **pode**, mas a competência deve ter sido **conferida**.
+## Passo 4: quem manda e quem controla?
+- **Subordinação**: ao **prefeito**. Não ao governador, à PM ou à Câmara.
+- **Corregedoria**: interna; apura infrações disciplinares.
+- **Ouvidoria**: externa e independente; recebe reclamações e sugestões.
+- **Ministério Público**: controle externo previsto na Constituição.
+- **Câmara**: decide, por **maioria absoluta**, a perda do mandato de corregedor e ouvidor.
+**Caso 5.** O prefeito, contrariado com uma apuração, quer exonerar o corregedor por decreto.
+> [caso] Não pode simplesmente fazê-lo: o corregedor tem **mandato**. A perda depende da Câmara, por razão relevante e específica **prevista em lei municipal**.
+**Caso 6.** A guarda tem sete anos e o prefeito nomeia, para dirigi-la, um militar aposentado que não é da carreira.
+> [caso] Contraria o art. 15: passados os **quatro** primeiros anos, a direção cabe a membros **efetivos** do quadro.
+? Uma guarda com dois anos de existência pode ter diretor de fora?
+! Sim. Nos quatro primeiros anos, preferencialmente com experiência ou formação em segurança ou defesa social.
+## Passo 5: a nova Constituição
+A EC 142 levou o **Sistema Único de Segurança Pública** ao texto constitucional (art. 144-A). A ideia é que os entes atuem de forma **integrada**: operações conjuntas, sistemas que conversam entre si, partilha de informações e de provas, conforme a lei.
+| Antes | Agora |
+| Susp apenas em lei ordinária | Susp também na **Constituição** |
+| Controle da guarda na Lei 13.022 | Também controle pelo **MP**, corregedorias e ouvidorias na CF |
+| Sem polícia municipal no texto | **Polícia municipal** possível, sob condições |
+> [pegadinha] O Susp **não** cria hierarquia entre União, Estados e Municípios. Cooperação federativa mantém a **autonomia** de cada ente.
+## Erros que mais derrubam candidatos
+1. Ler “guarda armada” e marcar “sempre armada”. O texto diz **conforme previsto em lei**.
+2. Trocar **0,4%** por 4%. Em 15 mil habitantes, a diferença é 60 ou 600.
+3. Achar que ouvidoria depende de efetivo.
+4. Dizer que a guarda é **militar** porque usa uniforme e tem hierarquia.
+5. Esquecer que uniforme azul-marinho é **preferencial**.
+6. Marcar “ministro” ou “governador” como chefe da guarda.
+? Lei municipal pode exigir curso superior para a guarda, embora a Lei 13.022 fale em nível médio?
+! A lei geral traz requisitos **básicos** e permite que lei municipal estabeleça **outros**. A exigência deve ter relação com o cargo e estar em **lei**.
+## Resumo
+- Flagrante e prevenção: guarda pode. Investigação criminal: polícia judiciária.
+- Limítrofes: consórcio. Trânsito: competência conferida.
+- Direção de fora só nos quatro primeiros anos.
+- Corregedor e ouvidor têm mandato; perda pela maioria absoluta da Câmara.
+- Susp agora está no art. 144-A; cooperação não é hierarquia.
+== BLOCO port | Revisão: interpretação, coesão e gêneros textuais
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Compreensão x interpretação; Tema e tese; Inferência; Referentes; Conectivos; Tipos e gêneros; Pontuação e sentido
+youtube: interpretação de texto para concursos técnica; coesão referencial e sequencial exercícios; tipos e gêneros textuais diferença
+---
+> [texto] *A praça mudou antes do policiamento. Primeiro vieram as lâmpadas; depois, a quadra reformada e a feira de sexta. As famílias voltaram, e com elas a sensação de segurança. Quando a guarda iniciou as rondas a pé, encontrou um espaço que já se defendia sozinho. Isso não torna a ronda dispensável: ela preserva o que a comunidade reconquistou. Mas ensina que segurança também se faz com luz, uso e vizinhança.*
+## 1. O que está escrito e o que se conclui
+| Tipo de pergunta | Sinal no enunciado | O que fazer |
+| **Compreensão** | “Segundo o texto”, “o autor afirma” | Achar a passagem |
+| **Interpretação** | “Infere-se”, “conclui-se”, “sugere” | Concluir com **apoio** no texto |
+- *Segundo o texto, as lâmpadas vieram antes da quadra.* Está escrito.
+- *Infere-se que a ocupação do espaço pelas pessoas favorece a segurança.* Não está com essas palavras, mas é conclusão segura.
+- *O texto defende o fim das rondas.* **Contradiz**: “não torna a ronda dispensável”.
+> [pegadinha] Três erros de sempre: **extrapolar** (ir além), **reduzir** (tomar uma parte pelo todo) e **contradizer**. Palavras como *sempre, nunca, somente, todos* merecem conferência.
+**Tema**: segurança em espaços públicos. **Tese**: a segurança depende **também** do uso e do cuidado com o espaço, e não só do policiamento.
+? “O texto prova que a iluminação elimina o crime.” Qual é o erro?
+! **Extrapolação**. O texto fala em **sensação de segurança** e não afirma que o crime acabou.
+## 2. Referentes
+| Expressão | Retoma |
+| “com **elas**” | as famílias |
+| “um espaço que já se defendia” | a praça |
+| “**Isso** não torna...” | o fato de o espaço já se defender |
+| “**ela** preserva” | a ronda |
+Teste: **substitua** o pronome pelo termo. Se a frase continuar coerente, você achou o referente.
+## 3. Conectivos do texto
+- **Primeiro... depois**: sequência no tempo.
+- **Quando**: tempo.
+- **Mas**: oposição, ou melhor, ressalva.
+- **Dois-pontos** em “dispensável: ela preserva”: introduzem **explicação**. Poderiam dar lugar a *pois*.
+> [passo] Troque o conectivo: “**Embora** isso não torne a ronda dispensável, ensina que...”. O sentido básico permanece, e o verbo vai ao subjuntivo.
+? Que conectivo substitui “logo” em “A praça está cheia; logo, há movimento”?
+! *Portanto*, *por isso* ou *assim*: valor de **conclusão**.
+## 4. Tipo ou gênero?
+**Tipo** é a forma de organizar: narrar, descrever, expor, argumentar, instruir. **Gênero** é o texto concreto que circula: ofício, notícia, crônica, edital, receita, ata.
+| Gênero | Tipo predominante | Marca |
+| Notícia | Narrativo e expositivo | Fato, quem, quando, onde |
+| Artigo de opinião | **Argumentativo** | Tese assinada |
+| Regulamento | **Injuntivo** | Obriga, proíbe |
+| Crônica | Varia | Cotidiano com olhar pessoal |
+| Relatório de ocorrência | Narrativo e descritivo | Objetividade |
+> [compare] Um **relatório** diz: “O portão estava aberto às 22h”. Um **artigo** diz: “É inaceitável que portões fiquem abertos”. O primeiro registra; o segundo **avalia**.
+O texto da praça é uma pequena **crônica argumentativa**: conta uma mudança para defender uma ideia. Um texto pode reunir **vários tipos**; a pergunta costuma pedir o **predominante**.
+## 5. Pontuação que muda o sentido
+- *Os moradores**,** que participaram**,** aprovaram.* Todos participaram.
+- *Os moradores que participaram aprovaram.* Só os participantes.
+- *Não, espere.* × *Não espere.*
+> [passo] Diante de duas alternativas parecidas: 1) sublinhe a **diferença** entre elas; 2) volte ao trecho; 3) escolha a que **não precisa** de informação externa.
+? “A guarda, atenta, percebeu o risco.” As vírgulas podem sair sem mudança?
+! Ficaria “A guarda atenta percebeu”: o adjetivo passaria a **restringir** qual guarda percebeu. O sentido muda.
+## Resumo
+- Compreender é localizar; interpretar é concluir com base no texto.
+- Evite extrapolar, reduzir e contradizer.
+- Substitua o pronome para achar o referente.
+- Tipo é modo de organizar; gênero é o texto que circula.
+- Vírgulas em oração com “que”: explicação; sem vírgulas: restrição.
+== QUESTOES
+Q esp | Atuação da guarda | A | Lei 13.022/2014, art. 5º, XIV; STF, Tema 656
+Uma equipe presencia um roubo em farmácia particular e prende o autor. A defesa alega que a guarda só pode agir em prédios municipais. A alegação
++ não procede, pois se trata de flagrante e de ação de segurança urbana admitida. :: Lei 13.022, art. 5º, XIV, e Tema 656.
+- procede, pois a guarda jamais atua diante de crimes contra particulares. :: Qualquer pessoa pode prender em flagrante.
+- procede, pois só a Polícia Militar pode prender em flagrante. :: Não existe essa exclusividade.
+- não procede, pois a guarda exerce polícia judiciária. :: A conclusão estaria certa, mas a razão é falsa.
+= Cuidado com alternativas que acertam o resultado e erram o fundamento.
+Q esp | Atuação da guarda | A | Constituição, art. 144, §§ 4º e 8º
+Um comandante determinou que guardas colhessem depoimentos e realizassem investigação de furtos ocorridos no comércio, sem participação da Polícia Civil. A ordem é
++ irregular, pois a apuração de crimes cabe à polícia judiciária. :: CF, art. 144, § 4º.
+- regular, porque o Tema 656 autorizou investigações. :: A tese exclui polícia judiciária.
+- regular, se houver autorização do prefeito. :: O prefeito não pode ampliar a competência.
+- irregular, pois a guarda não pode atuar em ruas. :: A guarda pode atuar em logradouros.
+= Informações obtidas em serviço devem ser encaminhadas à Polícia Civil.
+Q esp | Lei 13.022: organização | M | Lei 13.022/2014, art. 8º
+Dois Municípios limítrofes desejam que a mesma guarda atenda aos dois territórios. O instrumento indicado pela lei é
++ o consórcio público. :: Previsão do art. 8º.
+- a ordem verbal dos prefeitos. :: É necessária formalização.
+- a fusão dos dois Municípios. :: É medida sem relação com o objetivo.
+- o decreto do governador. :: A decisão é dos Municípios interessados.
+= A palavra que condiciona o uso recíproco é “limítrofes”.
+Q esp | Lei 13.022: organização | A | Lei 13.022/2014, art. 15
+Uma guarda criada há seis anos tem como diretor pessoa sem vínculo com a carreira. Segundo o Estatuto Geral, a situação é
++ irregular, pois o prazo para direção externa é de quatro anos. :: Art. 15, § 1º.
+- regular, pois o cargo é de livre escolha em qualquer época. :: Os cargos em comissão cabem a efetivos.
+- regular, se o diretor for oficial da reserva. :: A profissão anterior não afasta o limite.
+- irregular, pois a direção externa nunca é admitida. :: É admitida nos quatro primeiros anos.
+= O período inicial permite estruturar a instituição.
+Q esp | Lei 13.022: controle | A | Lei 13.022/2014, art. 13, § 2º
+Descontente com uma apuração, o prefeito assinou decreto destituindo o corregedor da guarda antes do fim do mandato. O ato
++ contraria a lei, que exige decisão da maioria absoluta da Câmara. :: Art. 13, § 2º.
+- é válido, porque o corregedor é de livre exoneração. :: Ele exerce mandato.
+- é válido, se publicado no diário oficial. :: Publicar não corrige a falta de competência.
+- contraria a lei, que exige decisão do governador. :: O governador não participa.
+= A razão deve ser relevante, específica e prevista em lei municipal.
+Q esp | Trânsito | M | Lei 13.022/2014, art. 5º, VI; STF, Tema 472
+Quanto à fiscalização de trânsito, é correto afirmar que a guarda municipal
++ pode exercê-la, inclusive com multas, quando a competência lhe for conferida. :: Lei 13.022, art. 5º, VI, e Tema 472.
+- não pode exercê-la, por ser tarefa exclusiva da Polícia Militar. :: O STF afastou essa exclusividade.
+- pode exercê-la em rodovias federais, sem convênio. :: Nessas vias a atribuição é federal.
+- pode apenas orientar pedestres. :: A atuação pode ser mais ampla.
+= O fundamento está no Código de Trânsito, em lei ou em convênio, conforme o caso.
+Q esp | Art. 144: órgãos | M | Constituição, art. 144, §§ 1º, 2º, 4º e 5º-A
+Assinale a correspondência correta entre órgão e atribuição.
++ Polícia penal: segurança dos estabelecimentos penais. :: Art. 144, § 5º-A.
+- Polícia Civil: patrulhamento de rodovia federal. :: É atribuição da PRF.
+- Bombeiros: polícia judiciária da União. :: É exclusiva da Polícia Federal.
+- Polícia Militar: apuração de infrações penais comuns. :: Cabe à Polícia Civil.
+= Associe cada órgão a um verbo: apurar, patrulhar, custodiar ou proteger.
+Q esp | Art. 144: órgãos | A | Constituição, art. 144, caput e § 7º; art. 144-A
+A cooperação federativa em segurança pública, prevista na Constituição, significa que os entes
++ atuam de modo integrado, preservada a autonomia de cada um. :: Cooperação não cria hierarquia.
+- subordinam suas forças ao presidente da República. :: PMs e polícias civis se subordinam aos governadores.
+- transferem à União todos os servidores. :: Não há essa transferência.
+- ficam impedidos de fazer operações conjuntas. :: A cooperação existe para permiti-las.
+= A atuação é integrada e, ao mesmo tempo, descentralizada.
+Q esp | Lei 13.022: efetivo | A | Lei 13.022/2014, art. 7º, parágrafo único
+Um Município tinha 52.000 habitantes e 150 guardas. O novo censo apontou 45.000 habitantes. Quanto ao efetivo existente, a lei
++ garante sua preservação, com ajuste futuro ao limite da nova população. :: Art. 7º, parágrafo único.
+- determina demissão imediata de quem exceder o limite. :: O efetivo é preservado.
+- obriga a transferir os excedentes ao Estado. :: Não há essa previsão.
+- exige a extinção da guarda. :: Redução da população não extingue a guarda.
+= A adequação ocorre conforme lei municipal, sem dispensa automática.
+Q esp | Lei 13.022: capacitação | M | Lei 13.022/2014, arts. 11 e 12
+Sobre a capacitação dos guardas municipais, a lei prevê que
++ o exercício do cargo requer formação específica e compatível. :: Previsão do art. 11.
+- o curso deve ocorrer na academia das forças militares. :: O órgão não pode ser o mesmo das forças militares.
+- a formação é dispensável a quem tem porte particular. :: O porte particular não substitui o curso.
+- cada guarda escolhe se participa ou não. :: É exigência para as atribuições.
+= Convênios e consórcios podem ser usados para manter órgão de formação.
+Q esp | Lei 13.022: prerrogativas | M | Lei 13.022/2014, art. 16
+O direito ao porte de arma do guarda municipal, segundo a Lei 13.022, pode ser suspenso em razão de
++ restrição médica, decisão judicial ou justificativa do dirigente. :: Art. 16, parágrafo único.
+- mudança de turno de serviço. :: Não é hipótese legal.
+- gozo de férias regulamentares. :: A lei não traz esse motivo.
+- pedido de um vereador. :: Vereador não tem esse poder.
+= São três motivos, e a justificativa deve ser da adoção da medida pelo dirigente.
+Q esp | Lei 13.022: natureza | A | Lei 13.022/2014, arts. 2º, 14, 19 e 21
+Analise: I. O uniforme azul-marinho é obrigatório em todas as guardas. II. A guarda não pode seguir regulamento disciplinar militar. III. A guarda pode ter outras denominações, como guarda civil. Está correto o que se afirma em
++ II e III, apenas. :: Arts. 14, parágrafo único, e 22, parágrafo único.
+- I e II, apenas. :: O azul-marinho é preferencial.
+- I e III, apenas. :: A afirmativa I é falsa.
+- I, II e III. :: A afirmativa I é falsa.
+= Observe advérbios: “preferencialmente” não equivale a “obrigatoriamente”.
+Q port | Interpretação | A |
+Leia: “As câmeras ajudam a esclarecer fatos, mas não consolam quem espera sozinho no ponto de ônibus. Tecnologia registra; presença acolhe.” Infere-se do trecho que o autor
++ reconhece a utilidade das câmeras, mas valoriza a presença humana. :: As duas ideias estão apoiadas no texto.
+- propõe retirar todas as câmeras das ruas. :: Contradiz o reconhecimento de utilidade.
+- afirma que câmeras impedem qualquer crime. :: O texto fala em esclarecer fatos.
+- considera inútil a presença de agentes. :: É o oposto do que se defende.
+= O “mas” introduz a ideia de maior peso no argumento.
+Q port | Coesão | M |
+Em “O portão da escola foi trocado. A medida reduziu as invasões”, a expressão “A medida” retoma
++ a troca do portão. :: Resume a ação anterior.
+- a escola. :: Escola não é medida adotada.
+- as invasões. :: Elas foram reduzidas pela medida.
+- o tamanho do portão. :: O sentido de dimensão não cabe no contexto.
+= Um substantivo pode resumir uma frase inteira e evitar repetição.
+Q port | Gêneros textuais | M |
+Um texto assinado, publicado em jornal, defende com dados e exemplos que as praças devem ter iluminação permanente. Trata-se de
++ artigo de opinião. :: Defende tese com argumentos.
+- ata. :: Registra o ocorrido em reunião.
+- notícia. :: Informa um fato, sem defender tese.
+- edital. :: Convoca e fixa regras.
+= Assinatura, tese e argumentos são as marcas do gênero.
+Q port | Tipos textuais | M |
+“Verifique o extintor. Retire o pino. Aponte o jato para a base do fogo.” Predomina no trecho o tipo
++ injuntivo. :: Orienta ações por verbos no imperativo.
+- narrativo. :: Não conta acontecimentos.
+- descritivo. :: Não apresenta características como objetivo.
+- argumentativo. :: Não defende opinião.
+= Manuais, receitas e regulamentos costumam usar esse tipo.
+Q port | Conectivos | A |
+Em “Como a rua estava alagada, a equipe mudou o trajeto”, o termo “Como” exprime
++ causa. :: O alagamento motivou a mudança.
+- comparação. :: Não se comparam elementos.
+- conformidade. :: Não equivale a “conforme”.
+- finalidade. :: Não indica objetivo.
+= No início do período, “como” costuma equivaler a “já que”.
+Q port | Pontuação | A |
+Compare: “Os guardas que fizeram o curso receberão o equipamento” e “Os guardas, que fizeram o curso, receberão o equipamento”. É correto afirmar que
++ a primeira indica parte dos guardas; a segunda, todos eles. :: Restrição sem vírgula; explicação com vírgulas.
+- as duas têm sentido idêntico. :: A vírgula altera o alcance.
+- a primeira indica todos; a segunda, apenas parte. :: A relação foi invertida.
+- a segunda está errada, por separar sujeito e verbo. :: As duas vírgulas isolam uma oração intercalada.
+= Vírgulas em par isolam informação explicativa.
+Q port | Interpretação | A |
+Leia: “Dizem que a cidade pequena não tem segredos. Tem, sim: o de saber quem precisa de ajuda sem que ninguém peça.” No trecho, os dois-pontos introduzem
++ o esclarecimento sobre qual é o segredo. :: Explicam o que foi afirmado.
+- a fala direta de um personagem. :: Não há fala reproduzida.
+- uma ideia contrária ao que se afirmou. :: O trecho confirma a existência do segredo.
+- uma lista de cidades pequenas. :: Não há enumeração.
+= Observe também a quebra de expectativa: o segredo é algo positivo.
+Q port | Coerência | M |
+Apresenta problema de coerência a frase:
++ A ronda foi cancelada, portanto os guardas percorreram todo o trajeto previsto. :: A conclusão contradiz a premissa.
+- A ronda foi cancelada, porque a chuva alagou as ruas. :: A causa é plausível.
+- A ronda foi cancelada, mas a base continuou aberta. :: A oposição é lógica.
+- A ronda foi cancelada; por isso, a escala foi refeita. :: A consequência é adequada.
+= Coerência é relação lógica de sentido; coesão é ligação por elementos da língua.
+== CARDS
+esp | Guarda pode prender autor de crime contra particular? => Sim, em flagrante; encaminha ao delegado.
+esp | Guarda pode investigar furtos por conta própria? => Não. Apuração é da polícia judiciária.
+esp | Uso da guarda por Municípios vizinhos? => Limítrofes, por consórcio público.
+esp | Órgão de formação da guarda pode ser o das forças militares? => Não (art. 12, § 3º).
+esp | População caiu: e o efetivo? => É preservado, com ajuste futuro por lei municipal.
+esp | Porte suspenso por quais motivos? => Restrição médica, decisão judicial ou justificativa do dirigente.
+esp | Guarda e multa de trânsito? => Pode, se a competência for conferida (Tema 472).
+esp | Susp na Constituição? => Art. 144-A, incluído pela EC 142/2026.
+esp | Azul-marinho é obrigatório? => Não; é preferencial.
+port | Compreender x interpretar? => Localizar o que está escrito x concluir com apoio no texto.
+port | Extrapolar? => Concluir além do que o texto permite.
+port | Tipo x gênero? => Modo de organizar x texto concreto que circula.
+port | “Como” no início da frase? => Geralmente causa: “já que”.
+port | “Que” entre vírgulas? => Oração explicativa: vale para todos.
+port | Coerência x coesão? => Lógica do sentido x ligação entre as partes.

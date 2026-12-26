@@ -1,0 +1,276 @@
+== BLOCO esp | Revisão final: leis da guarda, ECA e abuso de autoridade
+fonte: lei13022 | Lei 13.022/2014, Estatuto Geral das Guardas Municipais
+fonte: eca | Lei 8.069/1990, arts. 1º a 18, 60 a 69, 74 a 85 e 98 a 114
+fonte: lei13869 | Lei 13.869/2019, arts. 1º a 9º
+pontos: Estatuto das Guardas; Controle; Porte e prerrogativas; Direitos no ECA; Prevenção; Proteção; Ato infracional; Abuso de autoridade
+youtube: revisão Lei 13.022 guarda municipal; revisão ECA para guarda municipal; revisão lei de abuso de autoridade artigos 1 a 9
+---
+> [importante] **Hoje, antes de estudar**: confira no portal da Consulpam o **cartão de identificação**, o **endereço** e o **horário** da prova. Salve e imprima. Planeje o trajeto para chegar com pelo menos **60 minutos** de antecedência.
+Não há conteúdo novo hoje. Leia o título de cada seção, **diga em voz alta** o que lembra e só depois confira.
+## 1. Estatuto das Guardas
+### Identidade
+Instituição de caráter **civil**, uniformizada e armada **conforme previsto em lei**, com função de **proteção municipal preventiva**. Criada por **lei** municipal e subordinada ao **chefe do Executivo**.
+**Cinco princípios** (art. 3º): direitos humanos, cidadania e liberdades; vida, menos sofrimento e menos perdas; **patrulhamento preventivo**; evolução social da comunidade; **uso progressivo da força**.
+### Números que decidem questões
+| Tema | Regra |
+| Até 50.000 habitantes | Efetivo máximo de **0,4%** |
+| Mais de 50.000 e menos de 500.000 | **0,3%** |
+| Mais de 500.000 | **0,2%** |
+| Corregedoria | Mais de **50** servidores **ou** uso de arma de fogo |
+| Ouvidoria | **Qualquer** número de servidores |
+| Direção por pessoa de fora | Só nos **4 primeiros anos** |
+| Perda do mandato de corregedor ou ouvidor | **Maioria absoluta** da Câmara |
+| Telefone | **153** |
+### Pode ou não pode?
+| Situação | Resposta |
+| Regulamento disciplinar militar | **Não pode** |
+| Postos com nomes iguais aos militares | **Não pode** |
+| Consórcio entre municípios **limítrofes** | Pode |
+| Formação no órgão estadual destinado a militares | **Não pode** |
+| Cela separada antes da condenação definitiva | **Direito** do guarda |
+> [pegadinha] O uniforme é **preferencialmente** azul-marinho. “Obrigatoriamente” torna a frase errada.
+? Uma guarda com 20 servidores e armada precisa de corregedoria?
+! **Sim.** O uso de arma de fogo exige corregedoria em qualquer tamanho. A ouvidoria também é exigida.
+## 2. ECA: o que mais confunde
+### Direitos e deveres
+- **Criança**: até 12 anos incompletos. **Adolescente**: de 12 a 18 anos.
+- Suspeita **ou** confirmação de maus-tratos: comunicação obrigatória ao **Conselho Tutelar**.
+- Entrega de filho para adoção: encaminhamento à **Justiça da Infância**, sem constrangimento.
+- **Liberdade** inclui ir, vir e estar na praça. **Respeito** inclui preservar imagem e identidade.
+### Trabalho
+Antes dos 14, nenhum trabalho pela Constituição. Dos **14 aos 16**, só como **aprendiz**. Antes dos **18**, nada de trabalho noturno, perigoso ou insalubre. No ECA, noturno vai das **22h às 5h**.
+### Prevenção e viagem
+| Situação | Regra |
+| Menor de 10 anos em espetáculo | Com pais ou responsável |
+| Bilhar, sinuca ou casa de apostas | Entrada proibida, mesmo com os pais |
+| Hotel | Autorizado ou acompanhado pelos pais ou responsável |
+| Viagem nacional desacompanhado | Autorização judicial para **menores de 16**, com exceções |
+| Exterior com um dos pais | Autorização do outro, com **firma reconhecida** |
+### Ato infracional
+Criança recebe medida de **proteção**. Adolescente pode receber medida **socioeducativa**, de proteção, ou ambas. Apreensão, só em **flagrante** ou por **ordem escrita e fundamentada**. Internação antes da sentença: no máximo **45 dias**.
+> [caso] A equipe detém em flagrante um adolescente de 16 anos. Informa seus direitos, identifica os responsáveis pela apreensão e o encaminha à autoridade policial. Juiz e família são comunicados **imediatamente**.
+? A identificação civil impede a identificação compulsória do adolescente?
+! Em regra, **sim**. A exceção é a **confrontação**, quando há **dúvida fundada**.
+## 3. Abuso de autoridade
+Lembre a sequência **sujeito, abuso, finalidade**. Sem intenção de prejudicar, beneficiar ou satisfazer capricho, não há crime dessa lei. Divergência de interpretação também não configura abuso.
+- Ação **pública incondicionada**; subsidiária em **6 meses**.
+- Perda do cargo e inabilitação de **1 a 5 anos**: exigem **reincidência** e motivação.
+- Suspensão do cargo: **1 a 6 meses**, sem vencimentos.
+- Esferas independentes, com vínculo quando o juízo penal decide **fato** ou **autoria**.
+## Resumo
+- Guarda: civil, preventiva, criada por lei, subordinada ao prefeito.
+- Mais de 50 servidores ou arma: corregedoria. Ouvidoria sempre.
+- Criança: proteção. Adolescente: socioeducativa e proteção.
+- Apreensão: flagrante ou ordem judicial. Limite provisório: 45 dias.
+- Abuso exige finalidade específica. Divergência não é abuso.
+- Cartão, endereço, documento e trajeto conferidos hoje.
+== BLOCO port | Português: correção final dos erros frequentes
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Leitura do comando; Inferência; Concordância; Regência e crase; Semântica; Figuras; Reescrita; Produção textual
+youtube: revisão final português concurso; erros mais comuns de concordância e regência; reescrita de frases concurso
+---
+Abra o **caderno de erros** e escolha os três assuntos de Português com mais registros. Para cada um, enuncie a regra **antes** de refazer a questão. Se não souber explicar, use as seções abaixo.
+## 1. Interpretação em quatro passos
+1. Leia o **comando** e circule mentalmente “incorreta”, “exceto”, “infere-se”.
+2. Leia o texto procurando a **ideia principal**.
+3. Volte ao trecho citado e leia uma frase antes e outra depois.
+4. Elimine o que **exagera** (“sempre”, “todos”) e o que o texto não diz.
+| Pedido | O que fazer |
+| “Segundo o texto” | Localizar informação **expressa** |
+| “Infere-se” | Concluir algo **autorizado** por pistas |
+| “O autor pretende” | Identificar **finalidade** e tom |
+> [exemplo] “A praça **voltou** a ter iluminação.” Está expresso que há luz; está **pressuposto** que antes houve luz e que ela faltou.
+? De “Parte dos moradores aprovou a obra” se conclui que os demais a rejeitaram?
+! **Não.** Os outros podem não ter opinado. A conclusão vai além do texto.
+## 2. Gramática: oito testes rápidos
+| Dúvida | Teste | Exemplo |
+| Haver = existir | Fica no **singular** | **Havia** muitas pessoas |
+| Tempo decorrido | “Faz” no **singular** | **Faz** dois anos |
+| Voz passiva com “se” | O sujeito concorda com o verbo | **Vendem-se** casas |
+| Verbo com preposição + se | Singular | **Precisa-se** de guardas |
+| Crase | Troque por masculino: surgiu “ao”? | Fui **à** escola (ao colégio) |
+| Mau ou mal | Contrário de bom ou de bem | **Mau** humor; dormiu **mal** |
+| Mas ou mais | Troque por “porém” | Correu, **mas** não chegou |
+| Onde ou aonde | Movimento pede “aonde” | **Aonde** você vai? |
+**Regência**: assistir **ao** jogo (ver); obedecer **à** norma; visar **ao** cargo (almejar); preferir uma coisa **a** outra.
+> [pegadinha] “Houveram problemas” está errado; “**Existiram** problemas” está certo. Existir varia normalmente.
+## 3. Sentido e figuras
+- **Metáfora**: comparação implícita. **Comparação**: usa “como”.
+- **Metonímia**: troca por proximidade (“ler Machado”).
+- **Hipérbole**: exagero. **Eufemismo**: suavização. **Ironia**: sugere o oposto.
+- **Antítese**: opostos lado a lado. **Paradoxo**: contradição na mesma ideia.
+- **Polissemia**: uma palavra, vários sentidos ligados (“cabeça” do corpo ou do grupo).
+## 4. Reescrita e produção textual
+Ao trocar um conectivo, preserve a **relação**: “embora” (concessão) não equivale a “porque” (causa). Ao mudar a voz verbal, preserve o **tempo**.
+| Etapa do texto | Função |
+| Introdução | Apresenta tema e **tese** |
+| Desenvolvimento | Traz **argumentos** e exemplos |
+| Conclusão | Retoma a tese e fecha o raciocínio |
+**Coesão** é a ligação entre as partes. **Coerência** é o sentido do conjunto. Um texto pode ter conectivos e, ainda assim, contradizer-se.
+Cuide também do **paralelismo** (ideias equivalentes na mesma estrutura) e da **ambiguidade** (“O guarda viu o homem com o binóculo”: quem estava com ele?).
+> [passo] Para revisar uma frase: ache o **verbo**, pergunte pelo **sujeito**, confira a **concordância**, depois a **preposição** e, por último, a **pontuação**.
+? Por que “Conheço e gosto da cidade” pode ser considerada inadequada?
+! “Conhecer” não pede preposição; “gostar” pede “de”. Na escrita formal: “Conheço a cidade e gosto dela”.
+## Resumo
+- Leia o comando duas vezes; desconfie de generalizações.
+- Haver (existir) e fazer (tempo): singular.
+- Crase: teste do masculino.
+- Conectivo só troca por outro de mesma relação.
+- Coesão liga; coerência dá sentido.
+== QUESTOES
+Q esp | Estatuto das Guardas | A | Lei 13.022/2014, art. 5º, XV
+A construção de um grande centro comercial preocupa moradores quanto à segurança. Pela Lei 13.022, a guarda municipal pode
++ contribuir no estudo de impacto na segurança local. :: Art. 5º, XV, conforme o plano diretor.
+- negar sozinha o alvará da obra. :: A lei não lhe dá esse poder.
+- assumir a segurança privada do local. :: A guarda exerce função pública.
+- desapropriar o terreno por ato próprio. :: Desapropriação não é competência da guarda.
+= A atuação é de colaboração técnica, para empreendimentos de grande porte.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 13, II
+Um morador quer elogiar uma equipe da guarda e sugerir mudança no atendimento. O órgão próprio para receber as duas manifestações é a
++ ouvidoria. :: Recebe reclamações, sugestões, elogios e denúncias.
+- corregedoria. :: Apura infrações disciplinares.
+- Câmara Municipal. :: Não é o canal previsto no inciso.
+- delegacia de polícia. :: Apura infrações penais.
+= A ouvidoria é independente da direção e deve informar os resultados aos interessados.
+Q esp | Estatuto das Guardas | A | Lei 13.022/2014, art. 12, § 3º
+Um Estado oferece aos Municípios conveniados formação de guardas na mesma academia usada para formar policiais militares. Segundo o Estatuto Geral, a solução é
++ vedada, pois o órgão não pode ser o mesmo das forças militares. :: Art. 12, § 3º.
+- obrigatória para municípios pequenos. :: Não existe tal obrigação.
+- permitida, se o prefeito autorizar por decreto. :: Decreto não afasta a vedação legal.
+- permitida, desde que o curso seja gratuito. :: O custo não altera a proibição.
+= O Estado pode manter órgão centralizado por convênio, mas não o mesmo destinado a militares.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 15, § 2º
+Quanto à presença de mulheres nos cargos de todos os níveis da carreira da guarda, a Lei 13.022 prevê
++ percentual mínimo, definido em lei municipal. :: Art. 15, § 2º.
+- percentual fixo de 50%, definido na própria lei. :: O Estatuto não fixa o número.
+- participação restrita às funções administrativas. :: A regra vale para todos os níveis.
+- decisão livre do comandante em cada concurso. :: A definição cabe à lei municipal.
+= A lei federal exige o mínimo e deixa a definição do percentual ao Município.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 17
+A linha telefônica 153 e a faixa exclusiva de frequência de rádio são destinadas aos Municípios que possuam guarda pela
++ Anatel. :: Art. 17 do Estatuto Geral.
+- Polícia Federal. :: Não administra esses recursos.
+- Assembleia Legislativa. :: Não é a responsável indicada.
+- Defesa Civil estadual. :: Não tem essa atribuição na lei.
+= A Agência Nacional de Telecomunicações é o órgão citado expressamente.
+Q esp | ECA: trabalho | A | Lei 8.069/1990, art. 67; Constituição, art. 7º, XXXIII
+Uma oficina quer empregar um jovem de 17 anos em setor insalubre e promete pagar o adicional correspondente. A contratação para essa função é
++ proibida, mesmo com o pagamento do adicional. :: A vedação alcança todos os menores de 18 anos.
+- permitida, porque ele tem mais de 16 anos. :: A idade só libera o trabalho comum.
+- permitida, se os pais assinarem o contrato. :: A autorização não afasta a vedação.
+- permitida, se a jornada for reduzida. :: A redução não elimina a insalubridade.
+= O pagamento não compensa a proibição de trabalho noturno, perigoso ou insalubre.
+Q esp | ECA: prevenção | M | Lei 8.069/1990, art. 78
+Revistas com material impróprio ou inadequado a crianças e adolescentes devem ser comercializadas em
++ embalagem lacrada, com advertência do conteúdo. :: Art. 78, caput.
+- qualquer embalagem, se houver nota fiscal. :: A nota não cumpre a exigência.
+- embalagem aberta, para conferência do fiscal. :: A lei exige que esteja lacrada.
+- bancas autorizadas pelo Conselho Tutelar. :: O artigo não prevê tal autorização.
+= Se a capa contiver mensagem pornográfica ou obscena, exige-se ainda proteção opaca.
+Q esp | ECA: proteção | A | Lei 8.069/1990, art. 100, parágrafo único, XI e XII
+Antes de definir medida para uma adolescente, a equipe decidiu não lhe contar os motivos nem ouvir sua opinião, “para não a preocupar”. A conduta contraria os princípios da
++ obrigatoriedade da informação e da oitiva e participação. :: Incisos XI e XII.
+- intervenção precoce e da vacinação obrigatória. :: O problema não foi demora nem saúde.
+- publicidade ampla e da identificação compulsória. :: Não são princípios do art. 100.
+- gratuidade do ensino e da prioridade orçamentária. :: Não se relacionam ao caso.
+= A informação respeita o desenvolvimento da pessoa, cuja opinião deve ser considerada.
+Q esp | ECA: ato infracional | A | Lei 8.069/1990, art. 109
+Um adolescente apresentou documento civil autêntico, e não há dúvida sobre sua identidade. A equipe quer colher suas digitais “por rotina”. A medida
++ não é admitida, por falta de dúvida fundada. :: Previsão do art. 109.
+- é obrigatória em toda apreensão. :: A lei estabelece regra contrária.
+- depende apenas da vontade do comandante. :: A vontade da chefia não basta.
+- é permitida se for feita em praça pública. :: O local não cria autorização e haveria exposição.
+= A exceção é a confrontação, quando existe dúvida fundada sobre a identidade.
+Q esp | ECA: registro civil | M | Lei 8.069/1990, art. 102, § 2º
+Constatou-se que uma criança atendida por medida de proteção não tem registro de nascimento. A regularização
++ é isenta de custas e tem absoluta prioridade. :: Art. 102, § 2º.
+- espera a criança completar 12 anos. :: Não há idade de espera.
+- depende de pagamento pelos vizinhos. :: A isenção é expressa.
+- é feita por ordem da guarda municipal. :: A requisição cabe à autoridade judiciária.
+= Quando não há registro anterior, o juiz requisita o assento com os elementos disponíveis.
+Q esp | Abuso de autoridade | A | Lei 13.869/2019, art. 7º
+Um agente foi absolvido por insuficiência de provas em processo por abuso de autoridade. Quanto ao processo disciplinar sobre o mesmo fato, essa absolvição
++ não impede, por si só, a apuração administrativa. :: Não ficou decidido que o fato não existiu ou que ele não foi o autor.
+- determina o arquivamento automático. :: O vínculo não decorre de mera falta de provas.
+- transforma a falta em crime mais grave. :: Não há esse efeito.
+- obriga à demissão imediata. :: A sanção depende de processo próprio.
+= A decisão penal vincula quando resolve a existência do fato ou a autoria, além das excludentes do art. 8º.
+Q esp | Abuso de autoridade | M | Lei 13.869/2019, art. 1º, § 1º
+Assinale a situação em que está presente uma finalidade exigida pela Lei de Abuso de Autoridade.
++ O agente atua por mero capricho pessoal. :: O § 1º menciona essa finalidade.
+- O agente interpreta mal norma controvertida. :: Divergência não configura abuso.
+- O agente comete erro sem intenção. :: Falta a finalidade específica.
+- O agente avalia prova de modo diverso do colega. :: A divergência é afastada pelo § 2º.
+= A lei também cita prejudicar outrem e beneficiar a si mesmo ou a terceiro.
+Q port | Interpretação | A |
+Leia: “Depois da reforma, até quem reclamava da praça passou a almoçar ali.” Do uso de “até”, infere-se que
++ a presença de antigos críticos era inesperada. :: “Até” destaca um caso pouco provável.
+- somente os críticos almoçam na praça. :: O termo inclui, não exclui os demais.
+- ninguém frequentava a praça antes. :: O texto não afirma isso.
+- a reforma ainda não terminou. :: “Depois da reforma” indica o contrário.
+= O operador argumentativo reforça o sucesso da reforma ao incluir quem parecia menos favorável.
+Q port | Figuras de linguagem | M |
+Depois de esperar três horas, o cidadão comentou: “Que rapidez admirável!”. No contexto, há
++ ironia. :: O elogio sugere o oposto: demora.
+- eufemismo. :: Não se suaviza uma informação desagradável.
+- metonímia. :: Não há troca de termos por proximidade.
+- onomatopeia. :: Não se imita som algum.
+= O contexto da longa espera revela que o sentido pretendido é contrário ao literal.
+Q port | Concordância | A |
+Quanto à concordância verbal, está correta a frase:
++ Devem existir outras saídas no prédio. :: O auxiliar concorda com “outras saídas”.
+- Devem haver outras saídas no prédio. :: Com “haver” (existir), o auxiliar fica no singular.
+- Haviam outras saídas no prédio. :: “Haver” nesse sentido é impessoal.
+- Existe outras saídas no prédio. :: “Existir” deve ir para o plural.
+= “Existir” tem sujeito e varia; “haver”, com sentido de existir, é impessoal e transmite isso ao auxiliar.
+Q port | Crase | A |
+O acento grave está corretamente empregado em:
++ Entregou o relatório àquela servidora. :: “Entregar a” + “aquela” forma “àquela”.
+- Começou à chover durante a ronda. :: Não há crase antes de verbo.
+- O curso irá de segunda à sexta. :: Sem artigo em “de segunda”, também não há em “a sexta”.
+- Falou à respeito da escala. :: “Respeito” é palavra masculina.
+= A crase também ocorre com os demonstrativos aquele, aquela e aquilo, quando o termo anterior pede “a”.
+Q port | Semântica | M |
+Em “O sargento é o braço direito da comandante”, a expressão destacada pelo sentido figurado significa
++ principal auxiliar. :: Indica pessoa de confiança e apoio.
+- parte do corpo. :: Esse seria o sentido literal.
+- superior hierárquico. :: A expressão indica apoio, não chefia.
+- adversário interno. :: O sentido seria oposto.
+= “Braço direito” é expressão de sentido conotativo já consagrada pelo uso.
+Q port | Reescrita | A |
+Mantém o sentido de “A equipe só saiu depois que a chuva parou” a frase:
++ A equipe não saiu antes de a chuva parar. :: Conserva a mesma ordem dos fatos.
+- A equipe saiu, embora a chuva não parasse. :: Afirma o contrário e cria concessão.
+- A equipe saiu para que a chuva parasse. :: Cria relação de finalidade.
+- A chuva parou depois que a equipe saiu. :: Inverte a ordem dos acontecimentos.
+= “Só depois que” e “não antes de” estabelecem que o fim da chuva veio primeiro.
+Q port | Regência | M |
+De acordo com a norma-padrão, está correta a frase:
++ Prefiro caminhar a correr. :: O verbo exige “preferir uma coisa a outra”.
+- Prefiro mais caminhar do que correr. :: “Mais” e “do que” são inadequados com “preferir”.
+- Os guardas obedecem o regulamento. :: “Obedecer” exige a preposição “a”.
+- Assistimos o jogo no plantão. :: Com sentido de ver, o verbo pede “a”.
+= Em “preferir”, a ideia de escolha já dispensa intensificador e pede a preposição “a”.
+Q port | Produção textual | A |
+Em um texto dissertativo-argumentativo sobre iluminação pública, a função de tese é cumprida por:
++ “Iluminar melhor as ruas deve ser prioridade do Município.” :: Expressa posição a ser defendida.
+- “O poste fica na esquina da escola.” :: Apenas descreve a localização.
+- “Ontem, a lâmpada queimou às 20 horas.” :: Narra um fato isolado.
+- “Troque a lâmpada com a energia desligada.” :: Dá uma instrução.
+= Tese é o ponto de vista central, sustentado depois por argumentos e exemplos.
+== CARDS
+esp | Natureza da guarda municipal? => Instituição civil, de proteção municipal preventiva.
+esp | Quando a corregedoria é obrigatória? => Efetivo superior a 50 servidores ou uso de arma de fogo.
+esp | Quando a ouvidoria é obrigatória? => Sempre, com qualquer número de servidores.
+esp | Quem define o percentual mínimo de mulheres na guarda? => Lei municipal.
+esp | Órgão estadual de formação pode ser o das forças militares? => Não (art. 12, § 3º).
+esp | Trabalho insalubre aos 17 anos, com adicional? => Proibido.
+esp | Revista imprópria: como vender? => Embalagem lacrada, com advertência do conteúdo.
+esp | Adolescente com documento: identificação compulsória? => Só para confrontação, com dúvida fundada.
+esp | Absolvição por falta de provas impede processo disciplinar? => Não, por si só.
+port | “Devem haver” ou “deve haver” problemas? => Deve haver.
+port | “Até” em “até ele veio” sugere o quê? => Inclusão de algo inesperado.
+port | Preferir uma coisa ... outra? => A outra; nunca “do que”.
+port | De segunda ... sexta: há crase? => Não: de segunda a sexta.
+port | O que é tese? => O ponto de vista central do texto argumentativo.
+port | Coesão x coerência? => Ligação entre partes x sentido do conjunto.

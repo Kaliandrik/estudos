@@ -1,0 +1,292 @@
+== BLOCO esp | Revisão: ECA e Lei de Drogas na prática
+fonte: eca | Lei 8.069/1990, arts. 1º a 18, 60 a 69, 74 a 85 e 98 a 114 (recorte do edital)
+fonte: lei11343 | Lei 11.343/2006, arts. 1º a 64
+pontos: Idades; Criança x adolescente em ato infracional; Medidas; Viagem e hospedagem; Produtos proibidos; Usuário x traficante; Crimes da Lei de Drogas; Encontro das duas leis
+youtube: medidas de proteção e medidas socioeducativas eca; lei de drogas artigo 28 e 33 diferença; abordagem de adolescente eca guarda municipal
+---
+Hoje as duas leis se encontram: muitas ocorrências reais envolvem **adolescente** e **droga** ao mesmo tempo. Resolva os casos por etapas.
+## 1. A idade define o caminho
+| Idade | Regra |
+| Até **12 incompletos** | **Criança** |
+| **12 a 18 incompletos** | **Adolescente** |
+| Menor de **10** | Só entra em espetáculo **acompanhado** |
+| **14** | Pode ser **aprendiz** |
+| **16** | Trabalho comum; viagem nacional sem autorização judicial |
+| **18** | Trabalho noturno, perigoso ou insalubre |
+> [importante] No ato infracional, vale a idade **na data do fato**. Se fez 18 anos depois, continua a aplicar-se o ECA.
+## 2. Praticou ato infracional: e agora?
+| | Criança | Adolescente |
+| Consequência | Só **medida de proteção** (101) | **Medida socioeducativa** (112), com ou sem proteção |
+| Para onde levar | Rede de proteção, em especial o **Conselho Tutelar** | Em flagrante, **autoridade policial** competente |
+| Pode ser internada? | **Não** | Sim, como medida excepcional |
+**Privação de liberdade do adolescente**: flagrante de ato infracional **ou** ordem escrita e fundamentada do juiz. Comunicar imediatamente **juiz e família**. O ECA veda transportar em **compartimento fechado** de veículo policial, em condições que atentem contra a dignidade ou tragam risco (art. 178).
+> [importante] **Recorte do edital**: do ECA, caem os arts. **1º a 18, 60 a 69, 74 a 85 e 98 a 114**. Os prazos das medidas (arts. 115 a 125) ficam **fora** e não precisam ser decorados.
+| Dentro do recorte | Regra |
+| Internação **antes** da sentença (108) | Até **45 dias**, com decisão fundamentada |
+| Escolha da medida (112, § 1º) | **Capacidade** de cumprir, **circunstâncias**, **gravidade** |
+| Trabalho forçado (112, § 2º) | **Proibido** sempre |
+| Garantias (111) | Advogado, defesa gratuita, ser ouvido, presença dos pais |
+| Identificação (109) | Civilmente identificado: só com **dúvida fundada** |
+> [pegadinha] **Advertência** exige prova da materialidade e **indícios** de autoria. As demais exigem **provas suficientes** de autoria e materialidade, ressalvada a remissão.
+? Um menino de 11 anos furta um celular. Pode receber liberdade assistida?
+! Não. Ele é **criança**: cabem apenas medidas de proteção.
+## 3. Prevenção: onde a guarda mais atua
+- **Bebida**: não se vende nem se fornece a menor de 18. É **crime** (art. 243).
+- **Bilhar com exploração comercial**: menor não entra nem permanece, **mesmo com os pais**.
+- **Hotel**: só com pais ou responsável, ou com autorização deles.
+- **Viagem no Brasil**: menor de **16** precisa de autorização judicial, se desacompanhado, com exceções: comarca contígua do mesmo Estado, parente até o 3º grau ou adulto autorizado.
+- **Suspeita** de maus-tratos: comunicar ao **Conselho Tutelar**. Não é preciso ter certeza.
+> [caso] Menina de 14 anos quer embarcar com o **primo** de 25, sem documento dos pais. Primo é parente de **4º grau**: não basta. Sem autorização expressa, a viagem não deve ocorrer.
+## 4. Droga: uso ou tráfico?
+O juiz considera **em conjunto**: natureza e quantidade; local e condições; circunstâncias sociais e pessoais; conduta e antecedentes.
+| | Uso próprio (28) | Tráfico (33) |
+| Finalidade | Consumo **pessoal** | Entrega a **outros**, ainda que **gratuita** |
+| Prisão em flagrante | **Não** se impõe | Cabe |
+| Consequência | Advertência, serviços, curso | Reclusão, 5 a 15 anos, e multa |
+**Maconha para uso** (STF, Tema 506): ilícito **administrativo**, sem natureza penal. Presunção **relativa** de uso até **40 g** ou **6 plantas fêmeas**. A droga é **apreendida**.
+> [pegadinha] 40 g **não** é salvo-conduto. Com embalagens, balança e anotações de venda, pode haver tráfico com menos de 40 g.
+### Crimes que caem em conjunto
+| Conduta | Número-chave |
+| **Associação** para o tráfico (35) | **2** ou mais pessoas |
+| **Financiar** (36) | 8 a 20 anos: maior pena |
+| **Informante** (37) | 2 a 6 anos |
+| Uso **compartilhado** (33, § 3º) | Eventual, sem lucro, conhecido, juntos |
+| Aumento do art. 40 | 1/6 a 2/3 |
+## 5. Quando as leis se encontram
+> [caso] Equipe encontra um adolescente de 16 anos vendendo droga perto da escola, a mando de um adulto.
+> **Adolescente**: ato infracional equiparado ao tráfico; apreensão em flagrante; comunicação ao juiz e à família; também pode ser **vítima** de exploração.
+> **Adulto**: tráfico, com aumento por envolver adolescente (40, VI) e pela proximidade da escola (40, III).
+As duas respostas são **independentes**: a do adolescente segue o ECA; a do adulto, a Lei de Drogas.
+? O adulto que usa adolescente no tráfico responde por aumento da Lei de Drogas?
+! Sim. O art. 40, VI, prevê aumento de 1/6 a 2/3 quando o crime envolve ou visa criança ou adolescente.
+? Quem pede a internação involuntária do dependente na falta absoluta de familiar?
+! Servidor da **saúde**, da **assistência social** ou de órgãos do Sisnad, **exceto** da área de segurança pública. O médico decide.
+## Resumo
+- Criança: proteção. Adolescente: medida socioeducativa.
+- Internação antes da sentença: até 45 dias.
+- Suspeita já obriga a comunicar ao Conselho Tutelar.
+- Uso não gera prisão em flagrante; tráfico independe de lucro.
+- Associação para o tráfico: duas pessoas.
+== BLOCO info | Revisão mista de informática
+fonte: https://support.microsoft.com/pt-br/windows | Suporte oficial do Windows
+fonte: https://support.google.com/docs | Ajuda oficial dos Editores do Google
+fonte: https://cartilha.cert.br/ | Cartilha de Segurança para Internet
+pontos: Hardware e software; Arquivos; Editor de texto; Planilhas; Apresentações; Internet; E-mail; Segurança; Backup
+youtube: informática para concursos questões de windows e google workspace; fórmulas básicas planilhas google concurso; malware tipos resumo
+---
+## 1. Computador e sistema
+| Peça ou programa | Função |
+| **CPU** | Processa instruções |
+| **RAM** | Trabalho atual; **volátil** |
+| **SSD ou HD** | Guarda de forma **permanente** |
+| **Sistema operacional** | Gerencia hardware e programas |
+| **Driver** | Faz o sistema conversar com um dispositivo |
+> [caso] A energia caiu e o texto não salvo sumiu. Ele estava na **RAM**. O arquivo já salvo permaneceu no **SSD**.
+**Windows**: Win + E abre o Explorador; Win + L bloqueia; Alt + Tab alterna janelas; Ctrl + Shift + Esc abre o Gerenciador de Tarefas; Shift + Delete exclui **sem** Lixeira.
+**Linux** diferencia maiúsculas e minúsculas em nomes: *Ronda.txt* e *ronda.txt* podem coexistir na mesma pasta.
+> [pegadinha] Arrastar arquivo entre pastas da **mesma** unidade **move**. Entre unidades **diferentes**, em regra **copia**.
+## 2. Texto, planilha e apresentação
+| Quero | Recurso |
+| Mesma formatação nos títulos | **Estilos** |
+| Texto repetido no alto da página | **Cabeçalho** |
+| Trocar palavra em todo o texto | **Localizar e substituir** |
+| Slides com o mesmo padrão | **Tema** ou slide **mestre** |
+| Efeito **entre** slides | **Transição** |
+| Efeito em **objeto** do slide | **Animação** |
+### Fórmulas
+| Fórmula | Resultado com A1=4, A2=6, A3=11 |
+| =SOMA(A1:A3) | 21 |
+| =SOMA(A1;A3) | 15 |
+| =MÉDIA(A1:A3) | 7 |
+| =MÁXIMO(A1:A3)-MÍNIMO(A1:A3) | 7 |
+| =CONT.SE(A1:A3;">5") | 2 |
+| =SE(A1>5;"Alto";"Baixo") | Baixo |
+> [passo] =A1+A2*2: a multiplicação vem primeiro: 4 + 12 = **16**. Com parênteses, =(A1+A2)*2 dá **20**.
+? A fórmula =B2*$D$1 foi copiada da linha 2 para a linha 5. Como ficou?
+! **=B5*$D$1**. O endereço com cifrões não mudou.
+## 3. Nuvem e colaboração
+Permissões no Google Drive: **Leitor** vê; **Comentador** comenta; **Editor** altera. O **histórico de versões** recupera estado anterior. Link aberto a “qualquer pessoa” expõe dados: prefira pessoas **específicas**.
+> [compare] **Sincronização** repete mudanças, inclusive exclusões. **Backup** guarda uma cópia separada para recuperar.
+## 4. Rede, internet e e-mail
+- **LAN**: rede local. **WAN**: grande distância. **Roteador**: liga redes. **Switch**: liga aparelhos na rede local.
+- **Internet**: rede mundial. **Intranet**: restrita à instituição, com as mesmas tecnologias.
+- **HTTPS**: protege o caminho dos dados. **Não** prova que o site é honesto.
+- **SMTP** envia e-mail; **IMAP** sincroniza; **POP3** baixa.
+- **Cc** visível; **Cco** oculto. **Responder a todos** alcança remetente e demais destinatários visíveis.
+> [pegadinha] Janela **anônima** não esconde o acesso da rede do órgão nem do provedor. Ela apenas não guarda, ao fechar, histórico e cookies locais.
+## 5. Segurança
+| Ameaça | Marca |
+| **Vírus** | Infecta arquivo; precisa ser executado |
+| **Worm** | Espalha-se **sozinho** pela rede |
+| **Trojan** | Parece útil, mas faz algo escondido |
+| **Ransomware** | Bloqueia dados e cobra **resgate** |
+| **Spyware** | **Espiona** |
+| **Phishing** | **Engana** a pessoa para obter dados |
+**Defesas**: atualizar programas, usar antimalware e firewall, senha longa e única, **dois fatores** e backup **testado**, com uma cópia desconectada.
+**Tríade**: confidencialidade (só autorizados), integridade (sem alteração indevida), disponibilidade (acesso quando necessário).
+? O sistema saiu do ar por ataque, mas nenhum dado foi lido ou alterado. Qual princípio foi atingido?
+! **Disponibilidade**.
+## Resumo
+- RAM perde os dados; SSD mantém.
+- Dois-pontos é intervalo; ponto e vírgula separa itens.
+- Transição é entre slides; animação, em objetos.
+- Sincronizar não é fazer backup.
+- Worm se espalha sozinho; phishing engana a pessoa.
+== QUESTOES
+Q esp | ECA: ato infracional | A | Lei 8.069/1990, arts. 101, 105 e 112
+Dois irmãos, de 11 e 15 anos, praticaram juntos conduta descrita como dano. Quanto às consequências previstas no ECA,
++ o de 11 recebe medida de proteção; o de 15 pode receber medida socioeducativa. :: Arts. 105 e 112.
+- os dois recebem apenas medida de proteção. :: O adolescente pode receber medida socioeducativa.
+- os dois podem ser internados pelo mesmo prazo. :: Criança não é internada como medida socioeducativa.
+- nenhum deles sofre qualquer consequência. :: O ECA prevê medidas para ambos.
+= O primeiro é criança; o segundo, adolescente.
+Q esp | ECA: apreensão | A | Lei 8.069/1990, arts. 106 e 107
+Um adolescente foi apreendido porque “parecia suspeito”, sem flagrante nem ordem judicial. A privação de liberdade foi
++ ilegal, por falta de flagrante ou de ordem escrita do juiz. :: Previsão do art. 106.
+- legal, se durou menos de duas horas. :: O tempo curto não supre o requisito.
+- legal, se o Conselho Tutelar autorizou. :: O Conselho não ordena apreensão.
+- ilegal, pois adolescente nunca pode ser apreendido. :: Pode, nas duas hipóteses legais.
+= Aparência ou local não substituem os requisitos do Estatuto.
+Q esp | ECA: garantias | M | Lei 8.069/1990, art. 111
+No procedimento por ato infracional, o adolescente cuja família não pode pagar advogado
++ tem direito a assistência judiciária gratuita. :: Art. 111, III e IV.
+- deve defender-se sozinho. :: A defesa técnica é garantida.
+- só terá defesa se confessar. :: Não existe essa condição.
+- será defendido pelo Conselho Tutelar. :: O Conselho não faz a defesa técnica.
+= Ele também pode pedir a presença dos pais ou responsável em qualquer fase.
+Q esp | ECA: medidas | A | Lei 8.069/1990, art. 114
+Há prova da materialidade de um ato infracional, mas somente indícios suficientes de autoria. Nesse quadro, sem remissão, a medida que o ECA permite aplicar é
++ a advertência. :: Art. 114, parágrafo único.
+- a liberdade assistida. :: Exige provas suficientes de autoria e materialidade.
+- a semiliberdade. :: Exige provas suficientes de autoria e materialidade.
+- a prestação de serviços à comunidade. :: Exige provas suficientes de autoria e materialidade.
+= A advertência é a exceção; os incisos II a VI do art. 112 pedem prova mais forte.
+Q esp | ECA: prevenção | M | Lei 8.069/1990, art. 80
+Um pai entrou com o filho de 13 anos em estabelecimento que explora comercialmente bilhar. Conforme o ECA, a presença do adolescente
++ é vedada, mesmo com o pai. :: O art. 80 não traz essa exceção.
+- é livre, por estar acompanhado. :: A companhia não afasta a regra.
+- é livre até as 22 horas. :: Não há esse horário no artigo.
+- depende de ordem do Conselho Tutelar. :: O Conselho não autoriza a exceção.
+= O responsável pelo local deve impedir a entrada e a permanência.
+Q esp | ECA: viagem | A | Lei 8.069/1990, art. 83
+Uma adolescente de 15 anos vai, dentro do Estado, para comarca distante, em companhia da avó, que comprova o parentesco. A autorização judicial é
++ dispensada, pois a avó é ascendente. :: Art. 83, § 1º, “b”, 1.
+- exigida, pois só os pais podem acompanhar. :: Ascendentes também podem.
+- exigida, pois a viagem passa da comarca. :: A companhia da avó dispensa a ordem.
+- dispensada, pois a regra só atinge crianças. :: Desde 2019, alcança menores de 16 anos.
+= É preciso comprovar o parentesco por documento.
+Q esp | Drogas: uso | A | Lei 11.343/2006, art. 28, §§ 3º, 4º e 6º
+Quem foi condenado à prestação de serviços pelo porte de cocaína para uso próprio e se recusa a cumpri-la, sem justificativa, pode receber
++ admoestação verbal e, sucessivamente, multa. :: Art. 28, § 6º.
+- detenção de seis meses. :: O art. 28 não prevê prisão.
+- internação compulsória imediata. :: Não é sanção por descumprimento.
+- perda do emprego. :: A lei não prevê essa medida.
+= “Sucessivamente” indica ordem: primeiro a advertência verbal do juiz, depois a multa.
+Q esp | Drogas: tráfico | A | Lei 11.343/2006, art. 33, caput
+Uma pessoa entregou cocaína a um desconhecido em uma festa, sem cobrar. Quanto ao crime de tráfico, a gratuidade
++ não o afasta, pois a lei pune o fornecimento gratuito. :: Art. 33, caput.
+- afasta-o, por falta de lucro. :: O lucro não é exigido.
+- transforma o fato em uso compartilhado. :: Faltam a relação e o consumo conjunto.
+- transforma o fato em associação para o tráfico. :: Não há ajuste estável entre pessoas.
+= A expressão legal é “ainda que gratuitamente”.
+Q esp | Drogas: aumentos | A | Lei 11.343/2006, art. 40, III e VI
+Um adulto usa adolescente para vender drogas dentro de um ônibus urbano. Sobre as causas de aumento do art. 40, é correto afirmar que
++ há duas presentes: transporte público e envolvimento de adolescente. :: Incisos III e VI.
+- só se considera a venda, sem aumento. :: As duas circunstâncias estão previstas.
+- só há aumento se a arma for usada. :: Arma é outra hipótese.
+- só há aumento se o crime cruzar o Estado. :: Essa também é outra hipótese.
+= O aumento varia de um sexto a dois terços.
+Q esp | Drogas: crimes | M | Lei 11.343/2006, arts. 35 a 37
+A pessoa que apenas avisa, como colaboradora eventual, um grupo de traficantes sobre a chegada da polícia pratica o crime de
++ colaboração como informante. :: Previsão do art. 37.
+- financiamento do tráfico. :: Não custeou a atividade.
+- posse para consumo. :: Não tinha droga para uso.
+- tráfico privilegiado. :: É causa de redução, e não crime autônomo.
+= Se ela integrar o grupo de forma estável, a análise pode mudar para associação.
+Q esp | Drogas: flagrante | M | Lei 11.343/2006, art. 50, § 1º
+Na falta de perito oficial, o laudo de constatação para o flagrante de tráfico pode ser firmado por
++ pessoa idônea. :: Art. 50, § 1º.
+- qualquer parente do preso. :: Não é o critério legal.
+- vereador do Município. :: O cargo não supre a exigência.
+- vítima do crime. :: O laudo pede pessoa idônea e isenta.
+= Esse laudo é provisório; o definitivo será feito por perícia.
+Q esp | ECA e proteção | A | Lei 8.069/1990, arts. 5º, 13 e 18; Lei 13.022/2014, art. 5º
+Em ronda escolar, a guarda percebe em uma aluna de 9 anos marcas compatíveis com agressão, e ela diz ter medo de voltar para casa. A equipe deve
++ protegê-la e comunicar o caso ao Conselho Tutelar e às autoridades. :: A suspeita já exige comunicação.
+- chamar o suposto agressor para confrontá-la. :: Aumentaria o risco e o sofrimento.
+- aguardar confirmação por exame antes de agir. :: Não se exige certeza.
+- pedir que repita o relato a toda a equipe. :: Causaria revitimização.
+= Escute o necessário, sem perguntas insistentes, e registre as palavras da criança.
+Q info | Hardware | M |
+Um computador abre muitos programas ao mesmo tempo e fica lento porque a memória de trabalho se esgota. A melhoria mais diretamente ligada a esse problema é
++ ampliar a memória RAM. :: Nela ficam os programas em uso.
+- trocar o monitor por outro maior. :: O monitor só exibe imagens.
+- aumentar o papel na impressora. :: Não afeta o processamento.
+- instalar um segundo teclado. :: É dispositivo de entrada.
+= Fechar programas que não estão em uso também libera memória.
+Q info | Arquivos | A |
+No Windows, com as configurações usuais, arrastar um arquivo do SSD para um pendrive
++ cria uma cópia no pendrive. :: As unidades são diferentes.
+- move o arquivo e apaga o original. :: Isso é comum na mesma unidade.
+- converte o arquivo em atalho. :: Atalho exige outra ação.
+- envia o arquivo à Lixeira. :: Não houve exclusão.
+= Para mover entre unidades, pode-se recortar e colar.
+Q info | Planilhas | A |
+As células A1, A2 e A3 contêm 4, 6 e 11. O resultado de =SOMA(A1;A3)*2 é
++ 30. :: 4 + 11 = 15; vezes 2.
+- 42. :: Somou também A2.
+- 26. :: Multiplicou apenas o último valor.
+- 15. :: Esqueceu a multiplicação.
+= O ponto e vírgula soma só as células indicadas.
+Q info | Planilhas | A |
+Em uma coluna de status, B2:B50, deseja-se contar quantas células contêm “Aberto”. A fórmula adequada é
++ =CONT.SE(B2:B50;"Aberto") :: Conta conforme um critério.
+- =SOMA(B2:B50;"Aberto") :: Soma números, e não textos.
+- =MÉDIA(B2:B50) :: Calcula média de números.
+- =MÁXIMO(B2:B50) :: Busca o maior valor.
+= Textos usados como critério ficam entre aspas.
+Q info | Apresentações | M |
+O efeito aplicado à passagem de um slide para o próximo é chamado de
++ transição. :: Atua entre slides.
+- animação. :: Atua em objetos do slide.
+- marcador. :: Organiza itens em lista.
+- rodapé. :: É área de texto da página ou do slide.
+= Em apresentações de trabalho, use efeitos discretos.
+Q info | Nuvem | M |
+Um supervisor deseja que colegas possam sugerir mudanças por comentários, mas não alterar o texto diretamente. No Google Docs, a permissão adequada é
++ Comentador. :: Permite comentar e sugerir.
+- Leitor. :: Permite apenas ver.
+- Editor. :: Permite alterar.
+- Proprietário. :: Tem controle total.
+= Conceda sempre a menor permissão suficiente.
+Q info | Segurança | A |
+Um programa malicioso se propagou por vários computadores da rede, sem que os usuários abrissem arquivos infectados. A característica descrita é típica de
++ worm. :: Propaga-se de modo autônomo.
+- vírus de macro. :: Depende da abertura do arquivo.
+- cavalo de Troia. :: Depende de enganar o usuário.
+- phishing. :: É técnica de engano, e não programa que se replica.
+= Atualizar os sistemas corrige falhas que os worms exploram.
+Q info | Segurança | A |
+Uma funcionária alterou, sem autorização, o horário registrado em um relatório eletrônico. O princípio diretamente violado foi a
++ integridade. :: A informação deixou de ser fiel.
+- disponibilidade. :: O arquivo continuou acessível.
+- confidencialidade. :: O caso não trata de acesso por estranhos.
+- redundância. :: É técnica de cópia, e não princípio da tríade.
+= Registros de acesso e controle de permissões ajudam a prevenir e apurar o fato.
+== CARDS
+esp | Criança que pratica ato infracional? => Só medida de proteção.
+esp | Internação provisória? => Até 45 dias.
+esp | Critérios para escolher a medida socioeducativa? => Capacidade de cumprir, circunstâncias e gravidade.
+esp | Medida que se contenta com indícios de autoria? => Advertência, com prova da materialidade.
+esp | Menor no bilhar com o pai? => Vedado.
+esp | Primo pode acompanhar viagem sem autorização? => Não: é parente de 4º grau.
+esp | Entregar droga de graça é tráfico? => Sim, em regra.
+esp | Associação para o tráfico: mínimo? => Duas pessoas.
+esp | Tema 506: quantidade? => 40 g ou 6 plantas fêmeas; presunção relativa.
+esp | Adulto usa adolescente no tráfico? => Aumento de 1/6 a 2/3.
+info | Conta com critério? => CONT.SE.
+info | Transição x animação? => Entre slides x em objetos.
+info | Worm x vírus? => Espalha-se sozinho x precisa de execução.
+info | Janela anônima esconde da rede? => Não.
+info | Comentador? => Comenta, mas não altera diretamente.
+info | Dado alterado sem autorização? => Falha de integridade.

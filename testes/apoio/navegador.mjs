@@ -1,0 +1,21 @@
+// Apoio aos testes de navegador: controla Edge/Chrome pelo protocolo de depuração, sem dependências.
+import assert from 'node:assert/strict'; import { spawn } from 'node:child_process'; import { mkdtempSync, existsSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
+export const NAV = [process.env.NAVEGADOR, 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe'].find(p => p && existsSync(p));
+export const T = mkdtempSync(join(tmpdir(), 'gcm-')); export const BK = join(T, 'bk'), FOTOS = process.env.FOTOS; export const pausa = ms => new Promise(r => setTimeout(r, ms));
+export const ate = async (f, m) => { for (let i = 0; i < 100; i++) { const v = await Promise.resolve().then(f).catch(() => 0); if (v) return v; await pausa(100); } throw Error('tempo esgotado: ' + m); };
+export async function abrirNav(dep, perfil = 'perfil') {
+  const lancar = () => spawn(NAV, ['--headless=new', `--remote-debugging-port=${dep}`, '--no-first-run', '--disable-extensions', `--user-data-dir=${join(T, perfil)}`, 'about:blank'], { stdio: 'ignore' }); let p = lancar();
+  // se o perfil ainda estava em uso, o Edge novo sai sozinho: lança de novo
+  const alvo = await ate(async () => { if (p.exitCode !== null) p = lancar(); return (await (await fetch(`http://127.0.0.1:${dep}/json`)).json()).find(x => x.type === 'page'); }, 'navegador');
+  const ws = new WebSocket(alvo.webSocketDebuggerUrl); await new Promise(r => { ws.onopen = r; }); let n = 0; const esp = new Map(), erros = [];
+  ws.onmessage = e => { const m = JSON.parse(e.data); if (m.id) { esp.get(m.id)?.(m); esp.delete(m.id); } else if (m.method === 'Runtime.exceptionThrown') erros.push(m.params.exceptionDetails.exception?.description ?? m.params.exceptionDetails.text); else if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') erros.push(m.params.args.map(a => a.description ?? a.value).join(' ')); else if (m.method === 'Page.javascriptDialogOpening') cmd('Page.handleJavaScriptDialog', { accept: true }); };
+  const cmd = (method, params = {}) => new Promise(r => { esp.set(++n, r); ws.send(JSON.stringify({ id: n, method, params })); });
+  await cmd('Runtime.enable'); await cmd('Page.enable');
+  const js = async s => { const r = await cmd('Runtime.evaluate', { expression: `(async()=>{${s}})()`, awaitPromise: true, returnByValue: true }); if (r.result.exceptionDetails) throw Error(r.result.exceptionDetails.exception?.description); return r.result.result.value; };
+  return { cmd, js, erros, foto: async nome => { if (!FOTOS) return; mkdirSync(FOTOS, { recursive: true }); writeFileSync(join(FOTOS, nome + '.png'), Buffer.from((await cmd('Page.captureScreenshot')).result.data, 'base64')); }, ir: async h => { // espera a tela antiga sair, em vez de um tempo fixo
+    if (await js(`if(location.hash==='${h}')return false;document.querySelector('#tela').firstElementChild?.setAttribute('data-velho','');location.hash='${h}';return true`)) await ate(() => js(`return !document.querySelector('[data-velho]')&&!!document.querySelector('#tela').firstElementChild&&document.querySelector('#parte')?.childElementCount!==0`), 'tela ' + h); await pausa(100); }, fechar: async () => { const f = new Promise(r => p.once('exit', r)); await Promise.race([cmd('Browser.close').then(() => f), pausa(6000)]); if (p.exitCode === null) p.kill(); for (let i = 0; i < 50 && await fetch(`http://127.0.0.1:${dep}/json`).then(() => 1, () => 0); i++) await pausa(100); await pausa(500); } };
+}
+export async function comSite(porta, f) {
+  const srv = spawn(process.execPath, ['scripts/servidor.mjs', '--porta', String(porta)], { env: { ...process.env, GCM_BACKUPS: BK }, stdio: 'ignore' }), U = `http://localhost:${porta}/`, x = { U, N: null, abrir: async () => { x.N = await abrirNav(porta + 100); await x.N.cmd('Page.navigate', { url: U }); await ate(() => x.N.js(`return !!document.querySelector('h1')`), 'tela inicial'); return x.N; } };
+  try { await ate(async () => (await fetch(U + 'api/ping')).ok, 'servidor'); await f(x); assert.deepEqual(x.N?.erros ?? [], []); } finally { await x.N?.fechar(); srv.kill(); }
+}

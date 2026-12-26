@@ -1,0 +1,70 @@
+# Acompanhamento da produção
+
+Gerado por `npm run auditoria`. Dias produzidos: **62/62**. Questões: **1240/1.240**. Cartões: **1023**. Unidades do edital com todo o conteúdo escrito: **93/93**.
+
+“Auditado” aqui significa: passou pela checagem automática de estrutura. A conferência jurídica está em AUDITORIA-CONTEUDO.md.
+
+| Data | Tipo | Situação | Palavras de teoria | Questões | Cartões |
+|---|---|---|---|---|---|
+| 2026-12-21 | estudo | produzido e auditado | 1958 | 20 | 16 |
+| 2026-12-22 | estudo | produzido e auditado | 1970 | 20 | 20 |
+| 2026-12-23 | estudo | produzido e auditado | 1591 | 20 | 16 |
+| 2026-12-24 | estudo | produzido e auditado | 2026 | 20 | 18 |
+| 2026-12-25 | estudo | produzido e auditado | 1896 | 20 | 19 |
+| 2026-12-26 | estudo | produzido e auditado | 1644 | 20 | 18 |
+| 2026-12-27 | simulado | produzido e auditado | 583 | 20 | 12 |
+| 2026-12-28 | estudo | produzido e auditado | 1864 | 20 | 18 |
+| 2026-12-29 | estudo | produzido e auditado | 1746 | 20 | 17 |
+| 2026-12-30 | estudo | produzido e auditado | 1933 | 20 | 18 |
+| 2026-12-31 | estudo | produzido e auditado | 1639 | 20 | 18 |
+| 2027-01-01 | estudo | produzido e auditado | 1606 | 20 | 18 |
+| 2027-01-02 | estudo | produzido e auditado | 1555 | 20 | 18 |
+| 2027-01-03 | descanso | produzido e auditado | 482 | 20 | 12 |
+| 2027-01-04 | estudo | produzido e auditado | 1769 | 20 | 18 |
+| 2027-01-05 | estudo | produzido e auditado | 1558 | 20 | 17 |
+| 2027-01-06 | estudo | produzido e auditado | 1693 | 20 | 17 |
+| 2027-01-07 | estudo | produzido e auditado | 1517 | 20 | 17 |
+| 2027-01-08 | estudo | produzido e auditado | 1756 | 20 | 17 |
+| 2027-01-09 | estudo | produzido e auditado | 1628 | 20 | 17 |
+| 2027-01-10 | simulado | produzido e auditado | 645 | 20 | 13 |
+| 2027-01-11 | estudo | produzido e auditado | 1452 | 20 | 17 |
+| 2027-01-12 | estudo | produzido e auditado | 1573 | 20 | 18 |
+| 2027-01-13 | estudo | produzido e auditado | 1643 | 20 | 17 |
+| 2027-01-14 | estudo | produzido e auditado | 1622 | 20 | 17 |
+| 2027-01-15 | estudo | produzido e auditado | 1545 | 20 | 17 |
+| 2027-01-16 | estudo | produzido e auditado | 1500 | 20 | 16 |
+| 2027-01-17 | descanso | produzido e auditado | 699 | 20 | 13 |
+| 2027-01-18 | estudo | produzido e auditado | 2169 | 20 | 18 |
+| 2027-01-19 | estudo | produzido e auditado | 1935 | 20 | 18 |
+| 2027-01-20 | estudo | produzido e auditado | 2129 | 20 | 18 |
+| 2027-01-21 | estudo | produzido e auditado | 1846 | 20 | 17 |
+| 2027-01-22 | estudo | produzido e auditado | 2063 | 20 | 18 |
+| 2027-01-23 | estudo | produzido e auditado | 1681 | 20 | 17 |
+| 2027-01-24 | simulado | produzido e auditado | 536 | 20 | 13 |
+| 2027-01-25 | estudo | produzido e auditado | 1747 | 20 | 18 |
+| 2027-01-26 | estudo | produzido e auditado | 1936 | 20 | 17 |
+| 2027-01-27 | estudo | produzido e auditado | 1934 | 20 | 18 |
+| 2027-01-28 | estudo | produzido e auditado | 1628 | 20 | 17 |
+| 2027-01-29 | estudo | produzido e auditado | 1816 | 20 | 18 |
+| 2027-01-30 | estudo | produzido e auditado | 1641 | 20 | 17 |
+| 2027-01-31 | simulado | produzido e auditado | 644 | 20 | 13 |
+| 2027-02-01 | estudo | produzido e auditado | 2075 | 20 | 18 |
+| 2027-02-02 | estudo | produzido e auditado | 1788 | 20 | 17 |
+| 2027-02-03 | estudo | produzido e auditado | 1799 | 20 | 17 |
+| 2027-02-04 | estudo | produzido e auditado | 1718 | 20 | 17 |
+| 2027-02-05 | estudo | produzido e auditado | 1630 | 20 | 17 |
+| 2027-02-06 | estudo | produzido e auditado | 1758 | 20 | 17 |
+| 2027-02-07 | simulado | produzido e auditado | 583 | 20 | 12 |
+| 2027-02-08 | estudo | produzido e auditado | 1313 | 20 | 15 |
+| 2027-02-09 | estudo | produzido e auditado | 1265 | 20 | 17 |
+| 2027-02-10 | estudo | produzido e auditado | 1132 | 20 | 17 |
+| 2027-02-11 | estudo | produzido e auditado | 1334 | 20 | 16 |
+| 2027-02-12 | estudo | produzido e auditado | 1169 | 20 | 16 |
+| 2027-02-13 | estudo | produzido e auditado | 1039 | 20 | 16 |
+| 2027-02-14 | simulado | produzido e auditado | 494 | 20 | 12 |
+| 2027-02-15 | estudo | produzido e auditado | 1096 | 20 | 16 |
+| 2027-02-16 | estudo | produzido e auditado | 1128 | 20 | 16 |
+| 2027-02-17 | estudo | produzido e auditado | 1095 | 20 | 16 |
+| 2027-02-18 | estudo | produzido e auditado | 1046 | 20 | 15 |
+| 2027-02-19 | estudo | produzido e auditado | 1056 | 20 | 15 |
+| 2027-02-20 | estudo | produzido e auditado | 1017 | 20 | 15 |

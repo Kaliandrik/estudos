@@ -1,0 +1,289 @@
+== BLOCO esp | Revisão: tratados sobre mulheres, crime organizado e Convenção Americana; racismo e Maria da Penha
+fonte: cedaw | Decreto 4.377/2002, CEDAW
+fonte: palermo | Decreto 5.015/2004, Convenção de Palermo
+fonte: belem | Decreto 1.973/1996, Convenção de Belém do Pará
+fonte: cadh | Decreto 678/1992, Convenção Americana
+fonte: lei7716 | Lei 7.716/1989
+fonte: lei11340 | Lei 11.340/2006
+pontos: Quadro dos tratados; CEDAW x Belém; Comissão x Corte; Palermo x leis brasileiras; Prisão e juiz; Injúria racial; Maria da Penha em ação
+youtube: cedaw e belém do pará diferenças; convenção americana comissão e corte concurso; organização criminosa palermo e lei 12850 comparação
+---
+## 1. Quatro tratados, quatro ideias
+| Tratado | Sistema | Decreto | Ideia central |
+| **CEDAW** (1979) | ONU | 4.377/2002 | Eliminar a **discriminação** contra a mulher |
+| **Belém do Pará** (1994) | OEA | 1.973/1996 | Prevenir e punir a **violência** contra a mulher |
+| **Convenção Americana** (1969) | OEA | 678/1992 | Direitos **civis e políticos**; Comissão e Corte |
+| **Palermo** (2000) | ONU | 5.015/2004 | Combater o **crime organizado transnacional** |
+> [passo] Leu “discriminação, 23 peritos, medidas temporárias, mulher rural”? **CEDAW**. Leu “violência, esfera pública e privada, devido zelo”? **Belém do Pará**.
+### CEDAW × Belém do Pará
+- CEDAW: discriminação tem **objeto ou resultado** prejudicial. **Não precisa** de intenção.
+- Medidas especiais **temporárias** aceleram a igualdade e não são discriminação.
+- Belém: violência na **família**, na **comunidade** e a **perpetrada ou tolerada pelo Estado**.
+- Belém: agir com **devido zelo** é dever **sem demora** (art. 7º); **treinar** agentes é medida **progressiva** (art. 8º).
+> [pegadinha] A Lei Maria da Penha exige contexto **doméstico, familiar ou de afeto**. A Convenção de Belém é **mais ampla**: alcança o assédio de um desconhecido no transporte.
+? O Estado que sabe das agressões em uma unidade prisional e não age pratica que modalidade?
+! Violência **tolerada** pelo Estado, prevista no art. 2º, “c”, da Convenção de Belém.
+## 2. Convenção Americana
+| | **Comissão** | **Corte** |
+| Membros | 7, por **4 anos** | 7 juízes, por **6 anos** |
+| Papel | Recebe **petições**, recomenda | **Julga** Estados |
+| Quem aciona | **Qualquer pessoa**, grupo ou ONG | **Estados** e a **Comissão** |
+Petição: esgotar recursos internos e prazo de **6 meses**, com exceções, como **demora injustificada**.
+**Prisão**: informar **razões**; levar ao juiz **sem demora**. O prazo de **24 horas** é da lei brasileira. **Dívida**: só a **alimentar**. **Expressão**: sem censura prévia, com responsabilidade posterior. No Brasil, o tratado tem hierarquia **supralegal**.
+> [compare] Pacto Civil: lista menor de direitos intangíveis. Convenção Americana: inclui também **nome, família, criança, nacionalidade e direitos políticos**.
+## 3. Palermo e as leis brasileiras
+| | Pessoas | Pena máxima dos crimes |
+| **Palermo** | **3** ou mais | **4 anos ou mais** |
+| **Lei 12.850** (organização criminosa) | **4** ou mais | **Superior** a 4 anos, ou transnacional |
+| **CP, 288** (associação criminosa) | **3** ou mais | Não exige |
+| **Lei de Drogas, 35** | **2** ou mais | Crimes de drogas indicados |
+Quatro crimes que o tratado manda punir: **Participação, Lavagem, Corrupção e Obstrução** à justiça.
+> [caso] Três pessoas, de modo estável, combinam furtos. Falta o número da Lei 12.850. Pode haver **associação criminosa** do Código Penal.
+**Bloqueio** é temporário; **confisco** é definitivo. **Entrega vigiada**: a remessa segue, sob controle, para identificar envolvidos.
+## 4. Lei 7.716
+- **Injúria racial** (2º-A): ofende **pessoa**; reclusão de 2 a 5 anos.
+- **Art. 20**: praticar, induzir ou incitar **discriminação**; 1 a 3 anos; pela internet, **2 a 5**.
+- **Recusa** em escola e hotel: **3 a 5**.
+- “Brincadeira”: aumento de **1/3 até metade**, e não desculpa.
+- **Religião**: a injúria religiosa individual está no **CP, 140, § 3º**.
+? O agressor diz que a ofensa racial foi “no calor da briga”. Isso obriga a guarda a liberá-lo?
+! Não. Havendo flagrante, o caso é conduzido à autoridade policial, que fará o enquadramento.
+## 5. Maria da Penha: roteiro de atendimento
+1. **Separar** e proteger a vítima e os filhos.
+2. **Escutar** em local reservado, sem repetir perguntas.
+3. **Verificar** medida protetiva existente.
+4. **Preservar** provas: fotos, mensagens, local.
+5. **Conduzir** o caso à autoridade policial.
+6. **Informar** direitos: medida protetiva, abrigo, Defensoria.
+> [importante] A medida **não precisa** de boletim, inquérito ou processo. Dura **enquanto houver risco**. Descumprir: reclusão de **2 a 5 anos**, e multa; em flagrante, só o **juiz** concede fiança.
+> [caso] A vítima “autorizou” o agressor a voltar para casa, embora a medida continue ativa. A equipe deve comunicar o descumprimento: a decisão é do **juiz**, e só ele a modifica.
+? Uma filha adulta agride a mãe, com quem mora. A lei se aplica?
+! Sim. O agressor pode ser homem ou mulher; importa a violência contra a mulher no contexto familiar.
+## Resumo
+- CEDAW: discriminação. Belém: violência. Convenção Americana: direitos civis. Palermo: crime organizado.
+- Pessoa vai à Comissão, não direto à Corte.
+- Palermo 3; Lei 12.850, 4; associação criminosa 3; drogas 2.
+- Injúria racial: 2 a 5 anos.
+- Medida protetiva: sem boletim e enquanto houver risco.
+== BLOCO mat | Revisão: raciocínio lógico e problemas
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Conectivos; Negações; Equivalências; Argumentos; Sequências; Verdades e mentiras; Problemas com equações; Estimativa
+youtube: raciocínio lógico concurso nível médio negação e equivalência; problemas de verdades e mentiras; sequências lógicas questões
+---
+## 1. Tabela essencial
+| P | Q | P e Q | P ou Q | Se P, então Q | P se e somente se Q |
+| V | V | V | V | V | V |
+| V | F | F | V | **F** | F |
+| F | V | F | V | V | F |
+| F | F | F | **F** | V | V |
+**Ou... ou** (exclusivo): verdadeiro quando só **uma** parte é verdadeira.
+> [pegadinha] Se P é **falsa**, a condicional é verdadeira, seja qual for Q. Parece estranho, mas a regra prometida não foi descumprida.
+**Linhas da tabela**: 2 elevado ao número de proposições simples. Três proposições: **8** linhas.
+## 2. Negar
+| Original | Negação |
+| Chove **e** venta | Não chove **ou** não venta |
+| Chove **ou** venta | Não chove **e** não venta |
+| **Se** chove, **então** alaga | Chove **e não** alaga |
+| **Todos** saíram | **Algum** não saiu |
+| **Algum** saiu | **Nenhum** saiu |
+| x > 5 | x **≤** 5 |
+## 3. Equivaler
+“Se chove, então alaga” equivale a:
+- “Se **não alaga**, então **não chove**”;
+- “**Não chove ou alaga**”.
+Não equivale a “Se alaga, então chove”.
+? Qual é a equivalente de “Se é plantão, então há supervisor”?
+! **Se não há supervisor, então não é plantão.**
+## 4. Concluir
+| Premissas | Conclusão |
+| Se P, Q. **P**. | **Q** |
+| Se P, Q. **Não Q**. | **Não P** |
+| Se P, Q. **Q**. | Nada certo sobre P |
+| P ou Q. **Não P**. | **Q** |
+| Se P, Q. Se Q, R. | Se P, R |
+**Diagramas**: “Todo guarda é servidor. Algum servidor é músico.” **Não** se conclui que algum guarda é músico.
+> [passo] “Todo A é B. Nenhum B é C.” Então **nenhum A é C**: o conjunto A está dentro de B, que está separado de C.
+## 5. Verdades e mentiras
+> [caso] Um só entre três fez a ronda, e só **um** diz a verdade. Ana: “Fui eu”. Bruno: “Não fui eu”. Caio: “Não foi Ana”.
+> Teste **Ana**: ela diria a verdade, e Bruno também: duas verdades. Não serve.
+> Teste **Bruno**: Ana mente, Bruno mente, Caio diz a verdade: **uma** verdade. Serve.
+> Teste **Caio**: Bruno e Caio dizem a verdade. Não serve. Foi **Bruno**.
+Método: suponha, conte as verdades e descarte contradições.
+## 6. Sequências
+- Aritmética: 7, 11, 15... termo n: 7 + (n − 1) × 4. O 20º é **83**.
+- Geométrica: 3, 6, 12, 24...
+- Alternada: 2, 10, 4, 20, 6, 30: ímpares somam 2; pares somam 10.
+- Ciclo: *A, B, C, D* repetidos. Posição 50: 50 ÷ 4 deixa resto 2: letra **B**.
+> [pegadinha] No ciclo, resto **zero** indica o **último** elemento, e não o primeiro.
+? Se hoje é segunda, que dia será daqui a 100 dias?
+! 100 ÷ 7 deixa resto 2. **Quarta-feira**.
+## 7. Problemas com equações
+> [passo] A soma de três números consecutivos é 72: 3x + 3 = 72; x = 23. São **23, 24 e 25**.
+> [passo] João tem o triplo da idade da filha. Daqui a 12 anos, terá o dobro: 3x + 12 = 2(x + 12); x = **12**. Ele tem 36.
+**Do fim para o começo**: gastou metade e depois R$ 30, e sobraram R$ 50. Antes dos 30: 80. No início: **R$ 160**.
+## 8. Estimar
+19,8% de 502 é perto de 20% de 500 = **100**. Se as alternativas são 9,9; 99,4; 994 e 199, marque **99,4**.
+## Resumo
+- Condicional só é falsa com V e F.
+- Negar “se”: afirma a primeira e nega a segunda.
+- Contrapositiva equivale; a volta, não.
+- Ciclo: divida e olhe o resto.
+- Problema longo: comece pelo que se quer descobrir.
+== QUESTOES
+Q esp | Tratados comparados | A | Decretos 4.377/2002, 1.973/1996, 678/1992 e 5.015/2004
+Assinale a correspondência correta.
++ Confisco do produto do crime e entrega vigiada: Convenção de Palermo. :: Decreto 5.015/2004, arts. 2º, 12 e 20.
+- Medidas especiais temporárias: Convenção de Palermo. :: São da CEDAW.
+- Comitê de 23 peritos: Convenção de Belém do Pará. :: Trata-se de é da CEDAW.
+- Corte com sete juízes: CEDAW. :: É da Convenção Americana.
+= Associe cada tratado às palavras que só aparecem nele.
+Q esp | CEDAW | A | Decreto 4.377/2002, art. 1º
+Uma regra de promoção, sem citar sexo, acaba por excluir quase todas as mulheres, sem justificativa. Pela CEDAW, a discriminação
++ pode ocorrer, porque o resultado também é considerado. :: “Por objeto ou resultado.”
+- não ocorre, pois falta menção ao sexo. :: O efeito também importa.
+- só ocorre com intenção declarada. :: A Convenção não exige isso.
+- só ocorre em casa. :: Alcança vários campos da vida.
+= O mesmo raciocínio serve para práticas aparentemente neutras.
+Q esp | Belém do Pará | M | Decreto 1.973/1996, arts. 1º e 2º
+O assédio sexual cometido por desconhecido contra uma passageira no terminal, por sua condição de mulher,
++ enquadra-se na violência ocorrida na comunidade. :: Art. 2º, “b”.
+- fica fora da Convenção, por não ser doméstico. :: Ela alcança a esfera pública.
+- só é violência se causar morte. :: Dano psicológico e sexual também entram.
+- só é violência se o autor for servidor. :: Qualquer pessoa pode ser autora.
+= Nesse caso, em princípio, não se aplica a Lei Maria da Penha, mas há proteção penal e internacional.
+Q esp | Convenção Americana | A | Decreto 678/1992, arts. 44 e 61
+Depois de esgotar os recursos no Brasil, uma vítima deseja levar o caso ao sistema interamericano. Ela deve apresentar petição
++ à Comissão Interamericana de Direitos Humanos. :: Previsão do art. 44.
+- diretamente à Corte Interamericana. :: Só Estados e Comissão submetem casos.
+- à Corte Internacional de Justiça. :: Essa corte julga disputas entre Estados.
+- à Comissão Interamericana de Mulheres, sempre. :: Ela recebe relatórios sobre a Convenção de Belém.
+= A petição é apresentada, em regra, dentro de seis meses da decisão definitiva.
+Q esp | Convenção Americana | M | Decreto 678/1992, art. 7º, 5; CPP, art. 310
+Sobre a apresentação da pessoa presa ao juiz, é correto afirmar que
++ a Convenção diz “sem demora”, e a lei brasileira fixa 24 horas. :: Combine o tratado com o CPP.
+- a Convenção fixa 48 horas, e a lei brasileira não trata do tema. :: Nenhuma das partes é correta.
+- a Convenção dispensa a apresentação em flagrante. :: Alcança toda pessoa detida.
+- a Convenção permite substituir o juiz pelo comandante da guarda. :: Ele não exerce função judicial.
+= A apresentação permite avaliar a legalidade da prisão e o tratamento recebido.
+Q esp | Crime organizado | A | Decreto 5.015/2004, art. 2º; Lei 12.850/2013, art. 1º; Código Penal, art. 288
+Três pessoas se associaram, de forma estável, para praticar furtos na cidade, sem ligação internacional. No direito brasileiro, o número de integrantes
++ basta para associação criminosa, mas não para organização criminosa. :: CP: três; Lei 12.850: quatro.
+- basta para as duas figuras. :: A segunda exige quatro.
+- não basta para nenhuma delas. :: A primeira exige três.
+- basta para organização, mas não para associação. :: A relação foi invertida.
+= Não aplique ao crime interno o número da Convenção de Palermo sem conferir a lei.
+Q esp | Lei 7.716 | A | Lei 7.716/1989, arts. 2º-A e 20
+Alguém escreve em rede social que “pessoas daquela origem não deveriam trabalhar aqui”, sem citar ninguém. A conduta, em princípio, relaciona-se
++ ao art. 20, pois atinge o grupo. :: Discriminação de alcance coletivo.
+- à injúria racial, pois cita pessoa certa. :: Não há vítima individual determinada.
+- à ameaça, por prometer agressão. :: Não houve promessa de mal.
+- à liberdade de expressão ilimitada. :: O direito não protege incitação discriminatória.
+= A publicação na internet leva à pena de dois a cinco anos.
+Q esp | Lei 7.716 | M | Lei 7.716/1989, art. 20-A
+Os crimes da Lei 7.716, quando ocorrem em contexto ou com intuito de descontração, diversão ou recreação, têm a pena
++ aumentada de um terço até a metade. :: Previsão do art. 20-A.
+- reduzida, por não haver seriedade. :: A lei prevê o contrário.
+- extinta, se todos riram. :: Não é causa de extinção.
+- convertida em pedido de desculpas. :: Não há essa previsão.
+= A regra combate o chamado racismo recreativo.
+Q esp | Maria da Penha | A | Lei 11.340/2006, arts. 19 e 24-A
+A mulher permitiu que o ex-companheiro, proibido judicialmente de se aproximar, voltasse a frequentar a casa. Quanto à medida protetiva,
++ continua válida até decisão judicial. :: A revisão cabe ao juiz.
+- perdeu efeito com a permissão. :: A vítima não revoga a decisão.
+- perdeu efeito após seis meses. :: Dura enquanto persistir o risco.
+- só valeria com boletim de ocorrência. :: A lei dispensa o boletim.
+= A equipe deve registrar o fato e evitar culpar a mulher.
+Q esp | Maria da Penha | M | Lei 11.340/2006, art. 5º
+Uma mulher agrediu a companheira, com quem mora. Sobre a Lei Maria da Penha,
++ aplica-se, pois as relações independem de orientação sexual. :: Art. 5º, parágrafo único.
+- não se aplica, pois a autora é mulher. :: A lei não limita o sexo do agressor.
+- só se aplica se houver casamento civil. :: Basta relação íntima de afeto.
+- só se aplica se houver filhos. :: Não é requisito.
+= A vítima protegida é a mulher, em contexto doméstico, familiar ou de afeto.
+Q esp | Maria da Penha | A | Lei 11.340/2006, art. 41; Súmulas 536 e 589 do STJ
+Em crime com violência doméstica contra a mulher, o entendimento correto é que
++ não cabem transação penal nem insignificância. :: Art. 41 e Súmulas 536 e 589.
+- cabe transação penal, se a pena for pequena. :: A lei afasta a Lei 9.099/1995.
+- cabe insignificância, se não houver marca. :: A Súmula 589 a rejeita.
+- cabe acordo verbal feito pela guarda. :: A guarda não encerra o caso por acordo.
+= A proibição vale independentemente da pena prevista.
+Q esp | Prática profissional | A | Lei 11.340/2006, art. 10-A; Decreto 1.973/1996, art. 7º
+Durante atendimento, um agente pergunta à vítima que roupa usava e por que “aguentou tanto tempo”. As perguntas
++ causam revitimização e devem ser evitadas. :: A lei veda questionamentos sobre a vida privada.
+- são obrigatórias em todo registro. :: Não são necessárias à proteção.
+- comprovam que não houve violência. :: Não têm essa função.
+- só seriam inadequadas em juízo. :: A regra alcança todo atendimento.
+= Pergunte apenas o necessário para proteger, identificar o autor e preservar provas.
+Q mat | Negação | A |
+A negação de “Se a chuva parar, então a feira abrirá” é
++ A chuva parou e a feira não abriu. :: Afirma a primeira e nega a segunda parte.
+- Se a chuva não parar, então a feira não abrirá. :: Outra condicional não nega a primeira.
+- A chuva não parou ou a feira abriu. :: É equivalente, e não negação.
+- A chuva não parou e a feira abriu. :: Nega a parte errada.
+= A condicional só é falsa quando a condição ocorre e o resultado não.
+Q mat | Equivalência | A |
+É equivalente a “Se o portão abre, então o alarme soa”:
++ O portão não abre ou o alarme soa. :: Nega a primeira ou mantém a segunda.
+- O portão abre e o alarme soa. :: É afirmação mais forte.
+- Se o alarme soa, então o portão abre. :: É a recíproca.
+- O portão abre ou o alarme não soa. :: Troca as partes negadas.
+= A outra forma equivalente é a contrapositiva: se o alarme não soa, o portão não abre.
+Q mat | Argumentos | A |
+“Todo fiscal é servidor. Nenhum servidor é menor de idade.” Conclui-se corretamente que
++ nenhum fiscal é menor de idade. :: Fiscais estão contidos em servidores.
+- todo servidor é fiscal. :: Inverte a primeira premissa.
+- algum fiscal é menor de idade. :: Contradiz as premissas.
+- todo maior de idade é servidor. :: Não decorre das premissas.
+= Desenhe o conjunto dos fiscais dentro do conjunto dos servidores.
+Q mat | Sequências | M |
+Uma sinalização repete as cores verde, azul, branco, amarelo e preto, nessa ordem. A 83ª cor é
++ branco. :: 83 ÷ 5 deixa resto 3.
+- azul. :: Corresponde a resto 2.
+- amarelo. :: Corresponde a resto 4.
+- preto. :: Corresponde a resto 0.
+= O resto da divisão indica a posição dentro do ciclo.
+Q mat | Verdades e mentiras | A |
+Só um entre três agentes guardou a chave, e apenas um deles diz a verdade. André: “Foi Beto”. Beto: “Não fui eu”. Célio: “Não fui eu”. Quem guardou a chave?
++ Célio. :: Só Beto diz a verdade.
+- André. :: Beto e Célio diriam a verdade.
+- Beto. :: André e Célio diriam a verdade.
+- Não é possível determinar. :: Só uma hipótese satisfaz a condição.
+= Teste cada hipótese e conte quantas falas ficam verdadeiras.
+Q mat | Problemas | A |
+Gastei metade do dinheiro que tinha, depois um terço do que sobrou, e ainda fiquei com R$ 60. Eu tinha
++ R$ 180. :: 180 → 90 → 60.
+- R$ 120. :: 120 → 60 → 40.
+- R$ 360. :: 360 → 180 → 120.
+- R$ 240. :: 240 → 120 → 80.
+= Os 60 reais são dois terços de 90, que é a metade do total.
+Q mat | Equações | M |
+A soma de três números pares consecutivos é 90. O maior deles é
++ 32. :: 28 + 30 + 32 = 90.
+- 30. :: É o número do meio.
+- 34. :: Daria soma 96.
+- 28. :: Trata-se de é o menor.
+= Em três consecutivos igualmente espaçados, o do meio é a média: 90 ÷ 3.
+Q mat | Tabela-verdade | M |
+Sendo P verdadeira e Q falsa, é verdadeira a proposição
++ P ou Q. :: Basta uma parte verdadeira.
+- P e Q. :: Exige as duas verdadeiras.
+- Se P, então Q. :: Verdadeira seguida de falsa resulta em falsa.
+- P se e somente se Q. :: Exige valores iguais.
+= Memorize o único caso falso do “ou”: as duas partes falsas.
+== CARDS
+esp | CEDAW x Belém do Pará? => Discriminação (ONU) x violência (OEA).
+esp | Pessoa pode ir direto à Corte Interamericana? => Não; vai à Comissão.
+esp | Comissão x Corte: mandatos? => 4 anos x 6 anos.
+esp | Organização criminosa brasileira: mínimo? => 4 pessoas.
+esp | Associação criminosa do CP: mínimo? => 3 pessoas.
+esp | Bloqueio x confisco? => Temporário x definitivo.
+esp | Racismo “por brincadeira”? => Aumento de 1/3 até metade.
+esp | Ofensa racial a grupo na internet? => Art. 20, § 2º: 2 a 5 anos.
+esp | Vítima pode revogar a medida protetiva? => Não; a decisão é do juiz.
+esp | Mulher pode ser agressora na Lei Maria da Penha? => Sim.
+mat | Quando a condicional é falsa? => Primeira verdadeira e segunda falsa.
+mat | Equivalentes de “se P, então Q”? => Se não Q, então não P; não P ou Q.
+mat | Negação de “algum saiu”? => Nenhum saiu.
+mat | Ciclo com resto zero? => Último elemento.
+mat | Três consecutivos: atalho? => A média é o número do meio.
+mat | Três proposições: linhas da tabela? => 8.

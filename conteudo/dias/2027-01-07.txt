@@ -1,0 +1,300 @@
+== BLOCO esp | ECA I: princípios, saúde, liberdade, respeito e dignidade (arts. 1º a 18-B)
+fonte: eca | Lei 8.069/1990, arts. 1º a 18-B (texto vigente até 07/12/2026)
+fonte: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13257.htm | Lei 13.257/2016 (Marco Legal da Primeira Infância)
+pontos: Criança x adolescente; Proteção integral e prioridade absoluta; Assistência e abandono afetivo; Saúde e primeira infância; Comunicação ao Conselho Tutelar; Liberdade, respeito e dignidade; Castigo físico e tratamento cruel
+youtube: ECA artigos 1 ao 18 comentado concurso; lei menino bernardo castigo físico; marco legal da primeira infância; prioridade absoluta ECA artigo 4
+---
+O guarda municipal encontra crianças em praças, escolas e ocorrências familiares. O ECA define **quem** é protegido, **com que prioridade** e **a quem comunicar** a violação.
+## Quem é criança e quem é adolescente (art. 2º)
+| Pessoa | Idade |
+| **Criança** | Até **12 anos incompletos** |
+| **Adolescente** | De **12 a 18 anos** (dos 12 completos aos 18 incompletos) |
+| **Primeira infância** (Lei 13.257) | Primeiros **6 anos completos** ou **72 meses** de vida |
+Nos **casos expressos em lei**, o ECA se aplica **excepcionalmente** a pessoas entre **18 e 21 anos**. Exemplo: cumprimento de medida socioeducativa.
+> [pegadinha] No dia em que completa **12 anos**, a pessoa já é **adolescente**. “Criança é quem tem até 12 anos completos” é falso.
+## Proteção integral (arts. 1º, 3º, 5º e 6º)
+A criança e o adolescente são **sujeitos de direitos**, e não objetos de intervenção. Têm todos os direitos humanos fundamentais, sem discriminação de nascimento, família, sexo, raça, religião, deficiência, condição econômica, região ou outra.
+Para **interpretar** o ECA (art. 6º), consideram-se: os **fins sociais**, o **bem comum**, os direitos e deveres individuais e coletivos e a **condição peculiar de pessoa em desenvolvimento**.
+## Prioridade absoluta (art. 4º)
+Dever de quatro responsáveis: **família, comunidade, sociedade em geral e poder público**. A garantia compreende:
+1. **Primazia** de receber proteção e socorro em **quaisquer** circunstâncias.
+2. **Precedência** de atendimento nos serviços públicos.
+3. **Preferência** nas políticas sociais públicas.
+4. **Destinação privilegiada** de recursos públicos nas áreas ligadas à infância.
+> [atualizacao] Duas mudanças recentes: a **Lei 15.512/2026** incluiu o direito à **natureza** no caput do art. 4º. A **Lei 15.240/2025** transformou a lista de prioridades em **§ 1º** e criou os §§ 2º e 3º sobre **assistência afetiva**.
+**Assistência afetiva** é dever dos pais, por convívio ou visitação periódica. Abrange: orientação sobre escolhas profissionais, educacionais e culturais; solidariedade nos momentos de sofrimento; e presença física pedida pelo filho, **quando possível**.
+O art. 5º passou a dizer que o **abandono afetivo** é conduta **ilícita**, sujeita a **reparação de danos**. É ilícito **civil**; o dispositivo não cria crime.
+? Em um acidente com várias vítimas em situação equivalente, a criança deve ser socorrida primeiro?
+! Sim: ela tem **primazia** de receber proteção e socorro. Na prática, a gravidade clínica segue os protocolos de urgência.
+## Vida e saúde (arts. 7º a 14-A)
+### Antes e durante o parto
+- A gestante tem pré-natal e parto humanizado pelo **SUS** e **1 acompanhante** de sua preferência no pré-natal, trabalho de parto e pós-parto imediato.
+- **Assistência psicológica** à gestante e à mãe, inclusive a que queira entregar o filho para **adoção** ou esteja **presa**.
+- Mãe que manifesta interesse em entregar o filho à adoção é encaminhada **obrigatoriamente, sem constrangimento, à Justiça da Infância** (art. 13, § 1º), e não ao Conselho Tutelar.
+### Deveres dos hospitais (art. 10)
+- Manter prontuários por **18 anos**.
+- Identificar o recém-nascido pela impressão **plantar e digital** e pela impressão digital da **mãe**.
+- Fazer exames, fornecer declaração de nascimento, manter **alojamento conjunto** e acompanhar a amamentação.
+### Crescimento e proteção
+- Hospital deve permitir a permanência em **tempo integral** de um dos pais ou responsável durante a internação (art. 12).
+- **Vacinação** é **obrigatória** nos casos recomendados pelas autoridades sanitárias (art. 14, § 1º).
+- **Saúde mental**: o art. 11-A (Lei 15.413/2026) assegura programas pelo SUS; o 14-A (Lei 15.243/2025) prevê assistência em caso de dependência de drogas.
+> [importante] Suspeita **ou** confirmação de **castigo físico, tratamento cruel ou degradante e maus-tratos** será **obrigatoriamente** comunicada ao **Conselho Tutelar** da localidade (art. 13). Não se espera a prova. Isso não substitui outras providências, como acionar a polícia em caso de crime.
+> [caso] Em ronda escolar, a professora relata marcas no braço de um aluno e medo de voltar para casa. O guarda protege a criança, evita interrogá-la repetidas vezes, registra o relato e aciona o Conselho Tutelar e, se houver indício de crime, a autoridade policial.
+? A mãe diz ao guarda que pretende entregar o bebê para adoção. Isso é crime de abandono?
+! Não. A entrega voluntária pela via legal é permitida, e ela deve ser encaminhada, **sem constrangimento**, à **Justiça da Infância e da Juventude**.
+## Liberdade, respeito e dignidade (arts. 15 a 18)
+**Liberdade** (art. 16) compreende: ir, vir e estar nos logradouros públicos, **ressalvadas as restrições legais**; opinião e expressão; crença; **brincar**, praticar esportes e divertir-se; participar da vida familiar, comunitária e **política, na forma da lei**; buscar **refúgio, auxílio e orientação**.
+**Respeito** (art. 17): inviolabilidade da integridade **física, psíquica e moral**, com preservação da imagem, da identidade, da autonomia, dos valores, ideias, espaços e objetos pessoais.
+**Dignidade** (art. 18): **dever de todos** pôr a criança a salvo de tratamento desumano, violento, aterrorizante, vexatório ou constrangedor.
+> [pegadinha] Imagem integra o direito ao **respeito** (art. 17). Brincar integra a **liberdade** (art. 16). A banca troca os títulos.
+> [caso] Adolescentes conversam em uma praça à tarde, sem indício de ilícito. Expulsá-los porque “jovem em grupo é suspeito” viola o direito de **estar** no espaço público.
+## Educação sem castigo físico (arts. 18-A e 18-B)
+Incluídos pela **Lei 13.010/2014** (Lei Menino Bernardo).
+| Conceito | Conteúdo |
+| **Castigo físico** | Ação disciplinar ou punitiva com **força física** que resulte em **sofrimento físico ou lesão** |
+| **Tratamento cruel ou degradante** | Conduta que **humilhe, ameace gravemente ou ridicularize** |
+Vale para pais, família ampliada, responsáveis, **agentes públicos** que executam medidas socioeducativas e qualquer cuidador.
+**Medidas aplicadas pelo Conselho Tutelar** (18-B): encaminhamento a programa de proteção à família; tratamento psicológico ou psiquiátrico; cursos de orientação; obrigação de levar a criança a tratamento; **advertência**; garantia de tratamento de saúde à vítima.
+> [pegadinha] Não é preciso haver **lesão**: basta sofrimento físico. As medidas do 18-B **não** incluem prisão nem perda do poder familiar pelo Conselho, que não tem essa competência.
+## Resumo
+- Criança: até 12 incompletos. Adolescente: 12 a 18. Exceção até 21 nos casos legais.
+- Prioridade: socorro, atendimento, políticas e recursos.
+- 2025/2026: natureza no art. 4º; assistência afetiva; abandono afetivo gera reparação.
+- Suspeita já exige comunicar o Conselho Tutelar.
+- Entrega para adoção: Justiça da Infância, sem constrangimento.
+- Castigo físico: sofrimento ou lesão. Degradante: humilha, ameaça gravemente ou ridiculariza.
+== BLOCO port | Fonologia: fonemas, sílabas e encontros
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Letra x fonema; Dígrafo x encontro consonantal; Ditongo, tritongo e hiato; Dífono; Separação silábica; Sílaba tônica; Prosódia e ortoépia
+youtube: fonologia letra e fonema concurso; dígrafo e encontro consonantal; ditongo tritongo hiato; separação silábica regras; ortoépia e prosódia
+---
+**Fonema** é o som que distingue palavras (**p**ato, **b**ato). **Letra** é o sinal gráfico. Conte sons de ouvido, não com os olhos.
+## Letras e fonemas
+| Palavra | Letras | Fonemas | Motivo |
+| guarda | 6 | 6 | O U é pronunciado: /gw/ |
+| **guerra** | 6 | 4 | GU e RR são dígrafos |
+| **hora** | 4 | 3 | H inicial não tem som |
+| **táxi** | 4 | 5 | X vale /ks/ |
+| **campo** | 5 | 4 | AM é um só som nasal |
+| chuva | 5 | 4 | CH é dígrafo |
+Quando uma letra representa **dois sons**, há **dífono**: X em tá**x**i, fi**x**o, tóra**x**.
+> [passo] Para contar fonemas: 1) escreva as letras; 2) retire o H mudo; 3) conte cada dígrafo como 1; 4) some 1 para cada X com som de /ks/.
+? Quantos fonemas há em “exceção”?
+! Letras: e-x-c-e-ç-ã-o = 7. O dígrafo **XC** vale um som. São **6** fonemas: /e-s-e-s-ã-w/.
+### Os sons do X
+| Som | Exemplos |
+| /ch/ | xícara, enxada |
+| /z/ | exame, exército |
+| /s/ | próximo, texto |
+| /ks/ | táxi, fluxo |
+## Dígrafo e encontro consonantal
+**Dígrafo**: duas letras, **um** som.
+- **Consonantais**: CH, LH, NH, RR, SS, SC, SÇ, XC, GU e QU (**quando o U não soa**).
+- **Vocálicos** (nasais): AM, AN, EM, EN, IM, IN, OM, ON, UM, UN, na mesma sílaba, antes de consoante: c**am**po, v**en**to.
+**Encontro consonantal**: duas consoantes, **dois** sons: **br**aço, **pl**ano, a**dv**ogado, ri**tm**o.
+> [pegadinha] **Qu**ero e **gu**ia: dígrafo (U mudo). **Qu**ase, á**gu**a, tran**qu**ilo e fre**qu**ente: **não** é dígrafo (U pronunciado).
+> [pegadinha] No fim de palavra, AM e EM soam como **ditongo nasal**: cant**am** /ãw/, t**em** /ẽj/. Não são dígrafos.
+? “Pneu” tem dígrafo?
+! Não. P e N são pronunciados: encontro consonantal, em uma só sílaba: **pneu**.
+## Encontros vocálicos
+| Encontro | O que é | Exemplos |
+| **Ditongo** | Vogal + semivogal na mesma sílaba | c**ai**-xa, he-r**ói** |
+| Ditongo **crescente** | Semivogal + vogal | his-tó-r**ia**, á-g**ua**, q**ua**-se |
+| Ditongo **decrescente** | Vogal + semivogal | p**ai**, m**eu**, m**ui**-to |
+| **Tritongo** | Semivogal + vogal + semivogal | Pa-ra-g**uai**, sa-g**uão** |
+| **Hiato** | Vogais em sílabas **diferentes** | s**a-ú**-de, r**u-i**m, c**o-o**-pe-rar |
+- Ditongo pode ser **oral** (pai) ou **nasal** (mão, muito).
+- “Polícia” e “história” costumam ser analisadas como ditongo crescente final, por isso “paroxítona terminada em ditongo”.
+## Separação silábica
+Cada sílaba tem **uma e só uma vogal**.
+| **Separam-se** | Exemplos |
+| RR, SS, SC, SÇ, XC | car-ro, pas-so, **nas-cer**, **cres-ça**, ex-ce-to |
+| Hiatos | sa-í-da, vo-o |
+| Consoantes em sílabas distintas | ad-vo-ga-do, ap-to, rit-mo |
+| **Não se separam** | Exemplos |
+| CH, LH, NH, GU, QU | chu-va, fi-lho, ni-nho, guer-ra |
+| Ditongos e tritongos | cau-sa, Pa-ra-guai |
+| Encontros iniciais | pneu-mo-ni-a, psi-có-lo-go |
+| Consoante + R ou L (em geral) | a-bra-ço, a-pli-car |
+> [pegadinha] Prefixos: vale a **pronúncia**, não o prefixo: **su-bo-fi-ci-al**, bi-sa-vô, tran-sa-tlân-ti-co. Mas **sub-lo-car**: B e L são pronunciados separadamente.
+? Separe “transeunte” e “abscesso”.
+! **Tran-se-un-te** e **abs-ces-so**.
+## Sílaba tônica e pronúncia padrão
+- **Oxítona**: última (café, ruim). **Paroxítona**: penúltima (táxi, rubrica). **Proparoxítona**: antepenúltima (médico).
+**Prosódia** trata da posição da **tônica**; **ortoépia**, da pronúncia correta dos sons.
+| Forma padrão | Desvio comum |
+| ru**bri**ca | *rúbrica* |
+| gra**tui**to (3 sílabas) | *gratuíto* |
+| no**bel** | *nóbel* |
+| re**cor**de | *récorde* |
+| ru**im** (oxítona, hiato) | *rúim* |
+| i**be**ro | *íbero* |
+| men**di**go | *mendingo* |
+| **pró**prio, beneficente | *própio*, *beneficiente* |
+## Resumo
+- Dígrafo: 2 letras, 1 som. Encontro: 2 consoantes, 2 sons. Dífono: 1 letra, 2 sons.
+- H inicial não soa.
+- QU e GU só são dígrafos se o U for mudo.
+- Ditongo: mesma sílaba. Hiato: sílabas diferentes.
+- RR, SS, SC, SÇ e XC se separam. CH, LH, NH, GU e QU não.
+- Rubrica, gratuito, recorde, ruim.
+== QUESTOES
+Q esp | Conceitos e prioridade absoluta | M | Lei 8.069/1990, art. 2º
+Para o ECA, uma pessoa que completou hoje 12 anos é considerada
++ adolescente. :: Adolescente é a pessoa entre 12 e 18 anos.
+- criança, até o fim do ano civil. :: O critério é a idade, não o ano civil.
+- criança, até completar 13 anos. :: Criança é a pessoa até 12 anos incompletos.
+- jovem, sujeita apenas ao Estatuto da Juventude. :: O Estatuto da Juventude abrange dos 15 aos 29 anos.
+= Até 12 incompletos: criança. Ao completar 12: adolescente.
+Q esp | Conceitos e prioridade absoluta | M | Lei 8.069/1990, art. 2º, parágrafo único
+O ECA pode ser aplicado a uma pessoa de 19 anos?
++ Sim, excepcionalmente, nos casos expressos em lei. :: O parágrafo único admite a aplicação entre 18 e 21 anos.
+- Sim, em todas as situações, até os 21 anos. :: A aplicação é excepcional e depende de previsão legal.
+- Não, em nenhuma hipótese. :: Há hipóteses legais, como a execução de medida socioeducativa.
+- Sim, desde que a pessoa seja estudante. :: Ser estudante não é critério legal.
+= Palavras-chave: excepcionalmente, casos expressos em lei, 18 a 21 anos.
+Q esp | Conceitos e prioridade absoluta | A | Lei 8.069/1990, art. 4º, § 1º
+Compreende a garantia de prioridade absoluta, prevista no ECA:
++ a precedência de atendimento nos serviços públicos ou de relevância pública. :: É a alínea “b” do § 1º.
+- a gratuidade de todo produto infantil. :: Não há essa previsão.
+- a exclusividade dos recursos públicos para a infância. :: A lei fala em destinação privilegiada, não exclusiva.
+- o socorro prioritário apenas em calamidade. :: A primazia vale em quaisquer circunstâncias.
+= Desconfie de “exclusiva” e “apenas” quando a lei diz “privilegiada” e “quaisquer”.
+Q esp | Conceitos e prioridade absoluta | A | Lei 8.069/1990, arts. 4º e 5º (Lei 15.240/2025)
+Após a Lei 15.240/2025, o abandono afetivo de criança ou adolescente
++ é conduta ilícita sujeita à reparação de danos. :: É o que prevê o parágrafo único do art. 5º.
+- é crime punido com reclusão no próprio art. 5º. :: O dispositivo não cria crime nem pena.
+- só tem consequência se faltar pagamento de pensão. :: Assistência afetiva é distinta da material.
+- deixou de ter relevância jurídica. :: A lei passou a tratá-lo expressamente.
+= Podem caber outras sanções, mas o ECA o insere como ilícito com dever de reparar.
+Q esp | Conceitos e prioridade absoluta | M | Lei 8.069/1990, art. 6º
+Na interpretação do ECA, deve-se levar em conta, entre outros elementos,
++ a condição peculiar da criança e do adolescente como pessoas em desenvolvimento. :: Consta expressamente do art. 6º.
+- a conveniência da instituição que presta o serviço. :: Não é critério do artigo.
+- a vontade dos pais, em qualquer situação. :: O interesse dos pais não prevalece de forma absoluta.
+- a menor despesa para o poder público. :: Não consta do art. 6º.
+= Também: fins sociais, bem comum e direitos e deveres individuais e coletivos.
+Q esp | Saúde e comunicação | A | Lei 8.069/1990, art. 13
+Durante atividade em uma escola, um guarda municipal recebe relato de suspeita de maus-tratos contra uma aluna de 8 anos. Quanto ao Conselho Tutelar, a comunicação
++ é obrigatória, ainda que haja apenas suspeita. :: O art. 13 abrange suspeita ou confirmação.
+- só é cabível depois de laudo médico. :: A lei não exige confirmação prévia.
+- depende de autorização dos pais. :: Não há essa condição, e os pais podem ser os suspeitos.
+- substitui todas as demais providências. :: Ocorre sem prejuízo de outras medidas legais.
+= A comunicação protege. A investigação cabe aos órgãos competentes.
+Q esp | Saúde e comunicação | A | Lei 8.069/1990, art. 13, § 1º
+Uma gestante manifestou, em unidade de saúde, o desejo de entregar o filho para adoção. Ela deverá ser
++ encaminhada obrigatoriamente, sem constrangimento, à Justiça da Infância e da Juventude. :: É a regra do § 1º do art. 13.
+- conduzida à delegacia por abandono de incapaz. :: A entrega legal não é crime.
+- encaminhada ao Ministério Público para perder a guarda dos outros filhos. :: Não há esse efeito.
+- orientada a escolher por conta própria uma família e entregar o bebê. :: O caminho legal passa pela Justiça da Infância.
+= Suspeita de maus-tratos: Conselho Tutelar. Entrega para adoção: Justiça da Infância.
+Q esp | Saúde e comunicação | M | Lei 8.069/1990, art. 12
+No caso de internação de criança ou adolescente, o estabelecimento de saúde deve proporcionar condições para a permanência
++ em tempo integral de um dos pais ou responsável. :: É o que determina o caput do art. 12.
+- dos dois pais, somente em horário de visita. :: A permanência é integral, de um deles ou do responsável.
+- de um dos pais, só se a criança tiver menos de 6 anos. :: A lei não impõe esse limite de idade.
+- do Conselho Tutelar durante toda a internação. :: O conselho não substitui o acompanhante.
+= Vale inclusive para unidades neonatais, de terapia intensiva e de cuidados intermediários.
+Q esp | Liberdade, respeito e dignidade | M | Lei 8.069/1990, art. 16, IV
+Segundo o ECA, “brincar, praticar esportes e divertir-se” é aspecto do direito
++ à liberdade. :: Está no inciso IV do art. 16.
+- ao respeito. :: O respeito trata da integridade física, psíquica e moral.
+- à dignidade. :: A dignidade está no art. 18.
+- à profissionalização. :: É tema dos arts. 60 a 69.
+= Art. 16: liberdade. Art. 17: respeito. Art. 18: dignidade.
+Q esp | Liberdade, respeito e dignidade | A | Lei 8.069/1990, arts. 16, I, e 18
+Um agente ordena que adolescentes, sentados em uma praça e sem indício de infração, saiam do local, dizendo na frente de todos que “gente assim não presta”. A conduta contraria o ECA porque
++ restringe sem base legal o direito de estar em logradouro público e expõe os jovens a tratamento vexatório. :: Violam-se os arts. 16, I, e 18.
+- adolescentes só podem ser abordados por conselheiro tutelar. :: O ECA não traz essa exclusividade.
+- agentes públicos nunca podem dar ordens a adolescentes. :: Ordens legais são possíveis.
+- praças são de uso exclusivo de crianças. :: São bens de uso comum do povo.
+= A liberdade só admite restrições legais, e todos devem velar pela dignidade.
+Q esp | Castigo físico e tratamento cruel | M | Lei 8.069/1990, art. 18-A, parágrafo único
+Para o ECA, considera-se castigo físico a ação disciplinar ou punitiva, com uso da força física, que resulte em
++ sofrimento físico ou lesão. :: São as alternativas do inciso I.
+- lesão grave, necessariamente. :: O sofrimento físico já basta.
+- humilhação, sem contato físico. :: Isso é tratamento cruel ou degradante.
+- perda de dias de aula. :: Não é requisito legal.
+= Força física → castigo físico. Humilhar, ameaçar gravemente, ridicularizar → cruel ou degradante.
+Q esp | Castigo físico e tratamento cruel | A | Lei 8.069/1990, art. 18-B
+Um responsável submeteu adolescente a tratamento degradante como forma de disciplina. A advertência prevista no art. 18-B será aplicada
++ pelo Conselho Tutelar, sem prejuízo de outras providências legais. :: É a regra do parágrafo único.
+- pela guarda municipal, no local dos fatos. :: A guarda não aplica essa medida.
+- pelo diretor da escola do adolescente. :: Ele deve comunicar, e não aplicar a medida.
+- apenas pelo juiz criminal, após condenação. :: A medida é do Conselho e independe de condenação.
+= O papel da guarda é proteger, registrar e acionar a rede.
+Q port | Letra, fonema e dígrafo | M | 
+Assinale a palavra que possui mais fonemas do que letras.
++ táxi :: O X representa dois sons, /ks/: 4 letras e 5 fonemas.
+- hora :: O H não soa: 4 letras e 3 fonemas.
+- guerra :: Há dois dígrafos: 6 letras e 4 fonemas.
+- chave :: CH é dígrafo: 5 letras e 4 fonemas.
+= Dígrafo e H mudo reduzem o número de fonemas; X com /ks/ aumenta.
+Q port | Letra, fonema e dígrafo | A | 
+Em qual das palavras as letras “qu” formam dígrafo?
++ quilômetro :: O U não é pronunciado.
+- quase :: O U é pronunciado: /kw/.
+- frequente :: O U é pronunciado.
+- tranquilo :: O U é pronunciado, embora o trema não seja mais usado.
+= Fale em voz alta: se o U soa, não há dígrafo.
+Q port | Letra, fonema e dígrafo | M | 
+Assinale a alternativa em que todas as palavras têm encontro consonantal, e não dígrafo.
++ braço, ritmo, advogado :: As consoantes vizinhas são todas pronunciadas.
+- carro, passo, chuva :: RR, SS e CH são dígrafos.
+- filho, ninho, nascer :: LH, NH e SC são dígrafos.
+- braço, carro, filho :: Só “braço” tem encontro consonantal.
+= Encontro consonantal: cada consoante mantém seu som.
+Q port | Encontros vocálicos | M | 
+As palavras “saúde”, “causa” e “Paraguai” apresentam, respectivamente,
++ hiato, ditongo e tritongo. :: sa-ú-de; cau-sa; Pa-ra-guai.
+- ditongo, hiato e tritongo. :: As duas primeiras estão trocadas.
+- hiato, tritongo e ditongo. :: “Causa” tem apenas duas vogais juntas na sílaba.
+- ditongo, ditongo e hiato. :: “Saúde” separa as vogais; “guai” fica em uma só sílaba.
+= O acento em “saúde” marca justamente o U tônico do hiato.
+Q port | Separação silábica | M | 
+A separação silábica está correta em:
++ nas-cer, car-ro, a-do-les-cen-te :: SC e RR se separam.
+- na-scer, ca-rro, a-do-le-scen-te :: SC e RR não ficam na mesma sílaba.
+- nas-cer, ca-rro, ado-les-cen-te :: “Carro” separa os RR, e “a” inicial é sílaba própria.
+- nasc-er, car-ro, a-do-lesc-en-te :: O dígrafo SC é dividido entre as duas sílabas.
+= Separam-se os dígrafos RR, SS, SC, SÇ e XC; ficam juntos CH, LH, NH, GU e QU.
+Q port | Separação silábica | A | 
+Assinale a alternativa em que a separação silábica obedece à norma.
++ su-bo-fi-ci-al :: O B se une à vogal seguinte, conforme a pronúncia.
+- sub-o-fi-ci-al :: Não se isola o prefixo antes de vogal.
+- ad-vog-a-do :: O correto é ad-vo-ga-do.
+- pe-neu :: O correto é “pneu”, monossílabo.
+= Consoante entre vogais vai para a sílaba da vogal seguinte.
+Q port | Tônica e pronúncia | M | 
+Quanto à posição da sílaba tônica na língua padrão, são paroxítonas:
++ rubrica, recorde, gratuito. :: ru-BRI-ca; re-COR-de; gra-TUI-to.
+- rubrica, ruim, recorde. :: “Ruim” é oxítona: ru-IM.
+- Nobel, gratuito, rubrica. :: “Nobel” é oxítona.
+- médico, rubrica, gratuito. :: “Médico” é proparoxítona.
+= Nenhuma das três leva acento: não se escreve “rúbrica”, “récorde” nem “gratuíto”.
+Q port | Tônica e pronúncia | A | 
+Em “O guarda enxugou a testa e guiou os pedestres”, há dígrafo com U não pronunciado em
++ “guiou”, apenas. :: GU antes de I, com U mudo: /gi-ow/.
+- “guarda” e “guiou”. :: Em “guarda”, o U é pronunciado.
+- “guarda”, apenas. :: O U soa em /gwar/.
+- “enxugou” e “guarda”. :: Em “enxugou”, o G é seguido do ditongo “ou”.
+= GU é dígrafo só antes de E ou I e quando o U não soa.
+== CARDS
+esp | Criança e adolescente para o ECA? => Criança: até 12 anos incompletos. Adolescente: entre 12 e 18.
+esp | Quatro responsáveis pelo art. 4º? => Família, comunidade, sociedade em geral e poder público.
+esp | Quatro garantias da prioridade absoluta? => Socorro, atendimento, políticas públicas e recursos.
+esp | Novo direito no caput do art. 4º (Lei 15.512/2026)? => Direito à natureza.
+esp | Abandono afetivo no ECA? => Conduta ilícita, sujeita a reparação de danos (art. 5º, parágrafo único).
+esp | Primeira infância? => Primeiros 6 anos completos ou 72 meses de vida (Lei 13.257/2016).
+esp | Suspeita de maus-tratos: a quem comunicar? => Conselho Tutelar, obrigatoriamente, sem prejuízo de outras providências.
+esp | Mãe que deseja entregar o filho para adoção? => Justiça da Infância e da Juventude, sem constrangimento.
+esp | Castigo físico x tratamento cruel ou degradante? => Força física com sofrimento ou lesão; humilhar, ameaçar gravemente ou ridicularizar.
+esp | Quem aplica as medidas do art. 18-B? => O Conselho Tutelar.
+esp | Arts. 16, 17 e 18 tratam de quê? => Liberdade, respeito e dignidade.
+port | Dígrafo x encontro consonantal? => Dígrafo: duas letras, um som. Encontro: dois sons.
+port | O que é dífono? => Uma letra com dois sons: X em táxi.
+port | Quando QU e GU são dígrafos? => Quando o U não é pronunciado: quero, guia.
+port | Dígrafos que se separam? => RR, SS, SC, SÇ e XC.
+port | Ditongo x hiato? => Ditongo: mesma sílaba. Hiato: sílabas diferentes.
+port | Tônica de rubrica, recorde e ruim? => ru-BRI-ca, re-COR-de, ru-IM.

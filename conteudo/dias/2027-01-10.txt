@@ -1,0 +1,226 @@
+== BLOCO misto | Simulado da semana 3: Desarmamento, abuso de autoridade e ECA
+fonte: lei10826 | Estatuto do Desarmamento
+fonte: lei13869 | Lei de Abuso de Autoridade, arts. 1º a 9º
+fonte: eca | ECA, arts. 1º a 18, 60 a 85 e 98 a 114
+pontos: Escada de penas das armas; Finalidade e efeitos no abuso de autoridade; Tabela de idades do ECA; Decisão rápida em ocorrência com menor de idade; Licitação e fonologia em uma página; Fórmulas da semana
+youtube: revisão estatuto do desarmamento questões; ECA questões comentadas guarda municipal; revisão lei de abuso de autoridade questões
+---
+Hoje é **simulado de fim de semana**. Sugestão: releia esta síntese em 25 minutos, feche a página e responda às 20 questões em **1 hora**, sem consulta. Depois, faça um simulado completo de 40 questões na seção **Simulados**, se tiver tempo.
+> [importante] Anote o motivo de cada erro: **não sabia**, **confundi** ou **li errado**. Cada motivo pede um remédio diferente: reler, comparar em tabela ou sublinhar o comando.
+## 1. Armas: qual artigo se aplica?
+Siga a ordem das perguntas:
+1. A arma é de uso **restrito**, **proibido** ou tem numeração **raspada**? → art. **16**, em casa ou na rua.
+2. É de uso permitido, sem registro e **dentro** de casa ou no trabalho do titular? → art. **12**.
+3. É de uso permitido e está **fora** desses locais, sem autorização? → art. **14**.
+4. Houve **comércio** habitual? → art. **17**. Cruzou a **fronteira** do país? → art. **18**.
+| Crime | Pena (anos) |
+| 12 Posse / 13 Omissão de cautela | 1 a 3 / 1 a 2 (detenção) |
+| 14 Porte / 15 Disparo | 2 a 4 |
+| 16 Restrito / proibido | 3 a 6 / 4 a 12 |
+| 17 Comércio / 18 Tráfico internacional | 6 a 12 / 8 a 16 |
+Aumentos: **metade** para integrante dos órgãos dos arts. 6º, 7º e 8º ou reincidente específico (20); **dois terços** se ligado ao tráfico de drogas (21-A).
+**Guardas municipais**: o STF (ADI 5538) afastou a distinção por população. Seguem exigidos formação funcional e controle interno, confirmados pelo STF na ADI 7717 (26/11/2026).
+? Pistola de uso permitido, com numeração raspada, guardada em casa: art. 12 ou 16?
+! **Art. 16**, § 1º, IV. A numeração suprimida prevalece sobre o local.
+## 2. Abuso de autoridade em seis linhas
+- Sem **finalidade** de prejudicar, beneficiar ou satisfazer capricho, não há crime.
+- **Divergência** de interpretação ou de avaliação de provas não é crime.
+- Ação penal **pública incondicionada**; subsidiária em **6 meses**.
+- Perda do cargo e inabilitação (**1 a 5 anos**): reincidência **específica** + motivação.
+- Suspensão: **1 a 6 meses**, sem vencimentos.
+- Excludente reconhecida no processo penal vincula a esfera disciplinar.
+> [pegadinha] Quando a questão diz que o agente “errou de boa-fé”, a resposta costuma estar no § 1º (falta de finalidade) ou no § 2º (divergência) do art. 1º.
+## 3. As idades do ECA
+| Idade | Regra |
+| Até **6 anos completos** | Primeira infância |
+| Menor de **10** | Acompanhante em espetáculos |
+| **12 completos** | Passa a ser adolescente |
+| **14** | Aprendiz (Constituição) |
+| Menor de **16** | Autorização para viagem nacional desacompanhada |
+| **16** | Trabalho comum diurno, sem risco |
+| Até **18** | Hospedagem, viagem ao exterior, produtos proibidos |
+### Decisão rápida na ocorrência
+| Situação | Caminho |
+| Suspeita de maus-tratos | Proteger e comunicar ao **Conselho Tutelar** |
+| Criança que furtou | Conselho Tutelar e responsáveis: medidas de **proteção** |
+| Adolescente em flagrante | Apreensão, direitos informados, **autoridade policial**, juiz e família |
+| Mãe que quer entregar o bebê | **Justiça da Infância**, sem constrangimento |
+? Em quais situações o adolescente pode ser privado de liberdade?
+! Em **flagrante** de ato infracional ou por **ordem escrita e fundamentada** do juiz competente.
+## 4. Direito Administrativo e Português
+- Modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo.
+- **Inexigível**: competição inviável. **Dispensável**: a lei permite não licitar.
+- **Crase**: troque por masculino; se der “ao”, use. Nunca antes de verbo.
+- **Acento**: todas as proparoxítonas; paroxítonas em L, N, R, X, PS, ditongo etc.
+- **Dígrafo**: duas letras, um som. RR, SS, SC, SÇ e XC se separam.
+## 5. Informática e Matemática
+- LAN local, MAN cidade, WAN longa distância. DNS traduz nomes; DHCP distribui IP.
+- Switch na mesma rede; roteador entre redes.
+- Fatores de porcentagem: aumento 1 + i; desconto 1 − i. Multiplique os sucessivos.
+- Valor original = valor final ÷ fator.
+- n-ésimo termo: primeiro + (n − 1) × razão. Ciclo: olhe o resto.
+> [exemplo] Um colete de R$ 400 teve aumento de 10% e desconto de 10%: 400 × 1,1 × 0,9 = **R$ 396**. Não voltou aos R$ 400.
+? Que erro acontece quando se somam descontos sucessivos de 20% e 10%?
+! Ignora-se que o segundo incide sobre o valor já reduzido. O total é 1 − 0,8 × 0,9 = **28%**, e não 30%.
+## Resumo
+- Numeração raspada ou uso restrito: art. 16.
+- Abuso exige finalidade especial.
+- Criança: proteção. Adolescente: socioeducativa.
+- Viagem nacional: 16. Exterior: 18.
+- Sucessivos multiplicam-se.
+- Classifique cada erro antes de revisar.
+== QUESTOES
+Q esp | Desarmamento: revisão | A | Lei 10.826/2003, arts. 12 e 16
+Na casa de um morador, foram encontradas duas armas sem registro: um revólver de uso permitido, com numeração íntegra, e uma pistola de uso restrito. Isoladamente consideradas, as condutas correspondem, respectivamente,
++ aos arts. 12 e 16 do Estatuto do Desarmamento. :: Permitida em casa: art. 12. Restrita, em qualquer lugar: art. 16.
+- ao art. 12, nos dois casos. :: O art. 12 só trata de arma de uso permitido.
+- aos arts. 14 e 16 do Estatuto do Desarmamento. :: Não houve porte fora da residência no primeiro caso.
+- ao art. 16, nos dois casos. :: O revólver é de uso permitido e com numeração íntegra.
+= Pergunte primeiro pelo tipo da arma; depois, pelo local.
+Q esp | Desarmamento: revisão | M | Lei 10.826/2003, art. 13
+O crime de omissão de cautela se consuma quando, por falta de cuidado do possuidor, a arma é apanhada por
++ menor de 18 anos ou pessoa com deficiência mental. :: São as pessoas indicadas no art. 13.
+- qualquer pessoa sem porte de arma. :: O tipo é mais restrito.
+- menor de 14 anos, apenas. :: O limite é de 18 anos.
+- pessoa condenada por crime violento. :: Não consta do tipo.
+= É crime culposo e não exige disparo: basta que a pessoa protegida se apodere da arma.
+Q esp | Desarmamento: revisão | A | STF, ADI 5538; Lei 10.826/2003, art. 6º, § 3º
+Em um município pequeno, um vereador afirmou que a guarda local jamais poderia ter porte de arma, por causa da população. Segundo a decisão do STF na ADI 5538, a afirmação é
++ incorreta, pois a distinção baseada na população foi afastada. :: O critério populacional foi declarado inconstitucional.
+- correta, pois são exigidos mais de 50 mil habitantes. :: O limite foi afastado pelo STF.
+- correta, pois só capitais podem armar suas guardas. :: Não existe essa restrição válida.
+- incorreta, pois não há mais nenhuma exigência para o porte. :: Permanecem formação funcional e controle interno.
+= Afastou-se a população, não os demais requisitos.
+Q esp | Abuso de autoridade: revisão | M | Lei 13.869/2019, art. 1º
+Assinale a alternativa que descreve hipótese em que, segundo o art. 1º da Lei 13.869/2019, NÃO se configura abuso de autoridade.
++ Agente que avalia as provas de modo diferente do tribunal. :: A divergência na avaliação de fatos e provas não configura o crime.
+- Agente que pratica ato descrito na lei para prejudicar um desafeto. :: Há a finalidade de prejudicar outrem.
+- Agente que pratica ato descrito na lei por mero capricho. :: O capricho é finalidade prevista.
+- Agente que pratica ato descrito na lei para beneficiar terceiro. :: O benefício de terceiro é finalidade prevista.
+= O § 2º protege a interpretação e a avaliação feitas sem desvio de finalidade.
+Q esp | Abuso de autoridade: revisão | A | Lei 13.869/2019, art. 4º
+Na condenação por abuso de autoridade, o efeito que NÃO depende de reincidência é
++ a obrigação de indenizar o dano causado pelo crime. :: O parágrafo único condiciona apenas os incisos II e III.
+- a perda do cargo público. :: Depende de reincidência específica e motivação.
+- a inabilitação para função pública. :: Também depende de reincidência específica.
+- a perda do mandato eletivo. :: Está no inciso III, igualmente condicionado.
+= O juiz fixa valor mínimo de reparação a requerimento do ofendido.
+Q esp | ECA: revisão | M | Lei 8.069/1990, arts. 2º e 105
+Um menino que completará 12 anos amanhã praticou hoje conduta descrita como dano. De acordo com o ECA, ele está sujeito a
++ medidas de proteção, pois era criança na data do fato. :: Tinha 12 anos incompletos.
+- medidas socioeducativas, pois completará 12 anos amanhã. :: A idade considerada é a da data do fato.
+- internação provisória, pelo prazo de 45 dias. :: Não se aplica a criança.
+- nenhuma medida, por ser inimputável. :: Cabem as medidas do art. 101.
+= Um dia faz diferença: 11 anos completos ainda é criança.
+Q esp | ECA: revisão | A | Lei 8.069/1990, art. 83
+Uma adolescente de 16 anos completos pretende viajar sozinha, de ônibus, de Mucambo a Recife. Quanto à autorização judicial do art. 83, ela
++ não precisa, pois a exigência alcança só menores de 16 anos. :: A regra nacional não atinge quem já tem 16.
+- precisa, pois a viagem é interestadual. :: O critério é a idade, já satisfeita.
+- precisa, pois todo adolescente depende dela no país. :: A exigência vale só para menores de 16.
+- não precisa, desde que viaje acompanhada de primo maior. :: Ela não precisa de acompanhante aos 16 anos.
+= Para o exterior, a regra é diferente e vai até os 18 anos.
+Q esp | ECA: revisão | A | Lei 8.069/1990, arts. 106 e 107
+Assinale a conduta do guarda compatível com o ECA diante de adolescente apreendido em flagrante de roubo.
++ Informar seus direitos e providenciar a imediata comunicação à família e à autoridade competente. :: Atende aos arts. 106, parágrafo único, e 107.
+- Divulgar a foto do adolescente em rede social para localizar outras vítimas. :: Viola a preservação da imagem e da identidade.
+- Mantê-lo na sede da guarda até o dia seguinte, para aconselhamento. :: Não há base legal; ele deve ser apresentado à autoridade.
+- Recusar-se a informar quem fez a apreensão, por segurança. :: Há direito à identificação dos responsáveis.
+= A apreensão também obriga a examinar, desde logo, a liberação imediata.
+Q esp | ECA: revisão | M | Lei 8.069/1990, art. 101, § 2º
+O afastamento da criança do convívio familiar, ressalvadas as medidas emergenciais previstas em lei, é de competência exclusiva
++ da autoridade judiciária. :: É a regra do § 2º do art. 101.
+- do Conselho Tutelar. :: O Conselho aplica outras medidas e pode agir em emergência.
+- do Ministério Público. :: Ele requer, mas não decide.
+- da autoridade policial. :: Não tem essa competência.
+= Em emergência protege-se a vítima e comunica-se imediatamente.
+Q esp | ECA: medidas socioeducativas | A | Lei 8.069/1990, arts. 112, VII, e 113
+Um adolescente praticou ato infracional e apresenta dependência de drogas. Em relação às medidas cabíveis, o ECA
++ permite somar medida socioeducativa e tratamento. :: O art. 112, VII, admite medidas do art. 101, I a VI.
+- obriga a escolher uma só medida. :: As medidas podem ser cumuladas.
+- só permite o tratamento, sem outra resposta. :: A medida socioeducativa também é possível.
+- só permite a internação em unidade fechada. :: Há outras medidas previstas.
+= O art. 113 manda aplicar os arts. 99 e 100, que admitem cumular e substituir medidas.
+Q port | Ortografia, acento e crase | M | 
+Assinale a frase inteiramente correta quanto à acentuação e à crase.
++ A assembleia começará às 9h, e os servidores têm de chegar cedo. :: “Assembleia” sem acento, “às 9h” e “têm” no plural.
+- A assembléia começará às 9h, e os servidores têm de chegar cedo. :: “Assembleia” perdeu o acento.
+- A assembleia começará as 9h, e os servidores têm de chegar cedo. :: Falta a crase na hora determinada.
+- A assembleia começará às 9h, e os servidores tem de chegar cedo. :: O plural exige “têm”.
+= Examine um elemento por vez: acento, crase e concordância.
+Q port | Ortografia, acento e crase | A | 
+Em “O agente se dirigiu ........ servidora e entregou o relatório ........ ela, ........ poucos metros da sala”, completam-se as lacunas com
++ à – a – a :: Feminino com artigo; pronome “ela” e “poucos metros” não admitem crase.
+- a – à – à :: Falta crase no primeiro caso, e há excesso nos demais.
+- à – à – a :: Não há crase antes de “ela”.
+- à – a – à :: “Poucos metros” é masculino plural.
+= Teste: dirigiu-se ao servidor; entregou a ele; a poucos metros.
+Q port | Fonologia | M | 
+A palavra que apresenta dígrafo e hiato é
++ rainha. :: ra-i-nha: hiato A-I e dígrafo NH.
+- saúde. :: Há hiato, mas não dígrafo.
+- chave. :: Há dígrafo CH, mas não hiato.
+- guarda. :: O U é pronunciado; há ditongo.
+= Não há acento em “rainha” porque o I tônico vem antes de NH.
+Q port | Fonologia | M | 
+Está correta a separação silábica de todas as palavras em:
++ ex-ce-ção, as-sem-blei-a, guer-ra :: XC, SS e RR se separam; GU permanece junto.
+- e-xce-ção, as-sem-blei-a, gue-rra :: XC e RR devem ser separados.
+- ex-ce-ção, a-ssem-blei-a, guer-ra :: SS deve ser separado.
+- ex-ce-ção, as-sem-ble-i-a, guer-ra :: “Ei” forma ditongo: blei-a.
+= Dígrafos com letras repetidas, SC, SÇ e XC sempre se separam.
+Q port | Ortografia, acento e crase | A | 
+Os vocábulos “caráter”, “hífen” e “júri” recebem acento porque são
++ paroxítonas terminadas, nessa ordem, em R, N e I. :: As três terminações exigem acento nas paroxítonas.
+- proparoxítonas, e todas elas são acentuadas. :: A tônica está na penúltima sílaba.
+- oxítonas terminadas em consoante ou vogal fechada. :: A tônica não é a última sílaba.
+- paroxítonas terminadas em ditongo. :: Nenhuma termina em ditongo.
+= No plural, “hifens” e “caracteres” não têm acento.
+Q dir | Licitações | A | Lei 14.133/2021, arts. 74 e 75
+Uma prefeitura precisa contratar, com urgência, reparo em ponte danificada por enchente que ameaça a segurança de moradores. Várias empresas poderiam executar o serviço. O fundamento para contratar sem licitação é
++ a dispensa por emergência ou calamidade pública. :: A competição é possível, mas a urgência autoriza a dispensa.
+- a inexigibilidade por fornecedor exclusivo. :: Há várias empresas aptas.
+- a inexigibilidade por notória especialização. :: Não é o caso descrito.
+- o credenciamento de todas as empresas do ramo. :: Não responde à urgência descrita.
+= Limita-se ao necessário e ao que se conclua em até 1 ano.
+Q info | Redes | M | 
+Os computadores de um setor recebem automaticamente o endereço IP ao serem ligados à rede. O serviço responsável por essa distribuição é o
++ DHCP. :: Atribui IP, máscara, gateway e DNS automaticamente.
+- DNS. :: Traduz nomes de domínio em IP.
+- HTTPS. :: Protege a navegação em páginas.
+- IMAP. :: Sincroniza mensagens de e-mail.
+= Sem DHCP, os endereços teriam de ser configurados manualmente.
+Q mat | Porcentagem e lógica | M | 
+Um equipamento de R$ 800,00 sofreu descontos sucessivos de 10% e 5%. O preço final foi
++ R$ 684,00. :: 800 × 0,90 × 0,95 = 684.
+- R$ 680,00. :: Aplica um desconto único de 15%.
+- R$ 720,00. :: Aplica somente o primeiro desconto.
+- R$ 760,00. :: Aplica somente o segundo desconto.
+= O desconto total é de 14,5%, e não de 15%.
+Q mat | Porcentagem e lógica | A | 
+Depois de um aumento de 8%, o valor de uma diária passou a R$ 162,00. Antes do aumento, a diária era de
++ R$ 150,00. :: 162 ÷ 1,08 = 150.
+- R$ 149,04. :: Retira 8% de R$ 162,00, usando a base errada.
+- R$ 154,00. :: Subtrai R$ 8,00 em vez de 8%.
+- R$ 174,96. :: Aplica novo aumento de 8%.
+= Confira: 8% de 150 = 12; 150 + 12 = 162.
+Q mat | Porcentagem e lógica | A | 
+Uma equipe faz ronda a cada 50 minutos, a partir das 18h20. A 7ª ronda começará às
++ 23h20. :: São 6 intervalos: 6 × 50 = 300 minutos, ou 5 horas.
+- 0h10. :: Usa 7 intervalos.
+- 22h30. :: Usa 5 intervalos.
+- 23h00. :: Erra na conversão dos minutos para horas.
+= Entre a 1ª e a 7ª ronda há 6 intervalos.
+== CARDS
+esp | Ordem de perguntas em crime de arma? => 1) Restrita, proibida ou raspada? 2) Em casa ou no trabalho do titular? 3) Fora? 4) Comércio ou fronteira?
+esp | Aumentos dos arts. 20 e 21-A? => Metade; dois terços.
+esp | “Errou de boa-fé”: há abuso de autoridade? => Não. Falta a finalidade específica ou há mera divergência.
+esp | Efeito da condenação que não depende de reincidência? => A obrigação de indenizar.
+esp | Idades 10, 14, 16 e 21 no tema infância? => Espetáculo; aprendiz; viagem nacional e trabalho comum; liberação compulsória.
+esp | Criança com 11 anos e 364 dias que furta? => Medidas de proteção.
+esp | Medida socioeducativa e tratamento podem ser somados? => Sim (arts. 112, VII, e 113 do ECA).
+dir | Reparo urgente após enchente? => Dispensa por emergência.
+port | “Entregou a ela” leva crase? => Não: não há crase antes de “ela”.
+port | Por que “hifens” não tem acento? => Paroxítona terminada em ENS não se acentua.
+info | Quem distribui IP automaticamente? => DHCP.
+mat | Descontos de 20% e 10% sucessivos? => 28% no total.
+mat | Entre a 1ª e a 7ª ronda há quantos intervalos? => 6.

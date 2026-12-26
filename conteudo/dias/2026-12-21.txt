@@ -1,0 +1,297 @@
+== BLOCO esp | Administrativo: fundamentos
+fonte: cf88 | Constituição Federal, arts. 1º, 2º, 18 e 37
+fonte: lei9784 | Lei 9.784/1999, art. 1º, § 2º, e art. 2º (órgão, entidade, autoridade e princípios)
+pontos: Estado: povo, território e governo soberano; Governo x Administração Pública; Administração em sentido subjetivo e objetivo; Fontes do Direito Administrativo; Princípios expressos (LIMPE) e implícitos; Poderes administrativos
+youtube: Estado governo e administração pública direito administrativo concurso; fontes do direito administrativo; princípios da administração pública LIMPE questões; administração pública sentido objetivo e subjetivo
+---
+Imagine que a Prefeitura de Mucambo decide reforçar a segurança nas praças. O prefeito define a prioridade, a Câmara aprova o orçamento e a guarda faz a ronda. Nessa cena aparecem três ideias que a banca gosta de misturar: **Estado**, **governo** e **Administração Pública**.
+## Estado: a pessoa jurídica
+**Estado** é a organização política, jurídica e social de um **povo**, em um **território**, sob um **governo soberano**. Esses são os três elementos do Estado. Faltando um, não há Estado.
+- **Povo** é o elemento humano: o conjunto de nacionais ligados juridicamente ao Estado. Não confunda com **população**, que inclui estrangeiros e apátridas que apenas residem no território.
+- **Território** é a base física: solo, subsolo, águas interiores, mar territorial e espaço aéreo.
+- **Governo soberano** é o elemento condutor. Soberania significa não reconhecer poder superior na ordem externa nem poder igual na ordem interna.
+No Brasil, quem tem soberania é a **República Federativa do Brasil**. União, estados, Distrito Federal e municípios têm **autonomia** (CF, art. 18): capacidade de se organizar, governar, administrar e legislar dentro dos limites da Constituição.
+> [pegadinha] “O Município, ente federativo, é dotado de soberania.” Errado. Município tem **autonomia**. A União também é apenas autônoma: ela representa a República no exterior, mas não se confunde com ela.
+O poder do Estado é **uno e indivisível**. O que se divide são as **funções**. Por isso o art. 2º da CF fala em Poderes “independentes e harmônicos entre si”: Legislativo, Executivo e Judiciário.
+| Poder | Função típica | Exemplo de função atípica |
+| Legislativo | Legislar e fiscalizar | Administrar seus servidores; o Senado julga o Presidente em crime de responsabilidade |
+| Executivo | Administrar | Editar medida provisória |
+| Judiciário | Julgar conflitos | Fazer licitação; elaborar o próprio regimento |
+? Quando um tribunal abre concurso para contratar técnicos, que função está exercendo?
+! Função **administrativa**, que para ele é atípica. Logo, o Direito Administrativo também se aplica ao Judiciário e ao Legislativo quando administram.
+## Governo e Administração Pública
+**Governo** é a condução política: fixa objetivos, define prioridades e políticas públicas. **Administração Pública** é o aparelho que executa essas escolhas, dentro da lei.
+| Critério | Governo | Administração Pública |
+| Natureza | Atividade política | Atividade técnica e jurídica, neutra |
+| Liberdade | Discricionariedade política, nos limites da Constituição | Vinculada à lei e à norma técnica |
+| Papel | Decide o rumo | Executa |
+| Responsabilidade | Política | Técnica e legal pela execução |
+| Exemplo | Definir a segurança como prioridade | Escalar guardas e comprar viaturas |
+### Os dois sentidos de Administração Pública
+- **Sentido subjetivo, formal ou orgânico**: responde a **quem** faz. São órgãos, entidades e agentes. Costuma ser escrito com iniciais maiúsculas.
+- **Sentido objetivo, material ou funcional**: responde a **o que** é feito. É a própria atividade administrativa: serviço público, polícia administrativa, fomento e intervenção.
+> [importante] Associe: **su**bjetivo = **su**jeitos. **Ob**jetivo = o **ob**jeto, a atividade. “Formal” anda com subjetivo; “material” anda com objetivo.
+A **natureza** da Administração é de **múnus público**: um encargo de defender, conservar e melhorar bens, serviços e interesses da coletividade. O **fim** é sempre o interesse público. O administrador cuida do que não é dele, e por isso não pode abrir mão do interesse público nem usá-lo em proveito próprio.
+> [caso] Um secretário usa a equipe de obras da prefeitura para reformar o muro da casa de um aliado. Mesmo que o muro fique bom e o custo seja baixo, houve **desvio de finalidade**: a atividade deixou de servir ao interesse público.
+## Direito Administrativo: conceito e fontes
+**Direito Administrativo** é o ramo do **direito público** que disciplina os órgãos, os agentes e as atividades administrativas, com o fim de realizar concreta, direta e imediatamente os objetivos do Estado. No Brasil ele **não é codificado**: as regras estão espalhadas na Constituição e em várias leis.
+O regime que o caracteriza é o **regime jurídico-administrativo**, apoiado em dois pilares:
+- **Supremacia do interesse público**: dá **prerrogativas** à Administração, como desapropriar e aplicar multa.
+- **Indisponibilidade do interesse público**: impõe **sujeições**, como fazer concurso e licitar.
+| Fonte | Tipo | Explicação |
+| Lei (em sentido amplo) | Primária | Constituição, leis, decretos e regulamentos. É a fonte principal. |
+| Doutrina | Secundária | Construção teórica dos estudiosos; orienta a interpretação |
+| Jurisprudência | Secundária | Decisões reiteradas dos tribunais no mesmo sentido |
+| Costumes | Secundária | Prática reiterada com convicção de obrigatoriedade; só vale se não contrariar a lei |
+> [pegadinha] Jurisprudência costuma ser fonte secundária. Exceção relevante: **súmula vinculante** e decisões do STF em controle concentrado vinculam a Administração (CF, arts. 102, § 2º, e 103-A). Costume **contra a lei** não é fonte válida.
+? Uma repartição sempre liberou alvará sem a vistoria que a lei exige. O servidor pode alegar o costume?
+! Não. O costume contrário à lei não gera direito nem afasta a exigência legal. A legalidade prevalece.
+## Princípios da Administração Pública
+O art. 37, __caput__, da CF traz cinco princípios **expressos**, válidos para a administração **direta e indireta** de **todos os Poderes** e de **todos os entes**: **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência.
+- **Legalidade**: o particular pode fazer tudo o que a lei não proíbe; o administrador só pode agir quando a lei autoriza.
+- **Impessoalidade**: tratar todos sem favoritismo, buscar o interesse público e atribuir os atos ao órgão, não à pessoa do agente. O art. 37, § 1º, proíbe nomes, símbolos ou imagens que promovam autoridades na publicidade oficial.
+- **Moralidade**: honestidade, boa-fé e ética administrativa. Um ato pode ser legal na forma e imoral.
+- **Publicidade**: transparência dos atos. Em regra é condição de **eficácia**. Há sigilo quando necessário à segurança da sociedade e do Estado ou à intimidade.
+- **Eficiência**: bons resultados com bom uso dos recursos. Entrou no texto com a **EC 19/1998**.
+Entre os **implícitos** (reconhecidos pela doutrina e, vários deles, escritos no art. 2º da Lei 9.784/1999): supremacia e indisponibilidade do interesse público, razoabilidade, proporcionalidade, autotutela, motivação, segurança jurídica e continuidade do serviço público.
+> [compare] **Razoabilidade** pergunta se a medida é sensata. **Proporcionalidade** pergunta se o meio é adequado, necessário e equilibrado em relação ao fim. Interditar um bairro inteiro por causa de um único carro mal estacionado fere as duas.
+## Poderes administrativos em visão geral
+São instrumentos para cumprir o dever de atender ao interesse público, e por isso se fala em **poder-dever**. Você volta a eles em 30/12.
+- **Vinculado**: a lei não deixa margem de escolha.
+- **Discricionário**: a lei deixa margem de conveniência e oportunidade.
+- **Hierárquico**: ordenar, fiscalizar, delegar e avocar dentro da estrutura.
+- **Disciplinar**: apurar e punir infrações de servidores e de quem tem vínculo especial.
+- **Regulamentar**: editar normas gerais para a fiel execução da lei.
+- **De polícia**: limitar direitos individuais em favor da coletividade.
+## Resumo
+- Estado = povo + território + governo soberano. Soberania é da República; os entes têm autonomia.
+- Governo decide politicamente; Administração executa nos termos da lei.
+- Sentido subjetivo/formal/orgânico = quem. Objetivo/material/funcional = o quê.
+- Direito Administrativo: ramo do direito público, não codificado; lei é a fonte primária.
+- LIMPE está no art. 37, __caput__; eficiência veio com a EC 19/1998.
+== BLOCO port | Interpretação de textos
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL, para consulta de palavras
+pontos: Situação comunicativa; Pressuposto x subentendido; Inferência; Ambiguidade e polissemia; Ironia e figurativização; Intertextualidade; Linguagem não verbal
+youtube: interpretação de textos concurso inferência; pressuposto e subentendido; ambiguidade e polissemia diferença; intertextualidade paródia e paráfrase; questões de interpretação de texto Consulpam
+---
+Interpretar não é adivinhar o que o autor pensou. É mostrar **qual trecho** autoriza a sua resposta. Em toda questão, faça a pergunta: __onde isso está escrito, ou o que no texto me obriga a concluir isso?__
+## Compreender e interpretar
+- **Compreensão**: localizar o que está dito. Comandos típicos: “segundo o texto”, “o autor afirma que”.
+- **Interpretação**: concluir o que o texto permite. Comandos típicos: “infere-se”, “depreende-se”, “conclui-se”.
+Três erros criam a maior parte das alternativas falsas:
+| Erro | Como aparece | Exemplo |
+| Extrapolação | Acrescenta o que o texto não disse | O texto diz “muitos”; a alternativa diz “todos” |
+| Redução | Toma um detalhe pelo todo | Transforma um exemplo no tema central |
+| Contradição | Inverte a relação | Troca causa por consequência |
+> [importante] Desconfie de *sempre, nunca, todos, somente, exclusivamente*. Eles não são errados por si, mas exigem apoio explícito no texto.
+## Situação comunicativa
+Todo texto nasce de uma situação: **quem** fala, **para quem**, **com que objetivo**, **em que lugar e suporte**. A frase “Está frio aqui” é informação num boletim do tempo e pode ser **pedido** quando dita a quem está perto da janela aberta.
+## Texto para praticar
+> [texto] Quando o relógio da praça voltou a funcionar, seu Raimundo parou de chegar atrasado à barbearia. Durante oito anos, a culpa tinha sido dos ponteiros. Agora, dizia aos fregueses, o problema era outro: a prefeitura consertara o relógio, mas ninguém avisara o sol, que insistia em nascer cedo demais. Os fregueses riam. Riam, aliás, com certa cautela, porque era ele quem segurava a navalha.
+Releia e perceba como cada conceito aparece nele.
+### Pressuposto e subentendido
+- **Pressuposto**: informação implícita marcada por uma **palavra do texto**. Não dá para negar. “O relógio **voltou** a funcionar” pressupõe que antes funcionava e que ficou parado.
+- **Subentendido**: insinuação que depende do contexto e do leitor. O falante pode negar. O narrador sugere que os fregueses tinham algum receio da navalha.
+Marcadores comuns de pressuposto: *voltar a, parar de, continuar, ainda, já, até, só, também*, verbos como *lamentar* e orações adjetivas.
+> [exemplo] “Marcos **parou de** fumar” pressupõe que ele fumava. “**Até** o diretor compareceu” pressupõe que outros compareceram e que a presença do diretor era menos esperada.
+? Em “O bairro ainda não tem posto da guarda”, o que a palavra *ainda* pressupõe?
+! Que existe expectativa de que o bairro venha a ter o posto. Sem o *ainda*, a frase apenas informa a ausência.
+### Inferência
+**Inferência** é a conclusão construída com pistas. No texto, infere-se que seu Raimundo **transferia a culpa** dos atrasos: consertado o relógio, ele arranjou nova desculpa. Isso não está escrito com essas palavras, mas o texto obriga a concluir.
+Já afirmar que “seu Raimundo perdeu fregueses por causa dos atrasos” é extrapolação: nada no texto fala em perda de clientes.
+### Ironia e figurativização
+- **Ironia**: dizer algo de modo que o sentido pretendido seja outro, em geral o contrário. A reclamação contra o sol é irônica.
+- **Figurativização**: usar elementos concretos para dar corpo a ideias abstratas. A navalha dá corpo à ideia de **receio**; o relógio, à de **desculpa**.
+## Ambiguidade e polissemia
+| | Ambiguidade | Polissemia |
+| O que é | A frase admite mais de uma leitura | A palavra tem vários sentidos relacionados |
+| Onde ocorre | No enunciado | No vocábulo |
+| Exemplo | “O guarda viu o rapaz com o binóculo.” | *cabeça* do corpo, *cabeça* do grupo, *cabeça* do prego |
+| Efeito | Defeito, se atrapalha; recurso, se é proposital | Riqueza da língua; o contexto resolve |
+Para desfazer a ambiguidade, reorganize: “**Com o binóculo**, o guarda viu o rapaz” ou “O guarda viu o rapaz **que estava** com o binóculo”. Outro foco frequente é o possessivo **seu**: em “João encontrou Pedro em seu carro”, de quem é o carro?
+> [pegadinha] Polissemia não é homonímia. Em *manga* (fruta) e *manga* (de camisa), a coincidência é de forma, sem parentesco de sentido: são **homônimos**. Em *folha* de árvore e *folha* de papel há relação de sentido: é **polissemia**.
+## Intertextualidade
+É o diálogo entre textos.
+- **Citação**: reproduz e identifica a fonte.
+- **Paráfrase**: reescreve mantendo a ideia.
+- **Paródia**: reescreve alterando o sentido, muitas vezes com humor ou crítica.
+- **Alusão**: referência indireta que o leitor precisa reconhecer.
+> [exemplo] Um cartaz de trânsito que diz “Devagar se vai ao longe. Correndo, nem sempre se volta” retoma um provérbio conhecido e acrescenta um alerta. O efeito depende de o leitor reconhecer o ditado.
+## Linguagem não verbal
+Imagens, cores, gestos, ícones e disposição gráfica também significam. Em charges e placas, leia **imagem e palavras juntas**: a questão costuma estar no contraste. Se a charge mostra um personagem sorrindo diante de uma enchente e dizendo “Finalmente ganhei uma casa com piscina”, o humor nasce do choque entre a fala e o cenário, e o alvo é a falta de drenagem.
+? Qual a diferença entre linguagem verbal, não verbal e mista (sincrética)?
+! Verbal usa palavras, escritas ou faladas. Não verbal usa imagens, cores, gestos, sons. Mista combina as duas, como em charges, tirinhas e anúncios.
+## Método de resolução
+1. Leia o comando antes do texto e identifique se pede localização ou conclusão.
+2. Leia o texto inteiro e diga em uma frase a ideia central.
+3. Para cada alternativa, aponte o trecho que a sustenta ou a derruba.
+4. Entre duas boas, escolha a que exige **menos suposição**.
+## Resumo
+- Pressuposto tem marca linguística; subentendido depende do contexto.
+- Inferência precisa de pista; sem pista é extrapolação.
+- Ambiguidade é da frase; polissemia é da palavra.
+- Paráfrase mantém a ideia; paródia a transforma.
+- Em texto misto, o sentido está na combinação de imagem e palavra.
+== QUESTOES
+Q esp | Estado, governo e Administração | M | CF, arts. 1º e 18
+Em palestra a novos servidores, um expositor afirmou que o Município de Mucambo, por eleger seus governantes e arrecadar seus próprios tributos, seria um ente soberano. Considerando a organização do Estado brasileiro, a afirmação está
++ incorreta, porque eleger governantes e arrecadar tributos revela autonomia, enquanto a soberania cabe à República Federativa do Brasil. :: Autogoverno e competência tributária são manifestações da autonomia prevista no art. 18.
+- correta, pois a capacidade de autogoverno é o elemento que define a soberania dos entes federados. :: Autogoverno é elemento da autonomia; soberania envolve independência externa e supremacia interna.
+- incorreta, porque os Municípios são meras divisões administrativas dos Estados, sem autonomia própria. :: Os Municípios integram a Federação e são autônomos (CF, arts. 1º e 18).
+- incorreta, porque a soberania pertence à União, que a exerce em nome próprio sobre os demais entes. :: A União também é autônoma; ela apenas representa a República nas relações externas.
+= Soberania é atributo do Estado brasileiro como um todo. União, estados, Distrito Federal e municípios são “todos autônomos, nos termos desta Constituição” (art. 18).
+Q esp | Estado, governo e Administração | M | Doutrina; CF, art. 37
+Leia: “Conjunto de órgãos, entidades e agentes que o ordenamento encarrega de exercer a função administrativa.” Essa definição corresponde à Administração Pública em sentido
+- material, pois descreve a matéria de que o Estado se ocupa. :: O sentido material descreve a atividade, não quem a exerce.
++ orgânico, pois identifica quem desempenha a atividade. :: Órgãos, entidades e agentes são os sujeitos: sentido subjetivo, formal ou orgânico.
+- objetivo, pois aponta o objeto da função estatal. :: Objetivo é sinônimo de material e funcional: a atividade em si.
+- funcional, pois menciona expressamente o exercício de função. :: A palavra “função” aparece, mas o núcleo da definição são os sujeitos que a exercem.
+= O núcleo da frase é “órgãos, entidades e agentes”. Responde à pergunta __quem?__; é o sentido subjetivo, também chamado de formal ou orgânico.
+Q esp | Estado, governo e Administração | A | CF, art. 2º
+O Tribunal de Justiça abriu licitação para comprar computadores e puniu, após processo regular, um servidor que faltava sem justificativa. Sobre essa atuação, é correto afirmar que o Tribunal
+- exerceu função jurisdicional nas duas situações, já que integra o Poder Judiciário. :: O órgão pertence ao Judiciário, mas a natureza da função depende da atividade praticada.
+- invadiu competência do Executivo, único Poder autorizado a administrar. :: Todos os Poderes administram seus próprios serviços, bens e pessoal.
++ exerceu função administrativa atípica, sujeita às normas do Direito Administrativo. :: Licitar e punir servidores são atividades administrativas, atípicas para o Judiciário.
+- exerceu função administrativa na licitação e jurisdicional na punição do servidor. :: Punir servidor em processo administrativo é exercício de poder disciplinar, não de jurisdição.
+= O art. 37 alcança a administração “de qualquer dos Poderes”. A separação é de funções predominantes, não exclusivas.
+Q esp | Estado, governo e Administração | M | Doutrina
+O prefeito anunciou que a prevenção da violência nas escolas seria a prioridade do mandato. Em seguida, a secretaria competente elaborou escalas, comprou rádios e distribuiu as equipes. As duas condutas ilustram, respectivamente,
+- atividade administrativa e atividade de governo. :: A ordem está invertida: a definição de prioridade é a decisão política.
+- poder regulamentar e poder disciplinar. :: Não houve edição de regulamento nem punição de servidor.
+- função legislativa e função executiva. :: Anunciar prioridade não é legislar; é direção política do Executivo.
++ atividade de governo e atividade administrativa. :: Fixar objetivos é governo; executar tecnicamente é administração.
+= Governo conduz politicamente e define prioridades. A Administração executa com base na lei e em critérios técnicos.
+Q esp | Princípios administrativos | M | CF, art. 37, § 1º
+Uma prefeitura entregou ambulâncias com a frase “Presente do prefeito Fulano ao povo”, acompanhada da fotografia dele. A conduta
++ viola a impessoalidade, porque a publicidade oficial não pode promover pessoalmente autoridades. :: É a vedação literal do art. 37, § 1º.
+- é regular, desde que a foto tenha sido paga com recursos do próprio prefeito. :: A vedação alcança a promoção pessoal na publicidade de atos e serviços públicos, seja quem for o pagador da foto.
+- atende à publicidade, que obriga a identificar o gestor responsável por cada ato. :: Publicidade é transparência, com caráter educativo, informativo ou de orientação social.
+- viola apenas a eficiência, porque a adesivagem gera gasto desnecessário. :: Pode haver desperdício, mas o vício central é a promoção pessoal.
+= A publicidade de obras e serviços deve ter caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal.
+Q esp | Princípios administrativos | A | CF, art. 37, caput
+Um servidor publicou edital de seleção na véspera do prazo final, em horário noturno, para que apenas pessoas avisadas por ele conseguissem se inscrever. A lei não fixava antecedência mínima. Nesse caso,
+- não há irregularidade, porque a ausência de prazo legal deixa a matéria à livre escolha do servidor. :: Discricionariedade não autoriza agir com fim pessoal; os princípios limitam a escolha.
+- há apenas falha de eficiência, sem ofensa a outros princípios. :: O problema não é rendimento, e sim favorecimento e desonestidade.
++ há ofensa à impessoalidade e à moralidade, ainda que nenhum prazo legal tenha sido descumprido. :: O ato favorece pessoas determinadas e trai a boa-fé, mesmo sem violar regra expressa de prazo.
+- há ofensa à legalidade, pois só atos contrários a texto expresso podem ser invalidados. :: A premissa é falsa: atos contrários a princípios também podem ser invalidados.
+= A moralidade é princípio autônomo. Conduta formalmente permitida pode ser inválida quando usada para favorecer conhecidos.
+Q esp | Fontes do Direito Administrativo | M | Doutrina; CF, art. 37
+Por muitos anos, um setor autorizou eventos em praça pública sem exigir o laudo previsto em lei municipal. Ao indeferir pedido sem laudo, o novo chefe ouviu que deveria respeitar “o costume da casa”. O chefe agiu
+- mal, porque o costume antigo revoga a lei que caiu em desuso. :: No Brasil, lei só é revogada por outra lei; o desuso não revoga.
+- mal, porque o costume é fonte primária do Direito Administrativo. :: Costume é fonte secundária e subordinada à lei.
+- bem, porque os costumes não têm valor algum no Direito Administrativo. :: Costumes são fonte secundária quando não contrariam a lei; o “valor algum” é exagero.
++ bem, porque a prática administrativa contrária à lei não afasta a exigência legal. :: O costume contra a lei não é fonte válida.
+= A lei é a fonte primária. O costume pode suprir lacunas ou orientar a interpretação, mas nunca contrariar o texto legal.
+Q esp | Fontes do Direito Administrativo | M | Doutrina
+Sobre o Direito Administrativo brasileiro, assinale a alternativa correta.
+- É ramo do direito privado quando a Administração contrata com empresas. :: Continua sendo ramo do direito público, embora a Administração possa usar institutos privados.
++ Não está reunido em um código único, e suas normas se distribuem pela Constituição e por leis diversas. :: O Direito Administrativo brasileiro não é codificado.
+- Tem na doutrina a sua fonte primária, por falta de um código. :: A fonte primária é a lei em sentido amplo; a doutrina é secundária.
+- Aplica-se somente ao Poder Executivo federal, onde se originou. :: Aplica-se a todos os Poderes e entes quando exercem função administrativa.
+= Diferentemente do direito civil ou penal, não existe “Código Administrativo” nacional. Exemplos de leis esparsas: 9.784/1999, 14.133/2021 e 8.429/1992.
+Q esp | Princípios administrativos | A | CF, art. 37; Lei 9.784/1999, art. 2º
+Para conter a venda irregular de um único ambulante, a fiscalização determinou o fechamento de toda a feira por trinta dias. O ato é mais diretamente questionável por violar
+- a publicidade, porque o fechamento atingiu pessoas que não eram ambulantes. :: Publicidade trata de transparência do ato, não da extensão da medida.
+- a continuidade do serviço público, porque a feira livre é serviço essencial. :: Feira é atividade econômica privada em espaço público, não serviço público prestado pelo Estado.
+- a hierarquia, porque a medida exigiria ordem do chefe do Executivo. :: O enunciado não aponta vício de competência.
++ a proporcionalidade, porque o meio foi muito além do necessário para o fim pretendido. :: Havia medida menos gravosa e suficiente: agir contra o ambulante irregular.
+= Proporcionalidade exige meio adequado, necessário e equilibrado. A Lei 9.784/1999 veda “restrições e sanções em medida superior àquelas estritamente necessárias”.
+Q esp | Princípios administrativos | M | CF, art. 37, caput; EC 19/1998
+Assinale a alternativa que relaciona corretamente princípio e conteúdo.
++ Legalidade: o administrador só pode atuar quando houver autorização no ordenamento jurídico. :: É a legalidade aplicada à Administração, mais restrita que a do particular.
+- Publicidade: todos os atos devem ser divulgados, sem qualquer hipótese de sigilo. :: Há sigilo legítimo, por exemplo para a segurança da sociedade e do Estado.
+- Eficiência: princípio presente no texto original da Constituição de 1988. :: Foi incluído pela EC 19/1998.
+- Moralidade: princípio implícito, sem menção no texto constitucional. :: É expresso no art. 37, caput.
+= A troca mais comum envolve a origem da eficiência (EC 19/1998) e o caráter absoluto da publicidade, que não existe.
+Q esp | Estado, governo e Administração | A | Doutrina; CF, art. 12
+Um país abriga, em seu território, cidadãos nacionais, turistas e estrangeiros residentes. Quanto aos elementos do Estado, é correto dizer que
+- todos os residentes formam o povo, já que o elemento humano se define pela moradia. :: Moradia define população, não povo.
+- os estrangeiros residentes integram o povo após um ano no território. :: Não há essa regra; o vínculo de nacionalidade depende de naturalização ou outra forma legal.
++ o povo é formado pelos nacionais, e a população abrange também os estrangeiros residentes. :: O povo tem vínculo jurídico de nacionalidade; população é dado demográfico.
+- povo e população são sinônimos em Direito, pois ambos compõem o território. :: São conceitos distintos, e território é outro elemento.
+= Elementos do Estado: povo, território e governo soberano. A banca costuma trocar “povo” por “população” ou “nação”.
+Q esp | Poderes administrativos | M | Doutrina
+Um guarda municipal que atua na fiscalização de posturas interdita, com base na lei local, um palco montado sem condições de segurança. A medida que restringe a atividade particular em benefício da coletividade expressa o poder
+- hierárquico, porque decorre da superioridade do agente sobre o particular. :: Hierarquia existe entre órgãos e agentes da mesma estrutura, não entre Administração e particular.
++ de polícia, porque limita direito individual em favor da segurança coletiva. :: É o núcleo do poder de polícia administrativa.
+- disciplinar, porque pune infração cometida contra a Administração. :: O disciplinar alcança servidores e pessoas com vínculo especial.
+- regulamentar, porque aplica regulamento ao caso concreto. :: Regulamentar é editar normas gerais, não aplicá-las.
+= Poder de polícia condiciona e restringe liberdade e propriedade em favor do interesse público.
+Q port | Pressuposto, subentendido e inferência | M |
+Leia: “Depois da reforma, a biblioteca do bairro voltou a abrir aos sábados.”
+É pressuposto, por força da expressão “voltou a”, que a biblioteca
+- passará a receber mais leitores. :: Pode até acontecer, mas a frase não marca essa informação.
+- ficou fechada durante toda a reforma. :: A frase só trata do funcionamento aos sábados.
++ já havia funcionado aos sábados em outra época. :: “Voltar a” só se aplica ao que já ocorria e foi interrompido.
+- nunca havia sido reformada antes. :: Nada indica quantas reformas ocorreram.
+= Pressuposto é a informação implícita presa a uma palavra do enunciado. “Voltar a + infinitivo” pressupõe ocorrência anterior seguida de interrupção.
+Q port | Pressuposto, subentendido e inferência | A |
+Leia o texto.
+“No primeiro mês da faixa elevada, dona Lúcia ainda olhava três vezes antes de atravessar. No segundo, olhava duas. Hoje atravessa conversando com a neta e só levanta a mão para agradecer aos motoristas. A placa de velocidade, essa, está ali há doze anos.”
+Infere-se do texto que
+- os motoristas passaram a respeitar a placa depois da orientação da guarda. :: O texto não menciona orientação nem respeito à placa.
+- dona Lúcia tornou-se imprudente por confiar demais nos motoristas. :: O texto mostra ganho de confiança justificado, com motoristas que param.
+- a placa foi retirada por não ter mais utilidade. :: O texto diz que ela “está ali há doze anos”.
++ a faixa elevada produziu uma segurança que a placa, sozinha, não havia produzido. :: O contraste final opõe o efeito recente da faixa aos doze anos da placa.
+= A última frase contrapõe doze anos de placa a três etapas de confiança conquistadas em pouco tempo com a faixa. A conclusão é autorizada pelo contraste.
+Q port | Ambiguidade e polissemia | M |
+Assinale a frase redigida sem ambiguidade.
+- O guarda conversou com o motorista irritado. :: Não se sabe se “irritado” qualifica o motorista ou o estado do guarda.
++ Irritado, o motorista conversou com o guarda. :: A posição do adjetivo o liga claramente ao motorista.
+- Paulo avisou ao colega que seu pedido fora negado. :: “Seu” pode referir-se a Paulo ou ao colega.
+- Encontrei o professor saindo da escola. :: Não se sabe quem saía da escola.
+= A ordem dos termos resolve a dúvida. “Irritado”, anteposto e separado por vírgula, refere-se ao sujeito “o motorista”.
+Q port | Ambiguidade e polissemia | M |
+Em qual par a palavra destacada exemplifica polissemia, isto é, sentidos diferentes, mas relacionados entre si?
+- A **manga** estava madura. / A **manga** da farda rasgou. :: Fruta e parte da roupa não têm relação de sentido: são homônimos.
+- Eles **são** estudiosos. / O paciente está **são**. :: Verbo “ser” e adjetivo “sadio” são homônimos.
++ O **braço** do atleta doía. / O **braço** do rio secou. :: O segundo sentido estende o primeiro por semelhança de forma e posição.
+- Assisti ao **concerto**. / O **conserto** do rádio demorou. :: São palavras de grafia diferente e mesma pronúncia: homófonos.
+= Na polissemia há um fio de sentido comum: o braço do rio é uma ramificação, como o braço do corpo.
+Q port | Ironia, figurativização e linguagem não verbal | A |
+Uma charge mostra um motorista preso em congestionamento, ao volante de um carro esportivo, enquanto um ciclista passa ao lado. Na legenda, o motorista diz: “De zero a cem em quatro segundos.”
+O efeito de humor e crítica resulta
+- da informação técnica sobre o desempenho do veículo, destinada a convencer o leitor a comprá-lo. :: A finalidade não é publicitária; o dado técnico é desmentido pela cena.
+- da comparação que prova ser a bicicleta mais veloz do que qualquer automóvel. :: A charge não generaliza; critica uma situação de trânsito.
+- do uso de linguagem exclusivamente verbal, que dispensa a imagem para ser compreendida. :: Sem a imagem do congestionamento não há contraste nem humor.
++ do contraste entre a fala, que exalta a velocidade, e a imagem, que mostra o carro parado. :: O sentido nasce do choque entre o verbal e o não verbal.
+= Textos mistos exigem leitura conjunta. A ironia está na potência inútil de um carro que não consegue andar.
+Q port | Intertextualidade | M |
+Uma campanha educativa estampou: “Quem tem boca vai a Roma. Quem tem capacete, volta.” O recurso empregado e seu efeito são
++ a retomada de um provérbio, com acréscimo que o redireciona para a segurança no trânsito. :: Há intertextualidade com um ditado conhecido, recriado para novo fim.
+- a citação literal de autoridade, usada para dar base científica ao alerta. :: Provérbio não é autoridade científica, e o texto foi modificado.
+- a paráfrase do provérbio, que preserva integralmente seu sentido original. :: O acréscimo altera o foco: já não se fala de perguntar o caminho.
+- a ambiguidade involuntária, que prejudica a compreensão da mensagem. :: O jogo é intencional e claro.
+= A frase dialoga com “Quem tem boca vai a Roma” e o transforma, o que caracteriza intertextualidade por recriação.
+Q port | Situação comunicativa | M |
+Durante uma reunião em sala abafada, o coordenador olha para a pessoa sentada junto ao interruptor do ventilador e diz: “Que calor faz aqui, não?”. Considerando a situação comunicativa, a frase funciona principalmente como
+- pergunta que busca confirmar a temperatura exata do ambiente. :: O contexto mostra que ele não procura um dado.
+- comentário sem intenção, dirigido a todos por educação. :: O olhar dirigido e a posição do ouvinte indicam propósito.
++ pedido indireto para que o ventilador seja ligado. :: Contexto, destinatário e gesto dão à frase valor de pedido.
+- crítica à pessoa que organizou a reunião. :: Não há pista de reprovação ao organizador.
+= O sentido de um enunciado depende de quem fala, para quem e onde. A forma interrogativa aqui realiza um pedido.
+Q port | Pressuposto, subentendido e inferência | A |
+Leia: “O relatório reconhece que os furtos diminuíram nas ruas iluminadas. Lembra, porém, que nelas também se ampliou a ronda, de modo que não é possível atribuir a queda apenas às lâmpadas.”
+A alternativa que respeita as informações do trecho é:
+- A ampliação da ronda foi a verdadeira causa da redução dos furtos. :: O trecho não escolhe uma causa; apenas impede atribuir tudo às lâmpadas.
++ A iluminação pode ter contribuído para a queda, mas o relatório não a isola como causa única. :: “Apenas” admite contribuição e nega exclusividade.
+- A iluminação não teve influência alguma na queda dos furtos. :: Negar causa única não é negar toda influência.
+- Os furtos caíram em todo o município graças às duas medidas. :: O trecho fala só das ruas iluminadas.
+= A palavra-chave é “apenas”. O relatório rejeita a causa exclusiva, não a contribuição. As demais alternativas extrapolam.
+== CARDS
+esp | Quais são os três elementos do Estado? => Povo, território e governo soberano.
+esp | Quem é soberano no Brasil: a União ou a República Federativa? => A **República Federativa do Brasil**. União, estados, DF e municípios são autônomos (CF, art. 18).
+esp | Administração Pública em sentido subjetivo tem que outros nomes e responde a qual pergunta? => Formal ou orgânico. Responde a **quem** exerce: órgãos, entidades e agentes.
+esp | Administração Pública em sentido objetivo tem que outros nomes e responde a qual pergunta? => Material ou funcional. Responde a **o que** é feito: a atividade administrativa.
+esp | Qual a diferença entre povo e população? => Povo: nacionais. População: todos os que residem no território, inclusive estrangeiros.
+esp | Quais princípios estão expressos no art. 37, caput, da CF? => Legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).
+esp | Que emenda incluiu a eficiência no art. 37? => EC 19/1998.
+esp | Qual a fonte primária do Direito Administrativo? E as secundárias? => Primária: lei em sentido amplo. Secundárias: doutrina, jurisprudência e costumes.
+esp | Que pilares sustentam o regime jurídico-administrativo e o que cada um gera? => Supremacia do interesse público (prerrogativas) e indisponibilidade do interesse público (sujeições).
+esp | Um tribunal que faz licitação exerce qual função? => Administrativa, atípica para o Judiciário.
+port | Como distinguir pressuposto de subentendido? => Pressuposto é marcado por palavra do texto e não pode ser negado. Subentendido é insinuação que depende do contexto e pode ser negada.
+port | O que “parou de” pressupõe em “Ele parou de reclamar”? => Que ele reclamava antes.
+port | Ambiguidade e polissemia: onde cada uma ocorre? => Ambiguidade, na frase (mais de uma leitura). Polissemia, na palavra (vários sentidos relacionados).
+port | Paráfrase ou paródia: qual altera o sentido do texto original? => A **paródia**. A paráfrase mantém a ideia com outras palavras.
+port | O que é extrapolação em interpretação de texto? => Concluir algo que o texto não diz nem autoriza por pistas.
+port | O que é figurativização? => Representar ideias abstratas por elementos concretos, como a navalha que dá corpo ao receio.

@@ -1,0 +1,310 @@
+== BLOCO esp | Decreto 591/1992: Pacto de Direitos Econômicos, Sociais e Culturais
+fonte: dec591 | Decreto 591/1992 e texto do Pacto
+fonte: cf88 | Constituição, arts. 6º a 11
+pontos: Datas e estrutura; Autodeterminação; Realização progressiva; Trabalho; Sindicato e greve; Família e infância; Nível de vida; Saúde; Educação; Cultura; Relatórios
+youtube: pacto internacional direitos econômicos sociais e culturais resumo; PIDESC questões concurso; diferença entre PIDCP e PIDESC
+---
+Em 1966 a ONU adotou **dois pactos** para transformar a Declaração Universal em obrigações jurídicas: um de direitos **civis e políticos** (Decreto 592, assunto de amanhã) e este, de direitos **econômicos, sociais e culturais**, conhecido pela sigla **PIDESC**. A diferença entre os dois é o que mais cai.
+## Datas e formalidades
+| Fato | Data |
+| Adoção pela ONU | **1966** |
+| Aprovação pelo Congresso | Decreto Legislativo 226, de **1991** |
+| Adesão do Brasil | **24 de janeiro de 1992** |
+| Vigência para o Brasil | **24 de abril de 1992** |
+| Decreto presidencial que promulgou | 591, de **6 de julho de 1992** |
+> [importante] O Congresso aprovou os dois Pactos sem o rito especial do art. 5º, § 3º, da Constituição, que só surgiu em 2004. Pela posição do STF, tratados de direitos humanos assim aprovados têm status **supralegal**: acima das leis e abaixo da Constituição.
+## Povos e deveres do Estado (arts. 1º a 5º)
+**Autodeterminação** (art. 1º): os povos determinam livremente seu estatuto **político** e seu desenvolvimento **econômico, social e cultural**. Dispõem de suas riquezas naturais e não podem ser privados dos próprios **meios de subsistência**. O mesmo artigo abre o Decreto 592.
+### Progressividade (art. 2º)
+Este é o coração do Pacto. O Estado se compromete a adotar medidas:
+- por **esforço próprio** e por **cooperação internacional**;
+- até o **máximo dos recursos disponíveis**;
+- para assegurar **progressivamente** o pleno exercício dos direitos;
+- em especial por **medidas legislativas**.
+> [pegadinha] “Progressivamente” **não** quer dizer “quando o governo quiser”. A obrigação de adotar medidas existe desde já, e a **não discriminação** é exigida em qualquer caso.
+| | PIDESC (591) | PIDCP (592) |
+| Direitos | Trabalho, saúde, educação, moradia, cultura | Vida, liberdade, defesa, voto, expressão |
+| Dever típico | Realização **progressiva** | Respeitar e **garantir** desde logo |
+| Acompanhamento no texto | Relatórios ao **Conselho Econômico e Social** | **Comitê de Direitos Humanos** |
+Limitações aos direitos do Pacto só por **lei**, na medida **compatível** com a natureza deles e para favorecer o **bem-estar geral** em sociedade democrática (art. 4º). O Pacto não pode ser usado como desculpa para **reduzir** direito já reconhecido no país (art. 5º). É a lógica da norma **mais favorável** à pessoa.
+**Países em desenvolvimento** podem definir em que medida garantirão os direitos **econômicos** a **não nacionais**, considerando os direitos humanos e a economia nacional (art. 2º, item 3).
+? O Município fecha uma creche porque “direitos sociais são progressivos e podem esperar”. O argumento é bom?
+! Não. A progressividade aponta para **avançar**. Retirar uma garantia existente exige justificativa muito forte e não pode discriminar.
+## Trabalho (arts. 6º e 7º)
+O direito ao trabalho é a possibilidade de **ganhar a vida** com trabalho **livremente escolhido ou aceito**. O Estado deve promover orientação e formação técnica e profissional.
+Condições justas e favoráveis:
+- salário **equitativo** e remuneração igual por trabalho de **igual valor**, com igualdade entre mulheres e homens;
+- existência **decente** para o trabalhador e a família;
+- **segurança e higiene**;
+- igual oportunidade de promoção, considerando só **tempo de trabalho e capacidade**;
+- descanso, lazer, limite de horas, **férias periódicas remuneradas** e pagamento dos **feriados**.
+> [compare] No texto publicado no portal do Planalto aparece “remuneração dos **feridos**”. O sentido, na comparação com as demais versões do tratado, é de **feriados**. É um erro de digitação da publicação.
+## Sindicato e greve (art. 8º)
+- Toda pessoa pode **fundar** sindicatos e **filiar-se** ao de sua escolha.
+- Sindicatos podem formar federações, confederações e organizações internacionais.
+- O **direito de greve** é exercido conforme as **leis de cada país**.
+- A lei pode **restringir** esses direitos para membros das **forças armadas, da polícia ou da administração pública**.
+> [atualizacao] No Brasil, a Constituição proíbe sindicalização e greve ao **militar** (art. 142, § 3º, IV). Em 2017, no Tema 541, o STF vedou a greve a **policiais civis** e a todos os servidores que atuem **diretamente na segurança pública**. O guarda municipal pode ser sindicalizado; quanto à greve, aplica-se essa restrição do STF.
+## Previdência e família (arts. 9º e 10)
+Toda pessoa tem direito à **previdência social, inclusive ao seguro social**. O Pacto trata a família como “elemento **natural e fundamental** da sociedade” e garante:
+- casamento só com **livre consentimento** dos futuros cônjuges;
+- proteção às mães por período razoável **antes e depois** do parto, com licença remunerada ou benefício previdenciário;
+- proteção especial a **crianças e adolescentes**, sem distinção de filiação;
+- punição ao trabalho nocivo à moral, à saúde, à vida ou ao desenvolvimento;
+- **limites de idade** para o trabalho assalariado, a serem fixados pelos **Estados**. O Pacto não define um número.
+> [compare] A idade está na nossa Constituição, art. 7º, XXXIII: proibido trabalho **noturno, perigoso ou insalubre** a menores de **18**; qualquer trabalho a menores de **16**, salvo **aprendiz a partir de 14**.
+> [caso] O guarda encontra um menino de 12 anos vendendo balas à noite num semáforo. O trabalho é proibido. A resposta não é apreender a caixa e mandar “circular”: é proteger, localizar a família e acionar o **Conselho Tutelar**.
+## Nível de vida e saúde (arts. 11 e 12)
+O **nível de vida adequado** abrange **alimentação, vestimenta e moradia**, além da **melhoria contínua** das condições. O direito de estar protegido **contra a fome** é o único chamado, no texto, de **fundamental**, e exige medidas de produção, conservação, distribuição e educação nutricional.
+Saúde é o direito de desfrutar o **mais elevado nível possível** de saúde **física e mental**. O Pacto cita:
+1. redução da mortalidade infantil e desenvolvimento são das crianças;
+2. higiene do **trabalho** e do **meio ambiente**;
+3. prevenção e tratamento de doenças epidêmicas, endêmicas e profissionais;
+4. assistência e serviços médicos em caso de enfermidade.
+? “O Pacto garante a todos o direito de ser saudável.” O que há de errado?
+! Nenhum Estado pode garantir ausência de doença. O direito é ao **mais elevado nível possível** de saúde, com serviços e condições adequados.
+## Educação (arts. 13 e 14)
+| Nível | O que o Pacto prevê |
+| Primário | **Obrigatório** e **gratuito** para todos |
+| Secundário, inclusive técnico | **Generalizado** e acessível, com gratuidade **progressiva** |
+| Superior | Acessível conforme a **capacidade** de cada um, com gratuidade **progressiva** |
+| Quem não concluiu o primário | Fomentar a educação de base |
+Os pais podem escolher escolas distintas das públicas, desde que atendam aos **padrões mínimos** do Estado, e a educação religiosa e moral dos filhos. O Estado que ainda não tivesse educação primária obrigatória e gratuita ao se tornar parte teria **2 anos** para elaborar um **plano** de implementação (art. 14).
+> [pegadinha] Os 2 anos são para **elaborar e adotar o plano**, e não para concluir a gratuidade em todo o país.
+## Cultura, ciência e controle (arts. 15 a 25)
+Toda pessoa tem direito a participar da **vida cultural**, desfrutar o **progresso científico** e ter protegidos os interesses morais e materiais de suas **obras**. O Estado respeita a liberdade de pesquisa e criação.
+Os Estados enviam **relatórios** ao **Secretário-Geral da ONU**, que encaminha cópias ao **Conselho Econômico e Social** (art. 16). O Pacto aplica-se, **sem limitação ou exceção**, a todas as unidades dos Estados **federativos** (art. 28). Logo, também obriga na escala do município.
+? A Guarda protege uma feira de artesanato e uma apresentação de reisado. Há ligação com o Pacto?
+! Sim. Garantir o uso seguro do espaço público favorece a **participação na vida cultural** (art. 15) e o trabalho dos artesãos (art. 6º).
+## Resumo
+- PIDESC: 1966 na ONU; Decreto 591/1992 no Brasil.
+- Realização progressiva, até o máximo dos recursos, sem discriminação.
+- Greve conforme a lei do país; restrições possíveis à polícia e à administração.
+- Alimentação, vestimenta e moradia: nível de vida adequado.
+- Primário gratuito e obrigatório; demais níveis com gratuidade progressiva.
+- Relatórios seguem ao Secretário-Geral e ao Conselho Econômico e Social.
+== BLOCO port | Coordenação e subordinação: orações e conectivos
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Período simples e composto; Coordenadas; Subordinadas substantivas; Adjetivas; Adverbiais; Orações reduzidas; Conectivos de vários sentidos
+youtube: orações coordenadas e subordinadas exercícios; valor semântico das conjunções concurso; orações subordinadas adverbiais questões
+---
+Conte os **verbos** (ou locuções verbais): cada um é uma oração. Uma oração só forma **período simples**. Duas ou mais formam **período composto**. A prova raramente pede só o nome; ela pergunta o **sentido** que o conectivo cria.
+## Coordenação: orações independentes
+Na coordenação, nenhuma oração é termo da outra. Sem conectivo, é **assindética**: *Cheguei, vi, registrei.* Com conectivo, é **sindética**:
+| Tipo | Conectivos | Exemplo |
+| Aditiva | e, nem, não só... mas também | *Orientou o motorista **e** liberou a via.* |
+| Adversativa | mas, porém, contudo, todavia, no entanto | *Choveu, **mas** a ronda continuou.* |
+| Alternativa | ou, ora... ora, quer... quer | ***Ora** apoia, **ora** fiscaliza.* |
+| Conclusiva | logo, portanto, por isso, **pois** (depois do verbo) | *Houve risco; isolou-se, **pois**, a área.* |
+| Explicativa | que, porque, **pois** (antes do verbo) | *Afaste-se, **pois** há risco.* |
+> [pegadinha] **Pois** antes do verbo explica; depois do verbo, e entre vírgulas, conclui. A posição muda tudo.
+O **“e”** nem sempre soma: em “*Estudou muito, **e** não passou*”, o sentido é de **oposição**.
+## Subordinação substantiva: faz papel de substantivo
+Troque a oração por **ISSO**. Se funcionar, é substantiva, e a função de “isso” dá o nome.
+| Oração | Troca | Tipo |
+| *É necessário **que todos assinem**.* | **Isso** é necessário | Subjetiva |
+| *O chefe disse **que viria**.* | Disse **isso** | Objetiva direta |
+| *Preciso **de que me ajudem**.* | Preciso **disso** | Objetiva indireta |
+| *Tenho certeza **de que ela virá**.* | Certeza **disso** | Completiva nominal |
+| *O problema é **que faltou luz**.* | O problema é **isso** | Predicativa |
+| *Só peço uma coisa: **que chegue cedo**.* | Uma coisa: **isso** | Apositiva |
+Verbo depois de *ser* + adjetivo, ou de *convém, consta, parece*, costuma pedir oração **subjetiva**: *Convém **que você descanse***.
+? Em “Não sei se haverá prova prática”, o “se” indica condição?
+! Não. “Não sei **isso**”: é **conjunção integrante**, que introduz oração objetiva direta e indica dúvida.
+## Subordinação adjetiva: qualifica um nome
+Começa por **pronome relativo**: que, quem, o qual, cujo, onde, quanto. Troque “que” por “o qual”: se der certo, é relativo.
+- **Restritiva**, sem vírgula: *Os guardas **que fizeram o curso** receberão certificado.* Só esses.
+- **Explicativa**, com vírgulas: *Os guardas, **que fizeram o curso**, receberão certificado.* Todos fizeram.
+**Onde** só para **lugar**: *a rua **onde** moro*. Para situação ou tempo: *a reunião **em que** decidimos*.
+**Cujo** liga dono e coisa possuída e concorda com a **coisa**: *o cidadão **cuja casa** foi furtada*. Não aceita artigo depois: “cuja a casa” está errado.
+## Subordinação adverbial: indica circunstância
+| Tipo | Conectivos típicos | Exemplo |
+| Causal | porque, já que, visto que, como (no início) | ***Como** choveu, adiaram o evento.* |
+| Consecutiva | tão/tanto... que | *Gritou **tanto que** ficou rouco.* |
+| Condicional | se, caso, desde que, a menos que | ***Caso** chova, adiaremos.* |
+| Concessiva | embora, ainda que, mesmo que, conquanto | ***Embora** chovesse, saímos.* |
+| Comparativa | como, mais... que | *Agiu **como** um líder.* |
+| Conformativa | conforme, segundo, como | *Agiu **conforme** a lei manda.* |
+| Final | para que, a fim de que | *Sinalizou **para que** parassem.* |
+| Temporal | quando, enquanto, logo que, assim que | ***Assim que** chegou, isolou a área.* |
+| Proporcional | à medida que, à proporção que | ***À medida que** anoitecia, o fluxo caía.* |
+> [compare] **Mas** e **embora** marcam oposição. *Choveu, **mas** saímos* (adversativa, indicativo). ***Embora** chovesse, saímos* (concessiva, **subjuntivo**). Ao trocar um pelo outro, muda-se o modo verbal.
+### Conectivos que mudam de sentido
+- **Desde que**: tempo (*Trabalha **desde que** chegou*) ou condição (*Vou, **desde que** me avisem*).
+- **Como**: causa, comparação ou conformidade.
+- **Que**: relativo, integrante, consecutivo ou explicativo.
+- **Se**: condição ou integrante.
+- **Enquanto**: tempo (*Descansou **enquanto** pôde*) ou contraste (*Um fala, **enquanto** o outro escuta*).
+> [pegadinha] “**À medida que**” indica proporção. “**Na medida em que**” indica causa. “À medida **em** que” não é forma aceita pela norma-padrão.
+## Orações reduzidas
+Têm verbo no **infinitivo, gerúndio ou particípio** e dispensam conectivo. Desdobre para achar o sentido:
+- ***Terminada a ronda**, voltaram.* → **Quando** terminou: temporal.
+- ***Chovendo**, adiaremos.* → **Se** chover: condicional.
+- ***Por estar doente**, faltou.* → **Porque** estava doente: causal.
+? “Mesmo cansado, o guarda concluiu o registro.” Que relação a primeira parte expressa?
+! **Concessão**: *embora estivesse cansado*. O cansaço seria obstáculo, mas não impediu.
+## Resumo
+- Conte os verbos para contar as orações.
+- Substantiva: troque por “isso”. Adjetiva: troque “que” por “o qual”.
+- Vírgula na adjetiva muda quem é alcançado.
+- “Embora” pede subjuntivo; “mas” pede indicativo.
+- “Desde que”, “como”, “se” e “enquanto” dependem da frase.
+== QUESTOES
+Q esp | Deveres gerais do Estado | M | Decreto 591/1992, Pacto, art. 2º, item 1
+No Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais, o Estado se obriga a
++ adotar medidas até o máximo dos recursos disponíveis, de modo progressivo. :: É a fórmula do art. 2º, item 1.
+- garantir de imediato todos os direitos, sem considerar os recursos. :: O texto prevê realização progressiva.
+- adotar medidas apenas quando receber cooperação internacional. :: O esforço próprio também é obrigatório.
+- cumprir o Pacto somente após aprovar uma nova Constituição. :: Não existe essa condição.
+= Progressividade é compromisso de avançar, não autorização para ficar parado.
+Q esp | Deveres gerais do Estado | A | Decreto 591/1992, Pacto, art. 5º, item 2
+A lei nacional garante um direito trabalhista mais amplo do que o previsto no Pacto. O governo quer reduzi-lo, dizendo que o tratado prevê menos. Segundo o próprio Pacto,
++ o tratado não serve de pretexto para restringir direito já reconhecido. :: Regra expressa do art. 5º, item 2.
+- o tratado prevalece sempre, mesmo quando reduz proteção. :: Prevalece a proteção maior.
+- a lei mais favorável se torna nula com a adesão ao tratado. :: O Pacto não invalida proteção mais ampla.
+- a redução é livre, porque direitos sociais são progressivos. :: Progressividade não autoriza esse pretexto.
+= O tratado funciona como patamar mínimo de proteção, e não como teto.
+Q esp | Deveres gerais do Estado | A | Decretos 591 e 592/1992
+Assinale a distinção correta entre os dois Pactos de 1966.
++ Um enfatiza realização progressiva; o outro, respeito e garantia das liberdades. :: Decreto 591 e Decreto 592, nessa ordem.
+- Um trata só de estrangeiros; o outro, apenas dos cidadãos nacionais. :: Os dois protegem as pessoas em geral.
+- Um foi adotado pela OEA; o outro, pela Organização das Nações Unidas. :: Os dois foram adotados no âmbito da ONU.
+- Um prevê autodeterminação dos povos; o outro não menciona o tema. :: O art. 1º é comum aos dois.
+= Apesar da divisão, os direitos humanos são interdependentes e se reforçam.
+Q esp | Trabalho e sindicato | M | Decreto 591/1992, Pacto, art. 7º
+Quanto à promoção no trabalho, o Pacto assegura igual oportunidade, considerando apenas
++ tempo de trabalho e capacidade. :: Critérios do art. 7º, alínea “c”.
+- idade e quantidade de filhos. :: Critérios estranhos ao Pacto.
+- nacionalidade e opinião política. :: Seria discriminação proibida.
+- sexo e estado civil. :: Também configuraria discriminação.
+= Remuneração igual por trabalho de igual valor completa essa proteção.
+Q esp | Trabalho e sindicato | M | Decreto 591/1992, Pacto, art. 8º
+Sobre o direito de greve, o Pacto dispõe que ele
++ é exercido em conformidade com as leis de cada país. :: Art. 8º, item 1, alínea “d”.
+- é absoluto e não admite regulação nacional. :: O texto remete às leis nacionais.
+- é proibido a todos os trabalhadores do setor público. :: Há possibilidade de restrição, não proibição geral.
+- depende de autorização das Nações Unidas. :: Não existe tal exigência.
+= A lei pode restringir os direitos sindicais de forças armadas, polícia e administração.
+Q esp | Trabalho e sindicato | A | STF, ARE 654.432 (Tema 541); Decreto 591/1992, Pacto, art. 8º, item 2
+Quanto à greve de servidores que atuam diretamente na segurança pública, o STF decidiu que ela é
++ vedada, devendo o Poder Público participar de mediação das reivindicações. :: Tese do Tema 541.
+- livre, por estar garantida no Pacto a toda pessoa. :: O Pacto admite restrição legal para polícia e administração.
+- vedada, assim como a filiação desses servidores a sindicatos. :: A tese tratou da greve; a vedação sindical é dos militares.
+- permitida, desde que mantido o mínimo de 30% do efetivo. :: Essa solução não foi adotada para a segurança pública.
+= A restrição constitucional à sindicalização, no art. 142, dirige-se aos militares.
+Q esp | Família e infância | M | Decreto 591/1992, Pacto, art. 10
+A respeito da proteção da família, o Pacto estabelece que
++ o matrimônio depende do livre consentimento dos futuros cônjuges. :: Art. 10, item 1.
+- o matrimônio depende da autorização das duas famílias. :: O consentimento é dos cônjuges.
+- a proteção da infância varia conforme a filiação. :: Veda-se distinção por filiação.
+- a proteção da mãe se limita ao período após o parto. :: Abrange antes e depois do parto.
+= A família é chamada de elemento natural e fundamental da sociedade.
+Q esp | Família e infância | A | Decreto 591/1992, Pacto, art. 10, item 3; CF, art. 7º, XXXIII
+Sobre idade mínima para o trabalho, é correto afirmar que
++ o Pacto manda os Estados fixarem limites, e a Constituição os define no Brasil. :: O número está no art. 7º, XXXIII, da CF.
+- o Pacto fixa a idade mínima de 16 anos para todos os países. :: O tratado não traz número.
+- o Pacto permite trabalho noturno a partir dos 14 anos. :: Não existe essa autorização.
+- a Constituição autoriza qualquer trabalho a partir dos 14 anos. :: Aos 14, somente como aprendiz.
+= Trabalho noturno, perigoso ou insalubre só é permitido a partir dos 18 anos.
+Q esp | Nível de vida e saúde | M | Decreto 591/1992, Pacto, art. 11
+O nível de vida adequado, no art. 11 do Pacto, inclui expressamente
++ alimentação, vestimenta e moradia. :: São os três elementos citados.
+- alimentação, transporte e internet. :: Os dois últimos não estão no texto.
+- moradia, propriedade rural e crédito. :: O texto não garante propriedade nem crédito.
+- vestimenta, turismo e pensão vitalícia. :: Dois elementos não constam do artigo.
+= O artigo prevê ainda a melhoria contínua das condições de vida e a proteção contra a fome.
+Q esp | Nível de vida e saúde | M | Decreto 591/1992, Pacto, art. 12
+O direito à saúde é definido no Pacto como o de desfrutar
++ o mais elevado nível possível de saúde física e mental. :: Redação do art. 12, item 1.
+- a completa ausência de doenças ao longo da vida. :: Nenhum Estado poderia garantir esse resultado.
+- o atendimento apenas em casos de emergência. :: O texto inclui prevenção e tratamento.
+- a saúde física, sem menção à saúde mental. :: A saúde mental é citada.
+= Inclui também higiene do trabalho e do meio ambiente e combate a doenças.
+Q esp | Educação e controle | A | Decreto 591/1992, Pacto, arts. 13 e 14
+Quanto à educação, assinale a alternativa compatível com o Pacto.
++ O ensino primário é obrigatório e gratuito para todos. :: Art. 13, item 2, alínea “a”.
+- O ensino superior é obrigatório para quem tiver capacidade. :: É acessível conforme a capacidade, não obrigatório.
+- O ensino secundário deve ser restrito ao técnico. :: Inclui diferentes formas e deve ser generalizado.
+- O ensino primário gratuito pode ser limitado aos nacionais. :: O direito à educação é de toda pessoa.
+= No secundário e no superior, a gratuidade é implementada de forma progressiva.
+Q esp | Educação e controle | M | Decreto 591/1992, Pacto, art. 16
+Os relatórios sobre o cumprimento do Pacto são encaminhados
++ ao Secretário-Geral da ONU, com cópias ao Conselho Econômico e Social. :: Art. 16, item 2.
+- à Corte Interamericana, para sentença obrigatória. :: É órgão de outro sistema, o interamericano.
+- ao Conselho de Segurança, para aplicação de sanções. :: O Pacto não prevê esse caminho.
+- ao Conare, que os envia ao Ministério da Justiça. :: O Conare trata de refugiados.
+= Os relatórios podem indicar também dificuldades que atrapalhem o cumprimento.
+Q port | Coordenação | M |
+Em “Mantenha distância, pois a estrutura está abalada”, a segunda oração expressa
++ explicação. :: “Pois” antes do verbo justifica a ordem dada.
+- conclusão. :: Para concluir, “pois” viria depois do verbo.
+- concessão. :: Não há obstáculo superado.
+- condição. :: Não existe hipótese na frase.
+= Compare: “A estrutura está abalada; mantenha, pois, distância” traz conclusão.
+Q port | Coordenação | A |
+Em “Procurou o documento por horas e não o encontrou”, a conjunção “e” tem valor de
++ oposição, e pode ser trocada por “mas”. :: O resultado contraria o esperado.
+- adição, e pode ser trocada por “nem”. :: “Nem” negaria também a procura.
+- conclusão, e pode ser trocada por “portanto”. :: Não encontrar não é conclusão de procurar.
+- alternância, e pode ser trocada por “ou”. :: Os dois fatos ocorreram.
+= O valor do conectivo depende da relação entre as ideias, e não só de sua forma.
+Q port | Orações substantivas | M |
+Em “É indispensável que a equipe preserve o local”, a oração destacada a partir de “que” exerce função de
++ sujeito. :: “Isso é indispensável”: oração subjetiva.
+- objeto direto. :: O verbo “ser” não pede objeto.
+- objeto indireto. :: Não há verbo que exija preposição.
+- predicativo. :: O predicativo é “indispensável”.
+= Trocar a oração por “isso” revela a função com segurança.
+Q port | Orações adjetivas | A |
+Compare: I. “Os agentes que estavam de folga foram chamados.” II. “Os agentes, que estavam de folga, foram chamados.” É correto afirmar que
++ em I, só parte dos agentes estava de folga; em II, todos estavam. :: Restritiva e explicativa, respectivamente.
+- em I, todos estavam de folga; em II, só uma parte. :: Os sentidos estão invertidos.
+- as duas frases têm o mesmo sentido e diferem na pausa. :: A vírgula altera o alcance do termo.
+- a frase II está errada, pois não se usa vírgula antes de “que”. :: A oração explicativa exige vírgulas.
+= Diante de adjetiva, pergunte sempre: vale para todos ou para alguns?
+Q port | Orações adjetivas | M |
+Assinale a frase em que o pronome relativo foi bem empregado.
++ O cidadão cujos documentos sumiram registrou a ocorrência. :: “Cujos” concorda com “documentos” e indica posse.
+- O cidadão cujos os documentos sumiram registrou a ocorrência. :: Não há artigo depois de “cujo”.
+- O cidadão que os documentos sumiram registrou a ocorrência. :: A relação de posse exige “cujos”.
+- O cidadão onde os documentos sumiram registrou a ocorrência. :: “Onde” indica lugar.
+= Cujo concorda com a coisa possuída, que vem depois dele.
+Q port | Orações adverbiais | A |
+Reescrevendo “O trânsito estava intenso, mas a ambulância chegou a tempo”, mantém-se o sentido em:
++ Embora o trânsito estivesse intenso, a ambulância chegou a tempo. :: Concessão, com verbo no subjuntivo.
+- Porque o trânsito estava intenso, a ambulância chegou a tempo. :: Transforma o obstáculo em causa.
+- Se o trânsito estivesse intenso, a ambulância chegaria a tempo. :: Transforma o fato em hipótese.
+- O trânsito estava intenso, portanto a ambulância chegou a tempo. :: Cria conclusão ilógica.
+= A troca de “mas” por “embora” desloca o conectivo para a ideia de obstáculo.
+Q port | Orações adverbiais | A |
+Assinale a frase em que “desde que” indica condição.
++ O evento será autorizado, desde que haja plano de segurança. :: Equivale a “se houver”.
+- O posto funciona ali desde que a praça foi inaugurada. :: Indica o início no tempo.
+- Ela trabalha na equipe desde que terminou o curso. :: Indica tempo.
+- O portão está quebrado desde que ventou forte. :: Indica o momento inicial.
+= Com sentido condicional, “desde que” costuma vir com verbo no subjuntivo: haja.
+Q port | Orações reduzidas | M |
+Em “Encerrado o evento, a via foi liberada”, a oração inicial expressa ideia de
++ tempo. :: Equivale a “quando se encerrou o evento”.
+- finalidade. :: Não indica objetivo.
+- proporção. :: Não há mudança gradual paralela.
+- comparação. :: Não há termo comparado.
+= Desdobre a oração reduzida com um conectivo para enxergar o sentido.
+== CARDS
+esp | PIDESC: decreto e ano no Brasil? => Decreto 591, de 6 de julho de 1992.
+esp | Palavra-chave do dever estatal no PIDESC? => Progressividade, até o máximo dos recursos disponíveis.
+esp | O Pacto pode servir para reduzir direito nacional maior? => Não. Art. 5º, item 2.
+esp | Greve no PIDESC? => Garantida, conforme as leis de cada país.
+esp | Direitos sindicais de quais grupos a lei pode restringir? => Forças armadas, polícia e administração pública.
+esp | O PIDESC fixa idade mínima para trabalhar? => Não. Manda os Estados fixarem limites.
+esp | Três itens do nível de vida adequado? => Alimentação, vestimenta e moradia.
+esp | Direito à saúde, em uma frase? => O mais elevado nível possível de saúde física e mental.
+esp | Ensino primário no Pacto? => Obrigatório e gratuito para todos.
+esp | Para quem vão os relatórios do PIDESC? => Secretário-Geral da ONU, com cópias ao Conselho Econômico e Social.
+port | “Pois” antes e depois do verbo? => Antes: explicação. Depois: conclusão.
+port | Teste da oração substantiva? => Trocar por “isso”.
+port | Teste do pronome relativo “que”? => Trocar por “o qual” e variações.
+port | “Embora” pede qual modo verbal? => Subjuntivo.
+port | “À medida que” × “na medida em que”? => Proporção × causa.
+port | “Cujo” aceita artigo depois? => Não: “cuja casa”, nunca “cuja a casa”.
+port | “Se” em “não sei se vem”? => Conjunção integrante, sem valor de condição.

@@ -1,0 +1,218 @@
+== BLOCO misto | Simulado da semana 5: revisão e treino cronometrado
+fonte: lei13146 | Lei 13.146/2015
+fonte: lei9474 | Lei 9.474/1997
+fonte: dec592 | Decreto 592/1992
+fonte: lei9784 | Lei 9.784/1999
+pontos: PcD em números e penas; Anistia e refúgio; Dois pactos; CNDH e DUDH; Improbidade e processo; Sintaxe; Nuvem; Áreas e volumes
+youtube: simulado guarda municipal direitos humanos; revisão estatuto da pessoa com deficiência questões; revisão pactos internacionais direitos humanos
+---
+> [importante] Roteiro sugerido: **25 minutos** nesta síntese, **1 hora** nas 20 questões, sem consulta, e depois um **simulado completo** de 40 questões na seção **Simulados** do site, em até 3 horas. Se o dia estiver curto, faça só as 20 questões e corrija com calma.
+## 1. Pessoa com deficiência
+| Tema | Resposta curta |
+| Conceito | Longo prazo + interação com **barreiras** |
+| Avaliação | **Biopsicossocial**, quando necessária |
+| Capacidade civil | **Plena** |
+| Curatela | Só **patrimonial e negocial** |
+| Vagas, moradia, táxi, locadora | 2%, 3%, 10%, 1 em 20 |
+| Discriminação | 1 a 3 anos; por comunicação, 2 a 5 |
+| Abandono | 2 a 5; grave, 3 a 7; morte, 8 a 14 |
+Os crimes dos arts. 88 a 91 têm **multa** além da prisão.
+## 2. Anistia e refúgio
+- Anistia: **02/09/1961 a 15/08/1979**; a lei é de 28/08/1979.
+- Refúgio: raça, religião, nacionalidade, grupo social, opinião política **ou** violação grave e generalizada.
+- **Conare** decide; **Ministro da Justiça** julga o recurso em **15 dias** para interposição.
+- **Cessação**: a proteção não é mais necessária. **Perda**: falsidade, renúncia, atividade contra a segurança ou saída sem autorização.
+? Um solicitante de refúgio entrou sem passar pelo posto de fronteira. O guarda deve dizer que ele perdeu o direito?
+! Não. A entrada irregular **não impede** o pedido. Oriente a procurar a Polícia Federal.
+## 3. Os textos internacionais num quadro só
+| Texto | Ano | Marca |
+| Declaração Universal | 1948 | Ideal comum; 30 artigos |
+| Pacto Civil e Político (Dec. 592) | 1966 | Liberdades; Comitê de 18 membros |
+| Pacto Social (Dec. 591) | 1966 | **Progressividade**; relatórios |
+| CNDH (Lei 12.986) | 2014 | Órgão **brasileiro**; 22 membros |
+**Intocáveis** no Pacto Civil: vida, tortura, escravidão, dívida contratual, legalidade penal, personalidade jurídica e crença. **Não** estão na lista: reunião, expressão e circulação.
+> [pegadinha] O CNDH **recomenda** afastamento. Quem demite é a Administração, após processo; quem condena é o Judiciário.
+## 4. Direito administrativo
+- **Órgão** não tem personalidade; o **Município** responde.
+- Improbidade: só com **dolo**. Ganhou: art. 9º. Erário perdeu: art. 10. Violou princípio previsto na lista: art. 11.
+- Prescrição: **8 anos**; sem recomeço pela metade (STF, 2026).
+- Não se delegam **norma, recurso e competência exclusiva**.
+- Recurso: **10 dias**. Reconsideração: **5**. Anular ato favorável: **5 anos**, salvo má-fé.
+## 5. Português e informática
+- **Haver** (existir) e **fazer** (tempo): singular. *Deve haver falhas; devem existir falhas.*
+- *Anexas as fotos; é proibido entrada; é proibida a entrada.*
+- “*Embora*” + subjuntivo; “*mas*” + indicativo.
+- “*Desde que*”: tempo ou condição, conforme a frase.
+- **IaaS** = máquinas; **PaaS** = ambiente; **SaaS** = programa pronto.
+- Sincronizar **não** é backup.
+? “Os candidatos que chegaram cedo escolheram o lugar.” Todos chegaram cedo?
+! Não necessariamente. Sem vírgulas, a oração **restringe**: fala só dos que chegaram cedo.
+## 6. Matemática
+- Triângulo: b × h ÷ 2. Trapézio: (B + b) × h ÷ 2. Círculo: π × r².
+- Lados × k: perímetro × k, área × k², volume × k³.
+- 1 ha = 10.000 m²; 1 m³ = 1.000 L; 1 m² = 10.000 cm².
+> [passo] Antes de marcar, faça a pergunta final: “a unidade da resposta é a que o enunciado pediu?”
+## Como corrigir o simulado
+1. Separe os erros em três grupos: **não sabia**, **confundi** e **li mal**.
+2. “Não sabia” pede releitura do artigo. “Confundi” pede cartão ou tabela. “Li mal” pede sublinhar o comando.
+3. Refaça os erros em **24 horas**, e não na mesma hora.
+## Resumo
+- Semana de direitos: identifique **titular, órgão, prazo e exceção**.
+- Penas novas de abandono: 2 a 5, 3 a 7, 8 a 14.
+- Improbidade exige dolo; o STF retirou a prescrição pela metade.
+- Área usa expoente 2; volume, expoente 3.
+== QUESTOES
+Q esp | PcD: consolidação | M | Lei 13.146/2015, arts. 2º e 6º
+Ao atender uma pessoa com deficiência intelectual maior de idade, o guarda deve partir da premissa de que ela
++ tem capacidade civil e deve ser ouvida diretamente. :: A deficiência não afeta a plena capacidade civil.
+- só pode prestar informações com autorização de familiar. :: Não existe essa exigência.
+- é absolutamente incapaz, salvo laudo em contrário. :: O Estatuto afasta essa presunção.
+- está sob curatela, ainda que ninguém informe. :: Curatela é excepcional e não se presume.
+= Pode haver apoio na comunicação, sem substituir a vontade da pessoa.
+Q esp | PcD: consolidação | A | Lei 13.146/2015, arts. 88, § 1º, e 90
+O cuidador de pessoa com deficiência, responsável por ela, abandonou-a em casa de saúde. Em razão disso, ela morreu. A pena do Estatuto é de
++ reclusão de 8 a 14 anos e multa. :: Abandono com resultado morte: art. 90, § 2º.
+- reclusão de 2 a 5 anos e multa. :: É a forma sem lesão grave ou morte.
+- reclusão de 3 a 7 anos e multa. :: É a forma com lesão grave.
+- reclusão de 1 a 3 anos, com aumento de 1/3. :: Refere-se ao crime de discriminação.
+= As formas qualificadas foram incluídas em 2025.
+Q esp | PcD: consolidação | M | Lei 13.146/2015, art. 3º, IV, “e”
+Atendente diz a um homem cego: “Peça para alguém falar por você”. A barreira revelada é
++ atitudinal. :: Decorre de comportamento que prejudica a participação.
+- arquitetônica. :: Refere-se a edifícios.
+- urbanística. :: Refere-se a vias e espaços.
+- tecnológica. :: Refere-se ao acesso a tecnologias.
+= Dirija-se à própria pessoa, identifique-se e pergunte de que apoio ela precisa.
+Q esp | Refúgio e anistia: consolidação | A | Lei 9.474/1997, art. 10; art. 34
+A apresentação do pedido de refúgio produz, conforme a Lei 9.474/1997, a
++ suspensão do procedimento pela entrada irregular e da extradição pelos mesmos fatos. :: Arts. 10 e 34.
+- extinção definitiva de qualquer processo criminal no país de origem. :: O pedido não alcança processos de outro país.
+- aquisição automática da nacionalidade brasileira. :: Refúgio não é naturalização.
+- proibição de trabalhar até a decisão final do Conare. :: O protocolo permite carteira de trabalho provisória.
+= O arquivamento do procedimento só vem com o reconhecimento da condição.
+Q esp | Refúgio e anistia: consolidação | M | Lei 6.683/1979, art. 1º, § 2º
+Segundo o texto da Lei 6.683/1979, não se beneficiaram da anistia os condenados por
++ atentado pessoal. :: Exceção expressa, com terrorismo, assalto e sequestro.
+- crime eleitoral. :: Foi alcançado pela anistia.
+- crime conexo ao político. :: Foi alcançado pela anistia.
+- participação em greve. :: O art. 7º beneficiou empregados punidos por greve.
+= A lista legal da exceção tem quatro itens; memorize-os juntos.
+Q esp | Pactos: consolidação | A | Decretos 591 e 592/1992
+Relacione corretamente direito e documento de referência principal.
++ Moradia adequada: Decreto 591. Presunção de inocência: Decreto 592. :: Pacto social e pacto civil, respectivamente.
+- Moradia adequada: Decreto 592. Presunção de inocência: Decreto 591. :: Os documentos estão trocados.
+- Greve: Decreto 592. Voto secreto: Decreto 591. :: Greve está no 591, e voto, no 592.
+- Educação primária: Decreto 592. Vedação da tortura: Decreto 591. :: Os documentos estão trocados.
+= Sindicatos aparecem nos dois Pactos; a greve, expressamente, no Decreto 591.
+Q esp | Pactos: consolidação | M | Decreto 592/1992, Pacto, arts. 4º e 7º
+Em qual situação o Pacto de Direitos Civis e Políticos autoriza suspender a proibição de tortura?
++ Em nenhuma situação. :: O art. 4º inclui o art. 7º entre os que não se suspendem.
+- Em caso de guerra declarada. :: Nem a guerra autoriza.
+- Em investigação de terrorismo. :: Não existe essa exceção.
+- Em calamidade, com ordem judicial. :: Nenhuma ordem pode autorizá-la.
+= Informação obtida mediante tortura também é prova ilícita.
+Q esp | CNDH e DUDH: consolidação | M | Lei 12.986/2014, arts. 5º e 6º
+Sobre o CNDH, assinale a alternativa correta.
++ Pode requisitar documentos e aplicar advertência. :: Arts. 5º, II, e 6º, I.
+- Pode decretar prisão preventiva de investigados. :: Prisão preventiva depende de juiz.
+- Pode anular sentença que viole direitos humanos. :: Não revisa decisões judiciais.
+- Pode demitir servidores estaduais e municipais. :: Apenas recomenda o afastamento.
+= Ele pode ainda requisitar auxílio da Polícia Federal ou de força policial.
+Q esp | CNDH e DUDH: consolidação | A | Declaração Universal, art. 30
+Um grupo invoca a liberdade de associação da Declaração Universal para organizar a expulsão violenta de uma minoria. O argumento
++ é inválido, pois a Declaração não ampara a destruição de direitos alheios. :: É o sentido do art. 30.
+- é válido, pois a liberdade de associação não tem limites. :: O texto protege associação pacífica.
+- é válido, se a maioria dos moradores concordar. :: Maioria não legitima a supressão de direitos.
+- é inválido apenas se houver lei municipal proibindo. :: O limite já decorre da própria Declaração.
+= Regra parecida aparece no art. 5º dos dois Pactos de 1966.
+Q esp | PcD: consolidação | A | Lei 13.146/2015, art. 9º, § 2º
+Em pronto-socorro, chegam uma pessoa com deficiência com dor leve e outra, sem deficiência, com parada cardíaca. O atendimento deve
++ seguir o protocolo médico, atendendo primeiro a parada cardíaca. :: Nas emergências, a prioridade se condiciona aos protocolos.
+- iniciar pela pessoa com deficiência, em qualquer circunstância. :: A própria lei traz a ressalva.
+- seguir somente a ordem de chegada das duas pessoas. :: Emergência se organiza por gravidade.
+- aguardar a decisão do acompanhante da pessoa com deficiência. :: A decisão técnica é da equipe de saúde.
+= A regra impede que a prioridade legal coloque vidas em risco.
+Q port | Português: consolidação | M |
+Quanto à concordância verbal, assinale a frase correta.
++ Deve haver explicações, mas faltam documentos. :: “Haver” impessoal no singular; “faltar” concorda com “documentos”.
+- Devem haver explicações, mas faltam documentos. :: O auxiliar de “haver” impessoal fica no singular.
+- Deve haver explicações, mas falta documentos. :: “Documentos” é sujeito plural de “faltar”.
+- Devem haver explicações, mas falta documentos. :: As duas concordâncias estão erradas.
+= Impessoal não tem sujeito; “faltar” tem, quase sempre depois do verbo.
+Q port | Português: consolidação | A |
+Em “Como a rua alagou, desviamos o trânsito conforme o plano previa”, os conectivos indicam, na ordem,
++ causa e conformidade. :: “Já que alagou” e “de acordo com o que o plano previa”.
+- comparação e finalidade. :: Não há comparação nem objetivo.
+- conformidade e causa. :: A ordem está invertida.
+- condição e proporção. :: Os fatos são dados como certos.
+= “Como” no início do período, antes da oração principal, costuma indicar causa.
+Q port | Português: consolidação | A |
+Assinale a frase em que o termo entre aspas é adjunto adnominal.
++ O apelo “dos moradores” foi atendido. :: Os moradores apelaram: termo agente.
+- A construção “da ponte” demorou. :: A ponte foi construída: complemento nominal.
+- O respeito “às leis” é essencial. :: As leis são respeitadas: complemento nominal.
+- Estamos certos “da vitória”. :: Completa adjetivo: complemento nominal.
+= Com substantivo abstrato, veja se o termo pratica ou recebe a ação.
+Q port | Português: consolidação | M |
+A oração destacada em “Convém que todos compareçam” classifica-se como subordinada substantiva
++ subjetiva. :: “Isso convém”: exerce função de sujeito.
+- objetiva direta. :: “Convir”, nesse uso, tem a oração como sujeito.
+- predicativa. :: Não há verbo de ligação nessa construção.
+- apositiva. :: Não explica termo anterior.
+= Verbos como convir, constar e parecer frequentemente têm oração como sujeito.
+Q port | Português: consolidação | M |
+Assinale a alternativa em que o emprego de “onde” está correto.
++ Voltei à praça onde ocorreu o fato. :: Retoma um lugar.
+- Vivemos um momento onde tudo muda. :: Indica tempo: “em que”.
+- Li o parecer onde ele defende a tese. :: Não é lugar físico: “no qual”.
+- É uma situação onde faltam provas. :: Indica situação: “em que”.
+= Na norma-padrão, “onde” retoma apenas lugar.
+Q dir | Administração: consolidação | A | Lei 9.784/1999, arts. 53 e 54
+A Administração percebe que concedeu, de boa-fé e há seis anos, vantagem ilegal a um beneficiário também de boa-fé. Pela Lei 9.784/1999,
++ o direito de anular decaiu, pois passaram mais de cinco anos. :: É o prazo decadencial do art. 54.
+- a anulação é possível, pois ato ilegal pode ser revisto sempre. :: A lei fixa prazo para atos favoráveis.
+- a revogação é possível, por conveniência administrativa. :: Revogação pressupõe ato válido.
+- a anulação depende de sentença, por envolver ilegalidade. :: A Administração pode anular os próprios atos.
+= A comprovada má-fé do destinatário afasta esse prazo.
+Q dir | Administração: consolidação | M | Lei 8.429/1992, arts. 9º a 11
+Um servidor, com dolo, recebeu dinheiro para acelerar processo. Na Lei de Improbidade, a conduta é tratada principalmente como
++ enriquecimento ilícito. :: O agente recebeu vantagem patrimonial indevida.
+- prejuízo ao erário. :: O caso não descreve perda patrimonial pública.
+- violação de princípios. :: Há tipo específico mais adequado.
+- ilícito apenas ético. :: O fato é grave e tem previsão legal.
+= O mesmo fato também pode configurar corrupção passiva; as instâncias são distintas.
+Q mat | Matemática: consolidação | A |
+Um terreno retangular de 200 m por 150 m foi dividido em lotes de 0,05 ha. O número máximo de lotes é
++ 60. :: 30.000 m² ÷ 500 m² = 60.
+- 6. :: Usou 5.000 m² para cada lote.
+- 600. :: Usou 50 m² para cada lote.
+- 300. :: Usou 100 m² para cada lote.
+= Como 1 ha tem 10.000 m², 0,05 ha tem 500 m².
+Q mat | Matemática: consolidação | M |
+Uma caixa cúbica de aresta 50 cm tem capacidade de
++ 125 litros. :: 5 dm × 5 dm × 5 dm = 125 dm³.
+- 12,5 litros. :: Errou uma casa decimal.
+- 1.250 litros. :: Errou uma casa decimal, para mais.
+- 250 litros. :: Não elevou a medida ao cubo.
+= Trabalhar em decímetros facilita, pois 1 dm³ equivale a 1 litro.
+Q info | Informática: consolidação | M |
+A Prefeitura usa editor de textos pelo navegador, mantido inteiramente pelo fornecedor. O modelo de nuvem é
++ SaaS. :: O usuário recebe o programa pronto.
+- IaaS. :: Forneceria máquinas e rede.
+- PaaS. :: Forneceria ambiente de desenvolvimento.
+- firmware. :: É programa gravado em dispositivo.
+= Quem apenas usa o programa, sem administrar sistema nem servidor, está no SaaS.
+== CARDS
+esp | Curatela: alcance? => Atos patrimoniais e negociais.
+esp | Abandono de PcD com morte: pena? => Reclusão de 8 a 14 anos e multa.
+esp | Percentual de vagas: PcD e pessoa idosa? => 2% e 5%.
+esp | Falsidade do pedido de refúgio gera o quê? => Perda da condição de refugiado.
+esp | Moradia adequada: decreto? => 591/1992.
+esp | Presunção de inocência: decreto? => 592/1992.
+esp | A tortura pode ser autorizada em guerra? => Nunca.
+port | “Deve haver” ou “devem haver” falhas? => Deve haver.
+port | “Um momento onde” está correto? => Não. Use “em que”.
+dir | Prazo para a Administração anular ato favorável? => 5 anos, salvo má-fé comprovada.
+mat | 0,05 ha em m²? => 500 m².
+mat | Cubo de 50 cm: quantos litros? => 125 litros.
+info | Editor de texto on-line pronto: que modelo de nuvem? => SaaS.

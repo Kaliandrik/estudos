@@ -1,0 +1,317 @@
+== BLOCO esp | Lei Maria da Penha II: art. 25 ao fim e aplicação prática
+fonte: lei11340 | Lei 11.340/2006, com alterações até novembro de 2026
+fonte: cp | Código Penal, arts. 121-A, 129, 147, 147-A e 147-B
+pontos: Ministério Público; Assistência jurídica; Equipe multidisciplinar; Rede e municípios; Registro das medidas no CNJ; Art. 40-A; Lei 9.099 afastada; Súmulas do STJ; Crimes relacionados; Roteiro de atendimento
+youtube: lei maria da penha artigos 25 a 46; súmulas stj violência doméstica 536 542 588 589 600; feminicídio crime autônomo lei 14994
+---
+Ontem você viu quem é protegido e quais são as medidas. Hoje: **quem atua**, como a rede funciona e **o que a lei proíbe** no processo.
+## Ministério Público (arts. 25 e 26)
+O MP **intervém**, quando não for parte, nas causas **cíveis e criminais**. Quando necessário:
+- **requisita** força policial e serviços de saúde, educação, assistência social e segurança;
+- **fiscaliza** estabelecimentos de atendimento, públicos **e particulares**;
+- **cadastra** os casos.
+> [pegadinha] **Requisitar** é ordem com base legal; **solicitar** é pedido. O art. 26, I, diz “requisitar”.
+## Assistência jurídica (arts. 27 e 28)
+A mulher deve estar acompanhada de **advogado** em **todos** os atos processuais, **exceto** no pedido de medidas protetivas (art. 19). Ela pode pedir proteção **sozinha**.
+Tem garantidos **Defensoria Pública** ou assistência gratuita, na polícia e em juízo, com atendimento **específico e humanizado**.
+? A mulher sem advogado procura a polícia, à noite, e pede medida protetiva. O pedido pode ser recusado por isso?
+! Não. O próprio art. 27 **ressalva** o art. 19.
+## Equipe multidisciplinar (arts. 29 a 32)
+Os Juizados **poderão** contar com profissionais das áreas **psicossocial, jurídica e de saúde**. A equipe **fornece subsídios** ao juiz, ao MP e à Defensoria e orienta a ofendida, o agressor e os familiares, **com especial atenção às crianças e aos adolescentes**. Ela não julga.
+## Enquanto não há Juizado especial (art. 33)
+As **varas criminais** acumulam as competências **cível e criminal**, com **direito de preferência** para essas causas. Isso interessa a cidades menores: a falta de Juizado **não** suspende a proteção.
+## A rede de proteção (arts. 35 a 39)
+União, Estados, DF **e Municípios** poderão criar:
+1. **centros de atendimento** integral e multidisciplinar;
+2. **casas-abrigos** para mulheres e dependentes **menores**;
+3. delegacias, núcleos de defensoria, serviços de saúde e perícia;
+4. programas e **campanhas**;
+5. centros de **educação e reabilitação para agressores**.
+> [atualizacao] Pela **Lei 15.383/2026**, as campanhas devem informar sobre abordagens policiais, **prevenção à revitimização**, medidas protetivas e monitoração eletrônica. E a compra de **tornozeleiras e dispositivos de segurança** está entre as prioridades dos recursos (art. 39, parágrafo único).
+### Medida registrada, medida visível (art. 38-A)
+Depois de concedida, a medida é registrada **imediatamente** em banco de dados do **CNJ**. Têm acesso **instantâneo** o MP, a Defensoria, os **órgãos de segurança pública** e os de assistência social.
+> [caso] A mulher mostra foto apagada da decisão. O guarda não precisa decidir “no olho” se ela vale: pede à central a consulta ao sistema disponível. Enquanto isso, mantém a proteção. Sem confirmação, **ainda** pode haver outros crimes, como ameaça ou perseguição.
+**Ações coletivas** (art. 37): MP e associação da área constituída há pelo menos **1 ano**. O juiz pode dispensar o prazo se não houver outra entidade adequada.
+## O que não se aplica
+> [lei] Art. 41: aos crimes com violência doméstica e familiar contra a mulher, **independentemente da pena**, **não se aplica a Lei 9.099/1995**.
+Na prática, não há **termo circunstanciado** no lugar do flagrante, **transação penal**, nem **suspensão condicional do processo**.
+| Súmula do STJ | Conteúdo |
+| **536** | Não cabem suspensão condicional do processo nem transação penal |
+| **542** | Lesão corporal: ação pública **incondicionada** |
+| **588** | Violência ou grave ameaça no ambiente doméstico: **sem** substituição por pena restritiva de direitos |
+| **589** | **Não** se aplica o princípio da **insignificância** |
+| **600** | Não se exige **coabitação** |
+> [pegadinha] A proibição é de substituir a prisão por **restritiva de direitos** (Súmula 588). A **suspensão condicional da pena** (*sursis* do CP) é outro instituto. Já a **suspensão condicional do processo** está na Lei 9.099 e **não** cabe.
+? Os vizinhos dizem: “Foi só um tapa, é bagatela”. Isso afasta o crime?
+! Não. A **Súmula 589** rejeita a insignificância nesses casos.
+### Uma lei para todas as causas (art. 40-A)
+Aplica-se a todas as situações do art. 5º, **independentemente da causa ou motivação** e da condição do ofensor ou da ofendida. Álcool, ciúme, doença ou briga por dinheiro **não** afastam a lei.
+## Os crimes que a acompanham
+A Lei Maria da Penha define contextos e proteção. Os crimes estão, em maioria, no **Código Penal**:
+| Conduta | Artigo | Ponto |
+| **Feminicídio** | CP, 121-A | Crime **autônomo** desde 2024; reclusão de **20 a 40 anos** |
+| Lesão por razões da condição do sexo feminino | CP, 129, § 13 | Reclusão, de **2 a 5 anos** |
+| **Ameaça** | CP, 147, § 1º | Pena em **dobro** contra mulher nessas condições; ação incondicionada |
+| **Perseguição** | CP, 147-A | **Reiterada**; aumento quando contra mulher |
+| **Violência psicológica** | CP, 147-B | Dano emocional que prejudique o desenvolvimento ou vise controlar |
+| Descumprimento de medida | Lei 11.340, **24-A** | Reclusão, de 2 a 5 anos, e multa |
+> [importante] Só a frase “vou acabar com você” já pode ser **ameaça**. Não se exige arma nem agressão anterior.
+## Roteiro do guarda municipal
+1. **Segurança**: aproxime-se com cautela; localize agressor, armas, crianças e rotas.
+2. **Separe** as partes, sem que se vejam ou ouçam.
+3. **Socorra**: SAMU ou hospital, se houver lesão.
+4. **Escute** a mulher em local reservado, com frases abertas: “O que aconteceu?”.
+5. **Avalie o risco**: arma, ameaça de morte, estrangulamento, separação recente, descumprimento, gravidez.
+6. **Preserve** objetos, mensagens e vestígios.
+7. **Conduza** em flagrante, se for o caso, e entregue à **polícia judiciária**.
+8. **Informe** direitos: medidas, Ligue **180**, Defensoria, assistência social.
+9. **Relate** fatos e falas entre aspas, sem opinião.
+> [caso] A vítima, chorando, pede: “Não leve ele, foi só hoje”. Há lesão visível. A ação é **incondicionada**, e o flagrante não depende da vontade dela. O guarda explica isso com respeito, acolhe e cuida da proteção depois da condução. Não a acusa de “mentir” se mudar de ideia.
+> [pegadinha] O **190** é emergência policial, e o **180** é a Central de Atendimento à Mulher, para orientação e denúncia. Muitos municípios acionam a guarda pelo **153**.
+### Crianças na cena
+Quem presencia violência também precisa de proteção. Se há criança ou adolescente, comunique o **Conselho Tutelar** e evite que ela narre o fato várias vezes (Leis 13.431/2017 e 14.344/2022).
+? O agressor é policial e está armado. O que muda na medida que restringe a arma?
+! O juiz comunica à **corporação**, e o **superior imediato** responde pelo cumprimento, sob pena de prevaricação ou desobediência (art. 22, § 2º).
+## Resumo
+- MP requisita, fiscaliza e cadastra.
+- Advogado em todos os atos, salvo no pedido de medidas.
+- Sem Juizado próprio, atua a vara criminal, com preferência.
+- Medidas registradas no CNJ, com acesso da segurança pública.
+- Sem Lei 9.099, sem cesta básica, sem insignificância.
+- Causa ou motivo não afasta a lei (art. 40-A).
+== BLOCO mat | Estatística II: média, mediana e moda
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Média aritmética; Soma pela média; Média ponderada; Mediana com n par e ímpar; Moda; Efeito de valor extremo; Tabela de frequências; Amplitude; Escolha da medida
+youtube: média mediana e moda exercícios concurso; média ponderada questões; mediana em tabela de frequência
+---
+As três medidas respondem: **qual valor representa este grupo?** Cada uma responde de um jeito.
+## Média aritmética
+**Média = soma dos valores ÷ quantidade de valores.**
+> [passo] Chamados em cinco dias: 12, 15, 9, 18, 11. Soma = 65. Média = 65 ÷ 5 = **13**.
+A média pode **não aparecer** entre os dados e pode ser decimal. “2,4 filhos por família” é um resumo, não uma família real.
+### O segredo das questões: a soma
+**Soma = média × quantidade.**
+> [passo] A média de 6 notas é 7. A soma é 42. Entra uma nota 0: soma 42, 7 notas. Nova média = **6**.
+> [passo] Média de 4 dias: 20. Média desejada em 5 dias: 22. Soma necessária: 110. Já tem: 80. O quinto dia deve ter **30**.
+> [passo] A média de 10 pessoas é 40 anos. Sai uma de 58. Soma: 400 − 58 = 342. Nova média: 342 ÷ 9 = **38**.
+> [pegadinha] Não se faz a média das médias quando os grupos têm **tamanhos diferentes**.
+? A turma A tem 20 alunos, com média 6. A turma B, 30 alunos, com média 8. Qual é a média geral?
+! (20×6 + 30×8) ÷ 50 = (120 + 240) ÷ 50 = **7,2**. Não é 7.
+### Propriedades úteis
+- Somou **k** a todos? A média aumenta **k**.
+- Multiplicou todos por **k**? A média é multiplicada por **k**.
+- A média está sempre entre o **menor** e o **maior** valor.
+## Média ponderada
+**Cada valor × seu peso; some; divida pela soma dos pesos.**
+> [passo] Prova objetiva 7 (peso 3), redação 9 (peso 2): (21 + 18) ÷ 5 = **7,8**.
+> [passo] Três sacos a R$ 10 e um a R$ 18: (30 + 18) ÷ 4 = **R$ 12**. Os pesos são as quantidades.
+> [pegadinha] O divisor é a **soma dos pesos**, e não a quantidade de provas.
+? Em um concurso, a nota foi 8 com peso 4 e 5 com peso 1. Qual é a média?
+! (32 + 5) ÷ 5 = **7,4**.
+## Mediana: o valor do meio
+**Primeiro, coloque em ordem.** Depois:
+- quantidade **ímpar**: é o termo central, na posição (n + 1) ÷ 2;
+- quantidade **par**: é a **média dos dois centrais**.
+> [passo] 8, 3, 10, 5, 7 → 3, 5, **7**, 8, 10. Mediana **7**.
+> [passo] 4, 9, 6, 12, 5, 8 → 4, 5, **6, 8**, 9, 12. Mediana = (6 + 8) ÷ 2 = **7**.
+> [pegadinha] O erro clássico é pegar o do meio **sem ordenar**. Na lista 8, 3, 10, 5, 7, o central é 10, e isso não é a mediana.
+## Moda: o mais frequente
+- 2, 3, 3, 5 → moda **3**.
+- 2, 2, 5, 5, 7 → **bimodal**: 2 e 5.
+- 1, 4, 6, 9 → **sem moda**: nenhum se repete.
+A moda é a única das três que serve para dados **qualitativos**: a ocorrência mais comum, o bairro mais citado.
+> [pegadinha] Moda é o **valor**, não a frequência. Em 2, 3, 3, 3, a moda é 3 porque aparece mais, e não “porque aparece 3 vezes”.
+## O valor extremo
+Tempos de resposta, em minutos: 6, 7, 7, 8, 62.
+- Média: 90 ÷ 5 = **18**.
+- Mediana: **7**.
+- Moda: **7**.
+A média disparou por causa de **um** valor. A mediana resistiu.
+| Situação | Medida mais adequada |
+| Dados equilibrados, sem extremos | **Média** |
+| Salários, tempos com casos extremos | **Mediana** |
+| Tamanho de uniforme mais pedido, bairro mais citado | **Moda** |
+> [caso] O relatório diz: “Tempo médio de 18 minutos”. O comando conclui que o serviço é lento. A mediana mostra que metade dos atendimentos levou até 7 minutos. O correto é informar as duas e **investigar** o caso de 62 minutos.
+? Todos os salários de uma equipe sobem R$ 200. O que ocorre com média, mediana e moda?
+! Todas sobem **R$ 200**.
+## Em tabela de frequências
+| Chamados por plantão | Plantões |
+| 2 | 4 |
+| 3 | 6 |
+| 4 | 7 |
+| 5 | 3 |
+Total: **20** plantões.
+> [passo] **Média**: (2×4 + 3×6 + 4×7 + 5×3) ÷ 20 = (8 + 18 + 28 + 15) ÷ 20 = 69 ÷ 20 = **3,45**.
+> [passo] **Mediana**: 20 valores; centrais na 10ª e na 11ª posição. Acumuladas: 4, **10**, 17, 20. A 10ª é 3; a 11ª é 4. Mediana = **3,5**.
+> [passo] **Moda**: 4, porque tem a maior frequência (7).
+> [pegadinha] Não divida por 4, que é o número de **linhas**. Divida por 20, que é o número de **dados**.
+## Amplitude
+**Maior − menor.** Em 6, 7, 7, 8, 62, a amplitude é **56**. Mostra o quanto os dados se espalham. Dois grupos podem ter a **mesma média** e amplitudes bem diferentes: 9, 10, 11 e 0, 10, 20.
+? Cinco números têm média 10, e quatro deles são 8, 9, 12 e 13. Qual é o quinto?
+! Soma total 50; já há 42. Falta **8**.
+## Resumo
+- Soma = média × quantidade.
+- Ponderada: divide pela soma dos pesos.
+- Mediana: **ordene** antes; se n é par, média dos dois centrais.
+- Moda: valor mais frequente; pode não existir ou haver mais de uma.
+- Valor extremo afeta muito a média.
+- Na tabela, use as frequências como pesos.
+== QUESTOES
+Q esp | Ministério Público | M | Lei 11.340/2006, art. 26
+Compete ao Ministério Público, nos casos de violência doméstica, quando necessário,
++ requisitar força policial e serviços públicos. :: Previsão do art. 26, I.
+- julgar o pedido de divórcio da ofendida. :: Julgar é função do juiz.
+- conceder diretamente medida protetiva. :: O MP requer; o juiz concede.
+- aplicar pena ao agressor. :: A pena é aplicada pelo Judiciário.
+= Também fiscaliza estabelecimentos de atendimento e cadastra os casos.
+Q esp | Assistência jurídica | A | Lei 11.340/2006, arts. 19 e 27
+Quanto à presença de advogado, a lei prevê que a mulher
++ esteja acompanhada nos atos processuais, com ressalva para o pedido de medidas protetivas. :: Previsão do art. 27.
+- só possa pedir proteção com advogado particular. :: A urgência dispensa a presença de advogado no pedido.
+- seja dispensada de advogado em todos os atos. :: A ressalva é específica.
+- tenha direito à Defensoria só depois da denúncia. :: A assistência existe já na sede policial.
+= A regra evita que a falta de advogado atrase a proteção urgente.
+Q esp | Competência | M | Lei 11.340/2006, art. 33
+Na comarca em que ainda não foi estruturado o Juizado de Violência Doméstica e Familiar contra a Mulher,
++ as varas criminais acumulam as competências cível e criminal. :: Previsão do art. 33.
+- a lei deixa de ser aplicada até a criação do Juizado. :: A proteção não depende disso.
+- o processo vai ao Juizado Especial Criminal. :: A Lei 9.099 não se aplica.
+- o processo vai à Justiça Federal. :: A competência comum é da Justiça local.
+= Essas causas têm direito de preferência nas varas criminais.
+Q esp | Rede de proteção | M | Lei 11.340/2006, art. 35
+Em relação aos Municípios, a Lei Maria da Penha
++ permite que criem centros de atendimento e casas-abrigos, em suas competências. :: Art. 35, I e II.
+- proíbe que participem da política de proteção. :: A lei os inclui na rede.
+- transfere a eles o julgamento dos crimes. :: Julgar é função do Judiciário.
+- limita sua atuação a campanhas em escolas. :: Há centros, abrigos e outros serviços.
+= A lei cita também centros de educação e reabilitação para agressores.
+Q esp | Registro das medidas | A | Lei 11.340/2006, art. 38-A
+As medidas protetivas concedidas são registradas imediatamente em banco de dados
++ do Conselho Nacional de Justiça, com acesso dos órgãos de segurança pública. :: Art. 38-A, parágrafo único.
+- da Receita Federal, com acesso somente do juiz. :: Órgão e acesso incorretos.
+- da câmara municipal, com publicação do nome da ofendida. :: Há risco e sigilo a preservar.
+- do Conselho Tutelar, com acesso do agressor. :: Não corresponde à lei.
+= O acesso instantâneo permite fiscalizar o cumprimento durante a ocorrência.
+Q esp | Lei 9.099 afastada | M | Lei 11.340/2006, art. 41; Súmula 536 do STJ
+Em crime de violência doméstica contra a mulher, com pena máxima de um ano, a transação penal
++ não é cabível, qualquer que seja a pena. :: Art. 41 e Súmula 536 do STJ.
+- é cabível, por ser infração de menor potencial ofensivo. :: A Lei 9.099 foi afastada.
+- é cabível, se a vítima concordar. :: O consentimento não altera a proibição.
+- é obrigatória, se o agressor for primário. :: A primariedade não autoriza o benefício.
+= A mesma súmula afasta a suspensão condicional do processo.
+Q esp | Súmulas do STJ | A | Súmulas 588 e 589 do STJ
+Sobre crimes com violência ou grave ameaça contra a mulher no ambiente doméstico, o STJ entende que
++ não cabe substituir a prisão por pena restritiva de direitos. :: Trata-se de súmula 588.
+- cabe o princípio da insignificância, se a lesão for leve. :: A Súmula 589 o afasta.
+- a coabitação é indispensável. :: A Súmula 600 a dispensa.
+- a lesão leve depende de representação. :: A Súmula 542 a considera incondicionada.
+= Relacione cada súmula a uma única ideia para evitar trocas.
+Q esp | Alcance da lei | A | Lei 11.340/2006, art. 40-A
+O agressor afirma que a briga ocorreu por dívida, e não por ser a vítima mulher. Se os fatos se encaixam no art. 5º, essa alegação
++ não afasta a lei, que se aplica independentemente da causa. :: Previsão do art. 40-A.
+- afasta a lei, por se tratar de motivo econômico. :: O motivo não é critério de exclusão.
+- transfere o caso para o Juizado Especial Criminal. :: A Lei 9.099 não se aplica.
+- impede a concessão de medidas protetivas. :: Elas dependem do risco, e não do motivo.
+= O artigo foi incluído em 2023 para evitar interpretações restritivas.
+Q esp | Atendimento prático | A | Lei 11.340/2006, arts. 10-A, 11 e 41; Súmula 542 do STJ
+Na residência, a equipe encontra mulher com lesão recente e o companheiro contido. Ela pede que ele não seja levado. A conduta adequada é
++ conduzir o caso à autoridade policial e explicar a situação a ela, com acolhimento. :: A ação por lesão é incondicionada.
+- liberar o agressor, pois a vítima perdoou. :: O perdão não impede o flagrante nesse crime.
+- pedir que os dois assinem acordo de paz. :: Acordo não substitui a apuração.
+- conduzir somente a mulher, para que prove a lesão. :: Ela é vítima; o flagrante recai sobre o autor.
+= A proteção continua depois da condução, com informação sobre medidas e rede de apoio.
+Q esp | Atendimento prático | A | Lei 11.340/2006, art. 38-A; art. 24-A
+A mulher afirma ter medida protetiva, mas não está com o documento. O agressor está no local. O procedimento mais adequado é
++ proteger a mulher e pedir à central que verifique a medida. :: A consulta é possível, e a proteção não espera.
+- encerrar a ocorrência, por falta de papel. :: A medida existe no registro, e não no papel.
+- pedir ao agressor que confirme a decisão. :: Expõe a vítima e não é fonte segura.
+- orientar a mulher a voltar ao fórum no dia seguinte. :: Deixa o risco sem resposta.
+= Mesmo sem medida vigente, ameaça, lesão ou perseguição exigem providência.
+Q esp | Crimes relacionados | M | Código Penal, art. 121-A
+Desde a Lei 14.994/2024, o feminicídio é
++ crime autônomo, com pena de reclusão de 20 a 40 anos. :: CP, art. 121-A.
+- qualificadora do homicídio, com pena de 12 a 30 anos. :: Era o tratamento anterior.
+- contravenção penal, julgada em juizado. :: É crime hediondo, de competência do júri.
+- causa de diminuição da pena do homicídio. :: Não há redução por esse motivo.
+= Exige-se que a morte ocorra por razões da condição do sexo feminino.
+Q esp | Crimes relacionados | M | Código Penal, art. 147-A
+Durante semanas, um homem segue a ex-companheira, aparece em seu trabalho e envia dezenas de mensagens, limitando sua liberdade. O crime que melhor descreve a conduta reiterada é
++ perseguição. :: CP, art. 147-A.
+- furto. :: Não há subtração de coisa.
+- desacato. :: Exige ofensa a funcionário no exercício da função.
+- receptação. :: Envolve produto de crime.
+= A reiteração é elemento essencial, e a pena aumenta quando praticada contra mulher por razões de gênero.
+Q mat | Média | M |
+O número de atendimentos em seis dias foi 14, 18, 11, 20, 16 e 17. A média diária foi
++ 16. :: 96 ÷ 6 = 16.
+- 16,5. :: É a mediana desses dados.
+- 17. :: Resultado de soma 102.
+- 19,2. :: Dividiu por 5.
+= Some os valores e divida pela quantidade total de dias.
+Q mat | Média | A |
+A média de idade de 8 guardas é 35 anos. Com a entrada de mais dois, a média do grupo de 10 passou a ser 34. A soma das idades dos dois novos é
++ 60 anos. :: 340 − 280 = 60.
+- 68 anos. :: Supôs que cada um tivesse 34.
+- 70 anos. :: Supôs que cada um tivesse 35.
+- 30 anos. :: É a média dos dois novos.
+= Transforme médias em somas: 8 × 35 = 280 e 10 × 34 = 340.
+Q mat | Média ponderada | M |
+Um candidato obteve 6 na prova de peso 2 e 9 na prova de peso 3. Sua média ponderada foi
++ 7,8. :: (12 + 27) ÷ 5 = 7,8.
+- 7,5. :: É a média simples.
+- 19,5. :: Dividiu por 2, e não pela soma dos pesos.
+- 7,2. :: Trocou os pesos.
+= O divisor é a soma dos pesos: 2 + 3 = 5.
+Q mat | Mediana | M |
+A mediana de 9, 4, 15, 7, 12, 6 é
++ 8. :: Em ordem: 4, 6, 7, 9, 12, 15; (7 + 9) ÷ 2.
+- 11. :: Usou os centrais sem ordenar: (15 + 7) ÷ 2.
+- 7. :: Considerou apenas um dos centrais.
+- 9. :: Considerou apenas o outro central.
+= Com quantidade par, calcule a média dos dois valores centrais já ordenados.
+Q mat | Moda | M |
+Em 5, 8, 5, 9, 8, 7, 5, 6, a moda é
++ 5. :: Aparece três vezes.
+- 8. :: Aparece duas vezes.
+- 3. :: É a frequência do valor 5.
+- 6,5. :: Não é o valor mais frequente.
+= Moda é o valor mais repetido, e não o número de repetições.
+Q mat | Valor extremo | A |
+Cinco tempos de resposta foram 5, 6, 6, 7 e 46 minutos. Em comparação com a mediana, a média é
++ maior, por influência do valor extremo. :: Média 14 e mediana 6.
+- menor, porque há valores repetidos. :: A média é maior.
+- igual, porque há cinco valores. :: Os resultados são diferentes.
+- impossível de calcular, por causa do 46. :: Ela existe, mas representa mal o grupo.
+= A soma é 70, a média é 14, e quatro dos cinco tempos são bem menores.
+Q mat | Tabela de frequências | A |
+Em 10 plantões, houve 1 ocorrência em 2 plantões, 2 ocorrências em 5 e 4 ocorrências em 3. A média por plantão foi
++ 2,4. :: (2 + 10 + 12) ÷ 10 = 2,4.
+- 2,33. :: Fez (1 + 2 + 4) ÷ 3.
+- 8. :: Dividiu 24 por 3.
+- 2. :: É a moda e a mediana.
+= Multiplique cada valor por sua frequência antes de somar.
+Q mat | Média | A |
+Todos os servidores receberam aumento de 10% e, em seguida, um acréscimo fixo de R$ 100. Se a média salarial era R$ 2.000, passou a ser
++ R$ 2.300. :: 2.000 × 1,10 + 100.
+- R$ 2.200. :: Esqueceu o acréscimo fixo.
+- R$ 2.310. :: Somou 100 antes de aplicar os 10%.
+- R$ 2.100. :: Esqueceu o aumento percentual.
+= Operações iguais em todos os valores produzem o mesmo efeito na média.
+== CARDS
+esp | Pedido de medida protetiva exige advogado? => Não.
+esp | Sem Juizado próprio, quem julga? => Vara criminal, com competência cível e criminal.
+esp | Quem mantém o registro das medidas protetivas? => O CNJ.
+esp | Lei 9.099 e violência doméstica contra a mulher? => Não se aplica (art. 41).
+esp | Súmula 589 do STJ? => Não cabe insignificância.
+esp | Súmula 588 do STJ? => Não cabe substituição por restritiva de direitos.
+esp | Súmula 600 do STJ? => Não se exige coabitação.
+esp | Motivo econômico afasta a lei? => Não (art. 40-A).
+esp | Feminicídio: artigo e pena? => CP, art. 121-A; reclusão de 20 a 40 anos.
+esp | Perseguição exige o quê? => Reiteração (CP, art. 147-A).
+mat | Soma a partir da média? => Média × quantidade.
+mat | Primeiro passo da mediana? => Ordenar os valores.
+mat | Mediana com quantidade par? => Média dos dois centrais.
+mat | Média ponderada divide por quê? => Pela soma dos pesos.
+mat | Qual medida sofre mais com valor extremo? => A média.
+mat | Moda serve para dados qualitativos? => Sim.
+mat | Amplitude? => Maior valor menos o menor.

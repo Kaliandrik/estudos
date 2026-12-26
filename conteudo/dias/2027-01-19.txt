@@ -1,0 +1,304 @@
+== BLOCO esp | Estatuto da Pessoa com Deficiência II: acessibilidade, Justiça, curatela e crimes (arts. 53 a 127)
+fonte: lei13146 | Lei 13.146/2015, arts. 53 a 127 (com as Leis 15.163 e 15.249/2025)
+pontos: Acessibilidade como direito; Desenho universal como regra; Informação e comunicação; Voto; Acesso à Justiça; Curatela; Decisão apoiada; Crimes e penas; Atendimento domiciliar
+youtube: tomada de decisão apoiada e curatela; crimes do estatuto da pessoa com deficiência; acessibilidade lei 13.146 questões
+---
+Ontem você viu **quem** é protegido e **quais** direitos tem. Hoje a pergunta é: **como** esses direitos saem do papel e o que acontece com quem os viola.
+## Acessibilidade (arts. 53 a 62-A)
+Acessibilidade garante **viver de forma independente** e exercer cidadania e participação social. Alcança a pessoa com deficiência **e** a pessoa com mobilidade reduzida.
+Duas regras formam a coluna do tema:
+1. o **desenho universal** é **sempre** a regra geral (art. 55, § 1º);
+2. a **adaptação razoável** entra quando o desenho universal, **comprovadamente**, não puder ser empreendido (§ 2º).
+Obras de construção, **reforma, ampliação ou mudança de uso** em edificação aberta ao público devem ser acessíveis. Prédios já existentes, públicos ou privados de uso coletivo, também devem garantir acesso (arts. 56 e 57).
+| Documento | Condição de acessibilidade |
+| Alvará de funcionamento | Concessão **e renovação** dependem da certificação das regras |
+| Carta de habite-se | Emissão e renovação também dependem |
+| Projeto e licenciamento | Exigem atendimento às regras |
+Obras em vias públicas precisam garantir circulação segura **durante** a execução e **depois** dela (art. 59).
+> [caso] Uma obra fecha a calçada e obriga uma pessoa em cadeira de rodas a seguir pela pista. A Guarda sinaliza o local, protege a travessia, orienta o responsável e comunica o setor municipal de fiscalização. Não é “favor”: a passagem acessível é dever de quem executa a obra.
+Contas, boletos e cobranças devem ser oferecidos em **formato acessível**, **mediante solicitação** (art. 62).
+> [atualizacao] A Lei 15.249/2025 criou o art. 62-A: praças, parques e outros espaços públicos de uso coletivo terão **placas de comunicação aumentativa e alternativa**, com **pictogramas** (figuras que representam palavras e ideias). O guarda pode usá-las para conversar com quem não fala.
+## Informação e comunicação (arts. 63 a 73-A)
+- Sites de **órgãos de governo** e de **empresas** com sede ou representação no Brasil devem ser acessíveis e ter símbolo de acessibilidade **em destaque**.
+- Telecentros e lan houses alcançados pela regra: **10%** dos computadores com recursos para deficiência visual, garantido **1**.
+- Televisão: **legenda oculta**, **janela de Libras** e **audiodescrição** (art. 67).
+- Campanhas sociais, preventivas e educativas devem ser acessíveis (art. 73-A).
+| Recurso | Ajuda principalmente |
+| Legenda oculta | Pessoa surda que lê português |
+| Janela de Libras | Pessoa surda usuária de Libras |
+| Audiodescrição | Pessoa cega ou com baixa visão |
+? Uma campanha da Guarda sobre violência doméstica é publicada só em vídeo com fala, sem legenda nem Libras. Qual é o problema?
+! Falta **acessibilidade** (art. 73-A). A mensagem não chega a pessoas surdas. É barreira **na comunicação**.
+## Tecnologia assistiva e participação política (arts. 74 a 78)
+O plano de medidas para tecnologia assistiva é renovado a cada **4 anos** e avaliado, no mínimo, a cada **2 anos**.
+No voto:
+- é **vedada** seção eleitoral **exclusiva** para pessoas com deficiência;
+- a pessoa pode, **a seu pedido**, ser auxiliada por alguém **de sua escolha**;
+- ela tem direito de votar **e de ser votada**.
+> [pegadinha] “Para maior conforto, haverá seções exclusivas.” Parece gentil, mas é **segregação** e a lei proíbe.
+## Acesso à Justiça (arts. 79 a 83)
+O poder público deve assegurar adaptações e tecnologia assistiva **sempre que requeridas**. A lei manda **capacitar** membros e servidores do Judiciário, do MP, da Defensoria, do sistema penitenciário **e dos órgãos de segurança pública** (art. 79, § 1º).
+A pessoa pode atuar como parte, **testemunha**, advogada, juíza ou promotora com os recursos necessários. Quem cumpre pena mantém todos os direitos dos demais presos, com acessibilidade.
+Cartórios **não podem negar** serviço nem criar condições diferentes por causa da deficiência. Descumprir é **discriminação** (art. 83).
+> [caso] Uma jovem surda foi vítima de furto. O irmão responde tudo por ela. O guarda agradece, mas dirige-se **à vítima**: usa escrita simples, busca intérprete e confirma se foi compreendido. Perguntar só ao irmão pode apagar informação importante e esconder violência familiar.
+## Capacidade, curatela e decisão apoiada (arts. 84 a 87)
+Toda pessoa com deficiência exerce a capacidade legal em igualdade. Há dois instrumentos de apoio:
+| | Tomada de decisão apoiada | Curatela |
+| Iniciativa | É **faculdade** da própria pessoa | Aplicada pela Justiça **quando necessário** |
+| Caráter | Apoio de pessoas de confiança | Medida **protetiva extraordinária** |
+| Alcance | Decisões em que deseja apoio | Só atos **patrimoniais e negociais** |
+| Duração | Conforme o acordo de apoio | **O menor tempo possível** |
+A curatela **não alcança**: próprio corpo, sexualidade, matrimônio, privacidade, educação, saúde, trabalho e **voto** (art. 85, § 1º). A sentença deve motivar a medida, e o curador presta contas ao juiz **todo ano**.
+> [lei] Para emitir documentos oficiais, **não se exige** a situação de curatela da pessoa com deficiência (art. 86).
+Em caso de relevância e urgência, o juiz, ouvido o MP, pode nomear **curador provisório** (art. 87).
+? Um curador diz que o curatelado não pode votar nem namorar sem sua autorização. Está certo?
+! Não. Voto, sexualidade e matrimônio estão **fora** da curatela, que trata apenas de patrimônio e negócios.
+## Crimes (arts. 88 a 91)
+| Art. | Conduta | Pena |
+| 88 | Praticar, induzir ou incitar discriminação em razão da deficiência | Reclusão de **1 a 3 anos** e multa |
+| 88, § 2º | Mesmo crime por **meio de comunicação** ou publicação | Reclusão de **2 a 5 anos** e multa |
+| 89 | Apropriar-se de bens, proventos, benefícios ou desviá-los | Reclusão de **1 a 4 anos** e multa |
+| 90 | Abandonar em hospital, casa de saúde ou abrigo; ou não prover necessidades básicas, quando obrigado | Reclusão de **2 a 5 anos** e multa |
+| 90, § 1º | Abandono com lesão grave | Reclusão de **3 a 7 anos** e multa |
+| 90, § 2º | Abandono com morte | Reclusão de **8 a 14 anos** e multa |
+| 91 | Reter ou usar cartão ou documento para obter **vantagem indevida** | Detenção de **6 meses a 2 anos** e multa |
+Aumentos de **1/3**:
+- art. 88: vítima sob **cuidado e responsabilidade** do agente;
+- art. 89: cometido por tutor, curador, síndico, inventariante e outros indicados, ou por quem se apropriou em razão de **ofício ou profissão**;
+- art. 91: cometido por **tutor ou curador**.
+> [atualizacao] O art. 90 mudou com a **Lei 15.163/2025**. Antes: 6 meses a 3 anos. Agora: **2 a 5 anos**, com formas qualificadas. Material antigo traz a pena errada para a sua prova.
+> [compare] Reter cartão de **pessoa idosa** (art. 104 da Lei 10.741): finalidade de **assegurar dívida**. Reter ou utilizar cartão de **pessoa com deficiência** (art. 91): finalidade de **obter vantagem indevida**. As duas penas vão de 6 meses a 2 anos.
+O mesmo Estatuto alterou a **Lei 7.853/1989** (art. 8º): é crime, com reclusão de **2 a 5 anos**, recusar matrícula ou cobrar mais do aluno, impedir inscrição em concurso, negar emprego ou dificultar internação **em razão da deficiência**. Contra menor de 18 anos, a pena é agravada em 1/3.
+? Um diretor recusa a matrícula de uma criança e diz: “aqui não aceitamos autistas”. Qual norma resolve?
+! A Lei 7.853/1989, art. 8º, I (reclusão de 2 a 5 anos e multa), com agravamento por ser vítima menor de 18 anos. Para efeitos legais, a pessoa com transtorno do espectro autista é considerada pessoa com deficiência (Lei 12.764/2012).
+## Cadastro, auxílio e atendimento (arts. 92 a 95)
+- **Cadastro-Inclusão**: registro público eletrônico. Os dados só podem servir a **políticas públicas** e a **estudos e pesquisas**.
+- **Auxílio-inclusão**: apoio à pessoa com deficiência moderada ou grave que recebe ou recebeu nos últimos 5 anos o benefício assistencial **e passa a trabalhar**, conforme a lei.
+- É **vedado exigir comparecimento** ao órgão público quando o deslocamento impuser **ônus desproporcional e indevido**. Se o interesse é do **poder público**, o agente vai à residência. Se o interesse é da **pessoa**, ela pede atendimento domiciliar ou se faz representar por procurador (art. 95).
+## Resumo
+- Desenho universal é regra; adaptação razoável é subsidiária.
+- Não há seção eleitoral exclusiva; o auxiliar do voto é escolhido pela pessoa.
+- Curatela: excepcional, breve e só patrimonial e negocial.
+- Discriminação: 1 a 3 anos; por meio de comunicação: 2 a 5.
+- Abandono: 2 a 5; lesão grave: 3 a 7; morte: 8 a 14.
+- Fale com a pessoa, não apenas com o acompanhante.
+== BLOCO mat | Geometria II: áreas de figuras planas
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Área e unidade quadrada; Quadrado e retângulo; Triângulo; Paralelogramo, losango e trapézio; Círculo; Figuras compostas; Efeito da escala
+youtube: áreas de figuras planas concurso; área de trapézio e losango exercícios; área de figura composta passo a passo
+---
+**Perímetro** mede o contorno e usa unidades de comprimento (m). **Área** mede a superfície e usa unidades **quadradas** (m²). Um piso de 1 m² é um quadrado de 1 m por 1 m. Calcular área é contar quantos quadrados desses cobrem a figura.
+## As fórmulas e de onde vêm
+| Figura | Área | Ideia |
+| Retângulo | base × altura | Linhas × colunas de quadrados |
+| Quadrado | lado² | Retângulo de lados iguais |
+| Paralelogramo | base × altura | Recorte um lado e encaixe no outro: vira retângulo |
+| Triângulo | base × altura ÷ 2 | Metade de um paralelogramo |
+| Losango | D × d ÷ 2 | Metade do retângulo que o envolve |
+| Trapézio | (B + b) × h ÷ 2 | Média das bases vezes a altura |
+| Círculo | π × r² | r é o **raio** |
+A **altura** é sempre **perpendicular** à base (forma 90°). O lado inclinado do paralelogramo ou do trapézio **não** é a altura.
+> [passo] Triângulo com base 12 m e altura 7 m: 12 × 7 = 84; 84 ÷ 2 = **42 m²**.
+> [passo] Trapézio com bases 10 m e 6 m e altura 5 m: 10 + 6 = 16; 16 × 5 = 80; 80 ÷ 2 = **40 m²**.
+> [passo] Círculo com **diâmetro** 8 m e π = 3,14: raio = 4; 4² = 16; 3,14 × 16 = **50,24 m²**.
+> [pegadinha] No círculo, r² é **raio vezes raio**, não raio vezes 2. O que usa 2 × π × r é o comprimento da circunferência.
+? Um terreno em paralelogramo tem base 20 m, lado inclinado 13 m e altura 12 m. Qual é a área?
+! 20 × 12 = **240 m²**. O lado de 13 m serviria para o perímetro (66 m), não para a área.
+## Achar uma medida a partir da área
+Inverta a conta:
+- Retângulo de 96 m² com base 12 m: altura = 96 ÷ 12 = **8 m**.
+- Quadrado de 144 m²: lado = √144 = **12 m**; perímetro = 48 m.
+- Triângulo de 30 m² com base 10 m: dobre a área (60) e divida por 10: altura **6 m**.
+## Figuras compostas
+Há dois caminhos: **somar** pedaços ou **retirar** o que falta.
+> [exemplo] Uma sala em “L” cabe num retângulo de 10 m por 8 m, do qual falta um canto de 4 m por 3 m. Área: 80 − 12 = **68 m²**. Conferindo por soma: 10 × 5 = 50 e 6 × 3 = 18; total 68. Os dois caminhos concordam.
+**Calçada em volta**: um jardim de 12 m por 8 m recebe calçada externa de 1 m de largura. O retângulo maior mede **14 por 10**, porque a largura entra dos **dois lados**. Calçada: 140 − 96 = **44 m²**.
+? Se a calçada do exemplo tivesse 2 m de largura, quais seriam as medidas externas?
+! 12 + 2 + 2 = **16 m** e 8 + 2 + 2 = **12 m**.
+## Piso, tinta e custo
+Roteiro:
+1. calcule a área;
+2. desconte portas, janelas ou canteiros;
+3. acrescente a perda, se o enunciado pedir;
+4. divida pelo rendimento ou multiplique pelo preço;
+5. **arredonde para cima** se só se vende unidade inteira.
+> [passo] Sala de 6 m por 5 m, com perda de 10% e caixas que cobrem 2 m². Área: 30. Com perda: 30 × 1,10 = 33 m². Caixas: 33 ÷ 2 = 16,5. Compram-se **17** caixas.
+**Ladrilhos**: transforme tudo na mesma unidade. Ladrilho de 50 cm por 50 cm = 0,5 × 0,5 = **0,25 m²**. Cada metro quadrado leva **4** ladrilhos.
+## Quando as medidas mudam
+Se todos os comprimentos são multiplicados por **k**, o perímetro é multiplicado por **k** e a área por **k²**.
+| Lados | Perímetro | Área |
+| dobram | × 2 | × 4 |
+| triplicam | × 3 | × 9 |
+| caem à metade | ÷ 2 | ÷ 4 |
+Se só **uma** dimensão dobra, a área apenas **dobra**.
+Aumento de 10% nos dois lados: 1,10 × 1,10 = 1,21. A área cresce **21%**, e não 20%.
+? O lado de um quadrado cresce 50%. Em quanto cresce a área?
+! 1,5 × 1,5 = 2,25. Cresce **125%**.
+### Área e perímetro não andam juntos
+Dois terrenos podem ter o mesmo perímetro e áreas diferentes: 9 × 1 (perímetro 20, área 9) e 5 × 5 (perímetro 20, área 25). Com perímetro fixo, o **quadrado** é o retângulo de maior área.
+## Resumo
+- Altura é perpendicular à base; lado inclinado não serve.
+- Triângulo, losango e trapézio terminam com divisão por 2.
+- Círculo: π × r²; confira se foi dado raio ou diâmetro.
+- Faixa externa: some a largura duas vezes em cada dimensão.
+- Comprimento × k implica área × k².
+== QUESTOES
+Q esp | Acessibilidade | M | Lei 13.146/2015, art. 55, §§ 1º e 2º
+Ao planejar novo serviço aberto ao público, a Administração deve considerar que
++ o desenho universal é a regra geral, e a adaptação razoável é subsidiária. :: É a ordem estabelecida pelos §§ 1º e 2º.
+- a adaptação razoável é a regra, e o desenho universal é uma meta futura. :: A lei traz a ordem contrária.
+- as duas soluções são equivalentes, à livre escolha do projetista. :: A adaptação exige impossibilidade comprovada do desenho universal.
+- o desenho universal só se aplica a obras custeadas pela União. :: A regra é geral e não se limita à União.
+= Desde a concepção, as políticas públicas também devem adotar o desenho universal.
+Q esp | Acessibilidade | M | Lei 13.146/2015, art. 60, § 1º
+A renovação do alvará de funcionamento de uma casa de eventos
++ depende da observação e certificação das regras de acessibilidade. :: A regra vale para concessão e renovação.
+- dispensa a análise de acessibilidade, exigida só na primeira concessão. :: A lei inclui expressamente a renovação.
+- depende apenas da acessibilidade dos banheiros e do estacionamento. :: A lei não limita a exigência a esses pontos.
+- dispensa a análise, quando não houver frequentador com deficiência. :: A acessibilidade independe da presença prévia dessas pessoas.
+= A exigência vale para o alvará de qualquer atividade.
+Q esp | Comunicação e voto | A | Lei 13.146/2015, art. 76, § 1º, I e IV
+Sobre o exercício do voto pela pessoa com deficiência, é correto afirmar que
++ ela pode pedir auxílio de pessoa de sua escolha, sempre que necessário. :: Art. 76, § 1º, IV.
+- ela deve votar em seção exclusiva, com equipamento próprio. :: É vedada a instalação de seções exclusivas.
+- o auxiliar deve ser indicado pelo presidente da mesa receptora. :: A escolha é da própria pessoa.
+- o voto depende da concordância do curador, se houver curatela. :: A curatela não alcança o voto.
+= Inclusão significa seção comum acessível, e não seção separada.
+Q esp | Comunicação e voto | M | Lei 13.146/2015, arts. 67 e 73-A
+Uma prefeitura quer que o vídeo de sua campanha preventiva seja compreendido por pessoas cegas. O recurso indicado, entre os abaixo, é
++ audiodescrição. :: Narra informações visuais relevantes.
+- legenda oculta. :: Apresenta texto na tela e serve sobretudo a pessoas surdas.
+- janela com intérprete de Libras. :: Depende da visão e atende usuários de Libras.
+- aumento do contraste do vídeo. :: Pode ajudar quem tem baixa visão, não quem é cego.
+= O ideal é combinar recursos, pois cada um remove uma barreira diferente.
+Q esp | Justiça e capacidade | A | Lei 13.146/2015, art. 85
+Um rapaz sob curatela quer casar-se. O curador se opõe, embora nenhum negócio patrimonial esteja em discussão. De acordo com o Estatuto,
++ a curatela não alcança o direito ao matrimônio. :: Art. 85, § 1º.
+- o casamento depende de autorização escrita do curador. :: O matrimônio está fora do alcance da curatela.
+- o casamento é possível depois de encerrada a curatela. :: A lei não impõe essa condição.
+- a curatela alcança todos os atos da vida civil. :: Limita-se a atos patrimoniais e negociais.
+= Corpo, sexualidade, privacidade, educação, saúde, trabalho e voto também ficam fora.
+Q esp | Justiça e capacidade | M | Lei 13.146/2015, art. 84
+A respeito dos instrumentos de apoio à capacidade legal, assinale a alternativa correta.
++ A decisão apoiada é facultativa, e a curatela é extraordinária. :: Art. 84, §§ 2º e 3º.
+- A decisão apoiada é obrigatória antes de qualquer contrato. :: É faculdade da pessoa.
+- A curatela é automática nos casos de deficiência intelectual. :: Só se aplica quando necessário, conforme a lei.
+- A curatela deve durar, no mínimo, um ano, renovável. :: Deve durar o menor tempo possível.
+= Curadores prestam contas ao juiz anualmente.
+Q esp | Justiça e capacidade | A | Lei 13.146/2015, art. 79; atuação profissional
+Uma mulher surda procura a Guarda para relatar agressão do marido, que se oferece como intérprete. A conduta mais adequada é
++ ouvi-la em separado, com intérprete ou recurso de comunicação independente. :: Garante acesso e evita que o agressor controle o relato.
+- aceitar o marido como intérprete, por conhecer a comunicação dela. :: Ele é o suspeito e pode distorcer ou intimidar.
+- registrar somente os sinais visíveis e encerrar o atendimento. :: Priva a vítima do direito de se expressar.
+- adiar todo o atendimento até haver ordem judicial. :: Não existe essa exigência, e o adiamento a expõe a risco.
+= Escrita simples, videochamada com intérprete e pranchas podem ser soluções imediatas.
+Q esp | Crimes | M | Lei 13.146/2015, art. 88
+Em rede social aberta, alguém publica texto incitando a exclusão de pessoas com deficiência do comércio local. Conforme a Lei 13.146/2015, a pena é de
++ reclusão de 2 a 5 anos e multa. :: Forma cometida por meio de comunicação ou publicação.
+- reclusão de 1 a 3 anos e multa. :: É a forma simples do caput.
+- detenção de 6 meses a 2 anos e multa. :: Corresponde à retenção de cartão, do art. 91.
+- detenção de 3 meses a 1 ano, sem multa. :: Essa pena não existe no Estatuto.
+= O juiz pode ainda determinar a interdição da mensagem na internet.
+Q esp | Crimes | A | Lei 13.146/2015, art. 90 (Lei 15.163/2025)
+O filho legalmente responsável abandonou a mãe com deficiência em um hospital, sem que resultasse lesão ou morte. A pena vigente é de
++ reclusão de 2 a 5 anos e multa. :: Redação dada pela Lei 15.163/2025.
+- reclusão de 6 meses a 3 anos e multa. :: É a pena antiga, já alterada.
+- reclusão de 3 a 7 anos e multa. :: Exige lesão corporal grave.
+- reclusão de 8 a 14 anos e multa. :: Exige resultado morte.
+= Se a vítima também for idosa, observe a norma específica conforme o caso narrado.
+Q esp | Crimes | A | Lei 13.146/2015, art. 89
+O curador desviou para si parte do benefício da pessoa com deficiência que deveria proteger. O enquadramento é
++ apropriação ou desvio de rendimento, com aumento de 1/3. :: Art. 89, parágrafo único, I.
+- apropriação ou desvio de rendimento, sem aumento de pena. :: Curador está entre os casos de aumento.
+- retenção de cartão, com detenção de 6 meses a 2 anos. :: O fato narrado é desvio do próprio rendimento.
+- fato apenas civil, resolvido na prestação de contas. :: A conduta também é crime.
+= A pena de base vai de 1 a 4 anos de reclusão, além da multa.
+Q esp | Crimes | M | Lei 7.853/1989, art. 8º, II
+Órgão público indefere a inscrição de candidato em concurso apenas porque ele é cadeirante. O fato
++ constitui crime punido com reclusão de 2 a 5 anos e multa. :: Obstar inscrição em razão da deficiência é tipo da Lei 7.853.
+- constitui mera irregularidade, corrigida pela republicação do edital. :: Há crime previsto em lei.
+- é lícito em qualquer cargo que exija esforço físico. :: A exclusão prévia e genérica pela deficiência é discriminatória.
+- só é crime se o candidato já tiver sido aprovado. :: Impedir a inscrição já caracteriza o tipo.
+= A redação atual do art. 8º veio da Lei 13.146/2015.
+Q esp | Justiça e capacidade | A | Lei 13.146/2015, art. 95
+A Prefeitura precisa ouvir pessoa com deficiência cujo deslocamento lhe causa ônus desproporcional. Como o interesse é da Administração,
++ o agente deve fazer o contato necessário na residência dela. :: É o que determina o art. 95, I.
+- ela deve pagar transporte especial e comparecer à sede. :: É vedado exigir esse comparecimento.
+- ela deve constituir procurador, sob pena de arquivamento. :: Procurador é opção quando o interesse é da pessoa.
+- o ato deve ser dispensado, com presunção contra ela. :: A lei prevê atendimento na residência, não prejuízo.
+= Quando o interesse é da pessoa, ela pode pedir atendimento domiciliar ou usar procurador.
+Q mat | Áreas básicas | M |
+Um canteiro triangular tem base de 14 m e altura correspondente de 9 m. Sua área é
++ 63 m². :: 14 × 9 = 126; 126 ÷ 2 = 63.
+- 126 m². :: Faltou dividir por 2.
+- 23 m². :: Somou base e altura.
+- 46 m². :: Calculou o perímetro de um retângulo 14 × 9.
+= O triângulo ocupa metade do paralelogramo de mesma base e altura.
+Q mat | Áreas básicas | M |
+Um pátio em forma de trapézio tem bases de 18 m e 12 m e altura de 8 m. Sua área é
++ 120 m². :: (18 + 12) × 8 ÷ 2 = 120.
+- 240 m². :: Faltou dividir por 2.
+- 144 m². :: Usou apenas a base maior: 18 × 8.
+- 96 m². :: Usou apenas a base menor: 12 × 8.
+= A média das bases é 15, e 15 × 8 = 120. O resultado se confirma.
+Q mat | Áreas básicas | A |
+Uma praça circular tem 20 m de diâmetro. Considerando π = 3,14, sua área é
++ 314 m². :: Raio 10; 3,14 × 100 = 314.
+- 1.256 m². :: Usou o diâmetro no lugar do raio.
+- 62,8 m². :: Calculou o comprimento da circunferência.
+- 31,4 m². :: Não elevou o raio ao quadrado.
+= Primeiro divida o diâmetro por 2; depois eleve o raio ao quadrado.
+Q mat | Figuras compostas | A |
+Um jardim retangular de 15 m por 10 m será contornado, por fora, por uma calçada de 2 m de largura. A área da calçada é
++ 116 m². :: 19 × 14 = 266; 266 − 150 = 116.
+- 54 m². :: Somou 2 m só uma vez em cada dimensão: 17 × 12 − 150.
+- 100 m². :: Multiplicou o perímetro por 2 e esqueceu os quatro cantos.
+- 266 m². :: É a área total, incluindo o jardim.
+= Pelo contorno: 50 × 2 = 100, mais quatro cantos de 4 m² cada: 116.
+Q mat | Figuras compostas | M |
+Uma parede de 8 m por 3 m tem uma porta de 2 m² e uma janela de 1,5 m². A área a pintar, em um só lado, é
++ 20,5 m². :: 24 − 3,5 = 20,5.
+- 24 m². :: Não descontou a porta e a janela.
+- 27,5 m². :: Somou as aberturas em vez de descontar.
+- 22 m². :: Descontou apenas a porta.
+= A área total é 8 × 3 = 24; retiram-se 3,5 metros quadrados de aberturas.
+Q mat | Custo e material | A |
+Um piso de 7 m por 6 m será coberto com ladrilhos quadrados de 50 cm de lado. Sem perdas, quantos ladrilhos serão usados?
++ 168 :: 42 m² ÷ 0,25 m² = 168.
+- 84 :: Dividiu 42 por 0,5, sem elevar a medida ao quadrado.
+- 42 :: Considerou que cada ladrilho cobre 1 m².
+- 1.680 :: Usou 0,025 m² como área do ladrilho.
+= Conferindo por fileiras: 14 ladrilhos por 12 ladrilhos resultam em 168.
+Q mat | Escala das áreas | A |
+Os dois lados de um retângulo foram aumentados em 20%. A área aumentou
++ 44%. :: 1,2 × 1,2 = 1,44.
+- 40%. :: Somou os percentuais, sem considerar o efeito composto.
+- 20%. :: Considerou a mudança em um só lado.
+- 400%. :: Confundiu percentuais com multiplicação direta de 20 por 20.
+= Teste com 10 por 10: a área passa de 100 para 12 × 12 = 144.
+Q mat | Escala das áreas | M |
+Um terreno quadrado tem área de 225 m². O dono quer cercar todo o contorno com uma volta de tela. Ele precisará de
++ 60 m. :: Lado 15 m; perímetro 4 × 15.
+- 15 m. :: É a medida de apenas um lado.
+- 225 m. :: Repetiu o número da área.
+- 56,25 m. :: Dividiu a área por 4.
+= Da área ao lado, usa-se raiz quadrada; do lado ao contorno, multiplica-se por 4.
+== CARDS
+esp | Regra geral para projetos acessíveis? => Desenho universal. Adaptação razoável só se ele não puder ser empreendido.
+esp | Pode haver seção eleitoral exclusiva para PcD? => Não. É vedada.
+esp | Quem escolhe o auxiliar do voto? => A própria pessoa com deficiência.
+esp | Três recursos de acessibilidade na TV? => Legenda oculta, janela de Libras e audiodescrição.
+esp | O que a curatela alcança? => Somente direitos patrimoniais e negociais.
+esp | A curatela impede votar ou casar? => Não.
+esp | Decisão apoiada é obrigatória? => Não. É faculdade da pessoa.
+esp | Pena da discriminação contra PcD (art. 88)? => 1 a 3 anos; por meio de comunicação, 2 a 5 anos; sempre com multa.
+esp | Pena do abandono de PcD (art. 90)? => 2 a 5 anos; lesão grave, 3 a 7; morte, 8 a 14; sempre com multa.
+esp | Finalidade da retenção de cartão de PcD (art. 91)? => Obter vantagem indevida para si ou para outra pessoa.
+esp | Recusar matrícula por deficiência é crime? => Sim. Lei 7.853/1989, art. 8º: 2 a 5 anos e multa.
+esp | Interesse do poder público e deslocamento muito oneroso: o que fazer? => O agente vai à residência da pessoa.
+mat | Área do trapézio? => (Base maior + base menor) × altura ÷ 2.
+mat | Área do losango? => Diagonal maior × diagonal menor ÷ 2.
+mat | Área do círculo? => π × raio².
+mat | Lados dobram: e a área? => Fica 4 vezes maior.
+mat | Calçada externa de 1 m em volta de 12 × 8: medidas externas? => 14 × 10.
+mat | Aumento de 10% nos dois lados: área cresce quanto? => 21%.

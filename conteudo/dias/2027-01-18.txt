@@ -1,0 +1,324 @@
+== BLOCO esp | Estatuto da Pessoa com Deficiência I: conceitos e direitos (arts. 1º a 52)
+fonte: lei13146 | Lei 13.146/2015, arts. 1º a 52
+pontos: Conceito biopsicossocial; Barreiras; Desenho universal e adaptação razoável; Capacidade civil; Atendimento prioritário; Consentimento em saúde; Educação; Trabalho; Transporte e vagas
+youtube: lei 13.146 estatuto da pessoa com deficiência aula; barreiras atitudinais arquitetônicas urbanísticas questões; capacidade civil pessoa com deficiência
+---
+A Lei 13.146/2015, chamada de **Lei Brasileira de Inclusão (LBI)**, parte de uma mudança de olhar. O problema não está só no corpo da pessoa: está no **encontro** entre um impedimento e as **barreiras** que a sociedade mantém. Quem usa cadeira de rodas entra sozinho num prédio com rampa e fica de fora de um prédio com escada. A pessoa é a mesma; o que mudou foi a barreira.
+## Quem é pessoa com deficiência (art. 2º)
+O conceito tem **três partes**, e a banca costuma retirar uma delas:
+1. impedimento de **longo prazo**;
+2. de natureza **física, mental, intelectual ou sensorial**;
+3. que, **em interação com uma ou mais barreiras**, pode obstruir a participação plena e efetiva na sociedade, em igualdade de condições.
+A avaliação, **quando necessária**, é **biopsicossocial**, feita por equipe **multiprofissional e interdisciplinar**, e considera:
+- impedimentos nas funções e estruturas do corpo;
+- fatores socioambientais, psicológicos e pessoais;
+- limitação no desempenho de atividades;
+- restrição de participação.
+> [pegadinha] “Pessoa com deficiência é a que tem doença incapacitante comprovada por laudo exclusivamente médico.” Errado: a avaliação é biopsicossocial, e deficiência não é sinônimo de doença nem de incapacidade.
+**Mobilidade reduzida** é outro conceito (art. 3º, IX): dificuldade de movimentação, **permanente ou temporária**, por qualquer motivo. Inclui pessoa idosa, gestante, lactante, pessoa com criança de colo e pessoa obesa. Uma perna quebrada gera mobilidade reduzida temporária, mas não deficiência.
+### Cordão de girassóis (art. 2º-A)
+O cordão de fita com **desenhos de girassóis** é o símbolo nacional de identificação de **deficiências ocultas**, que não se percebem à primeira vista. Três regras:
+- o uso é **opcional**;
+- a **ausência** do cordão não prejudica direitos;
+- o cordão **não dispensa** documento comprobatório, se for solicitado pelo atendente ou pela autoridade competente.
+> [caso] Numa fila, um jovem com cordão de girassóis pede prioridade, e outras pessoas protestam porque “ele não tem nada”. O guarda explica que há deficiências não visíveis, acalma os ânimos e, se houver necessidade, pede o documento **com discrição**, sem perguntar o diagnóstico em voz alta.
+## O vocabulário da lei (art. 3º)
+| Termo | Ideia central | Exemplo |
+| Acessibilidade | Uso com segurança e autonomia | Rampa, elevador, site legível por leitor de tela |
+| Desenho universal | Concebido para **todos**, sem adaptação | Porta larga e automática desde o projeto |
+| Tecnologia assistiva | Recurso que promove funcionalidade e autonomia | Prótese, leitor de tela, bengala |
+| Adaptação razoável | Ajuste para o caso, **sem ônus desproporcional e indevido** | Trocar a sala de atendimento para o térreo |
+| Residência inclusiva | Acolhimento do **Suas**, para dependência sem autossustento e com vínculos frágeis ou rompidos | Casa com apoio psicossocial |
+| Atendente pessoal | Presta cuidados básicos, com ou sem remuneração | Familiar ou cuidador |
+| Acompanhante | Quem acompanha; pode ou não ser o atendente pessoal | Amigo que acompanha à consulta |
+> [compare] **Desenho universal** é a regra geral e vem **antes**, no projeto. **Adaptação razoável** vem **depois**, quando o desenho universal comprovadamente não pode ser empreendido (art. 55, § 2º).
+### Seis tipos de barreira
+| Barreira | Onde está | Exemplo |
+| Urbanística | Vias e espaços públicos e privados de uso coletivo | Calçada sem rebaixamento |
+| Arquitetônica | **Edifícios** públicos e privados | Prédio só com escada |
+| Nos transportes | Sistemas e meios de transporte | Ônibus sem elevador |
+| Nas comunicações e na informação | Expressão e recebimento de mensagens | Aviso apenas sonoro |
+| Atitudinal | **Comportamento** das pessoas | Falar só com o acompanhante |
+| Tecnológica | Acesso às tecnologias | Terminal sem recurso de voz |
+? Uma repartição tem rampa e elevador, mas o servidor se dirige apenas ao intérprete e ignora o cidadão surdo. Há barreira?
+! Sim, **atitudinal**. O prédio é acessível, mas o comportamento prejudica a participação em igualdade.
+## Igualdade e não discriminação (arts. 4º a 8º)
+Discriminação é toda **distinção, restrição ou exclusão**, por **ação ou omissão**, com o **propósito ou o efeito** de prejudicar direitos. Inclui a **recusa de adaptações razoáveis** e de fornecimento de tecnologias assistivas. Logo, não é preciso ter intenção de humilhar: o **efeito** basta.
+- A pessoa **não é obrigada** a usufruir de benefício decorrente de ação afirmativa (art. 4º, § 2º).
+- São **especialmente vulneráveis** a criança, o adolescente, a mulher e a pessoa idosa, com deficiência (art. 5º, parágrafo único).
+- É dever de **todos** comunicar ameaça ou violação de direitos (art. 7º). Juízes e tribunais remetem peças ao **Ministério Público**.
+### Capacidade civil (art. 6º)
+> [lei] “A deficiência **não afeta** a plena capacidade civil da pessoa”, inclusive para casar, constituir união estável, exercer direitos sexuais e reprodutivos, decidir o número de filhos, conservar a fertilidade, conviver em família e exercer guarda, tutela, curatela e adoção.
+É **vedada a esterilização compulsória**. A existência de curatela, estudada amanhã, só alcança atos patrimoniais e negociais.
+> [caso] Um casal com deficiência intelectual quer registrar a união, e um parente pede que o guarda “impeça a loucura”. Não há o que impedir: casar-se é direito, e a deficiência não retira a capacidade.
+## Atendimento prioritário (art. 9º)
+A prioridade alcança proteção e socorro, instituições e serviços ao público, recursos humanos e tecnológicos, transporte, informação, **restituição do imposto de renda** e **tramitação processual**.
+| Benefício | Estende-se ao acompanhante ou atendente pessoal? |
+| Proteção, socorro, filas, transporte, informação | **Sim** |
+| Restituição do imposto de renda | **Não** |
+| Tramitação processual e procedimentos | **Não** |
+Nos **serviços de emergência**, públicos ou privados, a prioridade se condiciona aos **protocolos de atendimento médico**. Quem corre risco imediato de morte é atendido antes.
+## Vida e saúde (arts. 10 a 26)
+- Em **risco, emergência ou calamidade**, a pessoa com deficiência é considerada **vulnerável**, e o poder público deve protegê-la (art. 10, parágrafo único). Isso interessa diretamente à atuação com a Defesa Civil.
+- Ninguém pode ser obrigado a intervenção clínica, cirurgia, tratamento ou **institucionalização forçada** (art. 11).
+- O consentimento **prévio, livre e esclarecido** é indispensável (art. 12). A exceção é **risco de morte e emergência em saúde**, resguardado o superior interesse (art. 13).
+- Na curatela, a pessoa **participa** da decisão no maior grau possível.
+- Direito a **acompanhante** ou atendente pessoal em tempo integral, na internação ou observação. A impossibilidade é justificada **por escrito** (art. 22).
+- Plano de saúde **não pode** cobrar valor diferenciado (art. 23).
+- Violência, **suspeita ou confirmada**: serviços de saúde notificam **autoridade policial**, **Ministério Público** e **Conselhos dos Direitos da Pessoa com Deficiência** (art. 26).
+> [atualizacao] A Lei 15.249/2025 incluiu a pessoa com **necessidades complexas de comunicação**, que tem dificuldade significativa de compreender ou se expressar pelas formas convencionais. Os serviços de saúde e as escolas devem usar **comunicação aumentativa e alternativa**, como pranchas com figuras. A Lei 15.280/2025 reforçou o atendimento psicológico em caso de crime contra a dignidade sexual.
+? Um paciente com deficiência, consciente e fora de risco, recusa uma cirurgia. O hospital pode operá-lo porque a família autorizou?
+! Não. O consentimento é da **própria pessoa**. Sem consentimento, só em risco de morte **e** emergência em saúde, com as salvaguardas legais.
+## Educação e moradia (arts. 27 a 33)
+O sistema educacional é **inclusivo em todos os níveis**. A escola particular também se submete às regras e **não pode cobrar valor adicional** na mensalidade, na anuidade ou na matrícula. A educação bilíngue tem **Libras como primeira língua** e o português **escrito** como segunda.
+Intérprete de Libras:
+- na **educação básica**: no mínimo **ensino médio completo** e certificado de proficiência;
+- em salas de **graduação e pós-graduação**: **nível superior**, com habilitação, prioritariamente, em Tradução e Interpretação em Libras.
+Na moradia, os programas públicos ou subsidiados reservam **no mínimo 3%** das unidades. A prioridade é reconhecida **uma única vez**.
+## Trabalho, assistência e cultura (arts. 34 a 45)
+- Trabalho de **livre escolha**, em ambiente acessível e inclusivo, com igual remuneração por trabalho de igual valor.
+- É vedado exigir **aptidão plena** e restringir em recrutamento, exames, permanência ou promoção.
+- Quem não pode se sustentar, nem ser sustentado pela família, tem direito a **um salário mínimo** mensal, nos termos da Lei 8.742/1993.
+- Ingresso em espetáculo **não pode custar mais** para a pessoa com deficiência.
+- Hotéis **já existentes**: ao menos **10%** dos dormitórios acessíveis, garantida **1** unidade.
+## Transporte e vagas (arts. 46 a 52)
+| Regra | Número |
+| Vagas em estacionamento | **2%**, no mínimo **1** |
+| Frota de táxi | **10%** de veículos acessíveis |
+| Locadoras | **1** adaptado a cada **20** veículos |
+| Unidades habitacionais | **3%** |
+| Dormitórios em hotéis existentes | **10%**, no mínimo **1** |
+A vaga serve ao veículo que **transporta** pessoa com deficiência **com comprometimento de mobilidade**. A **credencial** fica em local de ampla visibilidade, é **vinculada à pessoa**, e não ao carro, e vale em **todo o território nacional**. O uso indevido é infração de trânsito (CTB, art. 181, XX).
+> [pegadinha] Vagas: **2%** para pessoa com deficiência e **5%** para pessoa idosa. Moradia: **3%** nos dois Estatutos.
+? Um carro com credencial válida emitida em outro estado ocupa a vaga reservada, mas a pessoa beneficiária não está sendo transportada. A credencial resolve?
+! A credencial de outro estado vale no Brasil inteiro. Porém ela é vinculada à **pessoa**: usar a vaga sem transportar o beneficiário é uso indevido.
+## Resumo
+- Deficiência = impedimento de longo prazo + interação com barreiras.
+- Avaliação, quando necessária, é biopsicossocial.
+- Deficiência não retira a capacidade civil.
+- Prioridade se estende ao acompanhante, exceto imposto de renda e processos.
+- Consentimento é da pessoa; exceção: risco de morte e emergência.
+- 2% das vagas, 3% das moradias, 10% dos táxis, 1 a cada 20 nas locadoras.
+== BLOCO port | Sintaxe da oração e concordância verbal e nominal
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Sujeito e predicado; Complementos; Adjunto e complemento nominal; Aposto e vocativo; Concordância verbal; Concordância nominal
+youtube: sujeito e predicado exercícios concurso; adjunto adnominal e complemento nominal diferença; concordância verbal casos especiais
+---
+Sintaxe é a **função** que cada termo exerce na oração. O caminho seguro é sempre o mesmo: ache o **verbo**, pergunte pelo **sujeito**, depois veja o que **completa** o verbo.
+## Sujeito
+Pergunte “quem?” ou “o quê?” **antes** do verbo. Em “*Chegaram ao posto dois idosos*”, quem chegou? *Dois idosos*. O sujeito está depois do verbo, e por isso o verbo vai ao plural.
+| Tipo | Exemplo | Observação |
+| Simples | *A **equipe** saiu.* | Um núcleo |
+| Composto | *O **guarda** e o **motorista** saíram.* | Dois ou mais núcleos |
+| Oculto | *Saímos cedo.* | Identificado pela terminação (nós) |
+| Indeterminado | *Furtaram a placa.* / *Precisa-se de apoio.* | Não se sabe ou não se quer dizer quem |
+| Oração sem sujeito | *Havia testemunhas.* / *Choveu.* | Verbo impessoal |
+> [pegadinha] “*Alguém furtou a placa*” tem sujeito **simples**: *alguém*. O sentido é vago, mas o termo está escrito. Indeterminado é quando não há termo identificável.
+## Predicado e complementos
+- **Verbal**: o núcleo é um verbo de ação. *O guarda registrou o fato.*
+- **Nominal**: verbo de ligação + predicativo. *A rua estava deserta.*
+- **Verbo-nominal**: ação + estado. *O menino voltou assustado.*
+**Objeto direto** completa o verbo sem preposição obrigatória (*registrou **o fato***). **Objeto indireto** exige preposição (*precisa **de ajuda***). Os pronomes ajudam: **o, a, os, as** fazem objeto direto; **lhe, lhes**, em regra, objeto indireto.
+O mesmo verbo muda conforme a frase: *a criança **está** no pátio* indica localização; *a criança **está** calma* é ligação.
+### Adjunto adnominal ou complemento nominal?
+Só há dúvida quando a expressão com preposição segue um substantivo **abstrato**. Pergunte: ela **pratica** ou **recebe** a ação?
+- *A defesa **do advogado** convenceu.* O advogado defende: **agente** → adjunto adnominal.
+- *A defesa **do patrimônio** é dever.* O patrimônio é defendido: **paciente** → complemento nominal.
+Se o termo completa **adjetivo** ou **advérbio**, é sempre complemento nominal: *favorável **à medida***, *perto **da escola***.
+### Aposto e vocativo
+- **Aposto** explica um termo: *Mucambo, **município cearense**, realizará o concurso.*
+- **Vocativo** chama o interlocutor: ***Senhores**, mantenham distância.* Não faz parte do sujeito nem do predicado, e vem isolado por vírgula.
+? Em “A chegada dos reforços acalmou a comunidade”, “dos reforços” é adjunto ou complemento?
+! **Adjunto adnominal**. Os reforços chegam: praticam a ação expressa pelo substantivo “chegada”.
+## Concordância verbal
+Regra geral: o verbo concorda com o **núcleo** do sujeito. O que fica no meio não interfere: *A **lista** dos equipamentos danificados **foi** enviada.*
+| Caso | Como fica |
+| Composto antes do verbo | Plural: *O chefe e o guarda **saíram*** |
+| Composto depois do verbo | Plural ou concordância com o mais próximo: ***Saíram** (ou **saiu**) o chefe e o guarda* |
+| “A maioria de” + plural | Singular ou plural: *a maioria dos jovens **votou/votaram*** |
+| “Mais de um” | Singular: *mais de um guarda **faltou*** |
+| “Quem” | 3ª pessoa: *fui eu quem **fez***; admite-se também a concordância com o antecedente |
+| “Que” | Concorda com o antecedente: *fui eu que **fiz*** |
+| Porcentagem + termo | Aceita o número ou o termo: *20% da turma **faltaram/faltou*** |
+| “Um dos que” | Plural é a forma mais recomendada: *foi um dos que **ajudaram*** |
+| Nomes no plural com artigo | Plural: *os Estados Unidos **enviaram*** |
+### Haver, fazer, existir e o “se”
+- *Haver* (existir) e *fazer* (tempo): **singular**, e transmitem isso ao auxiliar: ***deve haver** vagas*; ***vai fazer** dois anos*.
+- *Existir, ocorrer, faltar, bastar* têm sujeito: ***devem existir** vagas*; ***faltam** dois coletes*.
+- *Alugam-se casas*: casas são alugadas, plural. *Trata-se de boatos*: há preposição, singular.
+> [pegadinha] “*Tratam-se de casos graves*” está errado. “Tratar-se de” fica sempre no singular.
+## Concordância nominal
+- **Anexo, incluso, mesmo, próprio, obrigado, quite** concordam: *seguem **anexas** as fotos*; *ela **mesma** assinou*; *elas disseram “**obrigadas**”*; *estamos **quites***. “**Em anexo**” é invariável.
+- **É proibido, é necessário, é bom**: sem artigo, invariável (*é **proibido** entrada*); com artigo, concorda (*é **proibida a** entrada*).
+- **Meio**: metade varia (*meio-dia e **meia***; *meia garrafa*); advérbio não (*ela estava **meio** cansada*).
+- **Alerta** e **menos** são invariáveis: *guardas **alerta***; ***menos** pessoas*. “Menas” não existe.
+- Adjetivo depois de dois substantivos: *colete e capa **novos*** ou *colete e capa **nova***. O masculino plural deixa claro que se refere aos dois.
+> [exemplo] Corrija: “*Segue anexo as declarações, e faltou duas assinaturas.*” Quem segue? As declarações. O que faltou? Duas assinaturas. Resultado: “*Seguem anexas as declarações, e **faltaram** duas assinaturas.*”
+? “Deve haver” ou “devem haver” problemas? E com “existir”?
+! ***Deve haver** problemas*, porque haver é impessoal. ***Devem existir** problemas*, porque “problemas” é sujeito de existir.
+## Resumo
+- Ache o verbo, depois o sujeito, mesmo que ele venha depois.
+- Agente → adjunto adnominal; paciente → complemento nominal.
+- Haver (existir) e fazer (tempo) ficam no singular.
+- Com sujeito paciente, “vendem-se”; com preposição, “precisa-se”.
+- “É proibido entrada” ou “é proibida a entrada”.
+== QUESTOES
+Q esp | Conceitos fundamentais | M | Lei 13.146/2015, art. 2º
+Segundo a Lei 13.146/2015, a caracterização da pessoa com deficiência exige impedimento
++ de longo prazo que, em interação com barreiras, possa obstruir a participação social. :: Reúne os elementos do art. 2º.
+- permanente e irreversível, que torne a pessoa incapaz para o trabalho. :: A lei fala em longo prazo e não exige incapacidade.
+- de qualquer duração, desde que atestado em laudo exclusivamente médico. :: Exige longo prazo, e a avaliação é biopsicossocial.
+- físico ou sensorial, excluídos os de natureza mental e intelectual. :: As quatro naturezas estão incluídas.
+= O modelo social desloca o foco: a barreira também produz a desvantagem.
+Q esp | Conceitos fundamentais | A | Lei 13.146/2015, art. 2º-A
+Uma pessoa com deficiência não aparente pede prioridade sem usar o cordão de girassóis. O atendente recusa, alegando falta do símbolo. A recusa é
++ indevida, pois o uso do cordão é opcional e sua ausência não afasta direitos. :: Art. 2º-A, § 1º.
+- correta, pois o cordão é condição para o exercício da prioridade. :: O símbolo é facultativo.
+- correta, pois o cordão substitui qualquer documento comprobatório. :: O cordão não dispensa documento, se solicitado.
+- indevida, pois nenhum documento pode ser pedido em caso algum. :: O documento pode ser solicitado pelo atendente ou autoridade.
+= O atendente pode pedir comprovação da deficiência, mas não exigir o cordão.
+Q esp | Barreiras e acessibilidade | M | Lei 13.146/2015, art. 3º, IV
+Uma praça tem calçadas sem rebaixamento, e o prédio ao lado, apenas escadas na entrada. Essas barreiras são, respectivamente,
++ urbanística e arquitetônica. :: A primeira está no espaço público; a segunda, no edifício.
+- arquitetônica e urbanística. :: Os conceitos estão invertidos.
+- urbanística e atitudinal. :: Escada em prédio não é comportamento.
+- tecnológica e arquitetônica. :: Calçada não é barreira de acesso a tecnologia.
+= Associe urbanística a vias e espaços; arquitetônica, a edifícios.
+Q esp | Barreiras e acessibilidade | A | Lei 13.146/2015, arts. 3º, II e VI, e 55
+Um município projeta uma nova sede com portas largas, balcões em duas alturas e piso nivelado, utilizáveis por todos sem ajuste posterior. A solução corresponde
++ ao desenho universal, que é a regra de caráter geral. :: O projeto já nasce para todas as pessoas.
+- à adaptação razoável, que é a primeira opção da lei. :: É subsidiária, quando o desenho universal não for possível.
+- à tecnologia assistiva, destinada a toda edificação nova. :: Refere-se a recursos que promovem a funcionalidade da pessoa.
+- à residência inclusiva, com estruturas adequadas ao público. :: É serviço de acolhimento do Suas.
+= Desenho universal antecede; adaptação razoável ajusta o caso concreto sem ônus desproporcional.
+Q esp | Igualdade e capacidade civil | M | Lei 13.146/2015, art. 6º
+Sobre a capacidade civil da pessoa com deficiência, assinale a alternativa correta.
++ A deficiência não a afeta, inclusive para casar e exercer guarda ou adoção. :: Art. 6º, incisos I e VI.
+- A deficiência intelectual a retira, salvo decisão judicial em contrário. :: A lei não faz essa ressalva.
+- A pessoa pode casar, mas depende do curador para decidir sobre ter filhos. :: Decidir o número de filhos é direito dela.
+- A curatela autoriza a esterilização, se houver pedido da família. :: A esterilização compulsória é vedada.
+= A curatela é excepcional e limitada a direitos patrimoniais e negociais.
+Q esp | Igualdade e capacidade civil | A | Lei 13.146/2015, art. 4º, § 1º
+Uma empresa, sem intenção de ofender, recusou ajuste simples e de custo irrisório que permitiria a uma pessoa cega realizar a prova de seleção. A conduta
++ é discriminação, pois a recusa de adaptação razoável produz esse efeito. :: A lei alcança o propósito ou o efeito, inclusive por omissão.
+- não é discriminação, pois faltou a intenção de ofender. :: O efeito de prejudicar também caracteriza.
+- não é discriminação, pois toda adaptação é facultativa. :: Recusar adaptação razoável é forma expressa de discriminação.
+- só será discriminação se a pessoa for eliminada do certame. :: Prejudicar o exercício do direito já basta.
+= O limite da adaptação é o ônus desproporcional e indevido, que o enunciado afasta.
+Q esp | Atendimento prioritário e saúde | A | Lei 13.146/2015, art. 9º, § 1º
+O acompanhante de pessoa com deficiência pretende usufruir, em nome próprio, dos direitos do art. 9º. A extensão legal alcança
++ o atendimento prioritário em serviços ao público. :: Inciso II, extensivo ao acompanhante.
+- a restituição prioritária do imposto de renda. :: Inciso VI, expressamente excluído.
+- a tramitação prioritária dos processos dele. :: Inciso VII, expressamente excluído.
+- todos os direitos do artigo, sem ressalva. :: Há duas ressalvas na lei.
+= Decore as duas exceções: imposto de renda e tramitação processual.
+Q esp | Atendimento prioritário e saúde | M | Lei 13.146/2015, arts. 11 a 13
+Pessoa com deficiência chega inconsciente ao hospital, com risco de morte e em emergência. O atendimento sem consentimento prévio
++ é permitido, resguardado seu superior interesse e com as salvaguardas legais. :: Hipótese do art. 13.
+- é proibido até que a família assine a autorização. :: A lei admite o atendimento imediato.
+- depende de ordem judicial, por envolver pessoa vulnerável. :: Não há essa exigência em emergência.
+- é permitido também em tratamentos eletivos posteriores. :: Fora da emergência, exige-se consentimento.
+= A regra é o consentimento prévio, livre e esclarecido; a exceção é estrita.
+Q esp | Atendimento prioritário e saúde | A | Lei 13.146/2015, art. 26
+Uma médica suspeita que a paciente com deficiência sofre agressões em casa. Pela Lei 13.146/2015, a notificação compulsória
++ já é devida e se dirige à polícia, ao Ministério Público e aos Conselhos da área. :: A suspeita basta, e os três destinatários são legais.
+- depende de confirmação por exame de corpo de delito. :: Suspeita ou confirmação obrigam a notificar.
+- é devida apenas pelos serviços públicos de saúde. :: Serviços privados também notificam.
+- deve ser feita somente ao Conselho Tutelar. :: Esse órgão trata de crianças e adolescentes.
+= Violência inclui ação ou omissão, em local público ou privado, com morte, dano ou sofrimento.
+Q esp | Educação, trabalho e transporte | M | Lei 13.146/2015, art. 28, § 1º
+Escola particular aceita matricular aluno com deficiência, mas cobra taxa extra pelo profissional de apoio escolar. A cobrança é
++ vedada em mensalidades, anuidades e matrículas. :: A lei proíbe valor adicional de qualquer natureza.
+- permitida, desde que prevista em contrato assinado. :: Contrato não afasta a proibição legal.
+- permitida, porque a regra só obriga a rede pública. :: As instituições privadas também se submetem.
+- vedada apenas durante o ensino fundamental. :: Alcança qualquer nível e modalidade.
+= O custo da inclusão integra a atividade da escola e não pode ser repassado só a esse aluno.
+Q esp | Educação, trabalho e transporte | M | Lei 13.146/2015, art. 47
+Um estacionamento aberto ao público tem 30 vagas. Quanto às vagas de pessoas com deficiência com comprometimento de mobilidade, deve haver
++ ao menos uma vaga, pois a lei garante esse mínimo. :: 2% de 30 é 0,6; aplica-se o mínimo de uma.
+- nenhuma vaga, pois 2% de 30 não chega a uma unidade. :: O mínimo legal é de uma vaga.
+- três vagas, pois a reserva legal é de 10%. :: Dez por cento é o percentual de outras regras.
+- duas vagas, pois a reserva legal é de 5%. :: Cinco por cento é a reserva da pessoa idosa.
+= A credencial é da pessoa e vale em todo o país.
+Q esp | Educação, trabalho e transporte | A | Lei 13.146/2015, arts. 32, 51 e 52
+Associe corretamente reserva e percentual previstos na Lei 13.146/2015.
++ Moradia em programas públicos: 3%; frota de empresa de táxi: 10%. :: Arts. 32, I, e 51.
+- Moradia em programas públicos: 5%; frota de empresa de táxi: 10%. :: Na moradia são 3%.
+- Moradia em programas públicos: 3%; frota de empresa de táxi: 20%. :: Nos táxis são 10%.
+- Moradia em programas públicos: 10%; frota de empresa de táxi: 3%. :: Os percentuais estão invertidos.
+= Nas locadoras, a regra é um veículo adaptado a cada conjunto de vinte.
+Q port | Termos da oração | M |
+Em “Faltaram, na última escala, dois supervisores”, o sujeito é
++ dois supervisores. :: Quem faltou? Dois supervisores; está posposto.
+- na última escala. :: É adjunto adverbial.
+- indeterminado. :: O verbo está no plural porque concorda com o termo expresso.
+- inexistente. :: “Faltar” não é impessoal.
+= Verbo no plural nem sempre indica sujeito indeterminado: procure o termo depois dele.
+Q port | Termos da oração | A |
+Assinale a alternativa em que o termo destacado entre aspas é complemento nominal.
++ A preservação “da praça” depende de todos. :: A praça é preservada: termo paciente.
+- A resposta “do comandante” foi imediata. :: O comandante responde: adjunto adnominal.
+- O uniforme “do guarda” estava limpo. :: Indica posse e segue substantivo concreto.
+- A reação “dos moradores” surpreendeu. :: Os moradores reagem: adjunto adnominal.
+= Substantivo abstrato + termo que sofre a ação = complemento nominal.
+Q port | Termos da oração | A |
+Em “Guardas, os moradores aguardam orientação”, a palavra “Guardas” exerce a função de
++ vocativo. :: Chama o interlocutor e está isolada por vírgula.
+- sujeito. :: Quem aguarda são os moradores.
+- aposto. :: Não explica outro termo da oração.
+- objeto direto. :: O objeto direto é “orientação”.
+= Sem a vírgula, a frase ficaria incompreensível: o vocativo precisa ser isolado.
+Q port | Concordância verbal | M |
+Assinale a frase correta quanto à concordância verbal.
++ A relação dos veículos apreendidos foi publicada ontem. :: O núcleo “relação” está no singular.
+- A relação dos veículos apreendidos foram publicadas ontem. :: Concordou com termo que não é núcleo.
+- Devem haver outras relações de veículos apreendidos. :: O auxiliar de “haver” impessoal fica no singular.
+- Tratam-se de relações de veículos apreendidos ontem. :: “Trata-se de” é invariável.
+= Risque o que está entre o núcleo e o verbo e releia: a relação foi publicada.
+Q port | Concordância verbal | A |
+Completa corretamente “........ dois meses que ........ no local reclamações, mas ainda ........ providências” a sequência
++ Faz, há, faltam. :: Fazer e haver são impessoais; “faltar” concorda com “providências”.
+- Fazem, há, faltam. :: “Fazer”, indicando tempo, fica no singular.
+- Faz, hão, falta. :: “Haver” é impessoal, e “faltar” deve ir ao plural.
+- Fazem, hão, falta. :: As três formas estão inadequadas.
+= “Providências” é sujeito de “faltam”, embora apareça depois do verbo.
+Q port | Concordância verbal | M |
+A forma que atende à norma-padrão é:
++ Consertam-se bicicletas e precisa-se de ajudantes. :: Passiva com sujeito plural; depois, verbo com preposição no singular.
+- Conserta-se bicicletas e precisa-se de ajudantes. :: “Bicicletas” é sujeito paciente e pede plural.
+- Consertam-se bicicletas e precisam-se de ajudantes. :: “De ajudantes” é objeto indireto; o verbo fica no singular.
+- Conserta-se bicicletas e precisam-se de ajudantes. :: As duas concordâncias estão trocadas.
+= Se dá para dizer “bicicletas são consertadas”, o verbo concorda com “bicicletas”.
+Q port | Concordância nominal | M |
+Está correta a concordância nominal em:
++ Seguem anexas as fotos, e ela mesma as conferiu. :: “Anexas” concorda com fotos; “mesma”, com ela.
+- Seguem anexo as fotos, e ela mesma as conferiu. :: “Anexo” deveria concordar com “fotos”.
+- Seguem em anexas as fotos, e ela mesmo as conferiu. :: “Em anexo” é invariável, e o pronome pede “mesma”.
+- Seguem anexos as fotos, e ela mesma as conferiu. :: “Fotos” é feminino.
+= Alternativa também correta: “Seguem em anexo as fotos”.
+Q port | Concordância nominal | A |
+Qual aviso está de acordo com a norma-padrão?
++ É proibida a permanência de menos pessoas do que o mínimo. :: Com artigo, há concordância; “menos” é invariável.
+- É proibido a permanência de menos pessoas do que o mínimo. :: O artigo “a” exige “proibida”.
+- É proibida permanência de menas pessoas do que o mínimo. :: “Menas” não existe, e falta o artigo que justifica o feminino.
+- É proibido a permanência de menas pessoas do que o mínimo. :: Reúne os dois desvios.
+= Sem artigo, a expressão fica invariável: “É proibido permanência”.
+== CARDS
+esp | Três elementos do conceito de pessoa com deficiência? => Impedimento de longo prazo; natureza física, mental, intelectual ou sensorial; interação com barreiras.
+esp | Como é a avaliação da deficiência, quando necessária? => Biopsicossocial, por equipe multiprofissional e interdisciplinar.
+esp | O cordão de girassóis é obrigatório? => Não. É opcional, e sua falta não prejudica direitos.
+esp | Barreira urbanística × arquitetônica? => Urbanística: vias e espaços. Arquitetônica: edifícios.
+esp | Desenho universal × adaptação razoável? => Universal: para todos desde o projeto. Razoável: ajuste do caso, sem ônus desproporcional.
+esp | A deficiência afeta a capacidade civil? => Não, inclusive para casar, ter filhos e exercer guarda ou adoção.
+esp | Prioridades que não se estendem ao acompanhante? => Restituição do imposto de renda e tramitação processual.
+esp | Quando se atende sem consentimento? => Risco de morte e emergência em saúde.
+esp | A quem o serviço de saúde notifica violência? => Polícia, Ministério Público e Conselhos dos Direitos da Pessoa com Deficiência.
+esp | Vagas de estacionamento para PcD? => 2%, garantida ao menos 1.
+esp | Táxis e locadoras? => 10% da frota de táxi; 1 veículo adaptado a cada 20 nas locadoras.
+esp | Reserva em programas habitacionais? => No mínimo 3% das unidades.
+port | Agente ou paciente: qual é complemento nominal? => O paciente. O agente é adjunto adnominal.
+port | “Devem haver” está correto? => Não com sentido de existir: use “deve haver”.
+port | “Tratam-se de casos” está correto? => Não. Use sempre “trata-se de”.
+port | “É proibido entrada” ou “é proibida entrada”? => Sem artigo: é proibido entrada. Com artigo: é proibida a entrada.
+port | “Alguém saiu”: tipo de sujeito? => Simples.
+port | Plural de “guarda alerta”? => Guardas alerta: palavra invariável nesse uso.

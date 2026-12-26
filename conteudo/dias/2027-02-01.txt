@@ -1,0 +1,341 @@
+== BLOCO esp | Lei Maria da Penha I: arts. 1º a 24-A
+fonte: lei11340 | Lei 11.340/2006, com alterações até novembro de 2026
+fonte: https://noticias.stf.jus.br/postsnoticias/juiz-nao-pode-marcar-audiencia-para-retratacao-em-caso-de-violencia-domestica-sem-pedido-da-vitima/ | STF, notícia sobre a ADI 7267
+pontos: Contextos do art. 5º; Seis formas de violência; Atendimento policial; Afastamento e tornozeleira; Retratação e prazo de 12 meses; Prazos de 48 e 24 horas; Medidas protetivas; Crime do art. 24-A
+youtube: lei maria da penha atualizada 2026 completa; medidas protetivas de urgência artigo 22 e 23; violência vicária lei 15384
+---
+A Lei 11.340/2006 dá cumprimento ao art. 226, **§ 8º**, da Constituição e aos tratados que você estudou. É uma das leis que **mais mudaram em 2026**: leia as caixas de atualização com calma.
+## Quando a lei se aplica (art. 5º)
+> [lei] É violência doméstica e familiar contra a mulher **qualquer ação ou omissão baseada no gênero** que cause **morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial**, em um dos três contextos.
+| Contexto | Quem entra |
+| **Unidade doméstica** | Convívio permanente, **com ou sem vínculo familiar**, inclusive pessoas **esporadicamente agregadas** |
+| **Família** | Parentes por laços naturais, afinidade ou **vontade expressa** |
+| **Relação íntima de afeto** | Convive **ou conviveu**, **independentemente de coabitação** |
+As relações **independem de orientação sexual**: a agressora pode ser outra mulher. A vítima protegida é a **mulher**; o STJ reconhece a aplicação à **mulher trans** (REsp 1.977.124).
+> [lei] Art. 40-A: a lei se aplica às situações do art. 5º **independentemente da causa ou da motivação** dos atos e da condição do ofensor ou da ofendida.
+> [caso] Ex-namorados que nunca moraram juntos. Ele a ameaça por mensagens. Aplica-se a lei: houve relação íntima de afeto. A **Súmula 600 do STJ** confirma que não se exige coabitação.
+? Empregada doméstica agredida pelo filho da patroa, dentro da casa em que trabalha. Pode haver aplicação da lei?
+! Sim. A **unidade doméstica** dispensa vínculo familiar e inclui pessoas esporadicamente agregadas.
+## As formas de violência (art. 7º)
+| Forma | Núcleo | Exemplo |
+| **Física** | Integridade ou **saúde corporal** | Empurrão, queimadura |
+| **Psicológica** | Dano emocional, **controle** | Isolar, vigiar, humilhar, perseguir |
+| **Sexual** | Relação não desejada; controle da vida sexual e reprodutiva | **Impedir contraceptivo**, forçar casamento |
+| **Patrimonial** | Reter, subtrair ou destruir **bens e documentos** | Rasgar a carteira de trabalho |
+| **Moral** | **Calúnia, difamação ou injúria** | Espalhar falsa acusação |
+| **Vicária** | Violência contra **filho, parente, dependente ou rede de apoio** para **atingir a mulher** | Machucar o filho para puni-la |
+> [atualizacao] A **violência vicária** (inciso VI) foi incluída pela **Lei 15.384/2026**. A lista é exemplificativa: o texto diz “**entre outras**”.
+> [importante] A mesma lei de 2026 criou o crime de **vicaricídio** (CP, art. 121-B): **matar** descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade da mulher, para causar **a ela** sofrimento, punição ou controle, no contexto doméstico e familiar.
+> [pegadinha] Quebrar o celular dela é **patrimonial**. Ler as mensagens e proibir contatos é **psicológica**. Chamar de ladra é **moral**.
+## Prevenção e assistência (arts. 8º e 9º)
+As ações articulam **União, Estados, DF, Municípios** e entidades não governamentais. O art. 8º, VII, manda **capacitar permanentemente** as Polícias Civil e Militar, **a Guarda Municipal**, os Bombeiros e outros profissionais.
+O juiz pode assegurar:
+- inclusão em **programas assistenciais**, por prazo certo;
+- **remoção prioritária** da servidora pública;
+- **manutenção do vínculo trabalhista** por **até 6 meses**, quando precisar se afastar.
+O **agressor** ressarce o **SUS** e os **dispositivos de segurança**, sem reduzir o patrimônio da mulher. Os dependentes têm **prioridade** de matrícula perto de casa, com dados **sigilosos**.
+## No atendimento (arts. 10 a 12)
+Direito a atendimento policial e pericial **especializado, ininterrupto** e **preferencialmente** por servidoras previamente capacitadas.
+1. **Proteger** a integridade física, psíquica e emocional.
+2. **Nenhum contato direto** com o investigado.
+3. **Não revitimizar**: evitar repetir perguntas e **questionar a vida privada**.
+### Providências da autoridade policial
+Proteção; hospital e IML; **transporte** a abrigo ou local seguro, se houver risco de vida; **acompanhamento para retirar pertences**; informação sobre direitos.
+> [importante] **48 horas** é o prazo para a autoridade policial **enviar** ao juiz o pedido de medidas (art. 12, III). Recebido o expediente, o **juiz** tem **48 horas** para decidir (art. 18).
+A autoridade também verifica se o agressor tem **registro de arma** e avisa o órgão competente. O juiz determinará a **apreensão imediata** da arma sob a posse dele.
+> [atualizacao] **Lei 15.455/2026**: indícios de trabalho análogo ao de escravo ou de violência contra a **trabalhadora doméstica** devem ser comunicados, em até **48 horas**, ao Ministério do Trabalho e ao **MPT**.
+### Afastamento imediato do agressor (art. 12-C)
+Havendo risco atual ou iminente à vida ou à integridade **física, sexual, psicológica, moral ou patrimonial**, da mulher ou dos dependentes:
+| Quem afasta | Condição |
+| **Juiz** | Sempre |
+| **Delegado** | Município **não é sede de comarca** |
+| **Policial** | Não é sede de comarca **e** não há delegado disponível no momento |
+Nos dois últimos casos, comunica-se ao juiz em **24 horas**, e ele decide em **24 horas**.
+> [pegadinha] O texto fala em “**policial**”. Não troque por “qualquer servidor” ou “guarda municipal”. A guarda protege, faz cessar o flagrante, conduz e aciona a autoridade.
+> [atualizacao] **Art. 12-D (Lei 15.383/2026)**: no risco à vida ou à integridade física ou psicológica, a **tornozeleira** é imposta pelo **juiz** ou, se não houver comarca no Município, pelo **delegado**. O policial **não** aparece aqui. A Lei 15.411/2026 ampliou os riscos do art. 12-C.
+## Processo (arts. 13 a 17-A)
+- A mulher escolhe o foro cível: **seu domicílio**, **lugar do fato** ou **domicílio do agressor**.
+- Pode pedir **divórcio** no Juizado de Violência Doméstica, mas não a **partilha de bens**.
+- **Vedadas** penas de **cesta básica**, prestação pecuniária e multa isolada.
+- O **nome da ofendida** fica em sigilo; o do autor, não.
+### Representação e retratação (art. 16)
+Nos crimes que dependem de representação, a retratação só vale **perante o juiz**, em audiência própria, **antes do recebimento da denúncia**, ouvido o MP.
+> [atualizacao] A audiência só ocorre se **a vítima manifestar** que quer se retratar. O STF decidiu assim na **ADI 7267** (2023), e a **Lei 15.380/2026** escreveu a regra na lei. A **Lei 15.438/2026** ampliou o prazo de queixa ou representação nesses crimes: **12 meses** do conhecimento da autoria (art. 16-A). A regra geral do CP continua 6 meses.
+> [pegadinha] A **lesão corporal**, ainda que leve, é de ação pública **incondicionada** (STF, ADI 4424; Súmula 542 do STJ). A vítima não “retira a queixa”. A **ameaça contra a mulher por razões da condição do sexo feminino** também passou a ser incondicionada com a Lei 14.994/2024 (CP, art. 147, § 2º).
+? O juiz marcou audiência de retratação por iniciativa própria, e a vítima faltou. O processo termina?
+! Não. A audiência depende de **pedido dela**, e a ausência não significa retratação.
+## Medidas protetivas (arts. 18 a 24)
+Podem ser pedidas pela **ofendida** ou pelo **MP**. São concedidas **de imediato**, sem ouvir as partes nem esperar o MP, que será comunicado.
+> [lei] Art. 19, §§ 5º e 6º: **independem** de tipificação penal, ação, inquérito **ou boletim de ocorrência** e duram **enquanto persistir o risco**.
+O STJ firmou o mesmo no **Tema 1.249**: não têm prazo predeterminado.
+| Obrigam o **agressor** (art. 22) | Protegem a **ofendida** (arts. 23 e 24) |
+| Suspensão da posse ou restrição do porte de **arma** | Encaminhamento a programa de proteção |
+| **Afastamento** do lar | **Recondução** ao domicílio, após afastar o agressor |
+| Não se **aproximar**, não fazer **contato**, não frequentar lugares | Afastamento **dela**, sem perder direitos |
+| Restrição de **visitas** | **Matrícula** dos filhos, mesmo **sem vaga** |
+| **Alimentos** provisórios | **Auxílio-aluguel** por até **6 meses** |
+| Programa de reeducação e acompanhamento psicossocial | Restituição de bens; suspensão de **procurações** |
+| **Monitoração eletrônica** | Proibição de vender ou alugar bem comum |
+> [atualizacao] Pela Lei 15.383/2026, a monitoração vem com **aplicativo ou dispositivo de alerta** para a vítima. O sistema avisa **ao mesmo tempo** a vítima e a **unidade policial mais próxima**. Tem **prioridade** quando houve descumprimento ou há risco iminente; se o juiz não aplicar nesses casos, deve **fundamentar**.
+> [atualizacao] Pela **Lei 15.412/2026**, medidas de natureza cível, como alimentos provisórios, são **título executivo judicial**: dispensam ação principal.
+**Preventiva** (art. 20): cabe em qualquer fase. A lei ainda diz “de ofício”; porém, depois do Pacote Anticrime (CPP, art. 311), prevalece que o juiz **não** a decreta sem pedido.
+## O crime de descumprimento (art. 24-A)
+> [lei] Descumprir **decisão judicial** que defere medida protetiva: **reclusão, de 2 a 5 anos, e multa** (Lei 14.994/2024).
+- Vale mesmo que a medida venha de juiz **cível**.
+- No flagrante, **só o juiz** pode conceder **fiança**.
+- Aumento de **1/3 até metade** se violar área de exclusão **monitorada** ou remover, violar ou alterar o equipamento (Lei 15.383/2026).
+> [caso] A central avisa que um homem com medida de distância de 300 metros está no portão da ex-companheira. Ele diz: “Ela me chamou para conversar”. A guarnição confirma a **vigência** da medida, protege a mulher, faz cessar a situação e o conduz pelo **flagrante**. O convite não revoga ordem judicial, embora possa ser discutido na defesa.
+? Delegado pode arbitrar fiança a quem foi preso em flagrante pelo art. 24-A?
+! Não. Só a **autoridade judicial** (art. 24-A, § 2º).
+## Resumo
+- Contextos: casa, família, afeto. Sem exigência de coabitação.
+- Seis formas expressas, com a **vicária**.
+- 48 h: polícia envia; 48 h: juiz decide. 24 h: comunicação do afastamento.
+- Representação: 12 meses. Retratação: só por vontade da vítima e diante do juiz.
+- Medida protetiva dispensa BO e dura enquanto houver risco.
+- Art. 24-A: reclusão de 2 a 5 anos e multa; fiança só pelo juiz.
+== BLOCO port | Semântica e figuras de linguagem
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Denotação e conotação; Sinonímia e antonímia; Homônimos e parônimos; Polissemia; Ambiguidade; Figuras de palavra; Figuras de pensamento; Figuras de construção; Vícios
+youtube: figuras de linguagem exemplos concurso; homônimos e parônimos lista; polissemia e ambiguidade
+---
+Semântica estuda o **sentido**. Na prova, quase tudo se resolve com uma pergunta: **o que a palavra quer dizer aqui?**
+## Sentido próprio e figurado
+- **Denotação**: sentido literal. *A **porta** está aberta.*
+- **Conotação**: sentido figurado. *A educação abre **portas**.*
+Relatório, lei e notícia pedem denotação. Poema, propaganda e crônica usam muito a conotação.
+## Relações entre palavras
+| Relação | Ideia | Exemplo |
+| **Sinonímia** | Sentidos próximos | *rápido / veloz* |
+| **Antonímia** | Sentidos opostos | *cauteloso / imprudente* |
+| **Hiperônimo** | Sentido geral | *veículo* |
+| **Hipônimo** | Sentido específico | *motocicleta* |
+| **Polissemia** | **Uma** palavra, vários sentidos ligados | *cabeça* do corpo / *cabeça* do grupo |
+| **Homonímia** | Palavras **diferentes** com mesma forma ou som | *manga* (fruta) / *manga* (roupa) |
+> [importante] Não há sinônimo perfeito em todo contexto. *O agente **observou** a cena* e *O agente **vigiou** a cena* não dizem exatamente o mesmo. Teste **na frase**.
+### Parônimos: parecidos, mas diferentes
+| Par | Diferença |
+| **Infligir / infringir** | Aplicar pena / violar regra |
+| **Mandado / mandato** | Ordem / período de representação |
+| **Flagrante / fragrante** | Evidente / perfumado |
+| **Ratificar / retificar** | Confirmar / corrigir |
+| **Delatar / dilatar** | Denunciar / ampliar |
+| **Descriminar / discriminar** | Tirar o caráter de crime / distinguir, segregar |
+| **Eminente / iminente** | Ilustre / prestes a ocorrer |
+| **Emergir / imergir** | Vir à tona / mergulhar |
+| **Tráfego / tráfico** | Trânsito / comércio ilícito |
+| **Prescrever / proscrever** | Receitar, ordenar / proibir, banir |
+| **Deferir / diferir** | Conceder / adiar, ser diferente |
+### Homônimos de mesmo som
+*Sessão* (reunião), *seção* (parte), *cessão* (ato de ceder). *Acender* (fogo), *ascender* (subir). *Cassar* (anular), *caçar* (perseguir). *Concerto* (música), *conserto* (reparo). *Tachar* (rotular mal), *taxar* (cobrar).
+> [exemplo] *O juiz **deferiu** o pedido. O guarda **infringiu** a norma, e a administração lhe **infligiu** uma sanção.*
+? “A autoridade **retificou** a decisão, mantendo-a integralmente.” Há erro?
+! Sim. Quem mantém, confirma: **ratificou**. *Retificar* é corrigir.
+## Ambiguidade
+A frase admite mais de um sentido por **mau arranjo**.
+- *O guarda viu o suspeito **com o binóculo**.* Quem tinha o binóculo?
+- *Maria disse a Ana que **sua** irmã chegou.* Irmã de quem?
+- *Atendi a criança com o pai **nervoso**.*
+> [passo] Para corrigir: aproxime o termo do que ele modifica, troque “sua” por “dela”, repita o nome ou divida a frase. *Com o binóculo, o guarda viu o suspeito.*
+Em piada e propaganda, a ambiguidade pode ser **intencional**. Em relatório, é defeito.
+## Figuras de palavra
+| Figura | Como reconhecer | Exemplo |
+| **Comparação** | Há conectivo: *como, tal qual* | *Era firme **como** rocha.* |
+| **Metáfora** | Comparação **sem** conectivo | *Ele é uma rocha.* |
+| **Metonímia** | Troca por **proximidade real** | *Li **Rachel de Queiroz*** (a obra) |
+| **Catacrese** | Metáfora já gasta, por falta de nome | ***pé** da mesa* |
+| **Sinestesia** | Mistura de **sentidos** | *voz **doce*** |
+| **Perífrase** | Expressão no lugar do nome | *a **Terra da Luz*** (Ceará) |
+> [pegadinha] Metáfora trabalha com **semelhança**; metonímia, com **relação concreta**: autor pela obra, parte pelo todo, recipiente pelo conteúdo (*bebeu dois **copos***).
+## Figuras de pensamento
+| Figura | Exemplo |
+| **Antítese**: ideias opostas lado a lado | *De dia, calma; de noite, medo.* |
+| **Paradoxo**: ideias que se contradizem no **mesmo** ser | *Um silêncio **ensurdecedor**.* |
+| **Ironia**: diz o contrário do que pensa | *Que pontual! Só duas horas de atraso.* |
+| **Hipérbole**: exagero | *Já avisei **mil vezes**.* |
+| **Eufemismo**: suaviza | *Ele **partiu** cedo.* (morreu) |
+| **Personificação**: ação humana a coisa | *A lua **espiava** a rua.* |
+| **Gradação**: sequência crescente ou decrescente | *Andou, correu, voou.* |
+| **Apóstrofe**: chamamento | ***Ó mar**, devolve meu barco!* |
+? “Trabalhar demais é descansar de menos.” Antítese ou paradoxo?
+! **Antítese**: opõe duas ideias sem criar contradição impossível no mesmo ser.
+## Figuras de construção e som
+- **Elipse**: omissão recuperável. *Na praça, ninguém.* (havia)
+- **Zeugma**: omissão de termo **já dito**. *Eu fiz a ronda; ele, o relatório.*
+- **Pleonasmo** enfático: *Vi **com meus próprios olhos**.*
+- **Anáfora**: repetição no **início**. ***É** preciso ouvir. **É** preciso agir.*
+- **Polissíndeto**: repete conjunção. *E corre, **e** cai, **e** levanta.* **Assíndeto**: retira.
+- **Hipérbato**: ordem invertida. *Das ruas cuidam os guardas.*
+- **Silepse**: concordância com a **ideia**. *Os brasileiros **somos** esperançosos.*
+- **Aliteração**: repetição de consoantes. **Assonância**: de vogais. **Onomatopeia**: imita som (*tique-taque*).
+### Vícios que a prova cobra
+**Pleonasmo vicioso**: *subir para cima, elo de ligação, há dez anos atrás*. **Cacofonia**: som desagradável, *por cada*. **Barbarismo**: erro de forma, *rúbrica* por *rubrica*.
+> [compare] *Vi com meus próprios olhos*, num depoimento emocionado, dá **ênfase**. *Entrar para dentro*, num relatório, só repete.
+? Em “A cidade dorme enquanto a guarda vela por ela”, que figuras aparecem?
+! **Personificação** em “a cidade dorme”; pode-se ver também **metonímia**, pois “cidade” está pelos moradores.
+## Resumo
+- Metáfora: sem “como”. Comparação: com “como”.
+- Metonímia: relação real. Eufemismo: suaviza. Hipérbole: exagera.
+- Paradoxo: contradição no mesmo ser.
+- Ratificar confirma; retificar corrige. Infringir viola; infligir aplica.
+- Ambiguidade se resolve aproximando os termos.
+== QUESTOES
+Q esp | Aplicação da lei | M | Lei 11.340/2006, art. 5º, III; Súmula 600 do STJ
+Mulher é agredida pelo ex-namorado, com quem nunca morou. Em relação à Lei Maria da Penha, é correto afirmar que
++ se aplica, pois a relação íntima de afeto independe de coabitação. :: Art. 5º, III, e Súmula 600 do STJ.
+- não se aplica, por falta de residência comum. :: A lei dispensa a coabitação.
+- não se aplica, porque o namoro terminou. :: Alcança quem conviva ou tenha convivido.
+- só se aplica se houver filhos em comum. :: A existência de filhos não é requisito.
+= Basta que a violência decorra da relação íntima de afeto, atual ou passada.
+Q esp | Formas de violência | M | Lei 11.340/2006, art. 7º, IV
+O companheiro rasga os documentos e retém o cartão bancário da mulher, para impedir que ela viaje a trabalho. A retenção e a destruição configuram, de forma direta, violência
++ patrimonial. :: Atinge documentos, bens e recursos econômicos.
+- moral. :: Refere-se a calúnia, difamação ou injúria.
+- sexual. :: Não há conduta dessa natureza.
+- vicária. :: Não se atingiu outra pessoa ligada à mulher.
+= O mesmo fato pode revelar também controle psicológico, mas o núcleo descrito é patrimonial.
+Q esp | Formas de violência | A | Lei 11.340/2006, art. 7º, VI, incluído pela Lei 15.384/2026
+Inconformado com a separação, um homem agride o próprio filho e escreve à mãe: “Agora você vai sofrer”. Em relação à mulher, a conduta é exemplo de violência
++ vicária. :: Atinge descendente para ferir a mulher.
+- patrimonial. :: Não há ataque a bens.
+- moral. :: Não se descreve ofensa à honra.
+- institucional. :: O autor não é agente do Estado em serviço.
+= A lei inclui também ascendentes, dependentes e pessoas da rede de apoio.
+Q esp | Atendimento | A | Lei 11.340/2006, art. 10-A, § 1º
+No atendimento, a conduta que respeita as diretrizes da lei é
++ evitar perguntas repetidas e questionamentos sobre a vida privada. :: Diretriz de não revitimização.
+- ouvir vítima e suspeito juntos, para comparar versões. :: O contato direto é vedado.
+- perguntar por que ela não se separou antes. :: É julgamento e invasão da vida privada.
+- exigir que o relato seja feito três vezes. :: As inquirições sucessivas devem ser evitadas.
+= A lei prevê ainda recinto adequado e, quando for o caso, profissional especializado.
+Q esp | Prazos | M | Lei 11.340/2006, arts. 12, III, e 18
+Feito o registro, o expediente com pedido de medidas protetivas deve ser enviado ao juiz, e por ele examinado, nos prazos respectivos de
++ 48 horas e 48 horas. :: Arts. 12, III, e 18.
+- 24 horas e 24 horas. :: É a lógica do afastamento feito sem ordem prévia do juiz.
+- 48 horas e 5 dias. :: O juiz também tem 48 horas.
+- 24 horas e 10 dias. :: Nenhum dos prazos está correto.
+= Separe o pedido de medidas do art. 18 da comunicação do art. 12-C.
+Q esp | Afastamento | A | Lei 11.340/2006, art. 12-C
+Em Município que não é sede de comarca, sem delegado disponível no momento da denúncia, havendo risco iminente à vida da mulher, a lei permite que o afastamento do agressor seja determinado
++ pelo policial, com comunicação ao juiz em até 24 horas. :: Art. 12-C, III e § 1º.
+- pelo prefeito, com comunicação à câmara. :: A lei não atribui esse poder ao prefeito.
+- por qualquer vizinho, com registro posterior. :: Particular não aplica a medida.
+- somente pelo juiz, em até 48 horas. :: Há exceção para delegado e policial.
+= Ausente uma das duas condições, o policial não pode aplicar a medida por conta própria.
+Q esp | Monitoração | A | Lei 11.340/2006, art. 12-D, incluído pela Lei 15.383/2026
+Quanto à submissão imediata do agressor à monitoração eletrônica, a lei prevê que ela seja determinada
++ pelo juiz ou, onde não houver sede de comarca, pelo delegado. :: Art. 12-D, I e II.
+- por qualquer policial, em todo o território. :: O policial não consta do art. 12-D.
+- pela vítima, mediante aplicativo. :: O dispositivo alerta a vítima; não lhe dá esse poder.
+- somente pelo Ministério Público. :: O MP toma ciência, mas não é quem determina.
+= No caso do delegado, o juiz é comunicado em até 24 horas e decide em igual prazo.
+Q esp | Representação | A | Lei 11.340/2006, art. 16, parágrafo único, e ADI 7267
+Sobre a audiência de retratação do art. 16, é correto afirmar que
++ só é designada se a vítima manifestar o desejo de se retratar. :: Regra expressa desde a Lei 15.380/2026.
+- é obrigatória em todo processo de violência doméstica. :: O STF rejeitou essa obrigatoriedade.
+- pode ocorrer na delegacia, perante o escrivão. :: Deve ocorrer perante o juiz.
+- pode ocorrer depois da sentença. :: A retratação é anterior ao recebimento da denúncia.
+= A falta da vítima à audiência não pode ser interpretada como retratação tácita.
+Q esp | Representação | M | Lei 11.340/2006, art. 16-A, incluído pela Lei 15.438/2026
+O prazo para queixa ou representação, nos crimes de violência doméstica e familiar contra a mulher, é de
++ 12 meses, contados do conhecimento da autoria. :: Previsão do art. 16-A.
+- 6 meses, contados do fato, em qualquer hipótese. :: Seis meses é a regra geral do CP, e a contagem usual é da autoria conhecida.
+- 48 horas, contadas do registro. :: É prazo de envio do pedido de medidas.
+- 5 anos, contados da separação. :: Não há essa previsão.
+= Essa é uma alteração de 2026, que supera a resposta de muitas questões antigas.
+Q esp | Medidas protetivas | A | Lei 11.340/2006, art. 19, §§ 5º e 6º; STJ, Tema 1.249
+Assinale a afirmação correta sobre as medidas protetivas de urgência.
++ Podem ser concedidas sem boletim de ocorrência e duram enquanto houver risco. :: Art. 19, §§ 5º e 6º.
+- Dependem de inquérito e duram, no máximo, 90 dias. :: Independem de inquérito e não têm prazo fixo.
+- Só podem ser concedidas depois de ouvido o agressor. :: Podem ser imediatas, sem audiência das partes.
+- Não podem ser aplicadas em conjunto. :: Admitem aplicação isolada ou cumulativa.
+= São medidas autônomas, voltadas a impedir a continuação do risco.
+Q esp | Medidas protetivas | M | Lei 11.340/2006, arts. 22 e 23
+É medida protetiva dirigida à ofendida, e não obrigação imposta ao agressor,
++ o auxílio-aluguel por até seis meses. :: Art. 23, VI.
+- a restrição do porte de arma. :: Obriga o agressor.
+- a proibição de contato por mensagem. :: Obriga o agressor.
+- a frequência a programa de reeducação. :: Obriga o agressor.
+= Leia quem suporta a medida: o art. 22 trata do agressor; os arts. 23 e 24, da ofendida.
+Q esp | Descumprimento | A | Lei 11.340/2006, art. 24-A
+Homem descumpre medida protetiva deferida por juiz de vara cível e é preso em flagrante. Conforme a lei,
++ há crime, e somente o juiz pode conceder fiança. :: Art. 24-A, §§ 1º e 2º.
+- não há crime, porque o juiz era cível. :: A competência civil ou criminal é indiferente.
+- há crime, e o delegado pode conceder fiança. :: A lei reserva a decisão ao juiz.
+- há apenas infração administrativa, punida com multa. :: A pena é de reclusão, de 2 a 5 anos, e multa.
+= Se houve remoção da tornozeleira sem autorização, a pena aumenta de um terço até a metade.
+Q port | Parônimos | M |
+Completa corretamente a frase “O motorista ........ a norma, e a autoridade lhe ........ a penalidade”:
++ infringiu; infligiu. :: Violou a norma; aplicou a pena.
+- infligiu; infringiu. :: Os verbos foram trocados.
+- infringiu; infringiu. :: O segundo sentido é aplicar.
+- infligiu; infligiu. :: O primeiro sentido é violar.
+= Associe “infração” a “infringir”: ambas trazem a ideia de violação.
+Q port | Parônimos | A |
+O emprego do termo destacado está adequado em:
++ O chefe **ratificou** a escala, sem mudar nenhum nome. :: Ratificar é confirmar.
+- O **mandato** de busca foi assinado pelo juiz. :: Ordem judicial é mandado.
+- O pedido foi **diferido** e já pode ser atendido. :: Conceder é deferir.
+- O temporal é **eminente**; recolham as barracas. :: Prestes a ocorrer é iminente.
+= Substitua a palavra pelo sentido e veja se a frase se mantém.
+Q port | Figuras de linguagem | M |
+Em “A praça amanheceu triste, mas a banda a consolou”, predomina a figura
++ personificação. :: Atribui sentimento e consolo a uma praça.
+- eufemismo. :: Não há suavização de ideia desagradável.
+- hipérbole. :: Não há exagero evidente.
+- onomatopeia. :: Não há imitação de som.
+= Ser inanimado com sentimento ou ação humana é a marca dessa figura.
+Q port | Figuras de linguagem | A |
+Assinale a frase em que ocorre metonímia.
++ O estádio inteiro cantou o hino. :: O lugar está no lugar das pessoas.
+- O colega é um leão na defesa dos direitos. :: Metáfora por semelhança.
+- Os olhos dela brilhavam como faróis. :: Comparação com conectivo.
+- Já repeti isso um milhão de vezes. :: Trata-se de hipérbole.
+= Há relação concreta de proximidade entre o estádio e a torcida.
+Q port | Figuras de linguagem | A |
+Assinale a frase em que ocorre paradoxo.
++ Quanto mais livre se dizia, mais preso à liberdade ficava. :: Reúne ideias que se contradizem no mesmo ser.
+- O bairro é calmo; o centro é agitado. :: Antítese entre seres diferentes.
+- Ele não foi muito feliz na resposta. :: Eufemismo ou atenuação.
+- Subiu a rua, chegou à praça, alcançou a base. :: Sequência de ações.
+= A antítese opõe; o paradoxo funde os opostos numa aparente impossibilidade.
+Q port | Ambiguidade | A |
+Em um relatório, a frase que NÃO apresenta ambiguidade é:
++ O guarda, ferido na mão, socorreu o motorista. :: A vírgula e a posição deixam claro quem estava ferido.
+- O guarda socorreu o motorista ferido na mão, que chorava com o colega. :: Não se sabe com segurança quem chorava nem com quem.
+- O guarda encontrou o motorista em sua casa. :: A casa pode ser de um ou de outro.
+- O guarda abordou o motorista nervoso. :: Pode ser estado do guarda na ação ou característica do motorista.
+= Posição dos termos e pronomes precisos evitam leituras duplas.
+Q port | Denotação e conotação | M |
+A palavra “peso” foi empregada em sentido denotativo em:
++ A balança registrou o peso da carga. :: Sentido literal.
+- A decisão tirou um peso de sua consciência. :: Sentido figurado.
+- A testemunha teve peso no julgamento. :: Sentido de importância.
+- Esse gesto não tem peso nenhum. :: Sentido figurado de valor.
+= Denotação é o sentido básico; conotação depende de associação.
+Q port | Vícios de linguagem | M |
+Assinale a frase em que ocorre pleonasmo vicioso.
++ A equipe encarou de frente o problema, há dois dias atrás. :: “Há” já indica passado, assim como “encarar” já traz a ideia de “de frente”.
+- A equipe viu tudo com os próprios olhos, disse a testemunha, chorando. :: Reforço expressivo.
+- A equipe fez a ronda; a central, o registro. :: Trata-se de zeugma.
+- A equipe chegou, observou, agiu. :: Trata-se de assíndeto.
+= Em texto formal: “há dois dias” ou “dois dias atrás”, nunca os dois juntos.
+== CARDS
+esp | Três contextos do art. 5º da Lei Maria da Penha? => Unidade doméstica, família e relação íntima de afeto.
+esp | O que é violência vicária? => Violência contra pessoa ligada à mulher para atingi-la (Lei 15.384/2026).
+esp | Polícia envia o pedido de medidas ao juiz em quanto tempo? => 48 horas.
+esp | Juiz decide sobre o pedido em quanto tempo? => 48 horas.
+esp | Quando o policial pode afastar o agressor? => Sem comarca no Município e sem delegado disponível no momento.
+esp | Afastamento pelo delegado ou policial: comunicar ao juiz em? => 24 horas.
+esp | Medida protetiva exige BO? => Não, e dura enquanto houver risco.
+esp | Prazo de representação na violência doméstica? => 12 meses (art. 16-A).
+esp | Audiência de retratação ocorre quando? => Só se a vítima manifestar que quer se retratar.
+esp | Pena do art. 24-A? => Reclusão de 2 a 5 anos e multa.
+esp | Fiança no flagrante do art. 24-A? => Só pelo juiz.
+esp | Lesão leve em violência doméstica: ação? => Pública incondicionada (Súmula 542 do STJ).
+port | Ratificar e retificar? => Confirmar e corrigir.
+port | Infringir e infligir? => Violar e aplicar (pena).
+port | Metáfora e comparação: diferença? => A comparação tem conectivo.
+port | “Li Machado de Assis”? => Metonímia: autor pela obra.
+port | Silêncio ensurdecedor? => Paradoxo.
+port | Descriminar e discriminar? => Tirar o caráter de crime; distinguir ou segregar.

@@ -1,0 +1,19 @@
+{
+  "name": "gcm-mucambo-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plataforma individual de estudos - Guarda Municipal de Mucambo-CE (Edital 002/2026). O uso local não exige instalação; a nuvem usa o driver do Neon.",
+  "scripts": {
+    "start": "node scripts/servidor.mjs",
+    "build": "node scripts/compilar.mjs",
+    "test": "node --test \"testes/*.test.mjs\"",
+    "auditoria": "node scripts/auditar.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}

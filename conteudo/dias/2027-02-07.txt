@@ -1,0 +1,215 @@
+== BLOCO misto | Simulado da semana 7: fim da primeira passagem
+fonte: lei11340 | Lei 11.340/2006
+fonte: lei7716 | Lei 7.716/1989
+fonte: lei12852 | Lei 12.852/2013
+fonte: lei13022 | Lei 13.022/2014
+fonte: cf88 | Constituição, arts. 18 a 41 e 144
+pontos: Balanço do edital; Maria da Penha em prazos; Racismo; Juventude; Guardas e EC 142; Município; Português; Planilhas; Estatística; Plano das revisões
+youtube: simulado guarda civil municipal 2026; revisão lei maria da penha prazos; revisão emenda constitucional 142 segurança pública
+---
+> [importante] **Roteiro de hoje**: 1) 25 minutos nesta síntese; 2) 20 questões em até 1 hora, sem consulta; 3) descanso; 4) **simulado completo** na seção **Simulados** (40 questões, até 3 horas). Com ele, compare **cada área**: a prova exige no mínimo **50%** do total e ao menos **um acerto em cada área**.
+Você terminou a **primeira passagem** pelo conteúdo do edital. A partir de amanhã são duas semanas de **revisão e questões**.
+## 1. Maria da Penha: números
+| Situação | Prazo |
+| Polícia envia o pedido ao juiz | **48 h** |
+| Juiz decide | **48 h** |
+| Delegado ou policial afastou o agressor: comunicar ao juiz | **24 h** |
+| Trabalhadora doméstica: comunicar ao Ministério do Trabalho e ao MPT | **48 h** |
+| Vínculo trabalhista mantido | até **6 meses** |
+| Auxílio-aluguel | até **6 meses** |
+| Queixa ou representação | **12 meses** |
+| Descumprir medida | Reclusão, **2 a 5 anos**, e multa |
+> [pegadinha] **Afastar** do lar: juiz, delegado ou policial, conforme o caso. **Tornozeleira** (art. 12-D): só **juiz** ou **delegado**.
+? Em que situação o policial, e não o delegado, afasta o agressor?
+! Quando o Município **não é sede de comarca** e **não há delegado disponível** no momento da denúncia.
+## 2. Racismo
+Injúria racial (2º-A): pessoa determinada, 2 a 5 anos. Art. 20: discriminação, 1 a 3; pela internet, 2 a 5. **Escola e hotel: 3 a 5**. Injúria **religiosa**: CP, art. 140, § 3º. “Brincadeira” **aumenta** a pena.
+## 3. Juventude
+15 a 29 anos; de 15 a 18, **ECA primeiro**. Meia-entrada: **40%** dos ingressos. Interestadual: **2 gratuitas + 2 com 50%**. Conferências: até **4 anos**. Conselho: autônomo, **não jurisdicional**.
+## 4. Guardas e Município
+- Guarda: § 8º. Polícia municipal: inciso VII e § 8º-A, com exigências.
+- Controle externo: **MP** e ouvidoria. Interno: corregedoria.
+- Lei orgânica: 2 turnos, 10 dias, 2/3. Parecer de contas: 2/3 para derrubar.
+- Professor pode acumular com cargo de **qualquer natureza**, havendo horário (EC 138).
+> [compare] **Autonomia** municipal não é soberania. **Interesse local** é do Município, mas trânsito como matéria legislativa e direito penal são da **União**.
+## 5. Português
+| Confusão | Decida assim |
+| Conquanto × porquanto | Embora × porque |
+| Metáfora × metonímia | Semelhança × relação real |
+| Ratificar × retificar | Confirmar × corrigir |
+| Só com e sem mudança de posição | A palavra limita o termo mais próximo |
+? “A guarda agiu não só com rapidez, mas também foi cuidadosa.” Ajuste o paralelismo.
+! *A guarda agiu **não só com rapidez, mas também com cuidado**.*
+## 6. Informática
+Dois-pontos é **até**; ponto e vírgula é **e**. O $ **trava**. DNS traduz nome; DHCP distribui IP. Cco esconde. No Word em português, Ctrl + B **salva**.
+## 7. Matemática
+Mediana: **ordene**. Média: volte à **soma**. Na tabela, a frequência é o **peso**. Ao desfazer aumento ou desconto, **divida** pelo fator.
+> [passo] Valores 2 (três vezes), 5 (duas vezes) e 10 (uma vez). Média: (6 + 10 + 10) ÷ 6 = **4,33**. Mediana: 2, 2, 2, 5, 5, 10 → (2 + 5) ÷ 2 = **3,5**. Moda: **2**.
+## 8. Plano das próximas duas semanas
+1. Abra o **Desempenho** e anote os **três assuntos** com pior resultado.
+2. Comece cada dia pelos **cartões vencidos**.
+3. Refaça os erros do **Caderno** antes de fazer questões novas.
+4. Leia a **lei seca** nos temas em que errou por detalhe.
+5. Durma bem: memória também se consolida no sono.
+> [caso] Quem acertou 70% no geral, mas zerou uma área, não atende à regra do edital. Dedique tempo à área frágil, mesmo que ela valha poucos pontos.
+? Por que revisar errando e corrigindo ensina mais do que reler tudo?
+! Porque obriga a **recuperar** a informação e mostra exatamente o que falta.
+## Resumo
+- 48 h, 24 h, 6 meses e 12 meses: os números da Maria da Penha.
+- Escola e hotel: 3 a 5 anos na Lei 7.716.
+- Guarda no § 8º; polícia municipal no inciso VII.
+- Fim da primeira passagem: agora, erros primeiro.
+== QUESTOES
+Q esp | Maria da Penha: consolidação | A | Lei 11.340/2006, arts. 12-C e 12-D
+Em Município sem comarca e sem delegado disponível, o policial que constata risco iminente à vida da mulher pode, segundo a lei,
++ afastar o agressor do lar, mas não impor a tornozeleira. :: Compare os arts. 12-C e 12-D.
+- impor a tornozeleira, mas não afastar o agressor. :: As possibilidades foram invertidas.
+- adotar as duas medidas, sem comunicar o juiz. :: A tornozeleira não é dada ao policial, e a comunicação é obrigatória.
+- apenas orientar a mulher a deixar a casa. :: A lei autoriza afastar o agressor.
+= O afastamento é comunicado ao juiz em até 24 horas.
+Q esp | Maria da Penha: consolidação | M | Lei 11.340/2006, arts. 7º, V, e 7º, II
+Um homem divulga aos vizinhos a falsa afirmação de que a companheira furtou dinheiro. A ofensa à honra por falsa acusação de crime é forma de violência
++ moral. :: Calúnia, difamação ou injúria.
+- patrimonial. :: Não houve ataque a bens da mulher.
+- física. :: Não houve ofensa à integridade corporal.
+- vicária. :: O alvo direto foi a própria mulher.
+= Conforme os efeitos, pode haver também violência psicológica no mesmo contexto.
+Q esp | Maria da Penha: consolidação | A | Lei 11.340/2006, arts. 19, § 5º, e 24-A
+Sobre as medidas protetivas de urgência, assinale a afirmação correta.
++ A medida protetiva independe de boletim, e seu descumprimento é crime. :: Arts. 19, § 5º, e 24-A.
+- A medida protetiva exige inquérito, e seu descumprimento é contravenção. :: Nenhuma das partes está correta.
+- A medida protetiva dura seis meses, e pode ser revogada pela vítima. :: Dura enquanto houver risco, e a revisão cabe ao juiz.
+- A medida protetiva só vale na residência do casal. :: Pode proteger em outros locais.
+= O crime tem pena de reclusão de dois a cinco anos, além de multa.
+Q esp | Racismo: consolidação | A | Lei 7.716/1989, arts. 2º-A, 6º e 20
+Assinale a relação correta entre a conduta e a pena de reclusão prevista na Lei 7.716.
++ Recusar aluno por preconceito: três a cinco anos. :: Previsão do art. 6º.
+- Injúria racial: um a três anos. :: É de dois a cinco anos.
+- Discriminação pela internet: três a cinco anos. :: É de dois a cinco anos.
+- Recusar hóspede por preconceito: um a três anos. :: É de três a cinco anos.
+= Escola e hospedagem têm as maiores penas entre as recusas de acesso.
+Q esp | Racismo: consolidação | M | Constituição, art. 5º, XLII e XLIII
+É crime que a Constituição declara inafiançável e também imprescritível:
++ a prática do racismo. :: Art. 5º, XLII.
+- a tortura. :: É inafiançável e insuscetível de graça ou anistia.
+- o tráfico de drogas. :: É inafiançável e insuscetível de graça ou anistia.
+- o furto. :: Não recebeu esse tratamento.
+= O outro caso é a ação de grupos armados contra a ordem constitucional e o Estado Democrático.
+Q esp | Juventude: consolidação | M | Lei 12.852/2013, arts. 1º e 23
+Pessoa de 28 anos, não estudante, de família inscrita no CadÚnico e com renda mensal de um salário mínimo, no Estatuto da Juventude,
++ é jovem e pode ter direito à meia-entrada como pessoa de baixa renda. :: Arts. 1º, § 1º, e 23.
+- não é jovem, por ter mais de 18 anos. :: A faixa vai até 29 anos.
+- é jovem, mas precisa ser estudante para a meia-entrada. :: O jovem de baixa renda não precisa.
+- não é jovem, por não estudar. :: O critério é a idade.
+= O benefício observa o regulamento e o limite de quarenta por cento dos ingressos.
+Q esp | Juventude: consolidação | A | Lei 12.852/2013, arts. 45 e 46
+Um conselho municipal de juventude recebeu denúncia de infração penal contra direitos de jovem. O órgão deve
++ encaminhar a notícia ao Ministério Público. :: Previsão do art. 46, I.
+- julgar o autor, com direito de defesa. :: Não tem função jurisdicional.
+- arquivar, porque só organiza eventos. :: A lei lhe dá atribuição específica.
+- decretar a prisão preventiva. :: Só o juiz pode decretá-la.
+= O conselho pode ainda expedir notificações e solicitar informações.
+Q esp | Guardas: consolidação | A | Constituição, art. 144, §§ 8º, 8º-A e 8º-B; Lei 13.022/2014
+Assinale a afirmação correta sobre a guarda municipal.
++ Tem natureza civil e se sujeita ao controle externo do Ministério Público. :: Lei 13.022, art. 2º, e CF, art. 144, § 8º-B.
+- É força auxiliar do Exército. :: Essa condição é das polícias militares e dos bombeiros militares.
+- Subordina-se ao governador do Estado. :: Subordina-se ao prefeito.
+- Exerce polícia judiciária nos crimes de menor potencial ofensivo. :: Não exerce polícia judiciária.
+= A disciplina é própria, com código de conduta, e não militar.
+Q esp | Guardas: consolidação | M | Lei 13.022/2014, art. 5º, XVIII
+A atuação da guarda na segurança escolar, conforme a lei, consiste em
++ zelar pelo entorno e participar de ações educativas com a comunidade escolar. :: Art. 5º, XVIII.
+- aplicar punições disciplinares aos alunos. :: Cabe à escola, conforme suas normas.
+- revistar todos os alunos na entrada, diariamente. :: Não há essa previsão, e a busca exige fundamento.
+- substituir a direção em reuniões de pais. :: Foge à competência da guarda.
+= O objetivo é colaborar com a cultura de paz na comunidade local.
+Q esp | Município: consolidação | A | Constituição, arts. 29 e 31
+Está de acordo com a Constituição a seguinte afirmação:
++ A Câmara só afasta o parecer prévio do Tribunal de Contas por dois terços de seus membros. :: Art. 31, § 2º.
+- A lei orgânica é aprovada por maioria simples e sancionada pelo prefeito. :: São dois terços, com promulgação pela Câmara.
+- O Município pode criar novo tribunal de contas municipal. :: Há vedação expressa.
+- O vereador tem inviolabilidade por qualquer fala, em todo o país. :: Ela se liga ao mandato e à circunscrição do Município.
+= Os dois quóruns de dois terços aparecem com frequência em provas municipais.
+Q port | Semântica: consolidação | M |
+Em “O diretor ratificou a informação, pois os números estavam certos”, o verbo tem o sentido de
++ confirmar. :: Ratificar é validar o que foi dito.
+- corrigir. :: Seria retificar.
+- esconder. :: Não corresponde ao verbo.
+- adiar. :: Seria um dos sentidos de diferir.
+= A justificativa “estavam certos” confirma o sentido.
+Q port | Figuras: consolidação | A |
+Assinale a alternativa em que a figura está corretamente identificada.
++ “Seus passos eram leves como plumas”: comparação. :: O conectivo “como” está presente.
+- “Seus passos eram plumas”: metonímia. :: Trata-se de é metáfora.
+- “Ele descansou para sempre”: hipérbole. :: É eufemismo.
+- “O vento contou segredos”: antítese. :: É personificação.
+= Procure o mecanismo da frase, e não apenas seu tom poético.
+Q port | Reescrita: consolidação | A |
+Mantém o sentido de “Conquanto houvesse chuva, a equipe concluiu a ronda” a frase:
++ Apesar da chuva, a equipe concluiu a ronda. :: Ideia de concessão.
+- Por causa da chuva, a equipe concluiu a ronda. :: Ideia de causa.
+- Se houvesse chuva, a equipe concluiria a ronda. :: Ideia de condição.
+- Houve chuva, portanto a equipe concluiu a ronda. :: Ideia de conclusão.
+= “Conquanto” equivale a “embora”; “porquanto” equivale a “porque”.
+Q port | Reescrita: consolidação | M |
+A passagem de “A central tem recebido muitos chamados” para a voz passiva é
++ Muitos chamados têm sido recebidos pela central. :: Mantém o tempo composto e a concordância.
+- Muitos chamados foram recebidos pela central. :: Altera o tempo verbal.
+- Muitos chamados tem sido recebidos pela central. :: Falta o acento do plural em “têm”.
+- A central tem sido recebida por muitos chamados. :: Inverte agente e paciente.
+= O auxiliar acompanha o novo sujeito plural: “têm”.
+Q port | Semântica: consolidação | M |
+Está adequada ao contexto a palavra destacada em:
++ O juiz expediu **mandado** de prisão. :: Ordem judicial.
+- O vereador cumpriu todo o **mandado**. :: Período de representação é mandato.
+- A autoridade **infligiu** a lei de trânsito. :: Violar é infringir.
+- O perigo era **eminente** e exigia pressa. :: Próximo de ocorrer é iminente.
+= Parônimos têm forma parecida e sentidos diferentes.
+Q info | Informática: consolidação | A |
+Em uma planilha, B1 contém 10%, e C3 contém a fórmula =A3*(1+$B$1). Ao copiar C3 para C4, a fórmula resultante é
++ =A4*(1+$B$1). :: A linha de A muda; B1 permanece.
+- =A3*(1+$B$2). :: Mudou a parte travada e manteve a relativa.
+- =A4*(1+$B$2). :: B1 está travada pelos cifrões.
+- =B4*(1+$B$1). :: Não houve mudança de coluna.
+= Referência com cifrão antes da letra e do número é absoluta.
+Q info | Informática: consolidação | M |
+Para enviar e-mail a várias pessoas sem que uma veja o endereço das outras, os contatos devem ser colocados no campo
++ Cco. :: Cópia oculta.
+- Cc. :: A cópia fica visível.
+- Assunto. :: Serve para o tema da mensagem.
+- Anexo. :: Serve para arquivos.
+= É também uma medida de proteção de dados pessoais.
+Q dir | Administração: consolidação | A | Constituição, art. 38, III
+Servidor municipal toma posse como vereador, e os horários são incompatíveis. Ele deverá
++ afastar-se do cargo, podendo optar pela remuneração. :: Aplica-se a regra do prefeito.
+- acumular os dois, com faltas abonadas. :: Falta a compatibilidade de horários.
+- pedir exoneração definitiva. :: O afastamento é temporário.
+- renunciar à remuneração dos dois. :: Ele pode escolher uma delas.
+= Se houvesse compatibilidade, receberia as vantagens do cargo e a remuneração do mandato.
+Q mat | Estatística: consolidação | A |
+A média de 9 números é 14. Retirando-se um deles, a média dos outros 8 passa a ser 15. O número retirado é
++ 6. :: 126 − 120 = 6.
+- 1. :: É a diferença entre as médias.
+- 14. :: Manteria a média igual.
+- 22. :: Resultado de sinal invertido na comparação.
+= Compare as somas: 9 × 14 = 126 e 8 × 15 = 120.
+Q mat | Porcentagem: consolidação | A |
+Um equipamento teve dois descontos sucessivos, de 10% e de 20%. O desconto total equivale a
++ 28%. :: 0,90 × 0,80 = 0,72.
+- 30%. :: Somou os percentuais, embora as bases sejam diferentes.
+- 72%. :: É a parte paga, e não o desconto.
+- 15%. :: É a média dos percentuais.
+= O segundo desconto incide sobre o preço já reduzido.
+== CARDS
+esp | Tornozeleira imediata (art. 12-D): quem determina? => Juiz ou, sem comarca, delegado. Não o policial.
+esp | Calúnia contra a companheira é qual violência? => Moral.
+esp | Dois crimes inafiançáveis e imprescritíveis? => Racismo e ação de grupos armados contra a ordem constitucional.
+esp | Conselho de juventude recebe notícia de crime: e agora? => Encaminha ao Ministério Público.
+esp | Guarda é força auxiliar do Exército? => Não. É instituição civil municipal.
+esp | Quem pode criar polícia municipal? => Município que cumpra as exigências do art. 144, § 8º-A.
+dir | Vereador com horário incompatível? => Afasta-se do cargo e escolhe a remuneração.
+port | “Têm” ou “tem”: chamados ... sido recebidos? => Têm (plural).
+port | Apesar de + ...? => Infinitivo ou nome.
+info | Referência absoluta? => $A$1: não muda ao copiar.
+mat | Descontos de 10% e 20%? => 28% no total.
+mat | Número retirado de um grupo? => Soma antiga menos soma nova.

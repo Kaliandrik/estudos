@@ -1,0 +1,287 @@
+== BLOCO esp | CP, arts. 138 a 154-B: honra, liberdade, domicílio e segredos
+fonte: cp | Código Penal, arts. 138 a 154-B (texto atualizado até a Lei 15.517/2026)
+pontos: Calúnia, difamação e injúria; Causas de aumento e retratação; Constrangimento, ameaça e perseguição; Bullying e cyberbullying; Sequestro, trabalho escravo e tráfico de pessoas; Violação de domicílio; Segredos e invasão de dispositivo
+youtube: calúnia difamação e injúria diferença; crimes contra a liberdade pessoal ameaça perseguição stalking; cyberbullying artigo 146-A; violação de domicílio artigo 150; invasão de dispositivo informático 154-A
+---
+Os crimes contra a pessoa continuam. Aqui a banca vive de **comparação**: o fato narrado é crime? A ameaça se repetiu? A casa estava aberta ao público?
+## Crimes contra a honra
+| Crime | O que se atribui | Honra atingida | Pena básica |
+| **Calúnia** (138) | **Fato definido como crime**, falsamente | Objetiva (reputação) | Detenção, 6 meses a 2 anos, e multa |
+| **Difamação** (139) | **Fato ofensivo** à reputação, que não é crime; pode até ser verdadeiro | Objetiva | Detenção, 3 meses a 1 ano, e multa |
+| **Injúria** (140) | **Qualidade negativa**, xingamento | Subjetiva (dignidade, decoro) | Detenção, 1 a 6 meses, ou multa |
+> [exemplo] “Ontem, Carlos furtou o rádio da base” (sabendo ser falso): **calúnia**. “Carlos chega bêbado ao trabalho toda sexta”: **difamação**. “Carlos é um inútil”: **injúria**.
+> [pegadinha] Chamar alguém de “ladrão”, sem narrar fato, é **injúria**, não calúnia. Calúnia exige **fato determinado** e falso. Atribuir falsamente **contravenção** (como jogo do bicho) não é calúnia, pois a lei fala em crime; pode ser difamação.
+### Detalhes que caem
+- Quem **propala ou divulga** a calúnia, sabendo falsa, responde também. É punível a calúnia **contra os mortos**.
+- **Exceção da verdade** (provar que é verdade): cabe na **calúnia**, com três exceções; na **difamação**, só se o ofendido é **funcionário público** e a ofensa se refere à **função**; na **injúria**, nunca.
+- **Injúria preconceituosa** (140, § 3º): elementos de **religião, idade avançada ou deficiência**: reclusão, 1 a 3 anos, e multa.
+> [atualizacao] Desde a **Lei 14.532/2023**, injúria por **raça, cor, etnia ou procedência nacional** está na **Lei 7.716/1989** (art. 2º-A) como crime de racismo, com pena de 2 a 5 anos. Não está mais no art. 140, § 3º.
+- **Aumentos** (141): **1/3** se contra Presidente da República, funcionário público em razão da função, criança, adolescente, maior de 60 ou pessoa com deficiência, ou na presença de várias pessoas. **Dobro**: mediante paga, ou contra a **mulher** por razões do sexo feminino. **Triplo**: cometido ou divulgado em **redes sociais**.
+- **Retratação** cabal **antes da sentença** isenta de pena na **calúnia e na difamação**; **não** na injúria (143).
+- **Ação penal** (145): regra, **queixa**. Contra funcionário público em razão da função e na injúria do § 3º: **representação**. A Súmula 714 do STF admite, para o servidor ofendido na função, também a queixa.
+? Durante uma abordagem, um homem xinga o guarda, na presença dele e por causa do serviço. É injúria?
+! Em regra, é **desacato** (art. 331), crime contra a Administração, pois a ofensa ocorre na presença do servidor e em razão da função. Você estuda isso em 01/01.
+## Crimes contra a liberdade pessoal
+- **Constrangimento ilegal** (146): obrigar, com violência ou grave ameaça, a fazer o que a lei não manda ou não fazer o que ela permite. **Não** há crime na intervenção médica por iminente perigo de vida nem na coação para **impedir suicídio**.
+- **Bullying** (146-A): intimidação **sistemática**, intencional e **repetitiva**, sem motivação evidente. Pena: **multa**. **Cyberbullying**: reclusão, **2 a 4 anos**, e multa. Ambas se o fato não for crime mais grave.
+- **Ameaça** (147): mal **injusto e grave**, por palavra, escrito, gesto ou meio simbólico. Detenção, 1 a 6 meses, ou multa. **Representação**, exceto contra a **mulher** por razões do sexo feminino (pena em **dobro** e ação **incondicionada**).
+- **Perseguição** ou stalking (147-A): **reiterada**, por qualquer meio. Reclusão, 6 meses a 2 anos, e multa. Representação.
+- **Violência psicológica contra a mulher** (147-B): dano emocional. Reclusão, 6 meses a 2 anos, e multa, se não for crime mais grave. Aumento de **metade** com uso de **inteligência artificial** que altere imagem ou som da vítima (Lei 15.123/2025).
+- **Ameaça no contexto de organização ultraviolenta** (147-C, Lei 15.358/2026): reclusão, 1 a 3 anos.
+> [compare] **Ameaça**: basta **um** ato. **Perseguição**: exige **reiteração**. “Vou te matar”, dito uma vez, é ameaça. Seguir, telefonar e vigiar todos os dias é perseguição.
+### Privação da liberdade e exploração
+| Crime | Núcleo | Pena básica |
+| Sequestro e cárcere privado (148) | Privar da liberdade | Reclusão, 1 a 3 anos |
+| Condição análoga à de escravo (149) | Trabalho forçado, jornada exaustiva, condição degradante **ou** restrição de locomoção por dívida | Reclusão, 2 a 8 anos, e multa |
+| Tráfico de pessoas (149-A) | Agenciar, transportar, acolher etc., com violência, fraude ou abuso, **para** uma das cinco finalidades | Reclusão, 4 a 8 anos, e multa |
+Finalidades do tráfico: **órgãos**, **trabalho análogo ao de escravo**, **servidão**, **adoção ilegal**, **exploração sexual**.
+> [pegadinha] No art. 149, os modos são **alternativos**: condição degradante basta, mesmo com o trabalhador livre para sair. No art. 148, a pena sobe para 2 a 5 anos se a privação durar **mais de 15 dias**, entre outros casos.
+Sequestro para **obter resgate** é outro crime: extorsão mediante sequestro (159).
+## Violação de domicílio (art. 150)
+Entrar ou **permanecer**, contra a vontade de quem de direito, em **casa alheia ou dependências**. Detenção, 1 a 3 meses, ou multa. Mais grave (6 meses a 2 anos) à **noite**, em lugar ermo, com violência, arma ou duas ou mais pessoas.
+| É casa | Não é casa |
+| Compartimento habitado | Hospedaria **enquanto aberta** ao público |
+| **Quarto ocupado** de hotel ou pensão | Taverna, casa de jogo e semelhantes |
+| Escritório ou consultório, na parte **não aberta** ao público | Área de atendimento de loja aberta |
+> [atualizacao] Agente público que invade imóvel **sem determinação judicial** ou fora das hipóteses legais comete **abuso de autoridade** (Lei 13.869/2019, art. 22). A causa de aumento do antigo § 2º do art. 150 foi revogada.
+## Correspondência, segredos e dispositivos
+- **Violação de correspondência** (151): devassar conteúdo de correspondência **fechada**.
+- **Divulgação de segredo** (153): documento particular ou correspondência confidencial. O **§ 1º-A** pune divulgar **informação sigilosa ou reservada definida em lei**, inclusive de bancos da Administração: detenção, 1 a 4 anos, e multa.
+- **Segredo profissional** (154): segredo conhecido em razão de função, ministério, ofício ou profissão.
+- **Invasão de dispositivo informático** (154-A): invadir aparelho **de uso alheio**, conectado ou não à internet, para obter, adulterar ou destruir dados **sem autorização** ou instalar vulnerabilidade. Reclusão, **1 a 4 anos**, e multa; com obtenção de comunicações privadas ou controle remoto, **2 a 5**.
+Ação: **representação**, salvo se contra a **Administração Pública** ou concessionária (154-B).
+? Um homem aproveita o celular desbloqueado da colega sobre a mesa e instala, sem ela saber, um aplicativo para ler suas mensagens. Pode haver o crime do art. 154-A?
+! Sim. A redação atual (Lei 14.155/2021) **não exige** violação de mecanismo de segurança; basta a invasão de dispositivo de uso alheio com a finalidade descrita.
+## Resumo
+- Calúnia: fato criminoso falso. Difamação: fato ofensivo. Injúria: qualidade negativa.
+- Retratação: calúnia e difamação, antes da sentença.
+- Ofensa em rede social: pena em triplo.
+- Ameaça: um ato. Perseguição: reiteração.
+- Bullying: multa. Cyberbullying: reclusão de 2 a 4 anos.
+- Casa inclui quarto ocupado de hotel e escritório fechado ao público.
+== BLOCO mat | Resolução de problemas e sistema monetário
+fonte: https://www.bcb.gov.br/cedulasemoedas | Banco Central: cédulas e moedas do real
+pontos: Método de quatro passos; Equações de 1º grau em problemas; Cédulas e moedas do real; Troco e composição de valores; Lucro, prejuízo e custo unitário; Problemas com duas incógnitas
+youtube: resolução de problemas matemática concurso equação primeiro grau; sistema monetário brasileiro problemas troco; problemas com duas incógnitas cédulas; custo unitário e lucro problemas
+---
+Problema é tradução: do português para a conta e de volta. Use sempre o mesmo caminho.
+## Método de quatro passos
+1. **O que se pede?** Sublinhe a pergunta e a unidade (reais, unidades, dias).
+2. **O que se sabe?** Liste dados e descarte os inúteis.
+3. **Qual relação?** Escreva a conta ou a equação.
+4. **Faz sentido?** Teste o resultado no enunciado.
+## Da frase para a equação
+| Frase | Tradução |
+| O dobro de um número | 2x |
+| Um número aumentado de 7 | x + 7 |
+| A metade de um número, menos 3 | x/2 − 3 |
+| O triplo da soma de um número com 4 | 3(x + 4) |
+| Três números consecutivos | x, x + 1, x + 2 |
+| Um número excede outro em 5 | x = y + 5 |
+> [pegadinha] “O triplo **da soma** de x e 4” é 3(x + 4). “A soma **do triplo** de x com 4” é 3x + 4. A posição das palavras muda os parênteses.
+**Resolver** é isolar x fazendo a mesma operação dos dois lados.
+> [passo] Um número mais sua metade é 45.
+> x + x/2 = 45
+> Multiplique por 2: 2x + x = 90 → 3x = 90 → x = **30**
+> Prova: 30 + 15 = 45. Confere.
+## O real
+O real (R$) divide-se em **100 centavos**.
+- **Cédulas**: 2, 5, 10, 20, 50, 100 e 200 reais. A de R$ 1 não é mais emitida, mas mantém valor.
+- **Moedas**: 5, 10, 25, 50 centavos e 1 real. A de 1 centavo não é mais cunhada, mas mantém valor.
+### Menor quantidade de cédulas e moedas
+Comece pelo **maior valor** que couber.
+> [exemplo] R$ 387,00: 200 + 100 + 50 + 20 + 10 + 5 + 2 = 387. São **7 cédulas**. Esse valor usa todas as cédulas uma vez.
+> [pegadinha] O método do maior valor pode travar com cédulas de 5 e 2. Para R$ 6,00, ao usar 5 sobra 1 (moeda). Só com cédulas, a solução é 2 + 2 + 2.
+### Troco
+Troco = valor pago − valor da compra. Para conferir de cabeça, **complete**: de R$ 63,40 até R$ 100,00: + 0,60 = 64; + 36 = 100. Troco: **R$ 36,60**.
+? Uma compra custou R$ 27,35. O cliente deu R$ 50,00 e, para facilitar, mais R$ 0,35. Qual é o troco?
+! 50,35 − 27,35 = **R$ 23,00**.
+## Custo unitário e comparação
+Preço unitário = preço total ÷ quantidade. Compare na **mesma unidade**.
+| Embalagem | Preço | Preço por 100 mL |
+| 500 mL | R$ 7,50 | R$ 1,50 |
+| 750 mL | R$ 10,50 | R$ 1,40 |
+| 2 L | R$ 30,00 | R$ 1,50 |
+A de 750 mL é a mais vantajosa, embora não seja a mais barata nem a maior.
+**Lucro** = venda − custo. **Prejuízo** ocorre quando a venda é menor que o custo. Se houver várias despesas, some todas ao custo.
+## Duas incógnitas
+> [passo] Em um caixa há 30 cédulas, de R$ 5 e de R$ 20, somando R$ 330.
+> Método da suposição: se todas fossem de 5, seriam 30 × 5 = 150.
+> Faltam 330 − 150 = 180.
+> Cada troca de uma de 5 por uma de 20 aumenta 15: 180 ÷ 15 = **12 de R$ 20**.
+> As de R$ 5 são 30 − 12 = **18**. Prova: 18 × 5 + 12 × 20 = 90 + 240 = 330.
+Por sistema: x + y = 30 e 5x + 20y = 330 chegam ao mesmo resultado.
+### Divisão com diferença
+Duas pessoas dividem R$ 500, e uma recebe R$ 80 a mais. Retire a diferença: 500 − 80 = 420; metade, 210. Valores: **210 e 290**.
+### Do fim para o começo
+“Gastou metade do que tinha e depois mais R$ 15, restando R$ 40.” Volte: 40 + 15 = 55; 55 × 2 = **R$ 110**.
+? Bia gastou 1/4 do dinheiro e depois R$ 30, ficando com R$ 90. Quanto tinha?
+! Antes dos R$ 30 havia 120, que são 3/4 do total. Total = 120 ÷ 3 × 4 = **R$ 160**.
+## Tarifas com parte fixa
+Táxi com bandeirada de R$ 6,00 e R$ 3,50 por km: valor = 6 + 3,5 × km. Para pagar R$ 41,00: 41 − 6 = 35; 35 ÷ 3,5 = **10 km**. Retire primeiro a parte fixa.
+## Resumo
+- Pergunta, dados, relação e prova.
+- “Triplo da soma” pede parênteses.
+- Troco: complete até o valor pago.
+- Compare preços na mesma unidade.
+- Suposição resolve problemas de dois tipos de cédula.
+- Com restos sucessivos, resolva de trás para a frente.
+== QUESTOES
+Q esp | Crimes contra a honra | M | CP, arts. 138 a 140
+Em grupo de mensagens do trabalho, um servidor escreveu, sabendo ser mentira, que determinada colega “subtraiu dois notebooks do almoxarifado na última terça-feira”. A conduta corresponde ao crime de
++ calúnia, pela imputação falsa de fato definido como crime. :: Há fato determinado, criminoso e sabidamente falso.
+- injúria, pela atribuição de qualidade negativa. :: Foi narrado um fato, e não apenas uma qualidade.
+- difamação, pela imputação de fato imoral, mas não criminoso. :: O fato narrado é definido como crime.
+- denunciação caluniosa, pela mera divulgação aos colegas. :: Esse crime exige provocar investigação ou processo contra inocente.
+= Três elementos da calúnia: fato, criminoso e falso.
+Q esp | Crimes contra a honra | A | CP, arts. 139 e 140
+Durante discussão, uma pessoa chamou outra de “ladra”, sem apontar qualquer fato. Em outro momento, espalhou que um colega “dorme embriagado no posto todas as noites”. As condutas correspondem, em tese e respectivamente, a
++ injúria e difamação. :: Adjetivo sem fato é injúria; fato desonroso não criminoso é difamação.
+- calúnia e difamação. :: Chamar de “ladra” sem narrar fato não é calúnia.
+- calúnia e injúria. :: O segundo caso narra fato, e não simples qualidade.
+- difamação e injúria. :: A ordem dos conceitos está trocada.
+= Fato ou qualidade? Se fato, é crime? As duas perguntas resolvem o tema.
+Q esp | Crimes contra a honra | A | CP, art. 143
+Réus em ações por crimes contra a honra pretendem retratar-se antes da sentença para obter isenção de pena. A lei admite esse efeito nos casos de
++ calúnia e difamação. :: O art. 143 menciona apenas esses dois crimes.
+- difamação e injúria. :: A injúria não está prevista no art. 143.
+- calúnia e injúria. :: A injúria atinge a honra subjetiva e não admite a retratação isentiva.
+- calúnia, difamação e injúria. :: O dispositivo exclui a injúria.
+= A retratação recompõe a reputação, atingida por fatos; por isso se liga a calúnia e difamação.
+Q esp | Crimes contra a honra | M | CP, art. 141, § 2º
+A divulgação de uma difamação em rede social da internet, segundo o Código Penal, implica aplicação da pena
++ em triplo. :: Art. 141, § 2º, aplicável às redes sociais da internet.
+- em dobro. :: O dobro se aplica à paga ou promessa e ao crime contra a mulher por razões do sexo feminino.
+- com aumento de um terço. :: É o aumento comum do caput do art. 141.
+- sem alteração, por ser meio de comunicação lícito. :: A lei prevê agravamento específico.
+= O alcance e a permanência da ofensa na rede explicam o rigor.
+Q esp | Liberdade pessoal | M | CP, arts. 147 e 147-A
+Durante três meses, um homem seguiu a ex-colega na saída do trabalho, enviou dezenas de mensagens e vigiou sua casa, perturbando sua privacidade. O crime que melhor se ajusta é o de
++ perseguição, por envolver condutas reiteradas. :: O art. 147-A exige reiteração e perturbação da liberdade ou privacidade.
+- ameaça, pois basta um único ato para o tipo. :: Não se descreve promessa de mal injusto e grave.
+- constrangimento ilegal, por obrigar a vítima a agir. :: Não houve violência ou grave ameaça para impor conduta.
+- cárcere privado, por restringir a locomoção. :: A vítima não foi privada da liberdade.
+= “Reiteradamente” é a palavra central do stalking.
+Q esp | Liberdade pessoal | A | CP, art. 147, §§ 1º e 2º (Lei 14.994/2024)
+Um homem ameaçou de morte a companheira, por razões da condição do sexo feminino. Ela não quis representar. Quanto ao crime de ameaça, a ação penal
++ é incondicionada, e a pena se aplica em dobro. :: São os efeitos dos §§ 1º e 2º do art. 147.
+- depende de representação, e a pena não se altera. :: Essa é a regra geral, afastada no caso.
+- é privada e depende de queixa da vítima. :: Ameaça nunca seguiu a regra da queixa.
+- depende de representação, mas a pena se aplica em dobro. :: O § 2º dispensa a representação nessa hipótese.
+= Na ameaça comum, representação. Contra a mulher por razões do sexo feminino, não.
+Q esp | Liberdade pessoal | M | CP, art. 146-A (Lei 14.811/2024)
+De acordo com o Código Penal, a intimidação sistemática praticada por meio de aplicativo ou jogo on-line é punida, se não constituir crime mais grave, com
++ reclusão, de 2 a 4 anos, e multa. :: É a pena do cyberbullying (parágrafo único).
+- somente multa. :: É a pena da intimidação sistemática fora do meio digital.
+- detenção, de 1 a 6 meses, ou multa. :: É a pena básica da ameaça e da injúria simples.
+- advertência escolar, sem consequência penal. :: O fato é tipificado como crime.
+= A lei tratou com muito mais rigor a forma virtual.
+Q esp | Liberdade pessoal | A | CP, art. 149
+Trabalhadores rurais podiam deixar a fazenda, mas dormiam sem água potável, sem banheiro e em alojamento insalubre, em condições degradantes de trabalho. Quanto ao art. 149, é correto afirmar que o crime
++ pode ocorrer, pois a condição degradante é modalidade suficiente. :: Os modos previstos no art. 149 são alternativos.
+- não ocorre, pois exige sempre restrição à locomoção. :: A restrição por dívida é apenas uma das modalidades.
+- só ocorre se houver também violência física. :: A violência não é elemento obrigatório.
+- não ocorre, pois se trata apenas de infração trabalhista. :: A conduta é tipificada como crime.
+= Trabalho forçado, jornada exaustiva, condição degradante ou restrição por dívida: basta um.
+Q esp | Domicílio, segredos e dispositivos | M | CP, art. 150, §§ 4º e 5º
+Para fins do crime de violação de domicílio, enquadra-se no conceito de “casa”
++ o quarto de pousada ocupado por um hóspede. :: É aposento ocupado de habitação coletiva (§ 4º, II).
+- o saguão da pousada, enquanto aberto ao público. :: O § 5º, I, exclui a hospedaria enquanto aberta.
+- o salão de um bar em horário de atendimento. :: O § 5º, II, exclui tavernas e estabelecimentos semelhantes.
+- a calçada em frente ao imóvel residencial. :: É via pública, e não dependência da casa.
+= A proteção é da intimidade: vale para o espaço reservado, mesmo temporário.
+Q esp | Domicílio, segredos e dispositivos | M | CP, art. 154
+Um psicólogo contou a amigos, sem justa causa, segredo revelado por paciente em consulta, expondo-o a prejuízo. A conduta configura, em tese,
++ violação do segredo profissional. :: Segredo conhecido em razão da profissão, revelado sem justa causa e com possível dano.
+- violação de correspondência. :: Não houve devassa de correspondência fechada.
+- calúnia. :: Não houve imputação falsa de crime.
+- invasão de dispositivo informático. :: O segredo foi obtido em consulta, e não por invasão.
+= A ação penal depende de representação do ofendido.
+Q esp | Domicílio, segredos e dispositivos | A | CP, art. 154-A (Lei 14.155/2021)
+Sobre o crime de invasão de dispositivo informático, em sua redação atual, é correto afirmar que
++ se configura ainda que o aparelho não esteja conectado à internet. :: O tipo diz “conectado ou não à rede de computadores”.
+- exige que o agente tenha quebrado senha ou outro mecanismo de segurança. :: A Lei 14.155/2021 retirou essa exigência.
+- só existe quando há prejuízo econômico para a vítima. :: O prejuízo econômico é causa de aumento.
+- é sempre de ação penal incondicionada. :: Em regra depende de representação (art. 154-B).
+= A redação anterior falava em “violação indevida de mecanismo de segurança”; hoje não há essa condição.
+Q esp | Domicílio, segredos e dispositivos | A | CP, art. 154-B
+Um hacker invadiu computadores de uma secretaria municipal para obter dados sem autorização. Quanto à ação penal, o crime
++ independe de representação, por atingir a administração pública. :: É a exceção do art. 154-B.
+- depende de representação do prefeito, em qualquer caso. :: A regra da representação é afastada quando a vítima é a Administração.
+- é de ação privada, a cargo da procuradoria municipal. :: Não há previsão de queixa.
+- só pode ser processado após apuração administrativa. :: A lei não impõe essa condição.
+= Contra particulares: representação. Contra a Administração ou concessionárias: incondicionada.
+Q mat | Equações e problemas | M | 
+O triplo da soma de um número com 5 é igual a 48. Esse número é
++ 11. :: 3(x + 5) = 48; x + 5 = 16; x = 11.
+- 14. :: Aproxima 43/3, resultado de esquecer os parênteses.
+- 21. :: Soma 5 a 16 em vez de subtrair.
+- 16. :: É o valor da soma x + 5, e não do número.
+= “Triplo da soma” exige parênteses. Prova: 3 × 16 = 48.
+Q mat | Equações e problemas | M | 
+Dois irmãos dividiram R$ 760,00 de modo que o mais velho recebeu R$ 120,00 a mais que o mais novo. O mais novo recebeu
++ R$ 320,00. :: (760 − 120) ÷ 2 = 320.
+- R$ 440,00. :: É a parte do mais velho.
+- R$ 380,00. :: Divide igualmente e ignora a diferença.
+- R$ 260,00. :: Subtrai 120 de 380, dobrando a diferença entre as partes.
+= Prova: 320 + 440 = 760, e 440 − 320 = 120.
+Q mat | Equações e problemas | A | 
+Rosa gastou 2/5 do salário com aluguel e, do restante, metade com alimentação. Sobraram R$ 690,00. O salário de Rosa é de
++ R$ 2.300,00. :: Restam 3/5; metade é 3/10; 690 ÷ 3 × 10 = 2.300.
+- R$ 1.725,00. :: Trata 690 como 2/5 do salário.
+- R$ 1.150,00. :: Trata 690 como 3/5 do salário.
+- R$ 6.900,00. :: Trata 690 como 1/10 do salário.
+= Metade “do restante” é metade de 3/5, e não metade do salário.
+Q mat | Equações e problemas | A | 
+Um técnico cobra R$ 45,00 de visita mais R$ 28,00 por hora de trabalho. Por um serviço, recebeu R$ 171,00. O tempo trabalhado foi de
++ 4 horas e 30 minutos. :: 171 − 45 = 126; 126 ÷ 28 = 4,5 horas.
+- 4 horas e 50 minutos. :: Interpreta 4,5 h como 4h50, erro comum com decimais de hora.
+- 6 horas e 6 minutos. :: Divide o total por 28 sem retirar a parte fixa.
+- 2 horas e 20 minutos. :: Divide 171 por 73, somando visita e hora.
+= Retire a parte fixa antes de dividir. E 0,5 hora são 30 minutos.
+Q mat | Sistema monetário | M | 
+Uma compra custou R$ 72,85, e o cliente entregou uma cédula de R$ 100,00 e três reais em moedas. O troco correto é
++ R$ 30,15. :: 103,00 − 72,85 = 30,15.
+- R$ 27,15. :: Considera apenas a cédula de R$ 100,00.
+- R$ 24,15. :: Subtrai os 3 reais em vez de somá-los ao pagamento.
+- R$ 31,15. :: Decorre de erro de reagrupamento na subtração.
+= Complete: de 72,85 a 73,00 faltam 0,15; de 73 a 103 faltam 30.
+Q mat | Sistema monetário | A | 
+Em um cofre há 40 cédulas, apenas de R$ 10,00 e de R$ 50,00, no total de R$ 1.080,00. A quantidade de cédulas de R$ 50,00 é
++ 17. :: Se todas fossem de 10: 400. Faltam 680; 680 ÷ 40 = 17.
+- 23. :: É a quantidade de cédulas de R$ 10,00.
+- 20. :: Supõe metade de cada tipo, o que daria R$ 1.200,00.
+- 21. :: Divide 1.080 por 50 e despreza as cédulas de R$ 10,00.
+= Cada troca de uma cédula de 10 por uma de 50 acrescenta 40. Prova: 23 × 10 + 17 × 50 = 1.080.
+Q mat | Sistema monetário | M | 
+A menor quantidade de cédulas em circulação necessária para compor exatamente R$ 278,00 é
++ 7. :: 200 + 50 + 20 + 2 + 2 + 2 + 2: sete cédulas.
+- 6. :: Com 200 + 50 + 20 + 5 faltariam R$ 3,00, que não se formam com uma só cédula em emissão.
+- 8. :: Existe composição com menos cédulas.
+- 5. :: Não há combinação de cinco cédulas que some exatamente esse valor.
+= Os R$ 8,00 finais não aceitam cédula de 5, porque sobrariam 3. Por isso se usam quatro de 2.
+Q mat | Sistema monetário | M | 
+Um comerciante comprou 60 bonés por R$ 900,00, gastou R$ 120,00 com frete e vendeu todos a R$ 24,00 cada. O lucro total foi de
++ R$ 420,00. :: 60 × 24 = 1.440; 1.440 − (900 + 120) = 420.
+- R$ 540,00. :: Esquece de incluir o frete no custo.
+- R$ 1.440,00. :: É a receita, e não o lucro.
+- R$ 660,00. :: Soma o frete ao lucro em vez de descontá-lo.
+= O lucro é a receita menos todas as despesas, inclusive o frete.
+== CARDS
+esp | Calúnia, difamação e injúria em uma linha? => Calúnia: fato criminoso falso. Difamação: fato ofensivo não criminoso. Injúria: qualidade negativa.
+esp | Em quais crimes contra a honra cabe retratação? => Calúnia e difamação, cabal e antes da sentença.
+esp | Exceção da verdade na difamação? => Só se o ofendido é funcionário público e a ofensa se refere ao exercício das funções.
+esp | Honra ofendida em rede social: efeito na pena? => Aplica-se em triplo.
+esp | Injúria racial está onde? => Na Lei 7.716/1989, art. 2º-A, com reclusão de 2 a 5 anos e multa.
+esp | Ameaça x perseguição? => Ameaça: um ato basta. Perseguição: reiteração.
+esp | Ameaça contra mulher por razões do sexo feminino? => Pena em dobro e ação penal incondicionada.
+esp | Bullying x cyberbullying: penas? => Multa; reclusão de 2 a 4 anos e multa. Se não houver crime mais grave.
+esp | Modos do crime de condição análoga à de escravo? => Trabalho forçado, jornada exaustiva, condição degradante ou restrição por dívida. Basta um.
+esp | Finalidades do tráfico de pessoas? => Remoção de órgãos, trabalho análogo ao de escravo, servidão, adoção ilegal, exploração sexual.
+esp | O que é “casa” no art. 150? => Compartimento habitado, aposento ocupado de habitação coletiva e local não aberto ao público onde alguém trabalha.
+esp | Invasão de dispositivo exige quebra de senha? => Não, desde a Lei 14.155/2021.
+mat | “O triplo da soma de x com 5”? => 3(x + 5)
+mat | Dividir um total com diferença d entre duas partes? => Menor = (total − d) ÷ 2. Maior = menor + d.
+mat | Método da suposição para cédulas? => Suponha todas da menor; divida o que falta pela diferença de valor.
+mat | Tarifa com parte fixa: primeiro passo? => Subtrair a parte fixa do total.
+mat | 4,5 horas são? => 4 horas e 30 minutos.

@@ -1,0 +1,296 @@
+== BLOCO esp | Abuso de autoridade: Lei 13.869/2019 (arts. 1º a 9º)
+fonte: lei13869 | Lei 13.869/2019, arts. 1º a 9º (texto vigente)
+pontos: Finalidade específica exigida (art. 1º, § 1º); Divergência de interpretação (§ 2º); Quem é agente público; Ação penal; Efeitos da condenação; Penas restritivas; Independência das esferas; Art. 9º
+youtube: lei de abuso de autoridade 13.869 artigos 1 a 9; dolo específico abuso de autoridade; efeitos da condenação abuso de autoridade reincidência; hermenêutica abuso de autoridade
+---
+A Lei 13.869/2019 protege o cidadão contra o uso **desviado** do poder e protege o agente que atua de boa-fé. Seu núcleo está no art. 1º: sem a **finalidade especial**, não há crime de abuso de autoridade.
+## Elemento subjetivo (art. 1º)
+Os crimes são cometidos por **agente público, servidor ou não**, que, no exercício das funções **ou a pretexto de exercê-las**, abuse do poder. O § 1º exige que a conduta tenha a **finalidade específica** de:
+- **prejudicar outrem**; ou
+- **beneficiar a si mesmo ou a terceiro**; ou
+- agir por **mero capricho** ou **satisfação pessoal**.
+> [importante] Basta **uma** dessas finalidades. Todos os crimes da lei são **dolosos**. Não existe modalidade **culposa**: erro por descuido pode gerar falta disciplinar ou reparação, mas não esse crime.
+### Não existe crime de interpretação
+A **divergência** na interpretação de lei ou na avaliação de **fatos e provas** **não configura** abuso de autoridade (§ 2º). Isso impede o chamado **crime de hermenêutica**.
+> [caso] Um guarda apreende uma mercadoria por entender, com base em parecer da prefeitura, que a venda ali era proibida. Depois o juiz interpreta de outro modo e manda devolver. Houve **divergência**, e não crime.
+> [caso] Outro guarda apreende a mercadoria do ex-sócio só para se vingar. Há a finalidade de **prejudicar**. Se os demais elementos de um tipo da lei estiverem presentes, pode haver abuso.
+? Um agente age com rigor excessivo por simples capricho. A finalidade especial da lei está presente?
+! Sim. **Mero capricho** é uma das finalidades do § 1º. Ainda será preciso que a conduta se encaixe em um dos crimes descritos.
+## Quem pode praticar (art. 2º)
+**Qualquer agente público**, servidor ou não, da administração direta, indireta ou fundacional, de **qualquer Poder** da União, estados, DF, municípios e território. O rol é **exemplificativo** (“não se limitando a”):
+- servidores públicos, **militares** ou equiparados;
+- membros do **Legislativo, Executivo e Judiciário**;
+- membros do **Ministério Público** e dos **tribunais ou conselhos de contas**.
+O parágrafo único inclui quem exerce função **transitoriamente** ou **sem remuneração**, por eleição, nomeação, designação, contratação ou qualquer vínculo. Um estagiário ou um mesário pode ser alcançado.
+- São crimes **próprios**. O **particular**, sozinho, não os pratica. Se colaborar com o agente e **souber** dessa condição, pode responder como partícipe ou coautor (CP, art. 30).
+> [pegadinha] “Guarda municipal em **estágio probatório** não responde pela Lei 13.869” é **falso**. O vínculo já basta.
+## Ação penal (art. 3º)
+- É **pública incondicionada**: não depende de representação da vítima.
+- Se o Ministério Público **não** a propõe no prazo, cabe **ação privada subsidiária**, no prazo de **6 meses**, contado do **fim do prazo** para oferecer a denúncia.
+- Nessa ação, o Ministério Público pode aditar a queixa, repudiá-la e oferecer denúncia substitutiva, produzir provas, recorrer e **retomar** a ação se o querelante for negligente.
+> [compare] Se o Ministério Público pede **arquivamento** no prazo, não há inércia. Logo, não cabe a ação privada subsidiária.
+## Efeitos da condenação (art. 4º)
+| Efeito | Condição |
+| **I. Obrigação de indenizar**; o juiz fixa valor **mínimo** a **requerimento do ofendido** | Efeito certo; não depende de reincidência |
+| **II. Inabilitação** para cargo, mandato ou função, por **1 a 5 anos** | Exige **reincidência em abuso de autoridade** e **motivação** |
+| **III. Perda** do cargo, do mandato ou da função | Exige **reincidência em abuso de autoridade** e **motivação** |
+> [pegadinha] A reincidência é **específica** em crime de abuso de autoridade. Condenação anterior por furto não basta. E os efeitos II e III **não são automáticos**.
+Compare com o art. 92 do Código Penal: ali, a perda do cargo pode ocorrer já na **primeira** condenação a pena igual ou superior a **1 ano**, por crime com abuso de poder ou violação de dever. Na Lei 13.869, a regra é **própria**.
+? Guarda primário é condenado por abuso de autoridade. O juiz pode decretar a perda do cargo com base no art. 4º, III?
+! **Não.** Falta a reincidência em crime de abuso de autoridade. A perda pode resultar, porém, de processo administrativo, pois as esferas são independentes.
+## Penas restritivas de direitos (art. 5º)
+Substituem a prisão e podem ser aplicadas **isoladas ou cumuladas**:
+1. **Prestação de serviços** à comunidade ou a entidades públicas.
+2. **Suspensão** do exercício do cargo, função ou mandato, por **1 a 6 meses**, **com perda** dos vencimentos e das vantagens.
+| Atenção aos prazos | Suspensão | Inabilitação |
+| Natureza | Pena restritiva de direitos | Efeito da condenação |
+| Prazo | **1 a 6 meses** | **1 a 5 anos** |
+## Esferas civil, administrativa e penal (arts. 6º a 8º)
+As penas independem das sanções **civis e administrativas**. A notícia de crime que descreva falta funcional é **comunicada** à autoridade competente para apuração.
+A independência tem limites. A decisão penal vincula as outras esferas quando:
+- decide sobre a **existência do fato** ou a **autoria** (art. 7º);
+- reconhece **estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito** (art. 8º).
+> [pegadinha] A absolvição por **falta de provas** **não** impede a punição administrativa. A absolvição por **inexistência do fato** ou por negativa de **autoria**, sim.
+? O guarda foi absolvido no crime porque o juiz reconheceu legítima defesa. A corregedoria pode puni-lo dizendo que não houve legítima defesa?
+! **Não.** O art. 8º estende a coisa julgada desse reconhecimento ao âmbito civil e disciplinar.
+## Primeiro crime: art. 9º
+**Decretar** medida de privação da liberdade em **manifesta desconformidade** com as hipóteses legais. Pena: detenção, de **1 a 4 anos**, e multa.
+Na mesma pena incorre a **autoridade judiciária** que, em **prazo razoável**, deixa de:
+- **relaxar** prisão manifestamente ilegal;
+- substituir a preventiva por medida cautelar ou conceder **liberdade provisória**, quando manifestamente cabível;
+- deferir liminar ou ordem de **habeas corpus**, quando manifestamente cabível.
+> [lei] O adjetivo **manifesta** importa: a ilegalidade precisa ser evidente. O verbo do caput é **decretar**, próprio de quem tem poder de determinar a prisão.
+> [exemplo] O guarda que, por vingança, leva alguém preso sem flagrante e sem ordem deve ter a conduta analisada conforme o caso concreto. Não conclua que é o art. 9º só porque houve prisão: ele não “decreta” prisão no sentido judicial.
+## Resumo
+- Finalidade: prejudicar, beneficiar ou capricho/satisfação pessoal. Sem forma culposa.
+- Divergência de interpretação ou de avaliação de provas não é crime.
+- Agente público em sentido amplo, mesmo temporário e sem salário.
+- Ação pública incondicionada; subsidiária em 6 meses.
+- Perda e inabilitação (1 a 5 anos): só com reincidência específica e motivação.
+- Suspensão: 1 a 6 meses, com perda de vencimentos.
+- Falta de provas não impede punição disciplinar.
+== BLOCO dir | Licitações e contratos administrativos
+fonte: lei14133 | Lei 14.133/2021 (texto vigente)
+fonte: cf88 | Constituição, art. 37, XXI
+pontos: Dever de licitar; Princípios e objetivos; Modalidades; Fases; Critérios de julgamento; Inexigibilidade x dispensa; Prerrogativas da Administração; Alteração, duração e extinção; Sanções
+youtube: lei 14133 modalidades de licitação; dispensa e inexigibilidade diferença; fases da licitação nova lei; contratos administrativos cláusulas exorbitantes
+---
+A Constituição (art. 37, XXI) exige **licitação** para obras, serviços, compras e alienações, com **igualdade** entre concorrentes, salvo os casos previstos em lei. A norma geral é a **Lei 14.133/2021**.
+## Modalidades (art. 28)
+| Modalidade | Para quê |
+| **Pregão** | **Obrigatório** para bens e serviços **comuns**; menor preço ou maior desconto |
+| **Concorrência** | Bens e serviços **especiais**; obras e serviços de engenharia |
+| **Concurso** | Trabalho **técnico, científico ou artístico**; prêmio ou remuneração |
+| **Leilão** | **Alienar** imóveis ou móveis inservíveis ou apreendidos; **maior lance** |
+| **Diálogo competitivo** | Soluções **inovadoras**, quando a Administração não consegue definir sozinha as especificações |
+> [pegadinha] **Tomada de preços** e **convite** não existem na nova lei. É vedado **criar** outra modalidade ou **combinar** as existentes (§ 2º). O sistema de registro de preços e o credenciamento são **procedimentos auxiliares**, e não modalidades.
+**Bem comum** é o que tem padrões de desempenho e qualidade que o edital pode definir objetivamente. Fardas, rádios e pneus costumam se enquadrar: pregão.
+## Fases (art. 17)
+1. Preparatória
+2. Divulgação do edital
+3. Propostas e lances
+4. **Julgamento**
+5. **Habilitação**
+6. Recursal
+7. Homologação
+Primeiro se **julga**, depois se **habilita**. A habilitação pode ser antecipada por ato motivado, com previsão no edital (§ 1º). A forma **eletrônica** é preferencial. O edital é divulgado no **PNCP**.
+? Por que julgar antes de habilitar costuma acelerar a licitação?
+! Porque se conferem os documentos, em regra, apenas do vencedor, e não de todos.
+## Critérios de julgamento (art. 33)
+Menor preço; maior desconto; melhor técnica ou conteúdo artístico; técnica e preço; **maior lance** (leilão); maior retorno econômico.
+## Contratação direta
+| Critério | **Inexigibilidade** (74) | **Dispensa** (75) |
+| Ideia | Competição **inviável** | Competição **possível**, mas a lei permite não licitar |
+| Rol | **Exemplificativo** (“em especial”) | **Taxativo** |
+| Exemplos | Fornecedor **exclusivo**; artista **consagrado**; serviço intelectual com **notória especialização**; credenciamento; imóvel singular | **Baixo valor**; **emergência ou calamidade**; guerra; licitação **deserta ou fracassada** há menos de 1 ano |
+- Na lei, os limites de baixo valor são **inferiores a R$ 100 mil** (obras, engenharia e **manutenção de veículos**) e **inferiores a R$ 50 mil** (outros serviços e compras). Decretos os **atualizam** todos os anos: a banca costuma cobrar o texto da lei; se citar valor atualizado, haverá referência ao decreto.
+- **Emergência**: só o necessário, parcelas concluídas em até **1 ano**, sem prorrogação.
+- **Publicidade** não pode ser contratada por inexigibilidade.
+- Contratação direta **também exige processo**: justificativa de preço, razão da escolha e autorização (art. 72).
+> [caso] Só uma empresa no país fabrica certo componente, com exclusividade comprovada. A competição é inviável: **inexigível**. Se uma enchente destrói as viaturas e é urgente substituí-las: **dispensa** por emergência.
+? A prefeitura quer contratar banda desconhecida sem licitar, alegando arte. Pode, pela inexigibilidade?
+! Não por esse fundamento: o artista deve ser **consagrado** pela crítica ou pela opinião pública.
+## Encerramento (art. 71)
+- **Revogar**: conveniência e oportunidade, por **fato superveniente** comprovado.
+- **Anular**: **ilegalidade insanável**, de ofício ou por provocação.
+- **Adjudicar e homologar**: entregar o objeto ao vencedor e confirmar o processo.
+## Contratos administrativos
+A Administração tem **prerrogativas** (art. 104), as antigas “cláusulas exorbitantes”: **modificar** unilateralmente, **extinguir** unilateralmente nos casos legais, **fiscalizar**, **aplicar sanções** e **ocupar** provisoriamente bens e pessoal nas hipóteses da lei.
+> [importante] As cláusulas **econômico-financeiras** não podem ser alteradas sem **concordância** do contratado. O equilíbrio do contrato é protegido.
+- **Forma**: escrita. Contrato **verbal** é nulo, salvo pequenas compras de **pronto pagamento** até R$ 10 mil (valor da lei, atualizável).
+- **Alteração unilateral**: o contratado aceita acréscimos ou supressões de até **25%**; em **reforma** de edifício ou equipamento, acréscimos de até **50%** (art. 125).
+- **Duração**: serviços e fornecimentos **contínuos** até **5 anos**, prorrogáveis até **10** (arts. 106 e 107).
+- **Fiscal**: um ou mais, designados; anotam as ocorrências (art. 117).
+- **Extinção**: unilateral, consensual, arbitral ou judicial, com contraditório e ampla defesa (arts. 137 e 138).
+### Sanções (art. 156)
+| Sanção | Alcance e prazo |
+| Advertência | Falta leve (inexecução parcial) |
+| Multa | De **0,5% a 30%** do valor do contrato |
+| **Impedimento** de licitar e contratar | No **ente** que aplicou; até **3 anos** |
+| **Declaração de inidoneidade** | Em **todos** os entes; de **3 a 6 anos** |
+## Resumo
+- Cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo.
+- Julgamento antes da habilitação, em regra.
+- Inexigível: competição inviável. Dispensável: lei autoriza.
+- Revogação: fato superveniente. Anulação: ilegalidade.
+- Alteração unilateral: 25% (reforma, 50% para acréscimo).
+- Impedimento: ente, até 3 anos. Inidoneidade: todos, 3 a 6 anos.
+== QUESTOES
+Q esp | Finalidade específica e interpretação | M | Lei 13.869/2019, art. 1º, § 1º
+Para que se configure crime previsto na Lei de Abuso de Autoridade, a conduta deve ser praticada
++ com a finalidade de prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal. :: É a finalidade específica exigida pelo § 1º.
+- com violência ou grave ameaça contra a vítima, ainda que não haja intenção de prejudicá-la. :: A violência não é elemento geral desses crimes.
+- com dolo ou culpa, desde que o ato cause prejuízo efetivo ao particular. :: A lei não prevê forma culposa.
+- com proveito econômico comprovado. :: O benefício não precisa ser econômico, e há outras finalidades.
+= Basta a presença de uma das finalidades alternativas do § 1º.
+Q esp | Finalidade específica e interpretação | A | Lei 13.869/2019, art. 1º, § 2º
+Um agente, com base em interpretação razoável da lei, determinou providência que depois foi considerada incorreta pelo tribunal. Não havia intenção de prejudicar ninguém. Conforme a Lei 13.869/2019, a conduta
++ não configura abuso de autoridade, pois houve divergência na interpretação da lei. :: É a regra do § 2º do art. 1º.
+- configura abuso de autoridade, pois o tribunal reformou a decisão. :: A reforma da decisão não prova crime.
+- configura abuso de autoridade na forma culposa. :: Não existe forma culposa na lei.
+- não configura abuso, mas sempre gera perda do cargo. :: A perda não decorre de simples divergência.
+= A lei não pune o chamado crime de hermenêutica.
+Q esp | Finalidade específica e interpretação | M | Lei 13.869/2019, art. 1º
+Por descuido, um servidor deixou de praticar no prazo ato descrito na Lei de Abuso de Autoridade. Não havia nenhuma das finalidades do art. 1º, § 1º. É correto afirmar que
++ não há crime de abuso de autoridade, sem prejuízo de eventual apuração disciplinar. :: A falta de finalidade específica afasta o crime, mas não a esfera administrativa.
+- há crime, pois a omissão de agente público é sempre dolosa. :: Dolo não se presume, e aqui houve descuido.
+- há crime culposo, com pena reduzida pela metade. :: Não há previsão de crime culposo.
+- não há crime nem possibilidade de apuração em outra esfera. :: A apuração administrativa continua possível.
+= Descuido pode ser falta funcional; crime de abuso exige dolo e finalidade especial.
+Q esp | Sujeito ativo e ação penal | M | Lei 13.869/2019, art. 2º
+Quanto ao sujeito ativo dos crimes de abuso de autoridade, assinale a alternativa correta.
++ Pode ser quem exerce função pública transitoriamente e sem remuneração. :: É o que diz o parágrafo único do art. 2º.
+- Somente o servidor efetivo e já estável pode praticar os crimes da lei. :: O vínculo pode ser de qualquer espécie.
+- Os membros do Poder Judiciário e do Ministério Público estão excluídos da lei. :: São citados expressamente no art. 2º, IV.
+- Os militares não se sujeitam à lei. :: Constam do inciso I do art. 2º.
+= O conceito é amplo, e o rol do art. 2º é exemplificativo.
+Q esp | Sujeito ativo e ação penal | M | Lei 13.869/2019, art. 3º
+Os crimes da Lei 13.869/2019 são de ação penal
++ pública incondicionada. :: É a regra do caput do art. 3º.
+- pública condicionada à representação da vítima. :: A lei dispensa representação.
+- privada, exclusiva do ofendido. :: Só se admite a privada subsidiária, em caso de inércia.
+- pública condicionada à requisição do prefeito. :: Não existe essa condição.
+= O Ministério Público pode agir mesmo que a vítima não queira.
+Q esp | Sujeito ativo e ação penal | A | Lei 13.869/2019, art. 3º, § 2º
+Esgotado o prazo legal sem que o Ministério Público oferecesse denúncia por abuso de autoridade, a vítima poderá propor ação privada subsidiária no prazo de
++ 6 meses, contado do fim do prazo para oferecimento da denúncia. :: É a redação do § 2º do art. 3º.
+- 6 meses, contado da data do fato. :: O marco inicial é outro.
+- 3 meses, contado da ciência da autoria. :: O prazo e o marco estão incorretos.
+- 30 dias, contado do fim do inquérito. :: Não há esse prazo na lei.
+= Mesmo assim, o Ministério Público continua atuando no processo e pode retomar a ação.
+Q esp | Efeitos, penas e esferas | A | Lei 13.869/2019, art. 4º, parágrafo único
+Um agente público, condenado anteriormente por furto, foi agora condenado pela primeira vez por abuso de autoridade. Quanto à perda do cargo prevista na Lei 13.869/2019, o juiz
++ não pode decretá-la, pois falta reincidência em crime de abuso de autoridade. :: O parágrafo único exige reincidência específica.
+- deve decretá-la, pois o agente já tinha condenação criminal. :: Condenação por furto não satisfaz a exigência.
+- deve considerá-la automática com o trânsito em julgado. :: A lei afirma que o efeito não é automático.
+- pode decretá-la sem motivação, por ser efeito secundário. :: A sentença deve declará-la motivadamente.
+= Perda e inabilitação: reincidência em abuso de autoridade + declaração motivada.
+Q esp | Efeitos, penas e esferas | M | Lei 13.869/2019, art. 4º, II, e art. 5º, II
+Assinale a alternativa que relaciona corretamente os prazos da Lei de Abuso de Autoridade.
++ Inabilitação de 1 a 5 anos; suspensão do exercício de 1 a 6 meses. :: Arts. 4º, II, e 5º, II, respectivamente.
+- Inabilitação de 1 a 6 meses; suspensão de 1 a 5 anos. :: Os prazos estão invertidos.
+- Inabilitação de 2 a 8 anos; suspensão de 30 a 90 dias. :: Nenhum dos prazos corresponde à lei.
+- Inabilitação perpétua; suspensão de 1 a 6 meses. :: A inabilitação tem prazo; não é perpétua.
+= Inabilitação é efeito da condenação; suspensão é pena restritiva de direitos.
+Q esp | Efeitos, penas e esferas | M | Lei 13.869/2019, art. 5º, II
+A pena restritiva de suspensão do exercício do cargo, prevista na Lei 13.869/2019, ocorre
++ com a perda dos vencimentos e das vantagens. :: É o que diz o inciso II do art. 5º.
+- com metade dos vencimentos. :: A lei prevê perda, sem fração.
+- sem prejuízo da remuneração. :: Contraria a lei.
+- com desconto apenas das vantagens. :: Perdem-se também os vencimentos.
+= Pode ser aplicada isoladamente ou com a prestação de serviços.
+Q esp | Efeitos, penas e esferas | A | Lei 13.869/2019, arts. 7º e 8º
+Um guarda municipal respondeu a processo criminal e administrativo pelo mesmo fato. A sentença penal o absolveu por falta de provas. Em relação ao processo administrativo, a decisão
++ não impede a punição, se houver prova da falta disciplinar. :: A falta de provas não afirma que o fato não existiu nem nega a autoria.
+- obriga o arquivamento imediato, por vincular a corregedoria. :: Só a negativa do fato ou da autoria, ou excludente reconhecida, vincula.
+- anula o processo desde o início, mesmo que haja outras provas. :: Não há esse efeito.
+- impede a punição, pois haveria dupla penalidade pelo mesmo fato. :: As esferas são independentes.
+= Vinculam: inexistência do fato, negativa de autoria e excludentes do art. 8º.
+Q esp | Efeitos, penas e esferas | M | Lei 13.869/2019, art. 8º
+A sentença penal reconheceu que o agente praticou o ato em legítima defesa. Esse reconhecimento
++ faz coisa julgada nos âmbitos cível e administrativo-disciplinar. :: Está expresso no art. 8º.
+- não produz nenhum efeito fora do processo penal. :: O art. 8º diz o contrário.
+- vincula somente a esfera cível. :: Alcança também a disciplinar.
+- depende de confirmação pela corregedoria. :: Não há essa condição.
+= O mesmo vale para estado de necessidade, estrito cumprimento de dever legal e exercício regular de direito.
+Q esp | Crime do art. 9º | M | Lei 13.869/2019, art. 9º
+Comete o crime do art. 9º, caput, da Lei 13.869/2019 quem, com a finalidade exigida em lei,
++ decreta medida de privação da liberdade em manifesta desconformidade com as hipóteses legais. :: É a redação do caput.
+- cumpre mandado de prisão regular, no horário permitido, contra a vontade do preso. :: O cumprimento regular é lícito.
+- deixa de registrar ocorrência por esquecimento. :: Não corresponde ao tipo e não há dolo.
+- decreta prisão legal que depois vem a ser revogada por mudança dos fatos. :: A revogação posterior não prova manifesta ilegalidade.
+= A desconformidade deve ser manifesta, isto é, evidente. Pena: detenção, de 1 a 4 anos, e multa.
+Q dir | Modalidades e fases | M | Lei 14.133/2021, art. 6º, XLI
+A prefeitura comprará cem coletes refletivos, com padrões de qualidade definidos objetivamente no edital conforme especificações usuais de mercado. Havendo licitação, a modalidade obrigatória é
++ pregão. :: É obrigatório para bens e serviços comuns.
+- concurso. :: Serve à escolha de trabalho técnico, científico ou artístico.
+- leilão. :: Destina-se à alienação de bens.
+- diálogo competitivo. :: É restrito a situações de inovação e indefinição da solução.
+= Especificações usuais de mercado indicam bem comum: pregão.
+Q dir | Modalidades e fases | M | Lei 14.133/2021, art. 28
+Não é modalidade de licitação prevista na Lei 14.133/2021:
++ tomada de preços. :: Existia na lei anterior e foi eliminada.
+- concorrência. :: Está no art. 28, II.
+- concurso. :: Está no art. 28, III.
+- diálogo competitivo. :: Está no art. 28, V.
+= Também desapareceu o convite. A lei veda criar ou combinar modalidades.
+Q dir | Modalidades e fases | A | Lei 14.133/2021, art. 17
+De acordo com a sequência ordinária das fases da licitação, a habilitação ocorre
++ depois do julgamento, podendo ser antecipada por ato motivado e com previsão no edital. :: Combina o caput e o § 1º do art. 17.
+- antes da divulgação do edital, em qualquer modalidade, por decisão do pregoeiro. :: Sem edital não há licitantes a habilitar.
+- depois da homologação, quando o contratado apresentar seus documentos. :: A homologação encerra o procedimento.
+- sempre antes das propostas, sem exceção. :: A regra atual é o julgamento primeiro.
+= Regra: propostas, julgamento, habilitação, recursos, homologação.
+Q dir | Contratação direta | M | Lei 14.133/2021, art. 74, I
+Um equipamento só pode ser fornecido por empresa que comprovou exclusividade. A contratação direta terá por fundamento a
++ inexigibilidade de licitação. :: A competição é inviável.
+- dispensa por baixo valor. :: O fundamento é a exclusividade, não o valor.
+- licitação deserta. :: Nenhuma licitação foi realizada sem interessados.
+- dispensa por emergência. :: Não há notícia de urgência.
+= Inviável competir → inexigível. O rol do art. 74 é exemplificativo.
+Q dir | Contratação direta | A | Lei 14.133/2021, arts. 72, 74 e 75
+Assinale a alternativa correta sobre a contratação direta.
++ Na dispensa, a competição é possível, mas a lei autoriza não licitar. :: É a diferença essencial em relação à inexigibilidade.
+- Na inexigibilidade, a competição é possível, mas a lei autoriza não licitar. :: Nela, a competição é inviável.
+- A contratação direta dispensa processo e justificativa de preço. :: O art. 72 exige documentos, inclusive justificativa de preço.
+- Serviços de publicidade podem ser contratados por inexigibilidade. :: O art. 74, III, veda expressamente.
+= Contratar diretamente não significa contratar sem processo.
+Q dir | Contratos e sanções | A | Lei 14.133/2021, art. 125
+Em contrato de fornecimento de fardas, sem se tratar de reforma, a Administração aumentou unilateralmente a quantidade em 20% do valor inicial atualizado. O contratado
++ é obrigado a aceitar, nas mesmas condições. :: O limite para acréscimos e supressões é de 25%.
+- pode recusar, pois toda alteração exige acordo. :: A lei permite alteração unilateral quantitativa.
+- pode recusar, pois o limite é de 10%. :: O limite geral é de 25%.
+- é obrigado a aceitar qualquer percentual. :: Há limites legais.
+= Em reforma de edifício ou equipamento, o limite para acréscimos é de 50%.
+Q dir | Contratos e sanções | M | Lei 14.133/2021, art. 71
+Após fato superveniente devidamente comprovado, a autoridade concluiu que a licitação, regular, deixou de ser conveniente ao interesse público. A providência cabível é
++ revogar a licitação. :: Conveniência e oportunidade por fato superveniente autorizam a revogação.
+- anular a licitação. :: A anulação pressupõe ilegalidade.
+- homologar e não contratar por prazo indeterminado. :: Não é a solução prevista na lei para o caso.
+- convalidar a licitação. :: Convalidação corrige vício, e não há vício.
+= Ilegalidade insanável: anulação. Mérito com fato novo: revogação.
+Q dir | Contratos e sanções | A | Lei 14.133/2021, art. 156, §§ 4º e 5º
+Comparando as sanções administrativas, é correto afirmar que a declaração de inidoneidade
++ atinge todos os entes federativos, por 3 a 6 anos. :: É o que prevê o § 5º do art. 156.
+- atinge só o ente que a aplicou, por até 3 anos. :: Essa é a regra do impedimento de licitar e contratar.
+- substitui a multa e nunca pode ser aplicada após defesa. :: A defesa é assegurada antes da sanção.
+- é aplicada nas faltas mais leves. :: É a sanção mais grave.
+= Impedimento: um ente, até 3 anos. Inidoneidade: todos, de 3 a 6 anos.
+== CARDS
+esp | Finalidades exigidas para o abuso de autoridade? => Prejudicar outrem; beneficiar a si ou a terceiro; mero capricho ou satisfação pessoal.
+esp | Existe abuso de autoridade culposo? => Não.
+esp | Divergência na interpretação da lei é abuso? => Não (art. 1º, § 2º), nem na avaliação de fatos e provas.
+esp | Mesário voluntário pode praticar abuso de autoridade? => Sim. Agente público inclui função transitória e sem remuneração.
+esp | Ação penal nos crimes da Lei 13.869? => Pública incondicionada, com privada subsidiária em 6 meses.
+esp | Perda do cargo e inabilitação: requisitos? => Reincidência em abuso de autoridade e declaração motivada. Não são automáticas.
+esp | Prazo da inabilitação? => 1 a 5 anos.
+esp | Prazo da suspensão como pena restritiva? => 1 a 6 meses, com perda de vencimentos e vantagens.
+esp | Absolvição por falta de provas impede punição disciplinar? => Não. Impedem: inexistência do fato, negativa de autoria e excludentes.
+esp | Pena do art. 9º? => Detenção, 1 a 4 anos, e multa.
+dir | Cinco modalidades de licitação? => Pregão, concorrência, concurso, leilão e diálogo competitivo.
+dir | Quando o pregão é obrigatório? => Na aquisição de bens e serviços comuns.
+dir | Inexigibilidade x dispensa? => Inexigível: competição inviável. Dispensável: competição possível, mas a lei autoriza não licitar.
+dir | Ordem: julgamento e habilitação? => Primeiro julgamento, depois habilitação, em regra.
+dir | Limites da alteração unilateral? => 25%; em reforma, 50% para acréscimos.
+dir | Impedimento x inidoneidade? => Impedimento: ente que aplicou, até 3 anos. Inidoneidade: todos os entes, 3 a 6 anos.
+dir | Revogar x anular licitação? => Revogar: fato superveniente e interesse público. Anular: ilegalidade insanável.

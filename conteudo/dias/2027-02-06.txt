@@ -1,0 +1,328 @@
+== BLOCO esp | Guardas municipais e art. 144 da Constituição: consolidação
+fonte: lei13022 | Lei 13.022/2014, Estatuto Geral das Guardas Municipais
+fonte: cf88 | Constituição, arts. 144, 144-A e 144-B, com a EC 142/2026
+pontos: Dever e responsabilidade; Órgãos do art. 144; Guarda x polícia municipal; Princípios e competências; Flagrante e apoio; Efetivo; Investidura; Corregedoria e ouvidoria; Prerrogativas; STF
+youtube: emenda constitucional 142 segurança pública polícia municipal; lei 13022 estatuto geral das guardas municipais questões; tema 656 stf guarda municipal policiamento ostensivo
+---
+Este é o assunto com maior ligação com o cargo. A leitura junta a **lei** (13.022/2014) e o art. 144 **já modificado pela EC 142, de dezembro de 2026**. Cuidado: quase todo material antigo mostra o texto anterior.
+## Segurança pública: a frase inteira
+> [lei] Art. 144: a segurança pública, **dever do Estado, direito e responsabilidade de todos**, é exercida **em regime de cooperação federativa**, para a preservação da **ordem pública**, da **incolumidade das pessoas** e do **patrimônio**, por meio da atuação **integrada e descentralizada** dos órgãos listados.
+### Os órgãos do *caput*
+| Órgão | Papel principal |
+| **Polícia Federal** | Infrações contra a União e com repercussão interestadual ou internacional; drogas, contrabando; polícia marítima, aeroportuária e de fronteiras; **judiciária da União** |
+| **Polícia Rodoviária Federal** | Ostensivo em **rodovias, ferrovias e hidrovias** federais |
+| **Polícias civis** | Polícia **judiciária** e apuração, exceto infrações militares |
+| **Polícias militares e bombeiros** | **Ostensiva** e ordem pública; bombeiros: **defesa civil** |
+| **Polícias penais** | **Custódia**, ordem, disciplina e segurança dos presídios |
+| **Polícias municipais** | Ostensivo e **comunitário**, nos Municípios que as criarem |
+> [atualizacao] O que a **EC 142/2026** mudou: **revogou** a polícia ferroviária federal; incluiu as **polícias municipais** (inciso VII); deu à PRF ferrovias e hidrovias; criou o Sistema Único de Segurança Pública **na Constituição** (art. 144-A) e regras de controle.
+> [pegadinha] A **guarda municipal** está no **§ 8º**, e não na lista do *caput*. Quem entrou no *caput* foi a **polícia municipal**. Isso não quer dizer que a guarda não integre o sistema: o STF decidiu na **ADPF 995** que as guardas **integram a segurança pública**.
+## Guarda ou polícia municipal?
+| | **Guarda municipal** (§ 8º) | **Polícia municipal** (§ 8º-A) |
+| Natureza | Civil | Civil, organizada em **carreira** |
+| Finalidade no texto | Proteger **bens, serviços e instalações** | Policiamento **ostensivo e comunitário** |
+| Criação | **Faculdade** do Município, por lei | Faculdade, com **exigências extras** |
+| Exigências | Lei 13.022 | **Acreditação** periódica, **capacidade financeira**, formação nacional, **pactuação** prévia |
+| Controle externo pelo MP | **Sim** (§ 8º-B) | **Sim** |
+| Podem coexistir com atribuições sobrepostas? | **Não** | **Não** |
+> [pegadinha] A emenda **não** transformou automaticamente guardas em polícias. É preciso atender às condições. E o Município que já tem guarda deve provar que cumpre **integralmente** a lei das guardas.
+> [importante] **Tema 656 do STF** (RE 608.588, 2025): é constitucional que as guardas exerçam ações de segurança urbana, inclusive **policiamento ostensivo e comunitário**, respeitadas as atribuições dos demais órgãos e **excluída a atividade de polícia judiciária**, sob controle externo do MP.
+? A guarda pode instaurar inquérito para apurar um furto ocorrido na praça?
+! Não. Apurar infrações é **polícia judiciária**. A guarda protege, prende em flagrante, preserva o local e encaminha ao delegado.
+## Lei 13.022 em cinco blocos
+### 1. O que é (arts. 1º a 3º)
+Instituição de **caráter civil, uniformizada e armada conforme previsto em lei**, com função de **proteção municipal preventiva**.
+**Cinco princípios**:
+1. direitos humanos, cidadania e **liberdades públicas**;
+2. preservação da **vida**, redução do **sofrimento** e das perdas;
+3. **patrulhamento preventivo**;
+4. **evolução social** da comunidade;
+5. **uso progressivo da força**.
+### 2. O que faz (arts. 4º e 5º)
+**Competência geral**: proteger bens, serviços, **logradouros públicos** e instalações. Os bens são de **uso comum**, de **uso especial** e **dominiais**.
+**Específicas**, agrupadas para memorizar:
+| Grupo | Exemplos |
+| **Patrimônio** | Prédios, ecologia, história e cultura |
+| **População** | Proteger quem usa bens e serviços; pacificar conflitos |
+| **Trânsito** | Competências conferidas, conforme o CTB ou convênio |
+| **Emergência** | Atender ou prestar **direta e imediatamente** |
+| **Flagrante** | Encaminhar ao **delegado** e **preservar o local** |
+| **Integração** | Convênios, defesa civil, políticas sociais, posturas |
+| **Prevenção** | Violência **primária**, segurança **escolar**, grandes eventos |
+> [caso] A guarda chega primeiro a um acidente com vítimas. Presta o atendimento inicial. Quando o SAMU e a PM chegam, a guarda **não vai embora automaticamente**: deve **prestar todo o apoio** à continuidade (art. 5º, parágrafo único).
+### 3. Criação e efetivo (arts. 6º a 9º)
+Criada por **lei municipal** e **subordinada ao prefeito**. Efetivo **máximo**:
+| População | Limite |
+| Até 50.000 | **0,4%** |
+| Mais de 50.000 e menos de 500.000 | **0,3%** |
+| Mais de 500.000 | **0,2%** |
+> [passo] Município com 15.000 habitantes: 0,4% = 15.000 × 0,004 = **60** guardas, no máximo.
+Nas faixas maiores, o efetivo máximo não será menor que o da faixa anterior. Se a população **cair**, preserva-se o efetivo existente. Municípios **limítrofes** podem compartilhar a guarda por **consórcio**.
+### 4. Pessoal e controle (arts. 10 a 15)
+**Investidura**: nacionalidade brasileira; direitos políticos; quitação militar e eleitoral; **nível médio**; **18 anos**; aptidão física, mental e psicológica; **idoneidade moral**. Lei municipal pode acrescentar requisitos.
+| Controle | Órgão | Quando é obrigatório |
+| **Interno** | **Corregedoria** | Mais de **50** servidores **ou** uso de **arma de fogo** |
+| **Externo** | **Ouvidoria** | **Qualquer** número de servidores |
+Corregedor e ouvidor têm **mandato**. A perda é decidida pela **maioria absoluta da Câmara**, por razão relevante prevista em lei.
+> [atualizacao] A EC 142 levou à Constituição as **corregedorias autônomas** (§ 13), as **ouvidorias** nos entes que constituírem guardas ou polícias (§ 14) e o controle externo pelo **Ministério Público** (§ 8º-B).
+O **código de conduta** é próprio. **Não** se aplica regulamento disciplinar **militar**. **Cargos em comissão** são de membros efetivos; nos **4 primeiros anos**, a direção pode ser de pessoa de fora. Lei municipal fixa percentual mínimo para o **sexo feminino**.
+### 5. Prerrogativas e vedações (arts. 16 a 21)
+- **Porte de arma** conforme a lei; suspensão por **restrição médica, decisão judicial ou justificativa do dirigente**.
+- Telefone **153**.
+- **Cela isolada** dos demais presos **antes** da condenação definitiva.
+- Sem **denominação idêntica** à militar em postos, títulos, uniformes e distintivos.
+- Uniforme, **preferencialmente**, azul-marinho.
+? Uma guarda com 30 servidores e que usa arma de fogo precisa de corregedoria?
+! Sim. O uso de **arma** exige corregedoria, qualquer que seja o efetivo.
+## Competências comuns (§ 15)
+Na forma da lei, os órgãos de segurança pública podem:
+1. **Encaminhar ao Judiciário**, por sistema eletrônico integrado, o registro de infração de **menor potencial ofensivo**;
+2. **Conduzir** à polícia judiciária o preso em flagrante ou por mandado;
+3. **Conduzir** quem descumpre medida cautelar ou **protetiva**.
+> [pegadinha] “**Na forma da lei**” indica que o procedimento depende de regulamentação. Não conclua que qualquer guarda já lavra termo circunstanciado por conta própria.
+**Segurança viária** (§ 10): **educação, engenharia e fiscalização** de trânsito.
+? O Município pode manter guarda e polícia municipal, as duas fazendo o mesmo policiamento de ruas?
+! Não. É **vedada a coexistência** de órgãos municipais com atribuições **sobrepostas** (§ 8º-A, III).
+## Resumo
+- Segurança: dever do Estado, direito e responsabilidade de todos.
+- Guarda no § 8º; polícia municipal no inciso VII e no § 8º-A.
+- Guarda integra a segurança pública (ADPF 995) e pode fazer ostensivo comunitário (Tema 656), sem polícia judiciária.
+- Efetivo: 0,4%, 0,3% e 0,2%.
+- Corregedoria: mais de 50 ou arma. Ouvidoria: sempre.
+- MP exerce controle externo sobre guardas e polícias municipais.
+== BLOCO mat | Matemática: consolidação geral
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Conjuntos e frações; Regra de três e proporção; Porcentagem; Juros simples; Lógica; Geometria; Medidas; Estatística; Estratégia de prova
+youtube: revisão matemática concurso nível médio; regra de três composta e porcentagem; negação de proposições tabela verdade
+---
+Último panorama completo antes das revisões. Resolva cada **passo** antes de ler a resposta.
+## 1. Números e frações
+**MDC** divide em partes iguais **maiores possíveis**; **MMC** encontra o **próximo encontro**.
+> [passo] Cortar fitas de 48 m e 60 m em pedaços iguais e maiores possíveis: MDC(48, 60) = **12 m**.
+> [passo] Rondas a cada 24 e 36 min: MMC = **72 min**.
+**Fração de quantidade**: 3/5 de 80 = 80 ÷ 5 × 3 = **48**. **Fração do resto**: gastou 1/4 e depois 1/3 do **resto** de R$ 600: 600 → 450 → **300**.
+> [pegadinha] “Um terço **do resto**” usa a quantidade que sobrou, e não o total.
+**Conjuntos**: em 50 pessoas, 30 dirigem, 25 pilotam moto e 12 fazem os dois. Pelo menos um: 30 + 25 − 12 = **43**. Nenhum: **7**.
+## 2. Proporção
+> [passo] **Direta**: 3 viaturas gastam 45 L; 5 gastam 45 ÷ 3 × 5 = **75 L**.
+> [passo] **Inversa**: 6 pessoas terminam em 10 dias; 4 levam 60 ÷ 4 = **15 dias**.
+Pergunta-chave: “se uma grandeza aumenta, a outra **aumenta** ou **diminui**?”.
+> [passo] **Divisão proporcional**: repartir 360 em 2, 3 e 4. Soma 9; cada parte 40. Resultado: **80, 120 e 160**.
+? Oito guardas cobrem um evento em 6 horas de trabalho total por pessoa. Se forem 12, mantido o serviço, quantas horas para cada um?
+! 8 × 6 = 48; 48 ÷ 12 = **4 horas**.
+## 3. Porcentagem
+| Situação | Faça |
+| Aumento de 15% | × 1,15 |
+| Desconto de 15% | × 0,85 |
+| Dois aumentos: 10% e 20% | × 1,10 × 1,20 = 1,32 → **32%** |
+| Aumentar 20% e reduzir 20% | × 1,2 × 0,8 = 0,96 → perde **4%** |
+| Achar o valor original | **Divida** pelo fator |
+> [passo] Após desconto de 20%, custa R$ 240. Original: 240 ÷ 0,80 = **R$ 300**.
+> [pegadinha] Não some 20% a 240: daria 288. A base do desconto era outra.
+**Juros simples**: J = C × i × t, com taxa e tempo na **mesma unidade**. R$ 800 a 2% ao mês por 5 meses: 800 × 0,02 × 5 = **R$ 80**.
+## 4. Lógica
+| Proposição | Falsa quando | Negação |
+| **P e Q** | Alguma é falsa | não P **ou** não Q |
+| **P ou Q** | As duas são falsas | não P **e** não Q |
+| **Se P, então Q** | P verdadeira e Q falsa | P **e não** Q |
+| **Todo A é B** | Existe A que não é B | **Algum** A **não** é B |
+| **Nenhum A é B** | Existe A que é B | **Algum** A é B |
+Equivalências de “se P, então Q”: “**se não Q, então não P**” e “**não P ou Q**”.
+> [pegadinha] “Se choveu, a rua molhou. A rua molhou.” **Não** se conclui que choveu. Pode ter havido limpeza.
+? Negue: “Se há plantão, então há relatório”.
+! **Há plantão e não há relatório.** A negação não começa com “se”.
+**Sequências**: procure diferença, razão ou regras alternadas. 3, 6, 11, 18, 27: somam 3, 5, 7, 9; o próximo é **38**.
+## 5. Geometria
+| Figura | Área |
+| Retângulo | base × altura |
+| Quadrado | lado² |
+| Triângulo | base × altura ÷ 2 |
+| Losango | diagonal maior × menor ÷ 2 |
+| Trapézio | (base maior + menor) × altura ÷ 2 |
+| Círculo | π × r²; comprimento 2 × π × r |
+Soma dos ângulos internos: triângulo **180°**; quadrilátero **360°**; n lados, (n − 2) × 180°. **Pitágoras**: a² = b² + c². Ternos: 3-4-5, 5-12-13, 8-15-17.
+> [passo] Escada de 13 m com pé a 5 m da parede: altura **12 m**.
+> [pegadinha] Dobrar o **lado** do quadrado dobra o perímetro e **quadruplica** a área.
+## 6. Medidas
+- Comprimento: 10 em 10. **Área: 100 em 100**. **Volume: 1.000 em 1.000**.
+- 1 m² = 10.000 cm². 1 hectare = 10.000 m². 1 m³ = 1.000 L.
+- 1 h = 60 min; 2,25 h = **2 h 15 min**.
+- Escala 1:500: 4 cm no mapa = 2.000 cm = **20 m**.
+## 7. Estatística
+Média: soma ÷ quantidade. Mediana: central **em ordem**. Moda: a mais frequente. Setor: 1% = **3,6°**. Variação: diferença ÷ **inicial**.
+> [passo] Média de 5 valores é 12. Um deles, 20, sai. Nova média: (60 − 20) ÷ 4 = **10**.
+## 8. Estratégia para a prova
+1. Leia a **pergunta final** antes dos dados.
+2. Escreva a unidade pedida.
+3. **Estime**: elimine o impossível.
+4. Se passou de 3 minutos, marque e siga.
+5. Teste as alternativas quando a conta direta for longa.
+> [caso] “Três quartos do efetivo de 48 trabalham; destes, 1/6 está no trânsito.” 48 → 36 → **6**. Quem aplica 1/6 em 48 acha 8, que quase sempre aparece entre as alternativas.
+? Um produto subiu 25%. Que desconto o faz voltar ao preço original?
+! 1 ÷ 1,25 = 0,80. Desconto de **20%**.
+## Resumo
+- MDC divide; MMC encontra.
+- Inversa: multiplique e depois divida.
+- Voltar ao original: divida pelo fator.
+- Negar “se P, então Q”: P e não Q.
+- Área muda de 100 em 100; volume, de 1.000 em 1.000.
+- Leia a pergunta final primeiro.
+== QUESTOES
+Q esp | Art. 144 | A | Constituição, art. 144, caput e VII, e § 8º, com a EC 142/2026
+Conforme a redação vigente do art. 144 após a EC 142/2026, é correto afirmar que
++ as polícias municipais entraram no caput, e as guardas seguem no § 8º. :: Inciso VII e § 8º.
+- as guardas municipais foram extintas em todo o país. :: O § 8º continua vigente.
+- a polícia ferroviária federal foi mantida como órgão autônomo. :: O inciso correspondente foi revogado.
+- todas as guardas viraram polícias de modo automático. :: Há exigências para a criação da polícia municipal.
+= Verifique sempre se o material de estudo já contém a emenda de dezembro de 2026.
+Q esp | Art. 144 | A | Constituição, art. 144, § 8º-A
+Para criar polícia municipal, o Município deve, entre outras exigências,
++ demonstrar capacidade financeira por receita própria. :: § 8º-A, II, “a”.
+- ter mais de quinhentos mil habitantes. :: A Constituição não fixa esse número.
+- extinguir a secretaria de educação. :: Não existe tal exigência.
+- adotar regulamento e postos militares. :: A polícia municipal tem natureza civil.
+= Também são exigidas acreditação, formação conforme parâmetros nacionais e pactuação.
+Q esp | Art. 144 | M | Constituição, art. 144, § 8º-B
+O controle externo das guardas e das polícias municipais, previsto na Constituição, cabe
++ ao Ministério Público. :: § 8º-B, incluído pela EC 142/2026.
+- à Polícia Militar. :: Não exerce controle externo sobre a guarda.
+- ao Exército. :: As guardas têm natureza civil.
+- ao conselho tutelar. :: Sua função é proteger crianças e adolescentes.
+= Esse controle se soma à ouvidoria, à corregedoria e aos demais controles públicos.
+Q esp | Art. 144 | A | Constituição, art. 144, § 8º-A, III
+Município pretende manter guarda e polícia municipal com as mesmas funções de policiamento nas ruas. A Constituição
++ proíbe órgãos com atribuições sobrepostas. :: § 8º-A, III.
+- permite, desde que haja dois comandantes. :: O problema é a sobreposição.
+- permite, se o governador autorizar. :: Não há essa exceção.
+- obriga a manter os dois órgãos. :: Ambos são facultativos.
+= A regra evita duplicidade de estruturas para a mesma tarefa.
+Q esp | STF e guardas | A | STF, Tema 656, RE 608.588
+Segundo a tese do Tema 656 do STF, as guardas municipais podem
++ realizar policiamento ostensivo e comunitário, sem exercer polícia judiciária. :: Núcleo da tese.
+- instaurar inquérito policial e indiciar suspeitos. :: São funções de polícia judiciária.
+- substituir a Polícia Militar em todo o Estado. :: Devem respeitar as atribuições dos outros órgãos.
+- atuar apenas dentro de prédios públicos. :: A tese reconhece ações de segurança urbana.
+= A atuação ocorre nos limites do Município e das normas gerais.
+Q esp | Lei 13.022 | M | Lei 13.022/2014, art. 3º
+É princípio mínimo de atuação das guardas municipais
++ a preservação da vida, com redução do sofrimento. :: Art. 3º, II.
+- a prioridade do patrimônio sobre a vida. :: Contraria o inciso II.
+- a obediência a regulamento militar. :: A lei veda regulamento disciplinar militar.
+- o uso máximo da força desde o início. :: O princípio é o uso progressivo.
+= Os cinco princípios começam pela proteção dos direitos humanos.
+Q esp | Lei 13.022 | A | Lei 13.022/2014, art. 5º, XIII e parágrafo único
+A equipe da guarda iniciou o atendimento de emergência, e a Polícia Militar chegou em seguida. A guarda deve
++ prestar todo o apoio à continuidade do atendimento. :: Art. 5º, parágrafo único.
+- retirar-se de imediato, sem repassar informações. :: Prejudicaria a ocorrência.
+- impedir a atuação do outro órgão. :: A lei determina cooperação.
+- assumir o comando das duas corporações. :: Não há hierarquia entre elas.
+= Transmitir dados e manter o isolamento faz parte do apoio.
+Q esp | Lei 13.022 | M | Lei 13.022/2014, art. 7º, I
+Em Município com 32.000 habitantes, o efetivo máximo da guarda municipal é de
++ 128 servidores. :: 0,4% de 32.000.
+- 96 servidores. :: Corresponde a 0,3%.
+- 64 servidores. :: Corresponde a 0,2%.
+- 320 servidores. :: Corresponde a 1%.
+= Até cinquenta mil habitantes, o limite é de quatro décimos por cento.
+Q esp | Lei 13.022 | A | Lei 13.022/2014, art. 13
+Uma guarda desarmada, com 40 servidores, deve ter, obrigatoriamente, segundo a Lei 13.022,
++ ouvidoria, mas não necessariamente corregedoria própria. :: A corregedoria se impõe com mais de 50 ou com arma.
+- corregedoria, mas não ouvidoria. :: A ouvidoria não depende do número.
+- nenhum órgão de controle. :: O controle externo é obrigatório.
+- tribunal militar próprio. :: A guarda é civil.
+= Se essa mesma guarda passar a usar arma de fogo, a corregedoria será obrigatória.
+Q esp | Lei 13.022 | M | Lei 13.022/2014, art. 10
+Entre os requisitos básicos para investidura no cargo de guarda municipal está
++ nível médio completo e idade mínima de 18 anos. :: Art. 10, IV e V.
+- nível superior completo e idade mínima de 21 anos. :: Não são os requisitos da lei geral.
+- experiência anterior nas Forças Armadas. :: Exige-se quitação, e não carreira militar.
+- residência no Município há dez anos. :: A lei geral não prevê isso.
+= Lei municipal pode estabelecer outros requisitos, respeitada a Constituição.
+Q esp | Lei 13.022 | A | Lei 13.022/2014, arts. 14, parágrafo único, e 19
+Quanto à relação entre guarda municipal e modelo militar, a lei
++ proíbe regulamento militar e postos idênticos. :: Arts. 14 e 19.
+- obriga a adotar postos iguais aos do Exército. :: A denominação idêntica é vedada.
+- permite regulamento militar nos quatro primeiros anos. :: Os quatro anos se referem à direção.
+- transforma a guarda em reserva da Polícia Militar. :: A guarda é civil e municipal.
+= Hierarquia e disciplina existem, mas com normas próprias de caráter civil.
+Q esp | Atuação | A | Constituição, art. 144, § 15; Lei 13.022/2014, art. 5º, XIV
+Ao prender em flagrante o autor de furto em terminal rodoviário, a guarda municipal deve
++ apresentá-lo à polícia judiciária e preservar o local, quando necessário. :: Lei 13.022, art. 5º, XIV.
+- interrogá-lo na base e remeter o inquérito ao juiz. :: Inquérito é tarefa da polícia judiciária.
+- mantê-lo detido na base por 24 horas. :: A apresentação deve ser imediata.
+- liberá-lo, se devolver o objeto. :: A devolução não desfaz o flagrante.
+= Quem prende também informa os direitos e registra os fatos com precisão.
+Q mat | Conjuntos | A |
+Entre 80 participantes, 45 falam inglês, 30 falam espanhol e 15 não falam nenhum dos dois idiomas. Falam os dois idiomas
++ 10 pessoas. :: 45 + 30 − 65 = 10.
+- 5 pessoas. :: Usou 80 no lugar de 65 e errou o sinal.
+- 15 pessoas. :: É o número dos que não falam nenhum.
+- 20 pessoas. :: Resultado sem respeitar o total de 65.
+= Primeiro calcule quantos falam pelo menos um: 80 − 15 = 65.
+Q mat | Proporção | M |
+Seis agentes concluem um levantamento em 12 dias. Com nove agentes, no mesmo ritmo, o prazo será de
++ 8 dias. :: 6 × 12 ÷ 9 = 8.
+- 18 dias. :: Tratou a grandeza como direta.
+- 9 dias. :: Confundiu agentes com dias.
+- 10 dias. :: Fez redução sem proporção.
+= Mais pessoas, menos dias: a relação é inversa.
+Q mat | Porcentagem | A |
+Depois de um aumento de 25%, um equipamento passou a custar R$ 750. O preço anterior era de
++ R$ 600. :: 750 ÷ 1,25 = 600.
+- R$ 562,50. :: Retirou 25% de 750.
+- R$ 725. :: Subtraiu 25 reais.
+- R$ 625. :: Usou o fator 1,20.
+= Para voltar ao valor anterior, divida pelo fator de aumento.
+Q mat | Lógica | A |
+A negação de “Todos os portões estão fechados e a ronda terminou” é
++ Algum portão não está fechado ou a ronda não terminou. :: Nega as partes e troca “e” por “ou”.
+- Nenhum portão está fechado e a ronda não terminou. :: “Nenhum” não é a negação de “todos”.
+- Todos os portões estão abertos ou a ronda terminou. :: Não nega a segunda parte.
+- Algum portão está fechado e a ronda não terminou. :: Mantém o “e” e nega mal a primeira parte.
+= Negar “todos são” exige apenas que exista um que não seja.
+Q mat | Geometria | M |
+Um terreno retangular de 24 m por 10 m será atravessado em linha reta, de um canto ao oposto. A distância percorrida é
++ 26 m. :: 576 + 100 = 676, cuja raiz é 26.
+- 34 m. :: Somou os lados.
+- 17 m. :: É a média dos lados.
+- 240 m. :: Multiplicou os lados, que dá a área.
+= A diagonal forma triângulo retângulo; 10, 24 e 26 é o dobro de 5, 12 e 13.
+Q mat | Medidas | A |
+Em um mapa na escala 1:2.000, dois pontos estão separados por 7,5 cm. A distância real é de
++ 150 m. :: 7,5 × 2.000 = 15.000 cm.
+- 15 m. :: Dividiu por 1.000 em vez de 100.
+- 1.500 m. :: Dividiu por 10.
+- 375 m. :: Usou escala incorreta.
+= Encontre a medida em centímetros e só depois converta em metros.
+Q mat | Juros simples | M |
+Um capital de R$ 1.500, a juros simples de 1,5% ao mês, durante 8 meses, rende
++ R$ 180. :: 1.500 × 0,015 × 8 = 180.
+- R$ 1.680. :: É o montante, e não os juros.
+- R$ 120. :: Usou taxa de 1%.
+- R$ 22,50. :: É o rendimento de um mês.
+= Leia se a pergunta pede juros ou montante, que é capital mais juros.
+Q mat | Frações | A |
+De uma verba, 2/5 foram gastos com uniformes e 1/3 do restante, com rádios. Sobraram R$ 8.000. A verba total era de
++ R$ 20.000. :: Sobram 3/5 × 2/3 = 2/5; 8.000 ÷ 2/5.
+- R$ 30.000. :: Subtraiu 1/3 do total, e não do resto.
+- R$ 12.000. :: É o valor que restava depois dos uniformes.
+- R$ 13.333. :: Dividiu 8.000 por 3/5.
+= Uniformes: 8.000; rádios: 4.000; sobra: 8.000. A soma confere.
+== CARDS
+esp | Onde estão guarda e polícia municipal no art. 144? => Guarda no § 8º; polícia municipal no inciso VII e no § 8º-A.
+esp | Quem faz o controle externo das guardas, pela Constituição? => O Ministério Público (§ 8º-B).
+esp | O que a EC 142 fez com a polícia ferroviária federal? => Revogou o inciso; ferrovias federais passaram à PRF.
+esp | Guarda pode fazer policiamento ostensivo comunitário? => Sim, sem polícia judiciária (STF, Tema 656).
+esp | ADPF 995? => As guardas municipais integram a segurança pública.
+esp | Efetivo máximo até 50 mil habitantes? => 0,4% da população.
+esp | Corregedoria obrigatória quando? => Mais de 50 servidores ou uso de arma de fogo.
+esp | Ouvidoria obrigatória quando? => Sempre, qualquer que seja o efetivo.
+esp | Perda do mandato de corregedor ou ouvidor? => Maioria absoluta da Câmara, por razão prevista em lei.
+esp | Número das guardas municipais? => 153.
+esp | Direção por pessoa de fora da carreira? => Só nos 4 primeiros anos de funcionamento.
+mat | Negação de “se P, então Q”? => P e não Q.
+mat | Negação de “todo A é B”? => Algum A não é B.
+mat | Preço após aumento de 25%: como voltar? => Dividir por 1,25 (desconto de 20%).
+mat | Aumento de 20% e redução de 20%? => Perda de 4%.
+mat | Montante? => Capital + juros.
+mat | Dobrou o lado do quadrado: e a área? => Fica quatro vezes maior.

@@ -1,0 +1,217 @@
+== BLOCO misto | Síntese da semana 1 e simulado parcial
+fonte: cf88 | Constituição Federal, arts. 1º a 11, 18 a 31, 37 a 41 e 144
+fonte: lei9784 | Lei 9.784/1999, arts. 2º, 50 e 53 a 55
+pontos: Administrativo e atos; Constituição: listas e números; Segurança pública após a EC 142; Português: tipo, gênero e inferência; Matemática e informática da semana; Método de correção
+youtube: revisão artigo 37 constituição questões comentadas; revisão artigo 144 atualizado; atos administrativos questões comentadas
+---
+Domingo é dia de **medir**, não de estudar assunto novo. Sugestão: recupere de memória cada quadro abaixo antes de ler, resolva as 20 questões sem consulta e feche registrando os erros no caderno.
+## 1. Atos administrativos em cinco perguntas
+Diante de qualquer caso, siga a ordem:
+1. **Quem** praticou podia? (competência)
+2. **Para quê**? (finalidade)
+3. **Como** foi exteriorizado? (forma)
+4. **Por que** motivo? Ele é verdadeiro? (motivo)
+5. **O que** produziu? (objeto)
+| Se o problema é... | A resposta costuma ser... |
+| Agente competente com intenção errada | Desvio de finalidade |
+| Agente que ultrapassou sua atribuição | Excesso de poder |
+| Motivo declarado falso | Nulidade pela teoria dos motivos determinantes |
+| Ato legal que deixou de ser conveniente | Revogação, ex nunc |
+| Ato ilegal | Anulação, ex tunc |
+| Defeito sanável sem prejuízo | Convalidação |
+? Quem pode revogar um ato discricionário e válido do prefeito?
+! Só a própria Administração. O Judiciário pode **anular** ato ilegal, mas não rever o mérito.
+## 2. Constituição: separe as listas
+| Lista | Como reconhecer | Itens |
+| Fundamentos (1º) | Substantivos | Soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa, pluralismo político |
+| Objetivos (3º) | Verbos | Construir, garantir, erradicar e reduzir, promover |
+| Internacionais (4º) | Relação com outros países | Independência, direitos humanos, autodeterminação, não intervenção, paz, asilo... |
+| Direitos sociais (6º) | Prestações do Estado | Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança... |
+### Números que valem ponto
+- Lei orgânica: **2 turnos, 10 dias, 2/3**.
+- Emenda: **2 turnos, 3/5**, em cada Casa.
+- Parecer sobre contas do prefeito: cai por **2/3** da Câmara.
+- Concurso: **até 2 anos** + igual período. Estabilidade: **3 anos**.
+- Jornada do art. 7º após a EC 141/2026: **8 horas e 40 semanais**, com **2 repousos**.
+> [pegadinha] Associação: **suspender** exige decisão judicial; **dissolver** exige decisão judicial **transitada em julgado**. Domicílio: ordem judicial só **de dia**; flagrante, desastre e socorro, **a qualquer hora**.
+## 3. Segurança pública depois da EC 142
+- Saiu a polícia **ferroviária** federal; a **PRF** cobre rodovias, ferrovias e hidrovias federais.
+- Entrou a **polícia municipal** (VII e § 8º-A), com requisitos.
+- A **guarda municipal** segue no § 8º: faculdade do Município; bens, serviços e instalações.
+- Guardas e polícias municipais: **controle externo do MP**.
+- Guarda **não** faz polícia judiciária.
+? Por que é errado dizer que a EC 142 “acabou com as guardas municipais”?
+! Porque o § 8º permanece. A polícia municipal é uma **opção** condicionada, e não há conversão automática.
+## 4. Português: leia a finalidade
+- **Pressuposto** está marcado em palavra do texto (“parou de”, “ainda”, “voltou a”). **Subentendido** depende da situação e pode ser negado pelo falante.
+- **Tipo** é organização da linguagem; **gênero** é forma social.
+- Alternativa de inferência correta é a que o texto **autoriza**, não a que parece verdadeira no mundo.
+> [exemplo] *Marta voltou a treinar.* Pressuposto: ela já treinava e havia parado. Não se pode inferir que parou por doença.
+## 5. Matemática e informática
+- Classifique o número pelo **valor**: 18/6 é natural.
+- “Fração do que restou” multiplica o **resto**.
+- × e ÷ têm a mesma prioridade: esquerda para a direita.
+- **MMC** para coincidência; **MDC** para maior parte igual.
+- Arrastar na mesma unidade **move**; entre unidades **copia**.
+- **Diferencial**: último completo. **Incremental**: último backup.
+## Como corrigir o simulado
+Para cada erro, escolha **uma** causa: (a) não sabia; (b) confundiu dois conceitos; (c) leu mal; (d) errou conta. Só (a) pede releitura longa. Para (b), escreva uma linha comparando os dois conceitos. Para (c), sublinhe o comando da questão. Na prova real são 40 questões em 3 horas: cerca de 4 minutos por questão, já contando o cartão-resposta.
+## Resumo
+- Ordem de análise: competência, finalidade, forma, motivo e objeto.
+- Listas da CF se separam por natureza: substantivos, verbos e relações externas.
+- Art. 144: use só material posterior à EC 142/2026.
+- Erro sem causa registrada tende a se repetir.
+== QUESTOES
+Q esp | Administrativo: revisão | M | Lei 9.784/1999, art. 53
+Uma comissão constatou que determinada permissão de uso foi concedida em desacordo com exigência legal. A providência e seus efeitos típicos são, respectivamente,
++ anulação e efeitos ex tunc. :: Ilegalidade leva à anulação, que retroage.
+- revogação e efeitos ex nunc. :: Revogação pressupõe ato válido.
+- anulação e efeitos ex nunc. :: Em regra, a anulação retroage à origem do ato.
+- cassação e efeitos ex tunc. :: Cassação decorre de descumprimento posterior pelo beneficiário.
+= O vício estava na origem: ato ilegal se anula, respeitados o contraditório e o prazo do art. 54.
+Q esp | Administrativo: revisão | A | Doutrina
+O dono de uma lanchonete obteve regularmente o alvará, mas passou a vender produtos proibidos, em desrespeito às condições do ato. A extinção do alvará por esse motivo denomina-se
++ cassação. :: O beneficiário deixou de cumprir as condições do ato.
+- caducidade. :: Decorre de lei nova que torna o ato incompatível.
+- contraposição. :: Resulta de ato posterior com efeitos opostos.
+- revogação. :: Baseia-se em conveniência, e não em falta do beneficiário.
+= Culpa do beneficiário: cassação. Lei nova: caducidade. Ato oposto: contraposição.
+Q esp | Administrativo: revisão | M | Doutrina
+O regulamento interno que disciplina o uso dos rádios de comunicação pelos servidores de um setor decorre, principalmente, do poder
++ hierárquico, que permite ordenar e organizar a atividade interna. :: Dar ordens e distribuir funções são manifestações da hierarquia.
+- de polícia, que limita direitos de particulares. :: A norma se dirige a servidores, e não a administrados em geral.
+- disciplinar, que apura e pune infrações. :: Não há apuração nem punição no enunciado.
+- vinculado, que elimina qualquer margem de decisão. :: A organização interna comporta escolhas do gestor.
+= O hierárquico organiza; o disciplinar pune; o de polícia condiciona particulares.
+Q esp | Constituição: revisão | M | CF, arts. 1º, 3º e 4º
+Assinale a alternativa em que os três itens pertencem, na ordem, a fundamento, objetivo e princípio das relações internacionais.
++ Cidadania; garantir o desenvolvimento nacional; não intervenção. :: Arts. 1º, II; 3º, II; e 4º, IV.
+- Soberania; defesa da paz; promover o bem de todos. :: Os dois últimos estão trocados.
+- Pluralismo político; erradicar a pobreza; valores sociais do trabalho. :: O terceiro é fundamento.
+- Independência nacional; construir sociedade solidária; asilo político. :: O primeiro é princípio internacional.
+= Fundamento: substantivo que sustenta. Objetivo: verbo de meta. Internacional: conduta entre países.
+Q esp | Constituição: revisão | A | CF, art. 5º, XII
+Em processo disciplinar por atrasos de um servidor, a comissão pediu ao juiz a interceptação das ligações dele. À luz da Constituição, o pedido deve ser
++ negado, pois a exceção se limita à investigação criminal ou à instrução processual penal. :: O art. 5º, XII, não autoriza interceptação para fim apenas disciplinar.
+- deferido, pois a ordem judicial basta para qualquer finalidade. :: Além da ordem, a finalidade deve ser penal.
+- negado, pois a interceptação telefônica é proibida em qualquer hipótese. :: A Constituição admite, nas condições previstas.
+- deferido, pois a comissão disciplinar tem poderes de polícia judiciária. :: Comissão disciplinar não exerce essa função.
+= Dois requisitos cumulativos: ordem judicial e finalidade criminal, na forma da lei.
+Q esp | Constituição: revisão | M | CF, art. 5º, XXV
+Durante enchente, a defesa civil usou o galpão de um comerciante para abrigar famílias. Encerrada a emergência, constatou-se que o piso foi danificado. O proprietário tem direito a
++ indenização posterior, em razão do dano. :: O inciso XXV assegura indenização ulterior, se houver dano.
+- indenização prévia em dinheiro, sem a qual o uso seria ilícito. :: Indenização prévia é própria da desapropriação.
+- aluguel obrigatório, ainda que não houvesse dano. :: Sem dano, a Constituição não assegura indenização.
+- nenhuma reparação, por prevalecer o interesse público. :: O interesse público autoriza o uso, mas não afasta a reparação do dano.
+= Requisição: perigo iminente, uso temporário e indenização depois, se houver dano.
+Q esp | Constituição: revisão | A | CF, arts. 37, XVI, e 38
+Uma professora efetiva da rede municipal, eleita prefeita, pergunta se poderá manter o cargo e receber as duas remunerações. Segundo a Constituição, ela deverá
++ afastar-se do cargo e poderá optar pela remuneração. :: É a regra do art. 38, II.
+- acumular as duas remunerações, se houver horário compatível. :: Essa possibilidade vale para o mandato de vereador.
+- pedir exoneração, pois o mandato extingue o vínculo. :: O vínculo permanece, com afastamento.
+- afastar-se e receber somente o subsídio de prefeita. :: A opção pela remuneração do cargo é garantida.
+= Prefeito: afasta-se e opta. Vereador: acumula, se houver compatibilidade.
+Q esp | Segurança pública: revisão | M | CF, art. 144, §§ 5º e 5º-A
+A custódia, a ordem, a disciplina e a segurança dos estabelecimentos penais cabem às polícias
++ penais, de natureza civil e estruturadas em carreiras. :: É a redação do § 5º-A.
+- civis, dirigidas por delegados de carreira. :: Investigam infrações e exercem polícia judiciária.
+- militares, forças auxiliares do Exército. :: Fazem policiamento ostensivo.
+- municipais, submetidas a acreditação estadual. :: Fazem policiamento ostensivo e comunitário.
+= A EC 142/2026 passou a afirmar a natureza civil das polícias penais.
+Q esp | Segurança pública: revisão | A | CF, art. 144, § 8º-A, I
+A acreditação periódica das polícias municipais, prevista na Constituição, será realizada
++ pelo conselho estadual de segurança pública e defesa social, segundo padronização nacional. :: Art. 144, § 8º-A, I.
+- pelo Ministério Público, em substituição ao controle externo. :: O MP faz o controle externo, não a acreditação.
+- pela Câmara Municipal, por dois terços de seus membros. :: Não há essa atribuição da Câmara.
+- pela Polícia Federal, no registro das armas da corporação. :: Trata-se de matéria distinta da acreditação constitucional.
+= A padronização nacional é definida em lei federal; a acreditação é estadual e periódica.
+Q esp | Segurança pública: revisão | M | CF, art. 144, § 8º
+Guarda municipal, em ronda preventiva, flagra a depredação de uma unidade de saúde do município. Está de acordo com suas atribuições
++ fazer cessar o dano e conduzir o autor à autoridade policial. :: Protege bem municipal e encaminha o flagrante.
+- instaurar inquérito para apurar crimes anteriores do autor. :: Inquérito é atividade de polícia judiciária.
+- ignorar o fato, por não ter poder para agir em flagrante. :: Qualquer do povo pode prender em flagrante, e a proteção do bem é função da guarda.
+- aplicar pena imediata de prestação de serviços. :: Pena depende de processo judicial.
+= Proteção de bens, serviços e instalações municipais é o núcleo do § 8º.
+Q port | Português: revisão | M | 
+Leia: “A escola ainda não recebeu os livros.” A palavra “ainda” permite pressupor que
++ o recebimento dos livros era esperado. :: “Ainda” indica expectativa não realizada até o momento.
+- os livros foram extraviados no transporte. :: O texto não informa a causa.
+- a escola nunca receberá os livros. :: “Ainda” deixa aberta a possibilidade de recebimento.
+- os livros foram recusados pela direção. :: Nenhuma marca do texto sustenta essa ideia.
+= O pressuposto está preso a uma palavra do enunciado. As demais opções acrescentam informações.
+Q port | Português: revisão | A | 
+Leia: “— Você viu que horas são? — perguntou a mãe ao filho que chegava de madrugada.” No contexto, a pergunta funciona como
++ repreensão indireta pelo horário da chegada. :: A situação mostra que ela não busca apenas informação.
+- pedido literal de informação sobre as horas. :: O contexto da chegada de madrugada afasta a leitura literal.
+- elogio à pontualidade do filho. :: Chegar de madrugada, no contexto, não é motivo de elogio.
+- convite para que o filho saia novamente. :: Nada na cena sugere convite.
+= É um subentendido: o sentido depende da situação comunicativa, e não só das palavras.
+Q port | Português: revisão | M | 
+Leia: “Procura-se cachorro de porte médio, pelo caramelo, com mancha branca no peito e coleira azul.” Embora o gênero seja um anúncio, a sequência predominante no trecho é
++ descritiva. :: O texto enumera características para identificar o animal.
+- narrativa. :: Não há sequência de acontecimentos.
+- argumentativa. :: Não há tese nem argumentos.
+- instrucional. :: Não há orientação de procedimentos.
+= Gênero (anúncio) e tipo (descritivo) respondem a perguntas diferentes.
+Q port | Português: revisão | M | 
+Leia: “O ladrão foi preso em flagrante com a bicicleta do guarda que estava no quintal.” A frase é ambígua porque não fica claro
++ se estava no quintal a bicicleta ou o guarda. :: O pronome “que” pode retomar qualquer dos dois.
+- se o ladrão foi preso ou solto. :: A frase afirma claramente que foi preso.
+- se houve flagrante ou não. :: O flagrante está expresso.
+- se o objeto era bicicleta ou motocicleta. :: O texto diz bicicleta.
+= Reescrita sem ambiguidade: “com a bicicleta que o guarda deixara no quintal”.
+Q port | Português: revisão | A | 
+Um texto parodia um provérbio: “Quem com ferro fere, com ferro... passa a roupa.” O efeito de humor resulta da
++ intertextualidade com quebra da expectativa do leitor. :: O final esperado é substituído por outro, trivial.
+- descrição objetiva do uso do ferro de passar. :: Não há intenção descritiva.
+- ausência de relação com qualquer texto anterior. :: A frase depende do provérbio conhecido.
+- linguagem técnica, dirigida a especialistas. :: A linguagem é comum e bem-humorada.
+= Também há polissemia: “ferro” muda de sentido (arma, no provérbio; eletrodoméstico, na paródia).
+Q mat | Matemática: revisão | M | 
+Em um almoxarifado, 2/5 dos coletes são novos e, dos restantes, 1/3 precisa de reparo. Se 24 coletes precisam de reparo, o total de coletes é
++ 120. :: 1/3 de 3/5 = 1/5 do total; 1/5 = 24, total 120.
+- 72. :: Trata 24 como 1/3 do total.
+- 60. :: Resulta de 24 dividido por 2/5.
+- 180. :: Considera 24 como 2/15 do total.
+= Restantes: 3/5. Precisam de reparo: 1/3 × 3/5 = 1/5.
+Q mat | Matemática: revisão | A | 
+Três viaturas passam pela mesma praça a cada 15, 20 e 24 minutos. Tendo passado juntas às 7h, passarão juntas novamente às
++ 9h. :: MMC(15, 20, 24) = 120 minutos.
+- 8h. :: Uma hora não é múltiplo de 24 minutos.
+- 7h59. :: Resulta da soma dos intervalos, 59.
+- 11h. :: É coincidência posterior, mas não a próxima.
+= 15 = 3 × 5; 20 = 2² × 5; 24 = 2³ × 3. MMC = 2³ × 3 × 5 = 120.
+Q info | Informática: revisão | M | 
+Um servidor arrastou uma planilha do disco C: para um pendrive, sem apertar tecla. Depois verificou que o arquivo
++ ficou nos dois locais, pois o Windows copiou. :: Entre unidades diferentes, arrastar copia.
+- saiu do disco C:, pois o Windows moveu. :: Mover é padrão dentro da mesma unidade.
+- foi convertido para o formato do pendrive. :: Copiar não altera o formato do arquivo.
+- foi enviado para a Lixeira. :: Nenhuma exclusão ocorreu.
+= Para mover entre unidades, arraste com Shift ou use recortar e colar.
+Q info | Informática: revisão | A | 
+O backup completo é feito no sábado e o incremental, de domingo a sexta. Para restaurar o estado de quarta-feira à noite, são necessários o completo e os incrementais de
++ domingo, segunda, terça e quarta. :: Todos os incrementais posteriores ao completo são necessários, em ordem.
+- quarta, apenas. :: Bastaria o último se fosse diferencial.
+- terça e quarta, apenas. :: Faltariam mudanças de domingo e segunda.
+- domingo a sexta. :: As cópias de quinta e sexta são posteriores ao estado desejado.
+= Incremental economiza espaço, mas alonga a restauração.
+Q dir | Princípios: revisão | M | CF, art. 37, caput
+Uma secretaria deixou de divulgar os critérios de escolha dos beneficiários de um programa e negou informações a uma cidadã, sem apontar hipótese de sigilo. O princípio mais diretamente violado foi o da
++ publicidade. :: A regra é a transparência; o sigilo é exceção justificada.
+- autotutela. :: Refere-se à revisão dos próprios atos.
+- continuidade. :: Trata da prestação ininterrupta de serviços.
+- hierarquia. :: Trata da organização interna da Administração.
+= O acesso à informação também está no art. 5º, XXXIII.
+== CARDS
+esp | Cassação, caducidade e contraposição? => Cassação: beneficiário descumpre condições. Caducidade: lei nova incompatível. Contraposição: ato posterior oposto.
+esp | Quóruns: lei orgânica, emenda à CF e parecer das contas do prefeito? => 2/3 em dois turnos; 3/5 em dois turnos em cada Casa; 2/3 da Câmara para afastar o parecer.
+esp | Interceptação telefônica: quais finalidades a CF admite? => Investigação criminal ou instrução processual penal, com ordem judicial e na forma da lei.
+esp | Requisição de propriedade: quando há indenização? => Depois do uso, se houver dano (art. 5º, XXV).
+esp | O que faz a guarda ao flagrar crime contra bem municipal? => Faz cessar, detém em flagrante e conduz à autoridade policial; não instaura inquérito.
+esp | Quem faz a acreditação da polícia municipal? => O conselho estadual de segurança pública e defesa social, segundo padronização nacional.
+port | Pressuposto x subentendido? => Pressuposto: marcado em palavra do texto. Subentendido: depende da situação e pode ser negado.
+port | Como testar uma inferência? => Pergunte se o texto autoriza a conclusão, e não se ela é provável no mundo real.
+mat | “Fração do que restou”: como calcular? => Multiplique a fração pelo resto, não pelo total.
+mat | Coincidência de horários pede MMC ou MDC? => MMC.
+info | Incremental: o que restaurar? => O completo e todos os incrementais seguintes, em ordem.
+dir | Sigilo administrativo é regra ou exceção? => Exceção: segurança da sociedade e do Estado, intimidade e outras hipóteses legais.

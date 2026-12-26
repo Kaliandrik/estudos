@@ -1,0 +1,309 @@
+== BLOCO esp | Lei de Drogas I: prevenção, tratamento e porte para consumo (arts. 1º a 30)
+fonte: lei11343 | Lei 11.343/2006, arts. 1º a 30 (texto vigente até 07/12/2026)
+fonte: https://portal.stf.jus.br/ | STF, RE 635.659, Tema 506 (pesquise pelo número no portal)
+pontos: Conceito de droga; Sisnad; Prevenção; Internação voluntária e involuntária; Comunidade terapêutica; Art. 28 e suas penas; Critérios usuário x traficante; Tema 506 do STF
+youtube: lei de drogas artigo 28 comentado; STF Tema 506 maconha porte para consumo pessoal; internação involuntária lei 13.840; usuário e traficante diferença artigo 28 e 33
+---
+A primeira parte da lei trata a pessoa que usa drogas sob a ótica da **saúde e da reinserção social**. A segunda, de amanhã, reprime o tráfico. Hoje, fixe o **art. 28** e o que o STF decidiu em 2024.
+## O que é droga (arts. 1º e 2º)
+**Drogas** são substâncias ou produtos capazes de causar **dependência**, especificados em **lei** ou em **listas** atualizadas pelo Executivo da **União**. A lista é a da **Portaria SVS/MS 344/1998**, da Anvisa. É uma **norma penal em branco**: depende de complemento.
+> [pegadinha] Álcool e tabaco causam dependência, mas **não** constam da lista. Para os fins desta lei, não são “drogas”.
+A regra é a **proibição** em todo o território nacional. A União pode autorizar plantio e colheita para fins **medicinais ou científicos**, em local e prazo determinados, com fiscalização. Também se ressalva o uso **ritualístico-religioso** de plantas, conforme a Convenção de Viena de 1971.
+## Sisnad e prevenção
+O **Sistema Nacional de Políticas Públicas sobre Drogas** articula **prevenção**, atenção e reinserção social, de um lado, e **repressão** da produção não autorizada e do tráfico, de outro. A lei fundamenta a prevenção no reconhecimento de que o uso indevido interfere na qualidade de vida, em **base científica** e sem **estigmatizar** as pessoas (art. 19).
+- São resultados desejáveis: o **não uso**, o **retardamento** do uso e a **redução de riscos**.
+- Ações para criança e adolescente seguem diretrizes do **Conanda**.
+- **Semana Nacional**: **quarta semana de junho** (art. 19-A).
+- Lei **15.581/2025**: estratégia específica de assistência a **mulheres** usuárias e dependentes de **álcool**, em especial gestantes e puérperas (art. 23, parágrafo único).
+| Conceito | Finalidade |
+| **Prevenção** (18) | Reduzir vulnerabilidade e fortalecer fatores de proteção |
+| **Atenção** (20) | Melhorar a qualidade de vida e reduzir riscos e danos |
+| **Reinserção** (21) | Integrar ou reintegrar em redes sociais |
+## Tratamento e internação (art. 23-A)
+Prioridade ao tratamento **ambulatorial**. A internação é **excepcional**: só quando os recursos **extra-hospitalares** forem insuficientes; em unidade de saúde ou hospital **geral**; com autorização de **médico** inscrito no CRM.
+| Critério | **Voluntária** | **Involuntária** |
+| Consentimento | Com, por **declaração escrita** | Sem |
+| Quem pede | O próprio dependente | **Familiar ou responsável**; na **absoluta falta**, servidor da saúde, da assistência social ou de órgãos do Sisnad |
+| Fim | Médico ou pedido **escrito** do paciente | Médico; a família pode pedir a interrupção |
+| Prazo | – | Tempo da desintoxicação, no máximo **90 dias** |
+> [importante] Servidor da **segurança pública não pode** pedir a internação involuntária: a lei o **exclui expressamente**. O guarda encaminha a pessoa à rede de saúde e assistência, mas não solicita a internação.
+Internações e altas são informadas em até **72 horas** ao **Ministério Público**, à **Defensoria Pública** e a outros órgãos de fiscalização, com **sigilo**.
+**Comunidade terapêutica acolhedora** (26-A): adesão e permanência **voluntárias**, por escrito; avaliação médica prévia; vedado o **isolamento físico**. Nela **não** se faz internação (23-A, § 9º).
+**PIA**, plano individual de atendimento: elaborado em até **30 dias** do ingresso.
+? Uma mãe pede ao guarda que interne à força o filho adulto, dependente. O que ele pode fazer?
+! Orientar e acionar a rede de saúde ou assistência. Ela, como **familiar**, pode fazer o pedido, e a decisão é formalizada por **médico**. O guarda não pode ser o solicitante.
+## Porte para consumo pessoal (art. 28)
+Condutas: **adquirir, guardar, ter em depósito, transportar ou trazer consigo**, para **consumo pessoal**, droga sem autorização. Também **semear, cultivar ou colher** plantas para preparar **pequena quantidade** para consumo próprio (§ 1º).
+> [pegadinha] O verbo **usar** não está no art. 28. O que a lei descreve são condutas de posse e porte.
+**Consequências**, sem prisão:
+1. **Advertência** sobre os efeitos das drogas.
+2. **Prestação de serviços** à comunidade.
+3. **Medida educativa**: programa ou curso.
+| Regra | Prazo ou valor |
+| Itens 2 e 3 | Até **5 meses** |
+| **Reincidência** | Até **10 meses** |
+| Recusa injustificada | **Admoestação verbal** e, depois, **multa** |
+| Multa | **40 a 100** dias-multa |
+| **Prescrição** | **2 anos** |
+> [caso] Na abordagem, o guarda encontra uma pequena porção de cocaína com um homem que diz ser usuário. Não há **prisão em flagrante** (art. 48, § 2º): o autor é encaminhado ao juízo ou, na falta, assume o compromisso de comparecer, e lavra-se **termo circunstanciado**. É **vedada a detenção**. A droga é apreendida.
+### Usuário ou traficante? (§ 2º)
+O juiz observa **conjuntamente**: natureza e **quantidade**; **local** e condições da ação; circunstâncias **sociais e pessoais**; **conduta** e **antecedentes**.
+> [exemplo] Pouca droga fracionada em 30 porções, dinheiro trocado, balança e lista de clientes sugerem **tráfico**. A quantidade isolada não decide.
+## Tema 506: a decisão do STF sobre a maconha
+No **RE 635.659**, julgado em **junho de 2024**, o STF decidiu que, no caso de **cannabis sativa para consumo pessoal**:
+- a conduta **não é infração penal**; é **ilícito administrativo**;
+- permanecem a **apreensão** da droga e as medidas de **advertência** e **programa ou curso educativo** (incisos I e III), **sem efeitos criminais**, inclusive sem registro de antecedentes;
+- não cabe a **prestação de serviços** para essa hipótese;
+- **presume-se usuário** quem tiver até **40 gramas** ou **6 plantas fêmeas**, até que o Congresso legisle.
+> [importante] A presunção é **relativa**. Mesmo com menos de 40 g, pode haver tráfico se existirem **elementos objetivos** de comércio, como balança, fracionamento e registros de venda. A autoridade precisa **justificar**. Acima do limite, o juiz ainda pode reconhecer o uso pessoal.
+| Droga para uso próprio | Situação |
+| **Maconha** | Ilícito **não penal**, pela decisão do STF |
+| **Demais drogas** | Continua a aplicar-se o art. 28 como infração penal, sem prisão |
+> [pegadinha] O STF **não legalizou** a maconha, **não** liberou o uso em público e **não** tratou da venda. O tráfico continua crime.
+? A decisão do STF vale para quem porta cocaína para uso pessoal?
+! **Não.** O Tema 506 tratou apenas da **cannabis sativa**.
+## Resumo
+- Droga: a que consta em lei ou lista da União.
+- Internação involuntária: familiar pede, médico decide, até 90 dias. Segurança pública não pode pedir.
+- Art. 28: advertência, serviços e curso; 5 ou 10 meses; prescrição em 2 anos. Sem prisão.
+- Critérios em conjunto; quantidade isolada não basta.
+- STF: maconha para uso é ilícito administrativo; presunção relativa de 40 g ou 6 plantas fêmeas.
+== BLOCO port | Formação de palavras e classes gramaticais
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Radical, prefixo e sufixo; Derivação; Composição; Outros processos; Dez classes; Morfologia pelo contexto; Funções de QUE, SE e A
+youtube: processos de formação de palavras derivação composição; derivação parassintética e prefixal e sufixal; classes gramaticais concurso; funções da palavra que
+---
+## Partes da palavra
+Em **in-feliz-mente**: **radical** *feliz* (sentido básico), **prefixo** *in-* (antes) e **sufixo** *-mente* (depois). **Desinência** marca gênero, número, modo, tempo e pessoa: guard**as**, cant**ávamos**. **Vogal temática** liga o radical às desinências: cant-**a**-r.
+| Prefixo | Sentido | Exemplos |
+| in-, des-, a- | Negação | infeliz, desleal, amoral |
+| re- | Repetição ou retorno | rever, regressar |
+| ante- / anti- | Anterioridade / oposição | anteontem / antirroubo |
+| sub- / sobre- | Abaixo / acima | subsolo / sobrecarga |
+| inter- / intra- | Entre / dentro | intermunicipal / intramuros |
+## Derivação
+| Processo | Como reconhecer | Exemplos |
+| **Prefixal** | + prefixo | **re**fazer, **des**leal |
+| **Sufixal** | + sufixo | leal**dade**, guard**ião** |
+| **Prefixal e sufixal** | Os dois, **independentes** | **des**leal**dade** |
+| **Parassintética** | Os dois, **ao mesmo tempo** | **en**triste**cer**, **a**noite**cer** |
+| **Regressiva** | Verbo vira substantivo de ação, com redução | combater → **combate**; perder → **perda** |
+| **Imprópria** | Muda a **classe**, não a forma | o **jantar**; um **não** |
+> [passo] Prefixal e sufixal ou parassintética? Retire **um** dos afixos.
+> “Deslealdade”: existem “desleal” e “lealdade” → prefixal e sufixal.
+> “Entristecer”: não existem “entriste” nem “tristecer” → **parassintética**.
+> [pegadinha] Na regressiva, o substantivo indica **ação** (o ataque, de atacar). Se indica **objeto**, o caminho costuma ser o inverso: **âncora** → ancorar.
+? “Enriquecer” é formada por qual processo?
+! **Parassíntese**: não existem “enrico” (com esse sentido) nem “riquecer”.
+## Composição e outros processos
+- **Justaposição**: sem perda de som: guarda-chuva, passatempo, girassol, segunda-feira.
+- **Aglutinação**: com perda ou alteração: plan**alto** (plano + alto), embora (em + boa + hora), aguardente.
+- **Hibridismo**: elementos de línguas diferentes: tele**visão**, auto**móvel**.
+- **Abreviação**: moto, foto. **Sigla**: ECA, SUS. **Onomatopeia**: tique-taque. **Neologismo**: palavra nova, como “deletar”.
+## As dez classes
+| Classe | Função | Exemplo |
+| **Substantivo** | Nomeia | guarda, coragem |
+| **Adjetivo** | Caracteriza o substantivo | guarda **atento** |
+| **Artigo** | Define ou indefine | **o**, **uma** |
+| **Numeral** | Quantidade, ordem, fração | **dois**, **primeiro** |
+| **Pronome** | Substitui ou acompanha o nome | **ele**, **este** |
+| **Verbo** | Ação, estado, fenômeno | **patrulhar** |
+| **Advérbio** | Modifica verbo, adjetivo ou advérbio | saiu **cedo** |
+| **Preposição** | Liga termos | **de**, **para** |
+| **Conjunção** | Liga orações ou termos | **mas**, **porque** |
+| **Interjeição** | Emoção, apelo | **Socorro!** |
+**Variáveis**: substantivo, adjetivo, artigo, numeral, pronome e verbo. **Invariáveis**: advérbio, preposição, conjunção e interjeição.
+> [importante] A classe depende do **contexto**, não da lista decorada.
+### A mesma palavra em classes diferentes
+| Frase | Classe |
+| Trabalhei **muito**. | Advérbio (modifica verbo) |
+| **Muitos** guardas vieram. | Pronome indefinido (varia com o nome) |
+| Ele fala **alto**. | Advérbio |
+| O muro é **alto**. | Adjetivo |
+| Ela está **meio** cansada. | Advérbio: **não varia** |
+| Comi **meia** maçã. | Numeral: varia |
+| Há **bastantes** motivos. | Pronome indefinido: varia |
+| Estão **bastante** cansados. | Advérbio: não varia |
+> [passo] Teste: troque por “muito” ou “muitos”. “Bastantes motivos” = **muitos** motivos: varia. “Bastante cansados” = **muito** cansados: não varia.
+? “As viaturas custam caro.” A palavra “caro” está certa sem o S?
+! Sim: é **advérbio** (modifica “custam”). Em “viaturas **caras**”, é adjetivo.
+### Substantivo e adjetivo: a ordem muda o sentido
+“**Velho** amigo” (antigo) e “amigo **velho**” (idoso); “**simples** guarda” (mero) e “guarda **simples**” (humilde).
+### QUE, SE e A
+| Palavra | Uso | Exemplo |
+| **QUE** pronome relativo | = o qual | O jovem **que** chegou |
+| **QUE** conjunção integrante | = isso | Disse **que** viria |
+| **QUE** partícula de intensidade | = quão | **Que** lindo! |
+| **SE** conjunção condicional | = caso | **Se** chover, avise |
+| **SE** conjunção integrante | = isso | Não sei **se** virá |
+| **SE** pronome reflexivo | = a si mesmo | Ele **se** feriu |
+| **A** artigo / preposição / pronome | a lei / fui **a** pé / vi-**a** | |
+> [passo] Troque a oração por **isso**: “Disse **isso**” → QUE integrante. Troque por **o qual**: “O jovem **o qual** chegou” → relativo.
+? “É necessário que todos colaborem.” O QUE é pronome ou conjunção?
+! **Conjunção integrante**: “Isso é necessário”.
+## Resumo
+- Parassintética: afixos simultâneos. Prefixal e sufixal: independentes.
+- Regressiva: substantivo de ação vindo do verbo.
+- Justaposição não perde som; aglutinação perde.
+- Invariáveis: advérbio, preposição, conjunção, interjeição.
+- “Meio” e “bastante” advérbios não variam.
+- QUE = o qual (relativo); = isso (integrante).
+== QUESTOES
+Q esp | Conceitos, prevenção e tratamento | M | Lei 11.343/2006, art. 1º, parágrafo único
+Consideram-se drogas, para os fins da Lei 11.343/2006, as substâncias capazes de causar dependência que estejam
++ especificadas em lei ou em listas atualizadas periodicamente pelo Executivo da União. :: É a definição legal.
+- presentes em qualquer produto que altere o comportamento. :: Sem previsão em lei ou lista, não se enquadram.
+- indicadas em decreto do prefeito, conforme o interesse local. :: A competência é da União.
+- identificadas pelo agente público no momento da abordagem. :: Exige-se lista e, para a prova, laudo.
+= É norma penal em branco, complementada pela lista da Portaria 344/1998.
+Q esp | Conceitos, prevenção e tratamento | A | Lei 11.343/2006, art. 23-A, § 3º, II
+Um dependente adulto não consente com o tratamento, e não há nenhum familiar ou responsável legal. Nos termos da lei, o pedido de internação involuntária poderá ser feito por servidor
++ da área de saúde ou da assistência social, mas não da segurança pública. :: A lei exclui expressamente os servidores da segurança.
+- da guarda municipal, se a pessoa estiver em via pública. :: Servidor da segurança pública está excluído.
+- de qualquer órgão, desde que concursado. :: A lei limita os órgãos legitimados.
+- do Poder Judiciário, exclusivamente. :: Não é essa a previsão do dispositivo.
+= A decisão é formalizada por médico, e a internação só ocorre se não houver alternativa.
+Q esp | Conceitos, prevenção e tratamento | M | Lei 11.343/2006, art. 23-A, § 5º, III
+A internação involuntária do dependente de drogas durará apenas o tempo necessário à desintoxicação, no prazo máximo de
++ 90 dias. :: É o limite do inciso III.
+- 30 dias. :: É o prazo de elaboração do PIA.
+- 72 dias. :: Confunde com as 72 horas da comunicação.
+- 180 dias. :: Não é o prazo da lei.
+= O término é determinado pelo médico responsável.
+Q esp | Conceitos, prevenção e tratamento | A | Lei 11.343/2006, arts. 23-A, § 9º, e 26-A
+Sobre a comunidade terapêutica acolhedora, é correto afirmar que
++ a permanência é voluntária, sendo vedadas a internação e o isolamento físico. :: Combina os arts. 23-A, § 9º, e 26-A.
+- ela pode manter o acolhido contra a vontade por até 90 dias. :: A adesão e a permanência são voluntárias.
+- ela atende prioritariamente casos de emergência médica grave. :: Esses casos vão para a rede de saúde.
+- o ingresso dispensa avaliação médica prévia. :: A avaliação prévia é exigida.
+= Não confunda acolhimento residencial com internação hospitalar.
+Q esp | Porte para consumo: art. 28 | M | Lei 11.343/2006, art. 28
+Entre as consequências previstas no art. 28 da Lei de Drogas NÃO se inclui
++ a detenção de um a seis meses. :: O art. 28 não prevê prisão.
+- a advertência sobre os efeitos das drogas. :: Está no inciso I.
+- a prestação de serviços à comunidade. :: Está no inciso II.
+- a medida educativa de comparecimento a curso. :: Está no inciso III.
+= Em caso de recusa: admoestação verbal e, sucessivamente, multa.
+Q esp | Porte para consumo: art. 28 | M | Lei 11.343/2006, art. 28, §§ 3º e 4º
+As medidas de prestação de serviços e de comparecimento a curso, previstas no art. 28, serão aplicadas ao reincidente pelo prazo máximo de
++ 10 meses. :: É o limite do § 4º.
+- 5 meses. :: É o limite para o não reincidente.
+- 12 meses. :: Não consta do artigo.
+- 24 meses. :: Confunde com a prescrição, de 2 anos.
+= Regra: até 5 meses. Na reincidência, o limite dobra para 10 meses.
+Q esp | Porte para consumo: art. 28 | A | Lei 11.343/2006, art. 48, §§ 2º e 3º
+Um homem foi encontrado com pequena porção de cocaína para uso próprio, sem outros elementos. Segundo a Lei 11.343/2006,
++ não se impõe prisão em flagrante, lavrando-se termo circunstanciado. :: É a regra do § 2º do art. 48.
+- impõe-se prisão em flagrante, por não se tratar de maconha. :: A vedação à prisão vale para todo o art. 28.
+- a droga é devolvida, e ele é apenas orientado verbalmente. :: A droga é apreendida, e há procedimento próprio.
+- ele deve ser internado de imediato, por ordem do agente. :: A internação segue requisitos médicos e legais.
+= O autor vai ao juízo ou assume o compromisso de comparecer. É vedada a detenção.
+Q esp | Usuário, tráfico e Tema 506 | A | Lei 11.343/2006, art. 28, § 2º
+Para distinguir o porte para consumo do tráfico, a lei manda considerar
++ um conjunto de fatores, como natureza, quantidade, local, circunstâncias, conduta e antecedentes. :: É a lista do § 2º.
+- exclusivamente a quantidade apreendida, conforme tabela da polícia. :: A quantidade é só um dos fatores.
+- a confissão do agente, que prevalece sobre os demais elementos. :: A confissão não é critério único nem prevalente.
+- a condição econômica do agente, por ser indicativo seguro de comércio. :: A pobreza ou riqueza, isolada, não comprova tráfico.
+= Avalie sempre o conjunto da situação; nenhum fator isolado decide a classificação.
+Q esp | Usuário, tráfico e Tema 506 | A | STF, RE 635.659 (Tema 506)
+Conforme a decisão do STF no Tema 506, o porte de cannabis sativa para consumo pessoal
++ não configura infração penal, mas segue ilícito, com apreensão e medidas não criminais. :: A conduta tem natureza administrativa.
+- tornou-se lícito, inclusive em locais públicos. :: O STF não liberou o uso nem o porte.
+- continua crime, punido com detenção. :: Nem antes havia detenção no art. 28, e o caráter penal foi afastado.
+- passou a ser crime apenas para reincidentes. :: Não houve essa distinção.
+= Mantiveram-se a advertência e a medida educativa, sem efeitos penais.
+Q esp | Usuário, tráfico e Tema 506 | A | STF, RE 635.659 (Tema 506)
+Um homem portava 25 gramas de maconha em 20 porções iguais, com balança, anotações de vendas e dinheiro trocado. À luz do Tema 506, é correto afirmar que
++ ele pode responder por tráfico, pois a presunção de uso é relativa. :: Elementos objetivos de comércio afastam a presunção.
+- ele é necessariamente usuário, pois tinha menos de 40 gramas. :: A presunção não é absoluta.
+- ele só responderia por tráfico com mais de 6 plantas fêmeas. :: Esse número também é parâmetro relativo de presunção.
+- a quantidade impede até a apreensão da droga. :: A droga é apreendida em qualquer hipótese.
+= A autoridade deve apontar elementos concretos, e não suspeitas genéricas.
+Q esp | Usuário, tráfico e Tema 506 | M | STF, RE 635.659 (Tema 506)
+Segundo a tese do STF, até que haja lei, presume-se usuário quem portar, para consumo próprio, cannabis em quantidade de até
++ 40 gramas ou 6 plantas fêmeas. :: São os parâmetros fixados no julgamento.
+- 25 gramas ou 10 plantas fêmeas. :: Os números não correspondem à tese.
+- 60 gramas ou 4 plantas fêmeas. :: Os números não correspondem à tese.
+- 100 gramas ou 6 plantas de qualquer tipo. :: O peso está incorreto.
+= A presunção admite prova em contrário nos dois sentidos.
+Q esp | Porte para consumo: art. 28 | M | Lei 11.343/2006, art. 30
+A imposição e a execução das penas do art. 28 prescrevem em
++ 2 anos. :: É o prazo especial do art. 30.
+- 1 ano. :: Não é o prazo legal.
+- 3 anos. :: É o menor prazo geral do Código Penal, inaplicável aqui.
+- 5 anos. :: Não corresponde ao art. 30.
+= Há prazo próprio na Lei de Drogas; não se usa a tabela do Código Penal.
+Q port | Formação de palavras | A | 
+Assinale a palavra formada por derivação parassintética.
++ entardecer :: Não existem “entarde” nem “tardecer”: afixos simultâneos.
+- infelizmente :: Existem “infeliz” e “felizmente”: prefixal e sufixal.
+- recomeçar :: Só houve acréscimo de prefixo.
+- lealdade :: Só houve acréscimo de sufixo.
+= Retire um afixo de cada vez: se nenhuma forma resultante existir, há parassíntese.
+Q port | Formação de palavras | M | 
+Os substantivos “combate”, “ataque” e “debate”, em relação aos verbos correspondentes, formam-se por derivação
++ regressiva. :: Indicam ação e resultam da redução do verbo.
+- imprópria. :: Nesta, a forma da palavra não muda.
+- sufixal. :: Não há sufixo de formação.
+- parassintética. :: Não há acréscimo simultâneo de prefixo e sufixo.
+= Verbo → substantivo abstrato de ação: derivação regressiva.
+Q port | Formação de palavras | M | 
+As palavras “planalto” e “girassol” são formadas, respectivamente, por
++ aglutinação e justaposição. :: Em “planalto” há perda de som; em “girassol”, não.
+- justaposição e aglutinação. :: Os processos estão invertidos.
+- justaposição, nos dois casos. :: “Plano + alto” perdeu o O.
+- hibridismo e derivação sufixal. :: Ambas são compostas de radicais portugueses.
+= O dobro do S em “girassol” é ajuste gráfico, e não perda de som.
+Q port | Classes de palavras | M | 
+Em “A servidora estava meio preocupada, pois chegou meia hora atrasada”, as palavras destacáveis “meio” e “meia” são, respectivamente,
++ advérbio e numeral. :: “Meio” modifica o adjetivo; “meia” indica metade da hora.
+- numeral e advérbio. :: As funções estão invertidas.
+- adjetivo e advérbio. :: “Meio” não varia; é advérbio.
+- advérbio e advérbio. :: “Meia” concorda com “hora”: é numeral.
+= “Meia preocupada” é desvio da norma-padrão.
+Q port | Classes de palavras | A | 
+Assinale a frase em que a palavra “bastante” deveria estar no plural.
++ Havia bastante provas contra o acusado. :: Equivale a “muitas provas”: o correto é “bastantes”.
+- Os agentes estavam bastante cansados. :: Equivale a “muito cansados”: advérbio.
+- Elas trabalharam bastante ontem. :: Modifica o verbo: advérbio.
+- As ruas ficaram bastante escuras. :: Modifica o adjetivo: advérbio.
+= Se der para trocar por “muitos/muitas”, use “bastantes”.
+Q port | Classes de palavras | A | 
+Em “O guarda disse que o jovem que correu estava ferido”, as duas ocorrências de “que” classificam-se, respectivamente, como
++ conjunção integrante e pronome relativo. :: “Disse isso”; “o jovem o qual correu”.
+- pronome relativo e conjunção integrante. :: A ordem está invertida.
+- conjunção integrante, nos dois casos. :: O segundo retoma “o jovem”.
+- pronome relativo, nos dois casos. :: O primeiro não retoma nenhum nome.
+= Troque por “isso” (integrante) e por “o qual” (relativo).
+Q port | Classes de palavras | M | 
+Assinale a alternativa em que todas as palavras pertencem a classes invariáveis.
++ ontem, para, porém. :: Advérbio, preposição e conjunção.
+- ontem, este, porém. :: “Este” é pronome, variável.
+- para, dois, mas. :: “Dois” é numeral, que pode variar.
+- cedo, belo, com. :: “Belo” é adjetivo, variável.
+= Invariáveis: advérbio, preposição, conjunção e interjeição.
+Q port | Classes de palavras | A | 
+Há derivação imprópria na frase:
++ O amanhecer na praça foi tranquilo. :: O verbo “amanhecer” funciona como substantivo por causa do artigo.
+- O amanhecido pão ficou sobre a mesa. :: “Amanhecido” funciona como adjetivo, seu uso habitual no particípio.
+- A praça amanheceu tranquila. :: “Amanheceu” é verbo em seu uso normal.
+- O guarda chegou tranquilamente. :: Há derivação sufixal, com -mente.
+= Na derivação imprópria, a palavra muda de classe sem mudar de forma.
+== CARDS
+esp | O que define uma droga na Lei 11.343? => Causar dependência e constar em lei ou lista do Executivo da União.
+esp | Guarda pode pedir internação involuntária? => Não. A lei exclui servidores da segurança pública.
+esp | Prazo máximo da internação involuntária? => 90 dias, pelo tempo da desintoxicação.
+esp | Comunicação de internações e altas? => Em até 72 horas ao Ministério Público, à Defensoria e a órgãos de fiscalização.
+esp | Penas do art. 28? => Advertência, prestação de serviços e medida educativa. Não há prisão.
+esp | Prazos das medidas do art. 28? => 5 meses; reincidência, 10 meses.
+esp | Recusa injustificada no art. 28? => Admoestação verbal e, sucessivamente, multa.
+esp | Prescrição do art. 28? => 2 anos.
+esp | Tema 506: natureza do porte de maconha para uso? => Ilícito administrativo, sem efeitos penais.
+esp | Parâmetro do Tema 506? => Até 40 g ou 6 plantas fêmeas: presunção relativa de uso.
+esp | O Tema 506 vale para cocaína? => Não. Só para cannabis sativa.
+port | Parassíntese x prefixal e sufixal? => Parassíntese: afixos simultâneos. Prefixal e sufixal: independentes.
+port | Derivação regressiva: exemplo? => Combater → combate; perder → perda.
+port | Aglutinação x justaposição? => Aglutinação perde som (planalto); justaposição não (girassol).
+port | Classes invariáveis? => Advérbio, preposição, conjunção e interjeição.
+port | “Meio cansada” ou “meia cansada”? => Meio: advérbio não varia.
+port | Como testar o QUE? => = isso: conjunção integrante; = o qual: pronome relativo.

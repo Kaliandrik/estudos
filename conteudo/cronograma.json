@@ -1,0 +1,2695 @@
+{
+ "prova": "2027-02-21",
+ "corteLegislacao": "2026-12-07",
+ "dias": [
+  {
+   "data": "2026-12-21",
+   "diaSemana": "Segunda",
+   "semana": 1,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Administrativo: fundamentos",
+     "desc": "Noções de Direito Administrativo; Estado, governo e Administração Pública: conceitos, elementos, poderes, natureza, fins e princípios; conceito, fontes e princípios do Direito Administrativo.",
+     "atividade": "Diferencie Estado, governo e administração em um quadro; recupere os princípios sem olhar."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Interpretação de textos",
+     "desc": "Situação comunicativa, pressuposição, inferência, ambiguidade, ironia, figurativização, polissemia, intertextualidade e linguagem não verbal.",
+     "atividade": "Leia dois textos e justifique, com trechos, por que cada alternativa é certa ou errada."
+    }
+   ],
+   "revisoes": [],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-22",
+   "diaSemana": "Terça",
+   "semana": 1,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Atos administrativos e prescrição",
+     "desc": "Ato administrativo: conceito, requisitos, atributos, classificação e espécies; invalidação, anulação e revogação; prescrição.",
+     "atividade": "Faça uma tabela de requisitos e atributos; compare anulação e revogação e resolva casos."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Conjuntos numéricos",
+     "desc": "Números naturais, inteiros e racionais.",
+     "atividade": "Classifique números; compare frações, decimais e sinais."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-21"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-23",
+   "diaSemana": "Quarta",
+   "semana": 1,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Constitucional: CF 1-4",
+     "desc": "Noções de Direito Constitucional; Constituição Federal de 1988, arts. 1º a 4º: princípios fundamentais.",
+     "atividade": "Diferencie fundamentos, objetivos e princípios internacionais; recorde os incisos."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "Princípios administrativos",
+     "desc": "Administração Pública e seus princípios.",
+     "atividade": "Use o quadro do administrativo específico; contraste as regras e exemplos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-22"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-24",
+   "diaSemana": "Quinta",
+   "semana": 1,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CF 5-11: direitos fundamentais",
+     "desc": "CF, arts. 5º a 11: direitos e garantias individuais/coletivos e direitos sociais; destaque o art. 5º.",
+     "atividade": "Crie cartões de direitos, garantias e exceções; explique cinco exemplos sem consulta."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Tipos e gêneros",
+     "desc": "Narrativo, descritivo, expositivo, argumentativo, instrucional; propaganda, editorial, cartaz, anúncio, artigo de opinião/divulgação científica, ofício e carta.",
+     "atividade": "Classifique exemplos e explique a finalidade de cada gênero."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-23"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-25",
+   "diaSemana": "Sexta",
+   "semana": 1,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CF 18-31 e 37-41",
+     "desc": "CF, arts. 18 a 31 e 37 a 41: organização do Estado e Administração Pública.",
+     "atividade": "Faça um quadro de competências e regras dos servidores; releia os artigos sobre municípios."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Sistemas operacionais",
+     "desc": "Fundamentos e operação, organização e gerenciamento de informações, arquivos, pastas e programas, arquitetura de computadores, backup e recuperação contra desastres; Ubuntu Linux e Windows 11.",
+     "atividade": "Pratique criar, mover, renomear arquivos; explique backup e recuperação."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-24"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-26",
+   "diaSemana": "Sábado",
+   "semana": 1,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CF 144: segurança pública",
+     "desc": "CF, art. 144, órgãos e competências da segurança pública; § 8º e guardas municipais.",
+     "atividade": "Compare órgãos, competências e a previsão constitucional da guarda."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Operações fundamentais",
+     "desc": "Adição, subtração, multiplicação e divisão.",
+     "atividade": "Resolva contas sem calculadora; confira pelo cálculo inverso."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-25"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-27",
+   "diaSemana": "Domingo",
+   "semana": 1,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-26"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "simulado": {
+    "tipo": "parcial",
+    "n": 20,
+    "meta": 60
+   },
+   "tipo": "simulado"
+  },
+  {
+   "data": "2026-12-28",
+   "diaSemana": "Segunda",
+   "semana": 2,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Penal: CP 121-137",
+     "desc": "Noções de Direito Penal; Código Penal, arts. 121 a 137 (crimes contra a pessoa).",
+     "atividade": "Leia os tipos penais e compare elementos, diferenças e hipóteses previstas em lei."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Estrutura e pontuação",
+     "desc": "Progressão temática, parágrafo, frase, oração, período, enunciado, coesão, coerência e pontuação.",
+     "atividade": "Reconstrua parágrafos e pontue frases justificando a regra."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2026-12-21"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "Atenção: último dia de inscrição. Confira o pagamento e a situação no portal.",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-29",
+   "diaSemana": "Terça",
+   "semana": 2,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CP 138-154-B",
+     "desc": "Código Penal, arts. 138 a 154-B (crimes contra a pessoa).",
+     "atividade": "Monte um quadro com elementos de cada crime e diferenças entre tipos próximos."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Problemas e dinheiro",
+     "desc": "Resolução de problemas e sistema monetário brasileiro.",
+     "atividade": "Monte a operação antes de calcular; use exemplos de preço e troco."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-28"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-22"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-30",
+   "diaSemana": "Quarta",
+   "semana": 2,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CP 155-183",
+     "desc": "Código Penal, arts. 155 a 183 (crimes contra o patrimônio).",
+     "atividade": "Compare os tipos patrimoniais e seus elementos; resolva questões situacionais."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "Poderes e atos",
+     "desc": "Poderes administrativos e atos administrativos.",
+     "atividade": "Compare poderes, elementos e limites; aplique a casos curtos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-29"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-23"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2026-12-31",
+   "diaSemana": "Quinta",
+   "semana": 2,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CP 312-327",
+     "desc": "Código Penal, arts. 312 a 327: crimes contra a Administração Pública.",
+     "atividade": "Diferencie os tipos funcionais e o conceito penal de funcionário público."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Variação e norma culta",
+     "desc": "Variedade linguística, formalidade e informalidade, formas de tratamento, propriedade lexical, adequação comunicativa e norma culta.",
+     "atividade": "Reescreva enunciados adequando registro ao contexto."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-30"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-24"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-01",
+   "diaSemana": "Sexta",
+   "semana": 2,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CP 328-337-A",
+     "desc": "Código Penal, arts. 328 a 337-A: crimes contra a Administração Pública, inclusive artigos intercalados no intervalo.",
+     "atividade": "Compare os tipos praticados contra a administração e faça casos de identificação."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Office e Workspace",
+     "desc": "Edição de textos, planilhas, apresentações, comunicações, banco de dados e demais programas; Microsoft Office e Google Workspace.",
+     "atividade": "Use exemplos reais de texto, fórmula, planilha e apresentação; diferencie ferramentas."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2026-12-31"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-25"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-02",
+   "diaSemana": "Sábado",
+   "semana": 2,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Estatuto das Guardas",
+     "desc": "Lei 13.022/2014, Estatuto Geral das Guardas Municipais: texto integral vigente.",
+     "atividade": "Faça mapa de princípios, competências, requisitos e controle; recite as atribuições."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Regra de três simples",
+     "desc": "Regra de três simples: relações de proporcionalidade.",
+     "atividade": "Organize grandezas e resolva problemas com unidades."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-01"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-26"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-03",
+   "diaSemana": "Domingo",
+   "semana": 2,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-02"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "tipo": "descanso"
+  },
+  {
+   "data": "2027-01-04",
+   "diaSemana": "Segunda",
+   "semana": 3,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Desarmamento I",
+     "desc": "Lei 10.826/2003 e alterações: arts. 1º a 13, inclusive artigos inseridos; Sistema Nacional de Armas, registro, posse e regras legais do intervalo.",
+     "atividade": "Faça flashcards dos conceitos legais e requisitos; não confunda posse com porte."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Ortografia, acento e crase",
+     "desc": "Norma culta: ortografia, acentuação e emprego do sinal indicativo de crase.",
+     "atividade": "Crie exemplos de acento/crase, justifique e refaça os erros."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2026-12-28"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-05",
+   "diaSemana": "Terça",
+   "semana": 3,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Desarmamento II",
+     "desc": "Lei 10.826/2003 e alterações: arts. 14 até o fim, inclusive artigos intercalados. Complete a leitura integral.",
+     "atividade": "Compare os tipos legais, hipóteses e disposições finais; use questões de lei seca."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Porcentagem",
+     "desc": "Porcentagem: cálculo de percentuais e problemas.",
+     "atividade": "Resolva aumentos, descontos e comparações; refaça sem fórmula pronta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-04"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-29"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-06",
+   "diaSemana": "Quarta",
+   "semana": 3,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Abuso de autoridade",
+     "desc": "Lei 13.869/2019, arts. 1º a 9º, inclusive inserções vigentes no intervalo.",
+     "atividade": "Identifique finalidade específica, sujeitos, efeitos e condutas do trecho."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "Licitações e contratos",
+     "desc": "Licitações e contratos administrativos (tópico amplo do edital).",
+     "atividade": "Estude conceitos, etapas, princípios e hipóteses em legislação vigente; faça quadro."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-05"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-30"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-07",
+   "diaSemana": "Quinta",
+   "semana": 3,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "ECA 1-18",
+     "desc": "Lei 8.069/1990, arts. 1º a 18, e alterações pertinentes, inclusive Lei 13.257/2016.",
+     "atividade": "Relacione proteção integral, direitos e deveres; leia o texto consolidado."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Fonologia",
+     "desc": "Conceitos, classificação dos fonemas, sílabas, encontros vocálicos e consonantais, dígrafos, divisão silábica.",
+     "atividade": "Separe palavras em sílabas, conte fonemas e classifique encontros."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-06"
+    },
+    {
+     "tipo": "R7",
+     "de": "2026-12-31"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-08",
+   "diaSemana": "Sexta",
+   "semana": 3,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "ECA 60-69 e 74-85",
+     "desc": "ECA, arts. 60 a 69 e 74 a 85, alterações pertinentes (Lei 13.257/2016).",
+     "atividade": "Visualize as regras de profissionalização e prevenção; diferencie limites e obrigações."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Redes de computadores",
+     "desc": "Fundamentos e conceitos básicos, ferramentas, aplicativos, endereçamento, procedimentos de Internet e Intranet.",
+     "atividade": "Faça mapa de conceitos e explique diferenças entre rede, Internet e Intranet."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-07"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-01"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-09",
+   "diaSemana": "Sábado",
+   "semana": 3,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "ECA 98-114",
+     "desc": "ECA, arts. 98 a 114, alterações pertinentes (Lei 13.257/2016).",
+     "atividade": "Faça quadro de medidas de proteção e disposições sobre ato infracional no intervalo."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Raciocínio lógico",
+     "desc": "Raciocínio lógico: identificação de padrões e relações, como exercícios do tópico amplo.",
+     "atividade": "Explique a lógica de cada sequência ou relação."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-08"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-02"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 16,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-10",
+   "diaSemana": "Domingo",
+   "semana": 3,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-09"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "simulado": {
+    "tipo": "parcial",
+    "n": 20,
+    "meta": 70
+   },
+   "tipo": "simulado"
+  },
+  {
+   "data": "2027-01-11",
+   "diaSemana": "Segunda",
+   "semana": 4,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Lei de Drogas I",
+     "desc": "Lei 11.343/2006, arts. 1º a 30, inclusive inserções e alterações (Lei 13.840/2019).",
+     "atividade": "Separe conceitos, políticas públicas, prevenção e regras legais; recupere os pontos-chave."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Formação e classes",
+     "desc": "Formação de palavras, prefixo, sufixo, classes gramaticais: reconhecimento, emprego e sentido.",
+     "atividade": "Identifique classes e formação em frases; explique a função do termo."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-01-04"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-12",
+   "diaSemana": "Terça",
+   "semana": 4,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Lei de Drogas II",
+     "desc": "Lei 11.343/2006, arts. 31 até o fim, incluindo inserções e alterações (Lei 13.840/2019).",
+     "atividade": "Estude tipos penais e demais normas; compare hipóteses legais e procedimentos."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Noções de lógica",
+     "desc": "Noções de lógica: interpretação de proposições e relações lógicas como exercício do tópico geral.",
+     "atividade": "Teste condições e justifique as respostas."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-11"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-05"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-13",
+   "diaSemana": "Quarta",
+   "semana": 4,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Estatuto da Pessoa Idosa I",
+     "desc": "Lei 10.741/2003, arts. 1º a 42, inclusive inserções vigentes.",
+     "atividade": "Faça cartões de direitos, proteção e prioridades."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "Serviços e servidores",
+     "desc": "Serviços públicos; servidores: regime especial, trabalhista, expediente funcional e organizacional; cargo, emprego e função pública.",
+     "atividade": "Diferencie regimes e vínculos; faça exemplos de serviços e cargos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-12"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-06"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-14",
+   "diaSemana": "Quinta",
+   "semana": 4,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Estatuto da Pessoa Idosa II",
+     "desc": "Lei 10.741/2003, arts. 43 até o fim, inclusive inserções; complete a norma.",
+     "atividade": "Compare medidas, fiscalização, crimes e demais disposições do trecho."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Flexão e verbos",
+     "desc": "Flexão verbal e nominal; tempos e modos dos verbos.",
+     "atividade": "Conjugue exemplos e compare mudanças de sentido e concordância."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-13"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-07"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-15",
+   "diaSemana": "Sexta",
+   "semana": 4,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Igualdade Racial I",
+     "desc": "Lei 12.288/2010, arts. 1º a 30, inclusive inserções vigentes.",
+     "atividade": "Quadro de conceitos, direitos e políticas; identifique a finalidade de cada dispositivo."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Internet e e-mail",
+     "desc": "Uso e navegação, busca, pesquisa, grupos de discussão, redes sociais, Edge, Firefox, Chrome; correio eletrônico: fundamentos, funcionamento, Email do Windows, Thunderbird e similares.",
+     "atividade": "Pratique pesquisa, navegador e funções de e-mail; diferencie recursos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-14"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-08"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-16",
+   "diaSemana": "Sábado",
+   "semana": 4,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Igualdade Racial II",
+     "desc": "Lei 12.288/2010, arts. 31 até o fim, incluindo inserções; complete a norma.",
+     "atividade": "Organize os mecanismos de promoção da igualdade e demais disposições."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Geometria básica I",
+     "desc": "Geometria básica: figuras e perímetros.",
+     "atividade": "Desenhe, marque as medidas e calcule perímetros."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-15"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-09"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-17",
+   "diaSemana": "Domingo",
+   "semana": 4,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-16"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "tipo": "descanso"
+  },
+  {
+   "data": "2027-01-18",
+   "diaSemana": "Segunda",
+   "semana": 5,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Pessoa com deficiência I",
+     "desc": "Lei 13.146/2015, arts. 1º a 52, incluindo inserções vigentes.",
+     "atividade": "Estude conceitos, direitos e acessibilidade; diferencie termos legais."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Sintaxe e concordância",
+     "desc": "Termos da oração; concordância nominal e verbal.",
+     "atividade": "Identifique sujeito, verbo e complementos; corrija frases."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-01-11"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-19",
+   "diaSemana": "Terça",
+   "semana": 5,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Pessoa com deficiência II",
+     "desc": "Lei 13.146/2015, arts. 53 até o fim, incluindo inserções; complete a norma.",
+     "atividade": "Relacione acessibilidade, direitos, responsabilidades e disposições finais."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Geometria básica II",
+     "desc": "Geometria básica: áreas e situações de aplicação.",
+     "atividade": "Resolva problemas com áreas e unidades coerentes."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-18"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-12"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-20",
+   "diaSemana": "Quarta",
+   "semana": 5,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Anistia e refúgio",
+     "desc": "Lei 6.683/1979 (Anistia) e Lei 9.474/1997 (refúgio), textos integrais.",
+     "atividade": "Compare objeto, beneficiários, requisitos e procedimentos de cada norma."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "Órgãos, improbidade e processo",
+     "desc": "Órgãos públicos, improbidade administrativa e processo administrativo.",
+     "atividade": "Compare conceitos e responsabilidades; releia as normas oficiais pertinentes sem presumir artigos delimitados."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-19"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-13"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-21"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-21",
+   "diaSemana": "Quinta",
+   "semana": 5,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Decreto 591/1992",
+     "desc": "Decreto 591/1992 e Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais.",
+     "atividade": "Organize direitos e obrigações previstos no instrumento; construa cartões."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Coordenação e subordinação",
+     "desc": "Processos de coordenação e subordinação.",
+     "atividade": "Classifique relações entre orações e explique o valor de conectivos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-20"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-14"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-22"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-22",
+   "diaSemana": "Sexta",
+   "semana": 5,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Decreto 592/1992",
+     "desc": "Decreto 592/1992 e Pacto Internacional sobre Direitos Civis e Políticos.",
+     "atividade": "Compare direitos e restrições expressos no instrumento."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Comunicação e nuvem",
+     "desc": "Tecnologias de comunicação e mensageria (WhatsApp, Telegram, Skype, Discord); nuvem: fundamentos, IaaS, PaaS, SaaS, modelos de implementação, serviços e provedores Google, Amazon, Microsoft.",
+     "atividade": "Relacione aplicativos a funções e diferencie os modelos de serviço."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-21"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-15"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-23"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-23",
+   "diaSemana": "Sábado",
+   "semana": 5,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CNDH e DUDH",
+     "desc": "Lei 12.986/2014 (Conselho Nacional dos Direitos Humanos) e Declaração Universal dos Direitos Humanos.",
+     "atividade": "Faça quadro de atribuições do Conselho e direitos da declaração."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Medidas I",
+     "desc": "Medidas de comprimento, superfície e volume.",
+     "atividade": "Faça conversões e identifique diferenças entre unidades lineares, quadradas e cúbicas."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-22"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-16"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-24"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 18,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-24",
+   "diaSemana": "Domingo",
+   "semana": 5,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-23"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-25"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "simulado": {
+    "tipo": "parcial",
+    "n": 20,
+    "meta": 75
+   },
+   "tipo": "simulado"
+  },
+  {
+   "data": "2027-01-25",
+   "diaSemana": "Segunda",
+   "semana": 6,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Declaração da criança",
+     "desc": "“Declaração Universal dos Direitos da Criança e dos Adolescentes”, nomenclatura do edital. Consulte fonte oficial e compare com a Declaração dos Direitos da Criança de 1959; confirme a referência com a banca.",
+     "atividade": "Liste os princípios do texto identificado. Registre a dúvida de nomenclatura; não trate um instrumento diferente como certeza."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Regência e crase",
+     "desc": "Transitividade e regência de nomes e verbos; regência e crase.",
+     "atividade": "Resolva casos de regência, preposição e crase sem olhar a regra."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-01-18"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-26"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-26",
+   "diaSemana": "Terça",
+   "semana": 6,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Declarações indígenas",
+     "desc": "“Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas” e “Declaração Universal dos Direitos dos Povos Indígenas”, ambas citadas no edital. Estude a declaração da ONU e solicite à banca identificação da segunda.",
+     "atividade": "Resuma direitos, autodeterminação e proteção; mantenha a segunda rubrica como pendência se não identificada."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Medidas II",
+     "desc": "Medidas de massa, capacidade e tempo.",
+     "atividade": "Converta unidades e resolva problemas de horário e capacidade."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-25"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-19"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-27",
+   "diaSemana": "Quarta",
+   "semana": 6,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "CEDAW",
+     "desc": "Convenção sobre a Eliminação de Todas as Formas de Discriminação Contra a Mulher.",
+     "atividade": "Identifique conceito de discriminação, deveres estatais e direitos."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "CF geral 1-16",
+     "desc": "CF, arts. 1º a 4º, 5º, 6º a 11, 12 e 13, 14 a 16: princípios, direitos individuais/coletivos, sociais, nacionalidade e políticos.",
+     "atividade": "Use os estudos anteriores; destaque nacionalidade e direitos políticos, com quadro de diferenças."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-26"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-20"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-28"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-28",
+   "diaSemana": "Quinta",
+   "semana": 6,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Convenção de Palermo",
+     "desc": "Convenção das Nações Unidas contra o Crime Organizado Transnacional.",
+     "atividade": "Organize conceitos, objeto, obrigações e cooperação previstos no texto."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Colocação pronominal",
+     "desc": "Sintaxe de colocação e padrões gerais de colocação pronominal.",
+     "atividade": "Compare próclise, ênclise e mesóclise; reescreva exemplos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-27"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-21"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-29"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-29",
+   "diaSemana": "Sexta",
+   "semana": 6,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Convenção de Belém do Pará",
+     "desc": "Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher.",
+     "atividade": "Faça quadro de conceitos, direitos e deveres estatais."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Segurança da informação",
+     "desc": "Fundamentos, princípios, procedimentos, malware (vírus, worms, trojan etc.), antivírus, firewall e anti-spyware.",
+     "atividade": "Faça quadro de riscos, medidas de proteção e diferenças entre malwares."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-28"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-22"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-30"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-30",
+   "diaSemana": "Sábado",
+   "semana": 6,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Convenção Americana",
+     "desc": "Convenção Americana de Direitos Humanos, texto do instrumento.",
+     "atividade": "Compare direitos protegidos e regras dos mecanismos de proteção."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Estatística I",
+     "desc": "Fundamentos de Estatística: leitura de dados, tabelas e gráficos.",
+     "atividade": "Interprete dados e explique como extrair a informação pedida."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-29"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-23"
+    },
+    {
+     "tipo": "R30",
+     "de": "2026-12-31"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-01-31",
+   "diaSemana": "Domingo",
+   "semana": 6,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-01-30"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-01"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "simulado": {
+    "tipo": "completo",
+    "n": 40,
+    "meta": 70
+   },
+   "tipo": "simulado"
+  },
+  {
+   "data": "2027-02-01",
+   "diaSemana": "Segunda",
+   "semana": 7,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 55,
+     "titulo": "Maria da Penha I",
+     "desc": "Lei 11.340/2006 e alterações: arts. 1º a 24-A, incluindo artigos inseridos.",
+     "atividade": "Diferencie formas de violência, assistência e medidas protetivas; releia hipóteses legais."
+    },
+    {
+     "disc": "port",
+     "min": 40,
+     "titulo": "Semântica e figuras",
+     "desc": "Sentido e emprego dos vocábulos, campos semânticos e figuras de linguagem.",
+     "atividade": "Identifique sentidos contextuais e figuras em frases e textos."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-01-25"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-02"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "Correção do simulado anterior: 60 min. Refaça erros e classifique os motivos.",
+   "questoesPdf": 8,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-02",
+   "diaSemana": "Terça",
+   "semana": 7,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Maria da Penha II",
+     "desc": "Lei 11.340/2006 e alterações: arts. 25 até o fim, incluindo inserções e disposições finais.",
+     "atividade": "Recupere procedimentos, atribuições e demais regras; complete a norma."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Estatística II",
+     "desc": "Fundamentos de Estatística: exercícios de média, mediana e moda como exemplos do tópico amplo.",
+     "atividade": "Calcule, interprete e confira resultados."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-02-01"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-26"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-03",
+   "diaSemana": "Quarta",
+   "semana": 7,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Crimes de preconceito",
+     "desc": "Lei 7.716/1989 e alterações: texto integral vigente.",
+     "atividade": "Compare condutas, elementos e sanções previstas no texto; faça questões."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "CF geral 18-41",
+     "desc": "CF, arts. 18 e 19, 29 a 31 e 37 a 41: organização político-administrativa, municípios e Administração Pública.",
+     "atividade": "Refaça questões de competências municipais, administração e servidores."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-02-02"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-27"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-04"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-04",
+   "diaSemana": "Quinta",
+   "semana": 7,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Estatuto da Juventude I",
+     "desc": "Lei 12.852/2013 e alterações: arts. 1º a 29, inclusive inserções.",
+     "atividade": "Organize direitos e princípios do estatuto; explique sem consultar."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Produção e reescrita",
+     "desc": "Produção textual; substituição, deslocamento e paralelismo.",
+     "atividade": "Transforme frases preservando sentido e correção; produza um parágrafo curto."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-02-03"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-28"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-05"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-05",
+   "diaSemana": "Sexta",
+   "semana": 7,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Estatuto da Juventude II",
+     "desc": "Lei 12.852/2013 e alterações: arts. 30 até o fim, incluindo inserções.",
+     "atividade": "Complete a leitura; sintetize os demais direitos e instrumentos institucionais."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Informática: consolidação",
+     "desc": "Revisão mista: sistemas, aplicativos, redes, Internet, e-mail, comunicação, nuvem, segurança.",
+     "atividade": "Resolva questões mistas e execute dois exemplos dos pontos de maior erro."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-02-04"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-29"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-06"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-06",
+   "diaSemana": "Sábado",
+   "semana": 7,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Guardas e segurança: consolidação",
+     "desc": "Releitura integral da Lei 13.022/2014 e CF art. 144, com foco nos erros acumulados.",
+     "atividade": "Resolva questões misturadas da guarda; corrija confusões de atribuição."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Matemática: consolidação",
+     "desc": "Revisão mista de todos os tópicos de Matemática/Raciocínio Lógico já estudados.",
+     "atividade": "Faça uma bateria curta sem consulta; refaça os dois modelos que mais errou."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-02-05"
+    },
+    {
+     "tipo": "R7",
+     "de": "2027-01-30"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-07"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-07",
+   "diaSemana": "Domingo",
+   "semana": 7,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R1",
+     "de": "2027-02-06"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-08"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "simulado": {
+    "tipo": "completo",
+    "n": 40,
+    "meta": 80
+   },
+   "tipo": "simulado"
+  },
+  {
+   "data": "2027-02-08",
+   "diaSemana": "Segunda",
+   "semana": 8,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 55,
+     "titulo": "Estatuto das Guardas e CF 144",
+     "desc": "Lei 13.022/2014 e CF art. 144: princípios, competências e órgãos",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "port",
+     "min": 40,
+     "titulo": "Interpretação, coesão e gêneros",
+     "desc": "Inferência, pressuposição, coesão, coerência, gêneros textuais",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-02-01"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-09"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "Correção do simulado anterior: 60 min. Refaça erros e classifique os motivos.",
+   "questoesPdf": 8,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-09",
+   "diaSemana": "Terça",
+   "semana": 8,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Penal I",
+     "desc": "CP arts. 121-154-B: crimes contra a pessoa",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Operações e porcentagem",
+     "desc": "Conjuntos, operações, regra de três e porcentagem",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-02-02"
+    }
+   ],
+   "taf": "força e remador técnico.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-10",
+   "diaSemana": "Quarta",
+   "semana": 8,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Penal II",
+     "desc": "CP arts. 155-183 e 312-337-A: patrimônio e Administração Pública",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "dir",
+     "min": 55,
+     "titulo": "Administrativo",
+     "desc": "Princípios, poderes, atos, licitações, contratos, serviços, servidores, cargo, órgãos, improbidade e processo",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-02-03"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-11"
+    }
+   ],
+   "taf": "mobilidade ou descanso.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-11",
+   "diaSemana": "Quinta",
+   "semana": 8,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Desarmamento e abuso",
+     "desc": "Lei 10.826/2003 e Lei 13.869/2019 arts. 1-9",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "port",
+     "min": 55,
+     "titulo": "Gramática",
+     "desc": "Ortografia, acento, crase, formação, classes, fonologia, flexão e verbos",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-02-04"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-12"
+    }
+   ],
+   "taf": "caminhada/corrida leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-12",
+   "diaSemana": "Sexta",
+   "semana": 8,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "ECA e drogas",
+     "desc": "ECA arts. 1-18, 60-69, 74-85, 98-114; Lei 11.343/2006 e alterações",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "info",
+     "min": 55,
+     "titulo": "Informática mista",
+     "desc": "Windows 11, Ubuntu, Office, Workspace, redes, navegadores, e-mail, comunicação, nuvem, segurança",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-02-05"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-13"
+    }
+   ],
+   "taf": "força e agilidade controlada.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-13",
+   "diaSemana": "Sábado",
+   "semana": 8,
+   "fase": "ESTUDO E PRÁTICA",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 80,
+     "titulo": "Proteção social",
+     "desc": "Leis 10.741/2003, 12.288/2010, 13.146/2015, 12.852/2013",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "mat",
+     "min": 55,
+     "titulo": "Geometria, medidas e estatística",
+     "desc": "Perímetros, áreas, conversões, sistema monetário e fundamentos de estatística",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R7",
+     "de": "2027-02-06"
+    },
+    {
+     "tipo": "R30",
+     "de": "2027-01-14"
+    }
+   ],
+   "taf": "prática técnica leve.",
+   "aviso": "",
+   "questoesPdf": 20,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-14",
+   "diaSemana": "Domingo",
+   "semana": 8,
+   "fase": "REVISÃO E SIMULADO",
+   "blocos": [],
+   "revisoes": [
+    {
+     "tipo": "R30",
+     "de": "2027-01-15"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "simulado": {
+    "tipo": "completo",
+    "n": 40,
+    "meta": 85
+   },
+   "tipo": "simulado"
+  },
+  {
+   "data": "2027-02-15",
+   "diaSemana": "Segunda",
+   "semana": 9,
+   "fase": "RETA FINAL",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 55,
+     "titulo": "Direitos internacionais",
+     "desc": "Decretos 591 e 592, DUDH, CNDH, Anistia, Refúgio, declarações criança/indígenas",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "port",
+     "min": 40,
+     "titulo": "Sintaxe e reescrita",
+     "desc": "Termos da oração, coordenação/subordinação, regência, concordância e colocação",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R30",
+     "de": "2027-01-16"
+    }
+   ],
+   "taf": "",
+   "aviso": "Correção do simulado anterior: 60 min. Refaça erros e classifique os motivos.",
+   "questoesPdf": 8,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-16",
+   "diaSemana": "Terça",
+   "semana": 9,
+   "fase": "RETA FINAL",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 60,
+     "titulo": "Tratados e igualdade",
+     "desc": "CEDAW, Palermo, Belém do Pará, CADH, Lei 7.716/1989 e Maria da Penha",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "mat",
+     "min": 45,
+     "titulo": "Lógica e problemas",
+     "desc": "Noções de lógica, padrões, problemas, porcentagens",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-17",
+   "diaSemana": "Quarta",
+   "semana": 9,
+   "fase": "RETA FINAL",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 60,
+     "titulo": "Constituição e atos",
+     "desc": "CF arts. 1-11, 18-31, 37-41 e 144; atos, invalidação e prescrição",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "dir",
+     "min": 45,
+     "titulo": "Constitucional geral",
+     "desc": "CF arts. 1-16, 18-19, 29-31 e 37-41; reforço de Administrativo nos erros",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R30",
+     "de": "2027-01-18"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-18",
+   "diaSemana": "Quinta",
+   "semana": 9,
+   "fase": "RETA FINAL",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 60,
+     "titulo": "Leis da Guarda e ECA",
+     "desc": "Lei 13.022/2014, ECA nos intervalos do edital, Lei 13.869/2019 arts. 1-9",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "port",
+     "min": 45,
+     "titulo": "Português: erros",
+     "desc": "Interpretação, gramática, semântica, figuras, reescrita e produção textual: refazer questões erradas",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R30",
+     "de": "2027-01-19"
+    }
+   ],
+   "taf": "",
+   "aviso": "Confira o cartão de identificação e o local da prova.",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-19",
+   "diaSemana": "Sexta",
+   "semana": 9,
+   "fase": "RETA FINAL",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 60,
+     "titulo": "Penal e leis especiais",
+     "desc": "CP arts. 121-183 e 312-337-A; Lei 10.826/2003, 11.343/2006, 11.340/2006: fichas de erros",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "info",
+     "min": 45,
+     "titulo": "Informática: erros",
+     "desc": "Revisar erros de sistemas, aplicativos, redes e segurança; conferir nuvem, Internet, e-mail e comunicação",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R30",
+     "de": "2027-01-20"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 12,
+   "tipo": "estudo"
+  },
+  {
+   "data": "2027-02-20",
+   "diaSemana": "Sábado",
+   "semana": 9,
+   "fase": "RETA FINAL",
+   "blocos": [
+    {
+     "disc": "esp",
+     "min": 20,
+     "titulo": "Estatuto das Guardas",
+     "desc": "Lei 13.022/2014 + CF 144: apenas fichas e pontos já dominados",
+     "atividade": "Recupere de memória, confira a fonte e refaça os erros. Não abra conteúdo novo."
+    },
+    {
+     "disc": "mat",
+     "min": 15,
+     "titulo": "Matemática: fórmulas",
+     "desc": "Revisão breve dos erros de lógica, porcentagem, regra de três, medidas e estatística",
+     "atividade": "Faça questões direcionadas aos erros e explique a regra sem consulta."
+    }
+   ],
+   "revisoes": [
+    {
+     "tipo": "R30",
+     "de": "2027-01-21"
+    }
+   ],
+   "taf": "",
+   "aviso": "",
+   "questoesPdf": 0,
+   "tipo": "estudo"
+  }
+ ],
+ "unidades": {
+  "P01": {
+   "nome": "Interpretação de textos",
+   "datas": [
+    "2026-12-21"
+   ]
+  },
+  "P02": {
+   "nome": "Tipos e gêneros",
+   "datas": [
+    "2026-12-24"
+   ]
+  },
+  "P03": {
+   "nome": "Estrutura e pontuação",
+   "datas": [
+    "2026-12-28"
+   ]
+  },
+  "P04": {
+   "nome": "Variação e norma culta",
+   "datas": [
+    "2026-12-31"
+   ]
+  },
+  "P05": {
+   "nome": "Ortografia, acento e crase / Regência e crase",
+   "datas": [
+    "2027-01-04",
+    "2027-01-25"
+   ]
+  },
+  "P06": {
+   "nome": "Estrutura e pontuação",
+   "datas": [
+    "2026-12-28"
+   ]
+  },
+  "P07": {
+   "nome": "Formação e classes / Flexão e verbos / Sintaxe e concordância / Regência e crase / Colocação pronominal",
+   "datas": [
+    "2027-01-11",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-01-28"
+   ]
+  },
+  "P08": {
+   "nome": "Produção e reescrita",
+   "datas": [
+    "2027-02-04"
+   ]
+  },
+  "P09": {
+   "nome": "Semântica e figuras",
+   "datas": [
+    "2027-02-01"
+   ]
+  },
+  "P10": {
+   "nome": "Flexão e verbos",
+   "datas": [
+    "2027-01-14"
+   ]
+  },
+  "P11": {
+   "nome": "Fonologia",
+   "datas": [
+    "2027-01-07"
+   ]
+  },
+  "P12": {
+   "nome": "Formação e classes",
+   "datas": [
+    "2027-01-11"
+   ]
+  },
+  "P13": {
+   "nome": "Sintaxe e concordância",
+   "datas": [
+    "2027-01-18"
+   ]
+  },
+  "P14": {
+   "nome": "Coordenação e subordinação",
+   "datas": [
+    "2027-01-21"
+   ]
+  },
+  "P15": {
+   "nome": "Regência e crase",
+   "datas": [
+    "2027-01-25"
+   ]
+  },
+  "P16": {
+   "nome": "Colocação pronominal",
+   "datas": [
+    "2027-01-28"
+   ]
+  },
+  "P17": {
+   "nome": "Semântica e figuras",
+   "datas": [
+    "2027-02-01"
+   ]
+  },
+  "P18": {
+   "nome": "Produção e reescrita",
+   "datas": [
+    "2027-02-04"
+   ]
+  },
+  "P19": {
+   "nome": "Variação e norma culta",
+   "datas": [
+    "2026-12-31"
+   ]
+  },
+  "M01": {
+   "nome": "Raciocínio lógico / Matemática: consolidação",
+   "datas": [
+    "2027-01-09",
+    "2027-02-06"
+   ]
+  },
+  "M02": {
+   "nome": "Conjuntos numéricos / Matemática: consolidação",
+   "datas": [
+    "2026-12-22",
+    "2027-02-06"
+   ]
+  },
+  "M03": {
+   "nome": "Operações fundamentais / Matemática: consolidação",
+   "datas": [
+    "2026-12-26",
+    "2027-02-06"
+   ]
+  },
+  "M04": {
+   "nome": "Problemas e dinheiro / Matemática: consolidação",
+   "datas": [
+    "2026-12-29",
+    "2027-02-06"
+   ]
+  },
+  "M05": {
+   "nome": "Regra de três simples / Porcentagem / Matemática: consolidação",
+   "datas": [
+    "2027-01-02",
+    "2027-01-05",
+    "2027-02-06"
+   ]
+  },
+  "M06": {
+   "nome": "Geometria básica I / Geometria básica II / Matemática: consolidação",
+   "datas": [
+    "2027-01-16",
+    "2027-01-19",
+    "2027-02-06"
+   ]
+  },
+  "M07": {
+   "nome": "Problemas e dinheiro / Matemática: consolidação",
+   "datas": [
+    "2026-12-29",
+    "2027-02-06"
+   ]
+  },
+  "M08": {
+   "nome": "Noções de lógica / Matemática: consolidação",
+   "datas": [
+    "2027-01-12",
+    "2027-02-06"
+   ]
+  },
+  "M09": {
+   "nome": "Medidas I / Medidas II / Matemática: consolidação",
+   "datas": [
+    "2027-01-23",
+    "2027-01-26",
+    "2027-02-06"
+   ]
+  },
+  "M10": {
+   "nome": "Estatística I / Estatística II / Matemática: consolidação",
+   "datas": [
+    "2027-01-30",
+    "2027-02-02",
+    "2027-02-06"
+   ]
+  },
+  "D01": {
+   "nome": "Princípios administrativos",
+   "datas": [
+    "2026-12-23"
+   ]
+  },
+  "D02": {
+   "nome": "Poderes e atos",
+   "datas": [
+    "2026-12-30"
+   ]
+  },
+  "D03": {
+   "nome": "Poderes e atos",
+   "datas": [
+    "2026-12-30"
+   ]
+  },
+  "D04": {
+   "nome": "Licitações e contratos",
+   "datas": [
+    "2027-01-06"
+   ]
+  },
+  "D05": {
+   "nome": "Serviços e servidores",
+   "datas": [
+    "2027-01-13"
+   ]
+  },
+  "D06": {
+   "nome": "Serviços e servidores",
+   "datas": [
+    "2027-01-13"
+   ]
+  },
+  "D07": {
+   "nome": "Serviços e servidores",
+   "datas": [
+    "2027-01-13"
+   ]
+  },
+  "D08": {
+   "nome": "Órgãos, improbidade e processo",
+   "datas": [
+    "2027-01-20"
+   ]
+  },
+  "D09": {
+   "nome": "Órgãos, improbidade e processo",
+   "datas": [
+    "2027-01-20"
+   ]
+  },
+  "D10": {
+   "nome": "Órgãos, improbidade e processo",
+   "datas": [
+    "2027-01-20"
+   ]
+  },
+  "D11": {
+   "nome": "CF geral 1-16 / CF geral 18-41",
+   "datas": [
+    "2027-01-27",
+    "2027-02-03"
+   ]
+  },
+  "I01": {
+   "nome": "Sistemas operacionais / Informática: consolidação",
+   "datas": [
+    "2026-12-25",
+    "2027-02-05"
+   ]
+  },
+  "I02": {
+   "nome": "Office e Workspace / Informática: consolidação",
+   "datas": [
+    "2027-01-01",
+    "2027-02-05"
+   ]
+  },
+  "I03": {
+   "nome": "Redes de computadores / Informática: consolidação",
+   "datas": [
+    "2027-01-08",
+    "2027-02-05"
+   ]
+  },
+  "I04": {
+   "nome": "Internet e e-mail / Informática: consolidação",
+   "datas": [
+    "2027-01-15",
+    "2027-02-05"
+   ]
+  },
+  "I05": {
+   "nome": "Internet e e-mail / Informática: consolidação",
+   "datas": [
+    "2027-01-15",
+    "2027-02-05"
+   ]
+  },
+  "I06": {
+   "nome": "Comunicação e nuvem / Informática: consolidação",
+   "datas": [
+    "2027-01-22",
+    "2027-02-05"
+   ]
+  },
+  "I07": {
+   "nome": "Comunicação e nuvem / Informática: consolidação",
+   "datas": [
+    "2027-01-22",
+    "2027-02-05"
+   ]
+  },
+  "I08": {
+   "nome": "Segurança da informação / Informática: consolidação",
+   "datas": [
+    "2027-01-29",
+    "2027-02-05"
+   ]
+  },
+  "E01": {
+   "nome": "Administrativo: fundamentos",
+   "datas": [
+    "2026-12-21"
+   ]
+  },
+  "E02": {
+   "nome": "Administrativo: fundamentos",
+   "datas": [
+    "2026-12-21"
+   ]
+  },
+  "E03": {
+   "nome": "Administrativo: fundamentos",
+   "datas": [
+    "2026-12-21"
+   ]
+  },
+  "E04": {
+   "nome": "Atos administrativos e prescrição",
+   "datas": [
+    "2026-12-22"
+   ]
+  },
+  "E05": {
+   "nome": "Atos administrativos e prescrição",
+   "datas": [
+    "2026-12-22"
+   ]
+  },
+  "E06": {
+   "nome": "Atos administrativos e prescrição",
+   "datas": [
+    "2026-12-22"
+   ]
+  },
+  "E07": {
+   "nome": "Constitucional: CF 1-4",
+   "datas": [
+    "2026-12-23"
+   ]
+  },
+  "E08": {
+   "nome": "Constitucional: CF 1-4",
+   "datas": [
+    "2026-12-23"
+   ]
+  },
+  "E09": {
+   "nome": "CF 5-11: direitos fundamentais",
+   "datas": [
+    "2026-12-24"
+   ]
+  },
+  "E10": {
+   "nome": "CF 18-31 e 37-41",
+   "datas": [
+    "2026-12-25"
+   ]
+  },
+  "E11": {
+   "nome": "CF 144: segurança pública / Guardas e segurança: consolidação",
+   "datas": [
+    "2026-12-26",
+    "2027-02-06"
+   ]
+  },
+  "E12": {
+   "nome": "Penal: CP 121-137",
+   "datas": [
+    "2026-12-28"
+   ]
+  },
+  "E13": {
+   "nome": "Penal: CP 121-137",
+   "datas": [
+    "2026-12-28"
+   ]
+  },
+  "E14": {
+   "nome": "CP 138-154-B",
+   "datas": [
+    "2026-12-29"
+   ]
+  },
+  "E15": {
+   "nome": "CP 155-183",
+   "datas": [
+    "2026-12-30"
+   ]
+  },
+  "E16": {
+   "nome": "CP 312-327",
+   "datas": [
+    "2026-12-31"
+   ]
+  },
+  "E17": {
+   "nome": "CP 328-337-A",
+   "datas": [
+    "2027-01-01"
+   ]
+  },
+  "E18": {
+   "nome": "Estatuto das Guardas / Guardas e segurança: consolidação",
+   "datas": [
+    "2027-01-02",
+    "2027-02-06"
+   ]
+  },
+  "E19": {
+   "nome": "Desarmamento I / Desarmamento II",
+   "datas": [
+    "2027-01-04",
+    "2027-01-05"
+   ]
+  },
+  "E20": {
+   "nome": "Abuso de autoridade",
+   "datas": [
+    "2027-01-06"
+   ]
+  },
+  "E21": {
+   "nome": "ECA 1-18",
+   "datas": [
+    "2027-01-07"
+   ]
+  },
+  "E22": {
+   "nome": "ECA 60-69 e 74-85",
+   "datas": [
+    "2027-01-08"
+   ]
+  },
+  "E23": {
+   "nome": "ECA 60-69 e 74-85",
+   "datas": [
+    "2027-01-08"
+   ]
+  },
+  "E24": {
+   "nome": "ECA 98-114",
+   "datas": [
+    "2027-01-09"
+   ]
+  },
+  "E25": {
+   "nome": "Lei de Drogas I / Lei de Drogas II",
+   "datas": [
+    "2027-01-11",
+    "2027-01-12"
+   ]
+  },
+  "E26": {
+   "nome": "Estatuto da Pessoa Idosa I / Estatuto da Pessoa Idosa II",
+   "datas": [
+    "2027-01-13",
+    "2027-01-14"
+   ]
+  },
+  "E27": {
+   "nome": "Igualdade Racial I / Igualdade Racial II",
+   "datas": [
+    "2027-01-15",
+    "2027-01-16"
+   ]
+  },
+  "E28": {
+   "nome": "Pessoa com deficiência I / Pessoa com deficiência II",
+   "datas": [
+    "2027-01-18",
+    "2027-01-19"
+   ]
+  },
+  "E29": {
+   "nome": "Anistia e refúgio",
+   "datas": [
+    "2027-01-20"
+   ]
+  },
+  "E30": {
+   "nome": "Anistia e refúgio",
+   "datas": [
+    "2027-01-20"
+   ]
+  },
+  "E31": {
+   "nome": "Decreto 591/1992",
+   "datas": [
+    "2027-01-21"
+   ]
+  },
+  "E32": {
+   "nome": "Decreto 592/1992",
+   "datas": [
+    "2027-01-22"
+   ]
+  },
+  "E33": {
+   "nome": "CNDH e DUDH",
+   "datas": [
+    "2027-01-23"
+   ]
+  },
+  "E34": {
+   "nome": "Declaração da criança",
+   "datas": [
+    "2027-01-25"
+   ]
+  },
+  "E35": {
+   "nome": "Declarações indígenas",
+   "datas": [
+    "2027-01-26"
+   ]
+  },
+  "E36": {
+   "nome": "Declarações indígenas",
+   "datas": [
+    "2027-01-26"
+   ]
+  },
+  "E37": {
+   "nome": "CEDAW",
+   "datas": [
+    "2027-01-27"
+   ]
+  },
+  "E38": {
+   "nome": "Convenção de Palermo",
+   "datas": [
+    "2027-01-28"
+   ]
+  },
+  "E39": {
+   "nome": "Convenção de Belém do Pará",
+   "datas": [
+    "2027-01-29"
+   ]
+  },
+  "E40": {
+   "nome": "Convenção Americana",
+   "datas": [
+    "2027-01-30"
+   ]
+  },
+  "E41": {
+   "nome": "CF 5-11: direitos fundamentais",
+   "datas": [
+    "2026-12-24"
+   ]
+  },
+  "E42": {
+   "nome": "CNDH e DUDH",
+   "datas": [
+    "2027-01-23"
+   ]
+  },
+  "E43": {
+   "nome": "Maria da Penha I / Maria da Penha II",
+   "datas": [
+    "2027-02-01",
+    "2027-02-02"
+   ]
+  },
+  "E44": {
+   "nome": "Crimes de preconceito",
+   "datas": [
+    "2027-02-03"
+   ]
+  },
+  "E45": {
+   "nome": "Estatuto da Juventude I / Estatuto da Juventude II",
+   "datas": [
+    "2027-02-04",
+    "2027-02-05"
+   ]
+  }
+ }
+}

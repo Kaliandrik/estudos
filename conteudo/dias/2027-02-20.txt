@@ -1,0 +1,279 @@
+== BLOCO esp | Véspera: Estatuto das Guardas e art. 144
+fonte: lei13022 | Lei 13.022/2014, Estatuto Geral das Guardas Municipais
+fonte: cf88 | Constituição Federal, art. 144, com a EC 142/2026
+pontos: Natureza e princípios; Competências; Efetivo e controle; Prerrogativas e vedações; Órgãos do art. 144; Guarda e polícia municipal; Dia da prova
+youtube: resumo Lei 13.022 em mapas mentais; artigo 144 da Constituição atualizado
+---
+Hoje é dia de **manter**, não de acumular. Reserve cerca de **20 minutos** para esta parte e **15** para Matemática. As 20 questões são curtas: use-as para aquecer, sem se cobrar por nota. Se preferir descansar, isso também é uma escolha adequada.
+## 1. Estatuto das Guardas em perguntas
+| Pergunta | Resposta |
+| Natureza? | **Civil** |
+| Função? | Proteção municipal **preventiva** |
+| Como nasce? | **Lei** municipal |
+| A quem se subordina? | **Chefe do Executivo** municipal |
+| O que protege? | Bens, serviços, logradouros públicos e instalações do Município |
+| Quais bens? | Uso **comum**, uso **especial** e **dominiais** |
+| Escolaridade mínima? | **Nível médio** completo |
+| Idade mínima? | **18 anos** |
+| Telefone? | **153** |
+**Princípios**: direitos humanos e liberdades; vida; patrulhamento preventivo; evolução social; uso progressivo da força.
+**Flagrante**: encaminhar o autor ao **delegado de polícia** e preservar o local, quando possível e necessário.
+**Controle**: ouvidoria **sempre**; corregedoria com **mais de 50** servidores ou com **arma de fogo**.
+**Vedações**: regulamento disciplinar militar e denominações idênticas às das forças militares.
+? Três instrumentos da guarda para agir com outros órgãos ou Municípios?
+! **Ações conjuntas** com órgãos de segurança, **convênios** e **consórcios**.
+## 2. Artigo 144 em uma página
+Segurança pública: **dever do Estado**, **direito e responsabilidade de todos**.
+| Órgão | Palavra-chave |
+| Polícia Federal | Interesses da **União**, fronteiras, crimes interestaduais |
+| Polícia Rodoviária Federal | Rodovias, **ferrovias** e **hidrovias** federais |
+| Polícias Civis | **Investigação** e polícia judiciária |
+| Polícias Militares | Polícia **ostensiva** e ordem pública |
+| Bombeiros Militares | **Defesa civil** |
+| Polícias Penais | **Estabelecimentos penais** |
+| Polícias Municipais | Policiamento ostensivo e **comunitário** |
+> [atualizacao] A **EC 142/2026** retirou a Polícia Ferroviária Federal da lista e incluiu as **polícias municipais**. A emenda é anterior ao edital.
+### Guarda não virou polícia automaticamente
+A **guarda** continua no § 8º: proteção de bens, serviços e instalações, conforme a lei. A **polícia municipal** está no § 8º-A e depende de criação e requisitos: capacidade financeira, formação, acreditação e pactuação. É vedada a coexistência de órgãos municipais com atribuições **sobrepostas**. Ambas se sujeitam ao controle externo do **Ministério Público**.
+? A guarda consta da lista de órgãos dos incisos do caput?
+! **Não.** Ela está no § 8º. Nos incisos, a emenda incluiu as **polícias municipais**.
+## 3. Prepare o dia da prova
+> [importante] As regras abaixo vêm do item 15 do edital lido na criação deste material. Confira, no portal da Consulpam, se houve **mudança** e o que diz seu cartão.
+1. **Documento original com foto**, físico ou digital em aplicativo **oficial**. Deixe o digital acessível, pois não haverá Wi-Fi.
+2. **Caneta** esferográfica de corpo **transparente**, tinta **preta ou azul**. Leve reserva.
+3. **Cartão de identificação** com horário e local, de preferência impresso.
+4. Chegue com pelo menos **60 minutos** de antecedência. Após o fechamento dos portões, não se entra.
+5. Água e lanche só em recipiente **transparente**.
+6. Não use lápis, borracha, corretivo, relógio, boné ou óculos escuros. Celular **desligado** e lacrado.
+7. **Arma** não entra, mesmo que a pessoa tenha porte.
+### Durante a prova
+São **40 questões em 3 horas**. Reserve 20 minutos para o cartão e sobram, em média, **4 minutos por questão**. Faça primeiro as que domina. Marque as difíceis e volte depois.
+O cartão-resposta **não é substituído**: não o amasse nem rasure, assine e entregue. O caderno de provas só pode ser levado nos **30 minutos finais**.
+> [pegadinha] É preciso obter **50%** e acertar pelo menos **uma questão em cada área**. Não deixe uma área inteira em branco.
+## Resumo
+- Guarda: civil, preventiva, lei municipal, prefeito, telefone 153.
+- Ouvidoria sempre; corregedoria com mais de 50 ou arma de fogo.
+- Guarda no § 8º; polícia municipal no § 8º-A e no inciso VII.
+- Documento, caneta transparente, cartão, trajeto e sono.
+- Encerre os estudos cedo e durma.
+== BLOCO mat | Véspera: fórmulas essenciais
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Lógica; Porcentagem; Regra de três; Medidas; Áreas e volumes; Estatística
+youtube: fórmulas de matemática para concurso nível médio; revisão rápida raciocínio lógico negação e equivalência
+---
+Leia cada fórmula, cubra o exemplo e refaça a conta. Se travar em alguma, **anote-a uma vez** e siga em frente. Não comece assunto novo.
+## 1. Lógica
+| Proposição | Negação |
+| Todo A é B | **Algum A não é** B |
+| Algum A é B | **Nenhum A é** B |
+| P **e** Q | não P **ou** não Q |
+| P **ou** Q | não P **e** não Q |
+| **Se** P, então Q | P **e** não Q |
+**Equivalências** de “se P, então Q”: “se não Q, então não P” e “não P ou Q”.
+> [pegadinha] “Se P, então Q” só é falsa quando P é **verdadeira** e Q é **falsa**. E sua negação **não** começa com “se”.
+? Como negar “Se chover, a ronda será a pé”?
+! “Chove **e** a ronda **não** será a pé.”
+## 2. Porcentagem
+- Parte = total × taxa. **15% de 80** = 0,15 × 80 = **12**.
+- Aumento de 20%: multiplique por **1,20**.
+- Desconto de 20%: multiplique por **0,80**.
+- Variação = diferença ÷ valor **inicial**.
+- Valor antes do aumento = valor final ÷ fator.
+> [exemplo] Aumento de 10% e depois desconto de 10%: 1,10 × 0,90 = **0,99**. O resultado é 1% menor.
+## 3. Regra de três simples
+1. Monte duas colunas, uma para cada grandeza.
+2. Pergunte: quando uma aumenta, a outra aumenta?
+3. **Sim**: diretas. Multiplique em cruz.
+4. **Não**: inversas. Multiplique em linha.
+> [exemplo] **Direta**: 3 cadernos custam R$ 24; 5 custam 24 × 5 ÷ 3 = **R$ 40**. **Inversa**: 4 pessoas levam 6 dias; 8 pessoas levam 4 × 6 ÷ 8 = **3 dias**.
+? Velocidade maior, em trajeto igual, gera tempo maior ou menor?
+! **Menor**: são grandezas inversamente proporcionais.
+## 4. Medidas, áreas e volumes
+| Medida | Relação |
+| Comprimento | 1 km = 1.000 m; 1 m = 100 cm |
+| Área | 1 m^{2} = 10.000 cm^{2}; 1 ha = 10.000 m^{2} |
+| Volume | 1 m^{3} = 1.000 litros; 1 dm^{3} = 1 litro |
+| Tempo | 1 h = 60 min = 3.600 s |
+| Velocidade | km/h ÷ 3,6 = m/s |
+| Figura | Fórmula |
+| Retângulo | base × altura |
+| Triângulo | base × altura ÷ 2 |
+| Trapézio | (B + b) × altura ÷ 2 |
+| Círculo | π × r^{2}; comprimento 2 × π × r |
+| Bloco retangular | comprimento × largura × altura |
+Triângulo retângulo: hipotenusa^{2} = cateto^{2} + cateto^{2}. Trio útil: **3, 4, 5**.
+## 5. Estatística
+- **Média**: soma ÷ quantidade.
+- **Média ponderada**: soma de (valor × peso) ÷ soma dos **pesos**.
+- **Mediana**: valor central, com os dados **em ordem**. Se a quantidade for par, faça a média dos dois centrais.
+- **Moda**: valor que mais se repete.
+> [exemplo] Em 2, 3, 3, 7, 10: média = 25 ÷ 5 = **5**; mediana = **3**; moda = **3**.
+### Como conferir antes de marcar
+1. O resultado tem **tamanho plausível**? Um desconto não pode aumentar o preço.
+2. As **unidades** são as mesmas do enunciado?
+3. A pergunta pede a **parte**, o **total** ou a **diferença**?
+? Qual é o primeiro passo para achar a mediana?
+! Colocar os valores em **ordem**.
+## Resumo
+- Negação de “se P, então Q”: P e não Q.
+- Porcentagens sucessivas se multiplicam, não se somam.
+- Regra de três: decida primeiro se é direta ou inversa.
+- Km/h para m/s: divida por 3,6. Um m³ tem 1.000 litros.
+- Mediana só depois de ordenar.
+== QUESTOES
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 6º, parágrafo único
+A guarda municipal é subordinada
++ ao chefe do Poder Executivo municipal. :: Regra do art. 6º, parágrafo único.
+- ao comandante da Polícia Militar. :: A guarda não integra a força militar.
+- ao presidente da Câmara. :: A Câmara não comanda a guarda.
+- ao delegado de polícia local. :: O delegado recebe flagrantes, mas não comanda a guarda.
+= O prefeito é o chefe do Poder Executivo municipal; a criação da guarda depende de lei.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 2º
+No Estatuto Geral, a proteção exercida pela guarda é caracterizada como
++ municipal e preventiva. :: Expressão do art. 2º.
+- estadual e repressiva. :: A guarda é municipal e atua preventivamente.
+- federal e investigativa. :: Não descreve a função legal da guarda.
+- privada e remunerada pelo usuário. :: A guarda presta função pública.
+= A função é exercida com respeito às competências da União, dos Estados e do Distrito Federal.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 4º, parágrafo único
+Uma rua, o prédio de uma escola municipal e um terreno municipal sem uso são, respectivamente, bens
++ de uso comum, de uso especial e dominial. :: As três espécies citadas na lei.
+- de uso especial, dominial e de uso comum. :: Inverte as classificações.
+- dominial, de uso comum e de uso especial. :: Rua é de uso comum, não dominial.
+- particulares, por não terem servidor presente. :: Pertencem ao Município.
+= Todos estão compreendidos na competência geral de proteção da guarda.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 5º, VIII
+Em uma enchente, a atuação da guarda ao lado da defesa civil está prevista no Estatuto como
++ cooperação com os órgãos de defesa civil. :: Art. 5º, VIII.
+- usurpação da função dos bombeiros. :: A lei autoriza cooperar.
+- atividade privativa das Forças Armadas. :: Não há exclusividade.
+- serviço que exige consórcio prévio. :: O inciso não faz essa exigência.
+= A cooperação respeita as atribuições dos demais órgãos envolvidos.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 5º, VII
+Orientar visitantes para evitar danos a uma igreja histórica protegida pelo Município corresponde à competência de
++ proteger o patrimônio histórico e cultural. :: Inclui medidas educativas e preventivas.
+- julgar crimes contra o patrimônio. :: Julgar cabe ao Judiciário.
+- registrar imóveis em cartório. :: Não é função da guarda.
+- realizar o culto religioso. :: A proteção do bem não envolve conduzir culto.
+= A lei menciona patrimônio ecológico, histórico, cultural, arquitetônico e ambiental.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 9º
+Segundo a lei, a guarda municipal é formada por servidores públicos integrantes de
++ carreira única e plano de cargos e salários. :: Art. 9º, conforme lei municipal.
+- várias carreiras militares. :: A instituição é civil.
+- empresa contratada por licitação. :: A lei exige servidores públicos.
+- grupo voluntário sem vínculo. :: Voluntários não correspondem ao artigo.
+= A disciplina da carreira cabe à lei municipal, observadas as normas gerais.
+Q esp | Estatuto das Guardas | M | Lei 13.022/2014, art. 22, parágrafo único
+A denominação “guarda civil municipal”
++ é admitida pela lei. :: Consta entre as denominações consagradas pelo uso.
+- é proibida, por conter a palavra “civil”. :: A natureza da instituição é civil.
+- só pode ser usada em capitais. :: Não existe essa limitação.
+- transforma o órgão em polícia civil. :: O nome não altera a competência.
+= A lei também cita guarda civil, guarda metropolitana e guarda civil metropolitana.
+Q esp | Segurança pública | M | Constituição, art. 144, § 8º
+As guardas municipais, conforme o § 8º do art. 144, destinam-se à proteção de
++ bens, serviços e instalações do Município. :: Texto constitucional.
+- fronteiras e portos. :: Relacionam-se à Polícia Federal.
+- estabelecimentos penais. :: Cabem às polícias penais.
+- rodovias federais. :: Cabem à Polícia Rodoviária Federal.
+= A atuação ocorre conforme dispuser a lei, papel cumprido pela Lei 13.022.
+Q esp | Segurança pública | M | Constituição, art. 144, § 5º
+A execução de atividades de defesa civil, além de outras definidas em lei, incumbe, segundo o art. 144,
++ aos corpos de bombeiros militares. :: Art. 144, § 5º.
+- às polícias civis. :: Exercem polícia judiciária e investigação.
+- às polícias penais. :: Atuam nos estabelecimentos penais.
+- à Polícia Rodoviária Federal. :: Atua em vias federais, com hipóteses de apoio.
+= A guarda coopera com a defesa civil, mas a atribuição constitucional citada é dos bombeiros militares.
+Q esp | Segurança pública | A | Constituição, art. 144, § 13
+Após a EC 142/2026, a apuração da responsabilidade funcional dos profissionais de segurança pública cabe
++ às respectivas corregedorias, dotadas de autonomia. :: Art. 144, § 13.
+- aos comandos de outro Município. :: Não há essa transferência.
+- às empresas de vigilância. :: Empresas privadas não exercem essa apuração.
+- aos cartórios eleitorais. :: Não têm atribuição disciplinar.
+= A autonomia das corregedorias não elimina o poder disciplinar hierárquico de cada órgão.
+Q esp | Segurança pública | A | Constituição, art. 144, § 14
+As ouvidorias previstas no § 14 do art. 144 têm como finalidade promover
++ transparência e controle social. :: Finalidades citadas no texto.
+- julgamento de crimes militares. :: Julgar não é função de ouvidoria.
+- policiamento ostensivo de rodovias. :: Não executam policiamento.
+- arrecadação de multas de trânsito. :: Não é finalidade indicada.
+= Devem instituí-las a União, os Estados, o Distrito Federal e os Municípios com guarda ou polícia municipal.
+Q esp | Segurança pública | M | Constituição, art. 144, § 6º
+Polícias civis, militares e penais dos Estados subordinam-se, segundo a Constituição, aos
++ Governadores. :: Art. 144, § 6º.
+- Prefeitos das capitais. :: Prefeitos não comandam órgãos estaduais.
+- Presidentes das Câmaras. :: Exercem função legislativa municipal.
+- Juízes criminais. :: O Judiciário não chefia as polícias.
+= A regra alcança também os corpos de bombeiros militares e os órgãos do sistema socioeducativo estaduais.
+Q mat | Porcentagem | M |
+Em uma turma de 60 candidatos, 45% são mulheres. O número de mulheres é
++ 27. :: 0,45 × 60 = 27.
+- 24. :: Corresponderia a 40%.
+- 30. :: Corresponderia a 50%.
+- 33. :: É o número dos demais candidatos.
+= Metade de 60 é 30; retirando 5%, que são 3, chega-se a 27.
+Q mat | Regra de três | M |
+Se 4 cones idênticos custam R$ 140, o preço de 7 cones, sem desconto, é
++ R$ 245. :: 140 ÷ 4 = 35; 35 × 7 = 245.
+- R$ 210. :: Corresponde a 6 cones.
+- R$ 280. :: Corresponde a 8 cones.
+- R$ 80. :: Trata a relação como inversa.
+= Quantidade e preço são diretamente proporcionais: calcule primeiro o valor de um cone.
+Q mat | Regra de três | M |
+Com velocidade constante de 60 km/h, um trajeto leva 40 minutos. A 80 km/h, levará
++ 30 minutos. :: 60 × 40 ÷ 80 = 30.
+- 53 minutos. :: Resulta de tratar as grandezas como diretas.
+- 20 minutos. :: Exigiria o dobro da velocidade.
+- 35 minutos. :: Não mantém a mesma distância.
+= Velocidade e tempo são inversamente proporcionais: o produto permanece igual.
+Q mat | Lógica | M |
+A negação de “Algum guarda está de férias” é
++ “Nenhum guarda está de férias.” :: Nega a existência de ao menos um.
+- “Algum guarda não está de férias.” :: Pode ser verdadeira junto com a original.
+- “Todo guarda está de férias.” :: Não nega a proposição.
+- “Alguns guardas estão trabalhando.” :: Também pode coexistir com a original.
+= Para negar “existe algum”, afirma-se que não existe nenhum.
+Q mat | Medidas | M |
+Uma caixa-d’água com 1,8 m^{3} de capacidade comporta
++ 1.800 litros. :: 1,8 × 1.000.
+- 180 litros. :: Multiplicou por 100.
+- 18 litros. :: Multiplicou por 10.
+- 18.000 litros. :: Multiplicou por 10.000.
+= Cada metro cúbico corresponde a 1.000 litros.
+Q mat | Geometria | M |
+Um terreno triangular tem 14 m de base e 9 m de altura. Sua área é
++ 63 m^{2}. :: 14 × 9 ÷ 2 = 63.
+- 126 m^{2}. :: Faltou dividir por 2.
+- 23 m^{2}. :: Somou as medidas.
+- 46 m^{2}. :: Calculou o dobro da soma.
+= A área do triângulo é metade da área do retângulo de mesma base e altura.
+Q mat | Estatística | M |
+Os números de rondas em sete dias foram 5, 9, 4, 6, 9, 7 e 8. A mediana é
++ 7. :: Em ordem: 4, 5, 6, 7, 8, 9, 9.
+- 6. :: É o terceiro valor, não o central.
+- 9. :: Trata-se de é a moda.
+- 8. :: É o quinto valor da lista ordenada.
+= Com sete valores, a mediana é o quarto da lista em ordem crescente.
+Q mat | Porcentagem | M |
+Um rádio de R$ 250 foi vendido com desconto de 12%. O valor pago foi
++ R$ 220. :: 250 × 0,88 = 220.
+- R$ 238. :: Subtraiu 12 reais, e não 12%.
+- R$ 30. :: É o valor do desconto.
+- R$ 280. :: Somou o desconto.
+= O desconto foi de R$ 30, pois 10% são R$ 25 e 2% são R$ 5.
+== CARDS
+esp | A quem a guarda se subordina? => Ao chefe do Executivo municipal.
+esp | Função da guarda em três palavras? => Proteção municipal preventiva.
+esp | Três espécies de bens protegidos? => Uso comum, uso especial e dominiais.
+esp | Destino do preso em flagrante pela guarda? => Delegado de polícia.
+esp | Guarda no art. 144: qual parágrafo? => § 8º.
+esp | Polícia municipal: qual parágrafo? => § 8º-A (e inciso VII do caput).
+esp | Controle externo da guarda na Constituição? => Ministério Público (§ 8º-B).
+esp | Mínimos da prova? => 50% e ao menos um acerto em cada área.
+esp | O que levar? => Documento original com foto, caneta transparente preta ou azul e cartão de identificação.
+mat | Negação de “algum é”? => “Nenhum é”.
+mat | Negação de “se P, então Q”? => P e não Q.
+mat | Desconto de 12%: fator? => 0,88.
+mat | 1 m³ em litros? => 1.000 litros.
+mat | Km/h para m/s? => Divida por 3,6.
+mat | Mediana: primeiro passo? => Ordenar os valores.

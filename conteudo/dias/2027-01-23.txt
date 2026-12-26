@@ -1,0 +1,316 @@
+== BLOCO esp | Conselho Nacional dos Direitos Humanos (12.986/2014) e Declaração Universal
+fonte: lei12986 | Lei 12.986/2014
+fonte: https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos | Declaração Universal dos Direitos Humanos (texto em português, UNICEF)
+pontos: Finalidade do CNDH; Atuação de ofício; Composição paritária; Competências; Sanções; Quórum; DUDH: natureza e estrutura; Direitos civis; Direitos sociais; Deveres e limites
+youtube: lei 12.986 CNDH questões; declaração universal dos direitos humanos artigo por artigo; DUDH questões comentadas guarda municipal
+---
+## Parte 1: o CNDH
+### O que é (arts. 1º e 2º)
+A Lei 12.986/2014 **transformou** o antigo Conselho de Defesa dos Direitos da Pessoa Humana, de 1964, no **Conselho Nacional dos Direitos Humanos (CNDH)**. Não o criou do nada: mudou nome, composição e poderes.
+Sua finalidade é **promover e defender** os direitos humanos por ações **preventivas, protetivas, reparadoras e sancionadoras**. Protege direitos da **Constituição** e dos **tratados** internacionais.
+> [lei] A defesa dos direitos humanos pelo CNDH **independe de provocação** das pessoas ou coletividades ofendidas (art. 2º, § 2º).
+### Composição paritária (art. 3º)
+São **11** representantes de **órgãos públicos** e **11** da **sociedade civil**: total de **22**.
+| Órgãos públicos (11) | Sociedade civil (11) |
+| Secretário Especial dos Direitos Humanos | 1 da **OAB** |
+| Procurador-Geral da República | **9** de organizações nacionais de direitos humanos |
+| 2 deputados federais e 2 senadores | 1 do **Conselho Nacional dos Procuradores-Gerais** do MP |
+| 1 de entidade de magistrados | |
+| 1 de cada: Relações Exteriores, Justiça, Polícia Federal e DPU | |
+As 9 organizações são eleitas em **encontro nacional**, com mandato de **2 anos**. Entre os parlamentares, observa-se paridade entre **situação e oposição**.
+> [pegadinha] O representante do Conselho dos Procuradores-Gerais está na lista da **sociedade civil**, embora o MP seja instituição pública. Decore pela lei, não pela lógica.
+### O que faz (art. 4º)
+- **Fiscaliza** a política nacional de direitos humanos e sugere diretrizes.
+- **Recebe denúncias** e apura responsabilidades.
+- Expede **recomendações**, com prazo razoável para atender ou justificar.
+- Acompanha obrigações internacionais e opina sobre normas.
+- **Recomenda** a inclusão de direitos humanos nos currículos, em especial na **formação das polícias**.
+- **Representa**: à autoridade competente para inquérito, ao Ministério Público, ao **PGR** para intervenção federal e ao Congresso.
+- Por **maioria absoluta**, pronuncia-se sobre crimes de **excepcional gravidade** para acompanhar a apuração.
+Para apurar, pode **requisitar** informações, documentos, provas e o auxílio da **Polícia Federal** ou de força policial, e acessar bancos de dados públicos (art. 5º).
+### Sanções (art. 6º)
+1. **Advertência**;
+2. **Censura pública**;
+3. **Recomendação** de **afastamento** do cargo;
+4. **Recomendação** de que **não** se concedam verbas a entidade responsável por violações.
+Elas podem ser isoladas ou somadas, são **autônomas** em relação às penais, civis e administrativas, e atingem pessoas físicas ou jurídicas, públicas ou privadas.
+> [pegadinha] O CNDH **recomenda** o afastamento. Não demite, não prende, não multa e não condena por crime.
+### Funcionamento (arts. 7º a 14)
+| Regra | Número |
+| Reunião extraordinária | Presidente ou **1/3** dos titulares |
+| Reunir-se sem votar | Mínimo de **1/3** |
+| Resoluções | **Maioria absoluta** |
+| Empate | Voto de qualidade do **Presidente** |
+| Remuneração do conselheiro | **Nenhuma** |
+? O CNDH recebe vídeo de tortura numa delegacia, mas a vítima não quer denunciar. Ele pode agir?
+! Sim. Sua atuação **independe de provocação**. Ele pode apurar, requisitar provas e representar ao Ministério Público.
+## Parte 2: Declaração Universal dos Direitos Humanos
+### O que é
+Foi proclamada pela **Assembleia Geral da ONU** em **10 de dezembro de 1948** (Resolução 217 A III), depois da Segunda Guerra. Tem **preâmbulo e 30 artigos**. É apresentada como “**ideal comum** a ser atingido por todos os povos”.
+Formalmente é **declaração/resolução**, e não tratado sujeito a ratificação. Sua influência, contudo, é enorme: inspirou os dois Pactos de 1966 e o art. 5º da nossa Constituição. Parte da doutrina reconhece a várias de suas normas força de costume internacional.
+> [compare] Declaração Universal + Pacto Civil + Pacto Social (com protocolos) formam a chamada **Carta Internacional dos Direitos Humanos**.
+### Características dos direitos humanos
+**Universais** (todos), **inalienáveis** (não se vendem), **indivisíveis e interdependentes** (um apoia o outro), **históricos** (ampliam-se com o tempo). Relativizar não é regra livre: vedação da tortura e da escravidão não admite exceção.
+### Mapa dos artigos
+| Artigos | Conteúdo | Lembrete |
+| 1 e 2 | Igualdade, dignidade, não discriminação | “Nascem livres e iguais” |
+| 3 a 5 | Vida, liberdade, segurança; escravidão; **tortura** | Integridade |
+| 6 a 11 | Pessoa perante a lei; recurso; prisão arbitrária; tribunal; **inocência** | Justiça |
+| 12 a 15 | Vida privada; locomoção; **asilo**; **nacionalidade** | Espaço e proteção |
+| 16 e 17 | Família e casamento; **propriedade** | Só ou em sociedade |
+| 18 a 21 | Religião; opinião; **reunião**; participação política | Liberdade pública |
+| 22 a 27 | Segurança social; trabalho; repouso; padrão de vida; instrução; cultura | Direitos sociais |
+| 28 a 30 | Ordem social; **deveres** e limites; proibição de destruir direitos | Fechamento |
+### Pontos que mais viram questão
+- **Asilo** (art. 14): todo ser humano **vítima de perseguição** pode procurá-lo. Não vale para perseguição **legitimamente** motivada por crime **comum** ou ato contrário aos fins da ONU.
+- **Nacionalidade** (art. 15): ninguém é **arbitrariamente** privado dela nem do direito de **mudar** de nacionalidade.
+- **Religião** (art. 18): inclui o direito de **mudar** de crença.
+- **Associação** (art. 20): ninguém é **obrigado** a associar-se.
+- **Trabalho** (art. 23): livre escolha, remuneração justa, proteção **contra o desemprego** e direito a **sindicato**.
+- **Instrução** (art. 26): **gratuita**, pelo menos nos graus **elementares e fundamentais**; elementar **obrigatória**; superior baseada no **mérito**. Os pais têm **prioridade** na escolha do gênero de instrução.
+- **Maternidade e infância** (art. 25): cuidados especiais; crianças nascidas **dentro ou fora do matrimônio** têm igual proteção.
+- **Deveres** (art. 29): todos têm deveres para com a comunidade. Limites só por **lei**, para respeitar direitos alheios e exigências justas da moral, da ordem pública e do bem-estar em sociedade **democrática**.
+> [pegadinha] A Declaração **inclui** direitos sociais. “Trata apenas de liberdades individuais” é afirmação falsa.
+> [caso] Durante ronda, um morador de rua dorme sob uma marquise pública. O comerciante diz: “gente assim não tem direito”. Pelo art. 1º, a dignidade não depende de renda. O guarda age se houver infração concreta, aciona a assistência social e trata a pessoa com respeito.
+? Alguém usa a “liberdade de expressão” da Declaração para defender que certo grupo seja eliminado. O texto o ampara?
+! Não. O art. 30 impede usar a Declaração para **destruir** direitos de outras pessoas, e o art. 7º protege contra **incitamento à discriminação**.
+### Do papel para o serviço
+| Situação | Artigo da Declaração | Conduta |
+| Abordagem | 5, 7 e 12 | Motivo objetivo, sem humilhar |
+| Detenção em flagrante | 9 e 11 | Legalidade e apresentação à autoridade |
+| Protesto | 19 e 20 | Proteger a reunião pacífica |
+| Culto em praça | 18 | Garantir o exercício |
+| Criança sem escola | 26 | Acionar a rede |
+? Qual documento cria obrigação por ratificação: a Declaração de 1948 ou os Pactos de 1966?
+! Os **Pactos**, por serem tratados. A Declaração é resolução da Assembleia Geral, de enorme valor moral, político e interpretativo.
+## Resumo
+- CNDH: 22 membros, 11 + 11; age sem provocação.
+- Sanções: advertência, censura e duas **recomendações**.
+- Resoluções por maioria absoluta; função não remunerada.
+- DUDH: ONU, 10/12/1948, 30 artigos, inclui direitos sociais.
+- Asilo não protege quem foge de crime comum.
+- Instrução elementar é obrigatória e gratuita.
+== BLOCO mat | Medidas I: comprimento, superfície e volume
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Prefixos; Comprimento; Superfície; Hectare; Volume; Litro e metro cúbico; Volume de blocos e cilindros; Escolha da unidade
+youtube: conversão de unidades de medida comprimento área e volume; transformar metro quadrado em hectare; volume do paralelepípedo e cilindro exercícios
+---
+Medir é comparar com um padrão. Converter é **trocar a unidade sem mudar a quantidade**: 2 m e 200 cm são o mesmo tamanho. Unidade **menor** exige número **maior**.
+## Comprimento: anda de 10 em 10
+| km | hm | dam | **m** | dm | cm | mm |
+| 1.000 m | 100 m | 10 m | **1 m** | 0,1 m | 0,01 m | 0,001 m |
+Cada casa para a **direita** multiplica por 10; para a **esquerda**, divide por 10.
+> [passo] 3,7 km em metros: três casas à direita. 3,7 × 1.000 = **3.700 m**.
+> [passo] 850 mm em metros: três casas à esquerda. 850 ÷ 1.000 = **0,85 m**.
+? Uma ronda tem 2,4 km e será feita 3 vezes. Quantos metros são percorridos?
+! 2,4 × 3 = 7,2 km = **7.200 m**.
+## Superfície: anda de 100 em 100
+Um metro tem 100 cm, mas um **metro quadrado** é um quadrado de 100 cm por 100 cm: 100 × 100 = **10.000 cm²**. Por isso, cada casa vale **100**.
+| km² | hm² | dam² | **m²** | dm² | cm² | mm² |
+| 1.000.000 m² | 10.000 m² | 100 m² | **1** | 0,01 | 0,0001 | 0,000001 |
+**Hectare (ha)** = 1 hm² = **10.000 m²**, como um quadrado de 100 m por 100 m. **Are (a)** = 100 m². Logo, **1 km² = 100 ha**.
+> [passo] Terreno de 3,5 ha em m²: 3,5 × 10.000 = **35.000 m²**.
+> [pegadinha] “1 m² tem 100 cm²” é o erro mais comum. O certo é **10.000 cm²**. Desenhe o quadrado se tiver dúvida.
+> [exemplo] Medidas agrárias regionais, como tarefa e alqueire, **variam** conforme o lugar. Em prova, use a equivalência dada no enunciado.
+## Volume: anda de 1.000 em 1.000
+Um metro cúbico é um cubo de 10 dm por 10 dm por 10 dm: **1.000 dm³**. Cada casa vale **1.000**.
+| km³ | hm³ | dam³ | **m³** | dm³ | cm³ | mm³ |
+| | | 1.000 m³ | **1** | 0,001 | 0,000001 | |
+A ponte com o litro resolve muitas questões:
+> [lei] **1 dm³ = 1 litro**. Logo, **1 m³ = 1.000 litros** e **1 cm³ = 1 mL**.
+Capacidade será aprofundada na próxima terça; aqui, basta guardar essa ponte.
+| Grandeza | Expoente | Salto por casa |
+| Comprimento | 1 | 10 |
+| Superfície | 2 | 10² = 100 |
+| Volume | 3 | 10³ = 1.000 |
+? Por que o salto do volume é 1.000?
+! Porque a conversão por 10 ocorre em **três** dimensões: 10 × 10 × 10.
+## Volume de sólidos comuns
+- **Bloco retangular** (paralelepípedo): comprimento × largura × altura.
+- **Cubo**: aresta³.
+- **Cilindro**: área da base × altura = π × r² × h.
+> [passo] Caixa-d’água de 2 m × 1,5 m × 1,2 m. Volume: 2 × 1,5 = 3; 3 × 1,2 = **3,6 m³** = **3.600 litros**.
+> [passo] Cilindro com raio 1 m e altura 2 m, π = 3,14: 3,14 × 1² × 2 = **6,28 m³** = **6.280 litros**.
+### Ocupação parcial e nível
+Reservatório de base 4 m por 3 m com água a 80 cm de altura: 4 × 3 × **0,8** = 9,6 m³. O erro clássico é multiplicar por 80.
+**Quanto sobe o nível?** Divida o volume acrescentado pela **área da base**. Pôr 2.400 litros (2,4 m³) nesse tanque eleva o nível em 2,4 ÷ 12 = 0,2 m = **20 cm**.
+? Se todas as medidas de uma caixa dobram, o volume dobra?
+! Não. Fica **8 vezes** maior: 2 × 2 × 2.
+## Roteiro para não errar
+1. Decida o que se pede: **contorno, superfície ou espaço interno**.
+2. Coloque todas as medidas na **mesma unidade antes** de multiplicar.
+3. Calcule.
+4. Converta o resultado, se preciso, com o salto certo.
+5. Pergunte se o tamanho é **razoável**.
+| Quero saber | Unidade típica |
+| Distância entre bairros | km |
+| Piso da sala | m² |
+| Sítio | ha |
+| Caminhão de areia | m³ |
+> [caso] Um terreno do município mede 120 m por 80 m. Área: 9.600 m² = **0,96 ha**. Se alguém responder “96 ha”, faltou perceber que isso seria quase um quilômetro quadrado.
+> [pegadinha] Multiplicar 3 m por 50 cm e escrever “150 m²” mistura unidades. Converta: 3 × 0,5 = **1,5 m²**.
+## Resumo
+- Comprimento: 10; superfície: 100; volume: 1.000 por casa.
+- 1 m² = 10.000 cm²; 1 ha = 10.000 m²; 1 km² = 100 ha.
+- 1 m³ = 1.000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL.
+- Bloco: três medidas multiplicadas; cilindro: π × r² × h.
+- Iguale as unidades antes de calcular.
+== QUESTOES
+Q esp | CNDH: finalidade e composição | M | Lei 12.986/2014, art. 2º, § 2º
+A atuação do CNDH na defesa dos direitos humanos
++ independe de provocação das pessoas ofendidas. :: Art. 2º, § 2º.
+- depende de representação assinada pela vítima. :: A lei dispensa a provocação.
+- depende de autorização do Ministério da Justiça. :: Não há essa condição.
+- só ocorre depois de encerrado o processo judicial. :: O Conselho pode agir preventivamente.
+= Ele também recebe representações e denúncias, mas não fica preso a elas.
+Q esp | CNDH: finalidade e composição | A | Lei 12.986/2014, art. 3º
+Quanto à composição do CNDH, é correto afirmar que
++ há onze representantes de órgãos públicos e onze da sociedade civil. :: Soma dos incisos I e II.
+- há nove representantes de órgãos públicos e treze da sociedade civil. :: A composição é paritária.
+- a OAB integra a lista dos órgãos públicos. :: Está na lista da sociedade civil.
+- os membros são todos nomeados livremente pelo Presidente. :: A lei prevê indicações, designações e eleição.
+= O total é de vinte e dois integrantes, com igualdade numérica entre os dois grupos.
+Q esp | CNDH: poderes e sanções | M | Lei 12.986/2014, art. 6º
+Entre as sanções que o CNDH pode aplicar está a
++ censura pública. :: Art. 6º, II.
+- prisão administrativa. :: O Conselho não prende.
+- cassação de mandato eletivo. :: Não é competência do Conselho.
+- demissão direta do servidor. :: Ele apenas recomenda o afastamento.
+= Complete a lista com advertência e as duas espécies de recomendação.
+Q esp | CNDH: poderes e sanções | A | Lei 12.986/2014, arts. 4º a 6º
+Comprovada violação grave por servidor municipal, o CNDH pode
++ recomendar o afastamento dele e representar ao Ministério Público. :: Arts. 6º, III, e 4º, XIV, “b”.
+- decretar a perda do cargo, com efeito imediato. :: Não tem poder de demitir.
+- condená-lo criminalmente, se houver maioria absoluta. :: Condenação penal cabe ao Judiciário.
+- somente enviar carta à prefeitura, por ser órgão federal. :: Seus poderes são maiores e alcançam entes públicos e privados.
+= As sanções do CNDH são autônomas e não substituem as penais, civis e disciplinares.
+Q esp | CNDH: poderes e sanções | A | Lei 12.986/2014, art. 4º, XVI
+Para pronunciar-se sobre crime que deva ser considerado violação de excepcional gravidade, o CNDH exige
++ deliberação expressa da maioria absoluta dos conselheiros. :: Art. 4º, XVI.
+- decisão individual do seu Presidente. :: A lei exige deliberação do colegiado.
+- voto favorável de um terço dos titulares. :: Um terço serve para convocar reunião extraordinária.
+- unanimidade dos representantes da sociedade civil. :: Não existe essa exigência.
+= O objetivo é acompanhar as providências de apuração, processo e julgamento.
+Q esp | CNDH: poderes e sanções | M | Lei 12.986/2014, art. 13
+A função de conselheiro do CNDH é
++ não remunerada e de relevante interesse público. :: É o que dispõe o art. 13.
+- remunerada, com subsídio igual ao de deputado. :: A lei veda remuneração a qualquer título.
+- remunerada só para os representantes da sociedade civil. :: Nenhum conselheiro é remunerado.
+- não remunerada e exercida em caráter vitalício. :: Não há vitaliciedade.
+= As despesas de funcionamento, porém, têm dotação no orçamento da União.
+Q esp | DUDH: natureza | M | Declaração Universal, 1948; Resolução 217 A (III)
+A Declaração Universal dos Direitos Humanos foi proclamada
++ pela Assembleia Geral da ONU, em 10 de dezembro de 1948. :: Órgão e data corretos.
+- pelo Conselho de Segurança da ONU, em 24 de outubro de 1945. :: A data é a da entrada em vigor da Carta da ONU.
+- pela OEA, em 22 de novembro de 1969. :: Data da Convenção Americana de Direitos Humanos.
+- pela Assembleia Geral da ONU, em 16 de dezembro de 1966. :: Data dos dois Pactos internacionais.
+= Em 10 de dezembro celebra-se o Dia dos Direitos Humanos.
+Q esp | DUDH: natureza | A | Declaração Universal, arts. 22 a 27
+Assinale a afirmação correta sobre o conteúdo da Declaração Universal.
++ Reúne direitos civis e políticos e também direitos sociais e culturais. :: Trabalho, instrução e cultura estão no texto.
+- Restringe-se às liberdades individuais, sem direitos sociais. :: Os arts. 22 a 27 provam o contrário.
+- Trata somente dos direitos de pessoas em situação de guerra. :: Vale para todos, em qualquer tempo.
+- Prevê direitos, sem mencionar deveres da pessoa. :: O art. 29 trata dos deveres com a comunidade.
+= A ideia de interdependência une os dois grupos de direitos.
+Q esp | DUDH: direitos | A | Declaração Universal, art. 14
+Um homem deixou seu país para escapar de processo legítimo por homicídio comum. Quanto ao asilo previsto na Declaração,
++ ele não pode invocá-lo com esse fundamento. :: Art. 14, item 2.
+- ele tem direito, pois todo processo criminal é perseguição. :: Processo legítimo por crime comum é exceção.
+- ele tem direito, se conseguir chegar à embaixada. :: O local não altera o fundamento.
+- ele só terá direito se for condenado no país de origem. :: Condenação não cria o direito.
+= O asilo protege quem é vítima de perseguição, e não quem foge da Justiça comum.
+Q esp | DUDH: direitos | M | Declaração Universal, art. 26
+Sobre a instrução, a Declaração Universal estabelece que
++ a elementar é obrigatória, e a superior se baseia no mérito. :: Art. 26, item 1.
+- a superior é obrigatória e gratuita para todos. :: Deve ser acessível, com base no mérito.
+- a elementar é facultativa, conforme a vontade dos pais. :: A instrução elementar é obrigatória.
+- o Estado escolhe, com exclusividade, o tipo de ensino. :: Os pais têm prioridade na escolha.
+= A gratuidade vale, pelo menos, para os graus elementares e fundamentais.
+Q esp | DUDH: direitos | A | Declaração Universal, art. 29, item 2
+As limitações ao exercício dos direitos, segundo a Declaração, devem
++ ser determinadas por lei e visar ao respeito aos direitos alheios e ao bem-estar democrático. :: Síntese do art. 29, item 2.
+- ser definidas por qualquer autoridade, conforme a conveniência do momento. :: A fonte é a lei.
+- ser evitadas sempre, pois todos os direitos são absolutos. :: O texto admite limites legítimos.
+- alcançar somente estrangeiros em situação irregular. :: Seria distinção incompatível com a Declaração.
+= Limite legal, finalidade legítima e contexto democrático caminham juntos.
+Q esp | DUDH: direitos | M | Declaração Universal, art. 20
+Uma empresa exige que o empregado se filie a certa associação para continuar no trabalho. À luz da Declaração Universal, a exigência
++ contraria a liberdade de associação, pois ninguém é obrigado a associar-se. :: Art. 20, item 2.
+- é compatível, pois associar-se é um dever coletivo. :: O texto proíbe a obrigação.
+- é compatível, se a associação for pacífica. :: O caráter pacífico não autoriza coação.
+- contraria apenas o direito de propriedade. :: O ponto central é a liberdade de associação.
+= A liberdade tem dois lados: poder associar-se e poder não se associar.
+Q mat | Conversões | M |
+Um trajeto de 4,25 km corresponde a
++ 4.250 m. :: 4,25 × 1.000.
+- 425 m. :: Multiplicou por 100.
+- 42.500 m. :: Multiplicou por 10.000.
+- 42,5 m. :: Multiplicou por 10.
+= De quilômetro para metro são três casas à direita.
+Q mat | Conversões | A |
+Uma placa tem área de 0,36 m². Em centímetros quadrados, essa área é
++ 3.600 cm². :: 0,36 × 10.000.
+- 36 cm². :: Multiplicou por 100, como se fosse comprimento.
+- 360 cm². :: Multiplicou por 1.000.
+- 36.000 cm². :: Multiplicou por 100.000.
+= Confira: uma placa de 60 cm por 60 cm tem exatamente 3.600 cm².
+Q mat | Conversões | M |
+Um sítio municipal tem 7,2 hectares. Sua área em metros quadrados é
++ 72.000 m². :: 7,2 × 10.000.
+- 7.200 m². :: Multiplicou por 1.000.
+- 720 m². :: Multiplicou por 100.
+- 720.000 m². :: Multiplicou por 100.000.
+= Cada hectare equivale a um quadrado de 100 m por 100 m.
+Q mat | Volume | M |
+Um reservatório em forma de bloco retangular mede 3 m por 2 m por 1,5 m. Sua capacidade total, em litros, é
++ 9.000. :: 3 × 2 × 1,5 = 9 m³ = 9.000 L.
+- 900. :: Usou 100 litros por metro cúbico.
+- 6.500. :: Somou as medidas e multiplicou por 1.000.
+- 90. :: Usou 10 litros por metro cúbico.
+= Cada metro cúbico comporta 1.000 litros.
+Q mat | Volume | A |
+Num tanque com base de 5 m por 2 m foram despejados 3.000 litros de água. O nível subiu
++ 30 cm. :: 3 m³ ÷ 10 m² = 0,3 m.
+- 3 cm. :: Erro na conversão de metro para centímetro.
+- 3 m. :: Não dividiu pela área da base.
+- 33 cm. :: Dividiu 10 por 3 em vez de 3 por 10.
+= Volume dividido pela área da base resulta na altura.
+Q mat | Volume | A |
+Um cubo tem aresta de 4 m. Se a aresta for reduzida à metade, o volume passará a ser
++ 1/8 do volume inicial. :: De 64 m³ para 8 m³.
+- 1/2 do volume inicial. :: Considerou a mudança em uma só dimensão.
+- 1/4 do volume inicial. :: É o efeito sobre a área de uma face.
+- 1/6 do volume inicial. :: Confundiu com o número de faces.
+= Metade em três dimensões: 1/2 × 1/2 × 1/2 = 1/8.
+Q mat | Problemas com medidas | A |
+Um canteiro de 6 m por 80 cm receberá camada de terra de 25 cm de altura. O volume de terra é de
++ 1,2 m³. :: 6 × 0,8 × 0,25 = 1,2.
+- 12 m³. :: Errou uma casa decimal.
+- 4,8 m³. :: Calculou só a área da base e trocou a unidade.
+- 12.000 m³. :: Multiplicou sem converter centímetros em metros.
+= Converta 80 cm em 0,8 m e 25 cm em 0,25 m antes de multiplicar.
+Q mat | Problemas com medidas | M |
+Uma corda de 15 m será cortada em pedaços de 75 cm. Sem perdas, serão obtidos
++ 20 pedaços. :: 1.500 cm ÷ 75 cm = 20.
+- 5 pedaços. :: Dividiu 75 por 15.
+- 2 pedaços. :: Errou a conversão de metros em centímetros.
+- 200 pedaços. :: Usou 15.000 cm no lugar de 1.500 cm.
+= São necessárias medidas iguais: 15 m equivalem a 1.500 cm.
+== CARDS
+esp | CNDH: quantos membros e como se dividem? => 22: onze de órgãos públicos e onze da sociedade civil.
+esp | O CNDH precisa ser provocado? => Não.
+esp | Quatro sanções do CNDH? => Advertência, censura pública, recomendação de afastamento e recomendação de não conceder verbas.
+esp | Quórum das resoluções do CNDH? => Maioria absoluta.
+esp | Mandato das nove organizações eleitas para o CNDH? => 2 anos.
+esp | DUDH: órgão e data? => Assembleia Geral da ONU, 10 de dezembro de 1948.
+esp | Quantos artigos tem a DUDH? => 30.
+esp | A DUDH inclui direitos sociais? => Sim, arts. 22 a 27.
+esp | O asilo da DUDH vale para quem foge de crime comum? => Não, se a perseguição for legítima.
+esp | A DUDH permite mudar de religião? => Sim, art. 18.
+esp | Carta Internacional dos Direitos Humanos? => Declaração Universal e os dois Pactos de 1966, com protocolos.
+mat | 1 m² em cm²? => 10.000 cm².
+mat | 1 hectare em m²? => 10.000 m².
+mat | 1 km² em hectares? => 100 ha.
+mat | 1 m³ em litros? => 1.000 litros.
+mat | Volume do cilindro? => π × r² × altura.
+mat | Arestas dobram: e o volume? => Fica 8 vezes maior.

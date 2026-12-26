@@ -1,0 +1,281 @@
+== BLOCO esp | Revisão: estatutos de proteção social
+fonte: lei10741 | Lei 10.741/2003, Estatuto da Pessoa Idosa
+fonte: lei12288 | Lei 12.288/2010, Estatuto da Igualdade Racial
+fonte: lei13146 | Lei 13.146/2015, Estatuto da Pessoa com Deficiência
+fonte: lei12852 | Lei 12.852/2013, Estatuto da Juventude
+pontos: Idades e números; Prioridade; Comunicação de violência; Crimes paralelos; Conceitos do Estatuto da Igualdade Racial; Barreiras e adaptações; Conselhos comparados
+youtube: estatuto da pessoa idosa resumo de números; estatuto da pessoa com deficiência crimes questões; estatuto da igualdade racial conceitos
+---
+Os quatro estatutos têm estruturas parecidas, e a banca aproveita para **trocar** regras de um pelo outro. Estude em **colunas**.
+## 1. Quem é protegido?
+| Estatuto | Critério |
+| **Pessoa Idosa** | **60 anos ou mais** |
+| **Juventude** | **15 a 29 anos** |
+| **Pessoa com Deficiência** | Impedimento de **longo prazo** + **barreiras** |
+| **Igualdade Racial** | Foco na **população negra**: autodeclarados pretos e pardos |
+## 2. Transporte: quatro regras que se confundem
+| Situação | Regra |
+| Idoso, **urbano** | Gratuito aos **65**; de 60 a 65, lei local |
+| Idoso, **interestadual** | **2 vagas** gratuitas e, no excedente, desconto mínimo de **50%**; renda de até **2 salários** |
+| Jovem de baixa renda, **interestadual** | **2 vagas** gratuitas e **2 vagas** com desconto mínimo de 50% |
+| Vagas em estacionamento | Idosos **5%**; pessoas com deficiência **2%**, no mínimo uma |
+> [passo] Estacionamento com 200 vagas: idosos, 5% = **10**; pessoas com deficiência, 2% = **4**.
+> [pegadinha] No interestadual, a renda do **idoso** é a **dele**. A do **jovem** é a da **família**.
+## 3. Prioridade
+- Maior de **80** passa à frente de outros idosos, **exceto em emergência** de saúde.
+- Em emergência, o **protocolo médico** define a ordem também para pessoas com deficiência.
+- O **acompanhante** da pessoa com deficiência aproveita a fila e o transporte, mas **não** a restituição do imposto nem a tramitação processual.
+? Homem de 82 anos com resfriado e mulher de 61 com infarto chegam ao hospital. Quem é atendido antes?
+! A mulher: a **emergência** afasta a prioridade especial dos maiores de 80.
+## 4. Violência: a quem comunicar?
+| Vítima | Destinatários principais |
+| Criança ou adolescente | **Conselho Tutelar** |
+| Pessoa idosa | Polícia, **MP** ou **Conselhos da Pessoa Idosa** |
+| Pessoa com deficiência | Polícia, **MP** e **Conselhos dos Direitos da Pessoa com Deficiência** |
+Nos três casos, a **suspeita** já basta para o serviço de saúde notificar.
+## 5. Crimes parecidos, detalhes diferentes
+| Conduta | Pessoa idosa | Pessoa com deficiência |
+| **Discriminar** | 6 meses a 1 ano (96) | **1 a 3 anos** (88) |
+| **Abandonar** em hospital | Detenção, 6 meses a 3 anos (98) | Reclusão, **2 a 5 anos** (90) |
+| **Apropriar-se** de renda | 1 a 4 anos (102) | 1 a 4 anos (89) |
+| **Reter cartão** | Para garantir **dívida** (104) | Para obter **vantagem indevida** (91) |
+> [importante] Crimes do Estatuto da Pessoa Idosa: ação **pública incondicionada** e **sem** a isenção familiar do Código Penal. O filho que desvia a aposentadoria da mãe **responde**.
+> [caso] Um comerciante retém o cartão do BPC de uma cliente de 70 anos “até quitar a conta”. É crime, **mesmo que a dívida seja verdadeira**. A equipe orienta, registra e encaminha.
+## 6. Igualdade racial: conceitos
+- **Discriminação**: **conduta** que distingue ou exclui.
+- **Desigualdade**: **situação** injustificada de acesso diferente.
+- **Ações afirmativas**: do Estado **e** da iniciativa privada.
+- **Sinapir**: Município entra por **adesão**.
+- **Quilombos**: propriedade **definitiva** reconhecida; o Estado emite títulos.
+> [compare] Conselhos de igualdade racial: **permanentes, consultivos e paritários**. Conselhos de juventude: **permanentes, autônomos, não jurisdicionais**; sociedade civil com participação **no mínimo paritária**.
+? O segurança barra um jovem negro por causa da cor. É discriminação ou desigualdade racial?
+! **Discriminação**: houve uma conduta de exclusão.
+## 7. Deficiência: palavras que decidem
+| Expressão | Significado |
+| **Desenho universal** | Nasce acessível; regra geral |
+| **Adaptação razoável** | Ajuste sem ônus **desproporcional** |
+| **Barreira arquitetônica** | Em **edifícios** |
+| **Barreira urbanística** | Em **vias e espaços** |
+| **Barreira atitudinal** | No **comportamento** |
+| **Curatela** | Só atos **patrimoniais e negociais** |
+**Cordão de girassóis**: opcional; a falta dele não tira direitos.
+> [pegadinha] Pessoa com curatela **pode** casar e votar. A curatela não alcança matrimônio, sexualidade, saúde, trabalho nem voto.
+? Durante o atendimento, a guarda fala só com a irmã do homem surdo, embora ele esteja presente. Que barreira apareceu?
+! **Atitudinal**. O correto é dirigir-se a ele e buscar comunicação acessível.
+## Resumo
+- Idoso: 60; ônibus urbano: 65; prioridade especial: mais de 80.
+- Vagas: 5% para idosos; 2% para pessoas com deficiência.
+- Abandono de pessoa com deficiência: 2 a 5 anos.
+- Conselho Tutelar não cuida de idosos.
+- Curatela é limitada a patrimônio e negócios.
+== BLOCO mat | Revisão: geometria, medidas e estatística
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Ângulos; Triângulos; Áreas compostas; Círculo; Volumes; Conversões; Média ponderada; Gráficos
+youtube: áreas de figuras planas exercícios concurso; volume do paralelepípedo litros; média ponderada e gráfico de setores
+---
+## 1. Ângulos
+- **Complementares**: somam 90°. **Suplementares**: 180°.
+- Retas paralelas cortadas por transversal: **alternos internos** e **correspondentes** são iguais; **colaterais internos** somam 180°.
+- Ângulo **externo** do triângulo = soma dos dois internos **não vizinhos**.
+> [passo] Um ângulo é o triplo do seu suplemento: x + 3x = 180; x = 45. O ângulo mede **135°**.
+Polígono de n lados: soma interna (n − 2) × 180°. Hexágono: 720°; regular, cada ângulo 120°.
+## 2. Triângulo retângulo
+**a² = b² + c²**. Multiplique ternos conhecidos: 3-4-5 vira 6-8-10, 9-12-15, 15-20-25.
+> [caso] Um guarda anda 80 m para o leste e 60 m para o norte. Distância em linha reta do ponto inicial: **100 m**.
+**Existência**: cada lado é menor que a soma dos outros dois. Com 3, 4 e 9 **não** há triângulo.
+**Semelhança**: lados proporcionais. Poste e sombra: 1,8/1,2 = h/6; h = **9 m**.
+## 3. Áreas compostas
+> [passo] Terreno de 20 × 15 m com prédio de 8 × 5 m. Área livre: 300 − 40 = **260 m²**.
+> [passo] Corredor de 1 m **em volta** de jardim de 10 × 6 m: externo 12 × 8 = 96; menos 60 = **36 m²**.
+> [pegadinha] A faixa em volta aumenta **duas vezes** a largura em cada dimensão: 10 + 2, e não 10 + 1.
+**Círculo** com raio 10 m e π = 3,14: comprimento 62,8 m; área 314 m². Se o enunciado dá o **diâmetro**, divida por 2.
+## 4. Volumes
+Bloco retangular: comprimento × largura × altura. Cubo: aresta³. Cilindro: π × r² × altura.
+> [passo] Caixa de 2 × 1,5 × 1 m: 3 m³ = **3.000 L**. Com 60% da capacidade: **1.800 L**.
+## 5. Conversões
+| Grandeza | Passo |
+| Comprimento | 10 |
+| Área | 100 |
+| Volume | 1.000 |
+| Massa | 1 t = 1.000 kg; 1 kg = 1.000 g |
+| Tempo | **60** |
+1 dm³ = 1 L; 1 cm³ = 1 mL. 3,4 h = 3 h + 0,4 × 60 = **3 h 24 min**.
+Velocidade: km/h para m/s, **divida por 3,6**. 72 km/h = 20 m/s.
+? 5.000 cm² são quantos metros quadrados?
+! 5.000 ÷ 10.000 = **0,5 m²**.
+## 6. Estatística
+**Média ponderada**: soma de valor × peso, dividida pela soma dos **pesos**.
+> [passo] Notas 6 (peso 2), 8 (peso 3) e 9 (peso 5): (12 + 24 + 45) ÷ 10 = **8,1**.
+| Medida | Sensível a valor extremo? |
+| Média | **Sim** |
+| Mediana | Pouco |
+| Moda | Não, em regra |
+**Setores**: 90° = 25%; 72° = 20%; 126° = 35%. Divida por 3,6.
+**Amplitude**: maior menos menor.
+> [pegadinha] Gráfico de colunas que não começa no **zero** pode fazer uma diferença pequena parecer enorme. Leia os **números**.
+? A mediana de 7, 3, 9, 5 é 6 porque os números do meio são 3 e 9?
+! O resultado é 6, mas o motivo está errado: ordenando, 3, 5, 7, 9, os centrais são **5 e 7**.
+## Resumo
+- Suplemento: 180°. Complemento: 90°.
+- Faixa em volta: some duas larguras.
+- Área: 100 em 100. Volume: 1.000 em 1.000.
+- Média ponderada: divida pela soma dos pesos.
+- Setor: graus ÷ 3,6 = porcentagem.
+== QUESTOES
+Q esp | Pessoa idosa | A | Lei 10.741/2003, arts. 39 e 40
+Homem de 62 anos, com renda de um salário mínimo, vai usar ônibus urbano e, depois, ônibus interestadual. Pela lei federal,
++ a gratuidade urbana não é garantida, mas ele pode ter a interestadual. :: Arts. 39 e 40.
+- as duas gratuidades são garantidas aos 60 anos. :: No urbano, a garantia federal é aos 65.
+- nenhuma pode ser concedida antes dos 80. :: Oitenta anos trata de prioridade especial.
+- só a urbana é garantida, por causa da renda. :: A renda se relaciona ao interestadual.
+= Entre 60 e 65 anos, a legislação local pode dar a gratuidade urbana.
+Q esp | Pessoa idosa | M | Lei 10.741/2003, art. 41
+Em estacionamento público com 160 vagas, a reserva mínima para pessoas idosas, segundo o Estatuto, é de
++ 8 vagas. :: Trata-se de 5% de 160.
+- 3 vagas. :: Aproxima a regra de 2%.
+- 5 vagas. :: Confunde percentual com quantidade.
+- 16 vagas. :: Corresponde a 10%.
+= As vagas devem ser posicionadas para dar melhor comodidade.
+Q esp | Pessoa idosa | A | Lei 10.741/2003, arts. 95 e 102
+Um neto desviou, sem violência, a pensão da avó de 75 anos. A avó não deseja processá-lo. O caso
++ constitui crime de ação pública, sem isenção por parentesco. :: Arts. 95 e 102.
+- não constitui crime, pelo parentesco. :: A imunidade não se aplica.
+- depende de representação da avó. :: A ação é incondicionada.
+- só gera dever de devolver o valor. :: Há também consequência penal.
+= A vontade da vítima merece escuta, mas não impede a atuação do Estado.
+Q esp | Pessoa idosa | M | Lei 10.741/2003, art. 23
+A participação de pessoa idosa em espetáculo cultural é favorecida pelo Estatuto com
++ desconto de ao menos 50% e acesso preferencial. :: Previsão do art. 23.
+- gratuidade total em qualquer evento. :: O artigo fala em desconto mínimo.
+- desconto apenas em eventos públicos. :: A regra não faz essa limitação.
+- desconto limitado a 40% dos ingressos. :: Esse limite é da meia-entrada estudantil e jovem.
+= Não transporte regras do Estatuto da Juventude para o da Pessoa Idosa.
+Q esp | Pessoa com deficiência | A | Lei 13.146/2015, art. 85
+Uma mulher com curatela para atos patrimoniais deseja votar e se casar. Segundo o Estatuto, a curatela
++ não alcança esses direitos. :: Art. 85, § 1º.
+- impede os dois atos. :: Seu alcance é patrimonial e negocial.
+- impede apenas o voto. :: O voto é expressamente preservado.
+- transfere a decisão ao curador. :: A escolha é da própria mulher.
+= A curatela é medida extraordinária, proporcional e pelo menor tempo possível.
+Q esp | Pessoa com deficiência | A | Lei 13.146/2015, art. 3º, IV
+Um terminal de atendimento por toque não oferece áudio, e uma pessoa cega não consegue usá-lo sozinha. A barreira é principalmente
++ tecnológica. :: Dificulta o acesso à tecnologia.
+- urbanística. :: Refere-se a vias e espaços.
+- arquitetônica. :: Refere-se a edifícios.
+- atitudinal. :: Refere-se a comportamentos.
+= A solução pode incluir comando de voz, fone e teclas com relevo.
+Q esp | Pessoa com deficiência | M | Lei 13.146/2015, arts. 88 e 90
+De acordo com o Estatuto, abandonar pessoa com deficiência em hospital tem pena de reclusão de
++ dois a cinco anos, e multa. :: Art. 90, com a Lei 15.163/2025.
+- seis meses a três anos, e multa. :: Era a pena anterior.
+- um a três anos, e multa. :: É a pena da discriminação simples.
+- oito a quatorze anos, e multa. :: É a pena do abandono com morte.
+= Compare com o crime de abandono de pessoa idosa, que tem outra pena.
+Q esp | Igualdade racial | A | Lei 12.288/2010, art. 1º, parágrafo único
+Estudo mostra que moradores negros esperam mais tempo por consultas, sem razão que explique a diferença. O dado revela, no conceito legal,
++ desigualdade racial. :: Situação injustificada de acesso diferente.
+- ação afirmativa. :: É medida para corrigir a desigualdade.
+- liberdade religiosa. :: Não se trata de crença.
+- política pública. :: É ação do Estado.
+= Desigualdade descreve a situação; discriminação descreve a conduta.
+Q esp | Igualdade racial | M | Lei 12.288/2010, art. 50
+Os conselhos municipais de promoção da igualdade étnica, conforme o Estatuto, são
++ permanentes, consultivos e paritários. :: Previsão do art. 50.
+- temporários, deliberativos e sem sociedade civil. :: Nenhuma característica corresponde à lei.
+- permanentes, jurisdicionais e paritários. :: Não têm função de julgar.
+- obrigatórios em todos os Municípios. :: A lei diz que os entes poderão instituí-los.
+= A existência do conselho dá prioridade no repasse de recursos.
+Q esp | Igualdade racial | A | Lei 12.288/2010, arts. 24 e 26
+Durante evento em praça, um grupo tenta impedir a venda de artigos religiosos de matriz africana permitidos por lei. À luz do Estatuto, a guarda deve
++ assegurar a atividade, protegida pela liberdade religiosa. :: Previsão do art. 24.
+- apreender os artigos para acalmar os ânimos. :: Restringiria direito sem base legal.
+- encerrar somente a barraca religiosa. :: Seria tratamento discriminatório.
+- exigir autorização do grupo contrário. :: Direito fundamental não depende disso.
+= As exigências gerais de uso da praça valem para todos os vendedores, de forma igual.
+Q esp | Juventude | M | Lei 12.852/2013, art. 32; Lei 10.741/2003, art. 40
+Quanto à renda para o benefício no transporte interestadual, é correto afirmar que
++ a do jovem é familiar; a da pessoa idosa, individual. :: Compare as duas leis.
+- a do jovem é individual; a da pessoa idosa, familiar. :: A relação foi invertida.
+- nenhuma das leis usa critério de renda. :: As duas usam.
+- ambas exigem renda superior a dois salários. :: O benefício se destina à renda baixa.
+= As duas leis reservam duas vagas gratuitas por veículo.
+Q esp | Estatutos comparados | A | Leis 8.069/1990, 10.741/2003, 13.146/2015 e 12.852/2013
+Assinale a correspondência correta entre situação e órgão.
++ Violência contra pessoa idosa: Conselho da Pessoa Idosa, entre outros. :: Lei 10.741, art. 19.
+- Violência contra pessoa idosa: Conselho Tutelar. :: Ele atende crianças e adolescentes.
+- Maus-tratos contra criança: Conselho da Juventude. :: Comunica-se ao Conselho Tutelar.
+- Julgamento de crime contra jovem: Conselho da Juventude. :: Esse conselho não julga.
+= A polícia e o Ministério Público também podem receber as comunicações.
+Q mat | Ângulos | M |
+Dois ângulos suplementares estão na razão de 2 para 7. O maior deles mede
++ 140°. :: 180 ÷ 9 = 20; 7 × 20.
+- 40°. :: Trata-se de é o menor.
+- 70°. :: Usou soma de 90°.
+- 160°. :: Não respeita a razão.
+= Suplementares somam cento e oitenta graus.
+Q mat | Áreas | A |
+Ao redor de uma piscina retangular de 8 m por 5 m será construída uma calçada de 1 m de largura, por todos os lados. A área da calçada é
++ 30 m². :: 10 × 7 − 40 = 30.
+- 14 m². :: Somou apenas uma largura em cada dimensão.
+- 26 m². :: É o perímetro, sem os cantos.
+- 70 m². :: É a área total com a piscina.
+= A calçada acrescenta um metro em cada um dos lados opostos.
+Q mat | Triângulos | M |
+Uma árvore projeta sombra de 7,5 m no mesmo instante em que uma estaca de 1,6 m projeta sombra de 1,2 m. A altura da árvore é
++ 10 m. :: 1,6 ÷ 1,2 × 7,5 = 10.
+- 5,6 m. :: Inverteu a proporção.
+- 7,9 m. :: Somou a diferença das medidas.
+- 12 m. :: Usou razão incorreta.
+= Triângulos semelhantes têm lados correspondentes proporcionais.
+Q mat | Volume | A |
+Um reservatório com base de 2 m por 1,2 m contém água até 50 cm de altura. O volume de água é de
++ 1.200 L. :: 2 × 1,2 × 0,5 = 1,2 m³.
+- 120 L. :: Errou a conversão por dez.
+- 2.400 L. :: Usou um metro de altura.
+- 120.000 L. :: Não converteu os centímetros.
+= Converta 50 cm em 0,5 m antes de multiplicar.
+Q mat | Medidas | M |
+Uma viatura mantém velocidade de 54 km/h. Em metros por segundo, essa velocidade é
++ 15 m/s. :: Trata-se de 54 ÷ 3,6.
+- 194,4 m/s. :: Multiplicou por 3,6.
+- 5,4 m/s. :: Dividiu por 10.
+- 9 m/s. :: Dividiu por 6.
+= Para passar de km/h a m/s, divida por 3,6. Em um minuto, ela percorre 900 metros.
+Q mat | Média ponderada | A |
+Uma prova tem peso 3, e um trabalho, peso 2. O aluno tirou 7 na prova. Para obter média 7,8, precisa tirar no trabalho
++ 9,0. :: 7,8 × 5 = 39; 39 − 21 = 18; 18 ÷ 2.
+- 8,6. :: É o valor pela média simples.
+- 8,0. :: Resultaria em média 7,4.
+- 10,0. :: Resultaria em média 8,2.
+= Encontre primeiro a soma ponderada necessária.
+Q mat | Gráficos | M |
+Em gráfico de setores sobre 400 ocorrências, o setor de trânsito mede 126°. O número de ocorrências de trânsito é
++ 140. :: 126 ÷ 3,6 = 35%; 35% de 400.
+- 126. :: Confundiu graus com quantidade.
+- 35. :: É a porcentagem.
+- 260. :: É o número das demais ocorrências.
+= Cada 1% corresponde a 3,6 graus; depois, aplique a porcentagem ao total.
+Q mat | Estatística | A |
+Seis valores em ordem crescente são 4, 7, x, 12, 15 e 20. Se a mediana é 11, o valor de x é
++ 10. :: (x + 12) ÷ 2 = 11.
+- 11. :: Daria mediana 11,5.
+- 9. :: Daria mediana 10,5.
+- 12. :: Daria mediana 12.
+= Com seis valores, a mediana é a média do terceiro e do quarto.
+== CARDS
+esp | Ônibus urbano gratuito pela lei federal: idade? => 65 anos.
+esp | Vagas: idosos x pessoas com deficiência? => 5% x 2% (mínimo de uma).
+esp | Prioridade dos maiores de 80 vale na emergência? => Não.
+esp | Reter cartão de idoso para garantir dívida? => Crime do art. 104, mesmo que a dívida exista.
+esp | Isenção familiar em crime do Estatuto da Pessoa Idosa? => Não se aplica.
+esp | Abandono de pessoa com deficiência: pena? => 2 a 5 anos e multa.
+esp | Curatela alcança o voto? => Não.
+esp | Desenho universal x adaptação razoável? => Regra geral no projeto x ajuste no caso.
+esp | Discriminação x desigualdade racial? => Conduta x situação.
+esp | Município no Sinapir? => Entra por adesão.
+esp | Renda no interestadual: jovem x idoso? => Familiar x individual.
+mat | Ângulos suplementares? => Somam 180°.
+mat | Calçada de 1 m em volta: some quanto? => 2 m em cada dimensão.
+mat | km/h para m/s? => Dividir por 3,6.
+mat | Média ponderada: divisor? => Soma dos pesos.
+mat | Setor de 72°? => 20%.

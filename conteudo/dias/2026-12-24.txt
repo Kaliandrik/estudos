@@ -1,0 +1,302 @@
+== BLOCO esp | CF, arts. 5º a 11: direitos e garantias fundamentais
+fonte: cf88 | Constituição Federal, arts. 5º a 11 (texto consolidado, com as EC 141 e 142/2026)
+fonte: ec142 | Emenda Constitucional 142/2026 (inclui XLVI-A, LXXX e LXXXI no art. 5º)
+pontos: Inviolabilidade do domicílio e sigilos; Reunião e associação; Garantias penais e processuais; Remédios constitucionais; Aplicação e tratados; Direitos sociais e trabalhistas; Sindicato e greve
+youtube: artigo 5 constituição federal comentado concurso; remédios constitucionais habeas corpus mandado de segurança; inviolabilidade de domicílio artigo 5 XI; direitos sociais artigo 6 e 7; emenda constitucional 141 jornada 40 horas
+---
+O art. 5º é o dispositivo mais cobrado do edital e o mais presente na rua: abordagem, entrada em casa, reunião em praça, prisão, uso de algemas. Leia hoje a **lei seca** inteira uma vez e use esta explicação para fixar o que confunde.
+## Caput: quem é protegido e quais direitos
+“Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos **brasileiros e aos estrangeiros residentes no País** a inviolabilidade do direito à **vida, à liberdade, à igualdade, à segurança e à propriedade**.” O STF estende a proteção também a estrangeiros **não residentes** (turistas) e, no que couber, a pessoas jurídicas.
+> [pegadinha] São **cinco** direitos no caput: vida, liberdade, igualdade, segurança e propriedade. **Saúde, moradia e trabalho** são direitos **sociais** (art. 6º).
+## Liberdades que tocam o trabalho do guarda
+### Domicílio (XI)
+A casa é asilo inviolável. Entra-se:
+- com **consentimento** do morador;
+- **a qualquer hora**, em caso de **flagrante delito**, **desastre** ou para **prestar socorro**;
+- **durante o dia**, por **determinação judicial**.
+“Casa” inclui quarto de hotel ocupado, escritório e a parte não aberta ao público de um estabelecimento. O STF exige, no flagrante sem mandado, **fundadas razões** justificadas **depois** (Tema 280).
+> [caso] Às 22h, uma equipe com mandado judicial quer cumprir busca em uma residência sem flagrante. **Não pode** forçar a entrada: ordem judicial só autoriza de dia. Se, às mesmas 22h, ouvir gritos de socorro, **pode** entrar sem mandado.
+### Sigilo (XII)
+O sigilo das **comunicações telefônicas** pode ser quebrado por **ordem judicial**, nas hipóteses da lei, para **investigação criminal ou instrução processual penal**. Não serve para processo civil ou só disciplinar.
+### Reunião (XVI)
+Pacífica, **sem armas**, em local aberto ao público, **sem autorização**, exigido apenas **prévio aviso** e sem frustrar outra reunião já convocada para o mesmo local.
+### Associação (XVII a XXI)
+Livre para fins lícitos; vedada a **paramilitar**. Só decisão judicial interfere:
+| Medida | O que exige |
+| **Suspensão** das atividades | Decisão judicial |
+| **Dissolução** compulsória | Decisão judicial **com trânsito em julgado** |
+### Outras liberdades
+- **Manifestação do pensamento** (IV): livre, **vedado o anonimato**.
+- **Crença** (VI a VIII): escusa de consciência é possível, mas quem se recusa também à **prestação alternativa** pode perder direitos.
+- **Locomoção** (XV): livre **em tempo de paz**.
+- **Requisição** (XXV): em iminente perigo público, a autoridade usa a propriedade particular; indeniza **depois** e **só se houver dano**.
+? A prefeitura negou “autorização” para uma passeata pacífica avisada com antecedência, porque o tema era crítico ao governo. É válido?
+! Não. Reunião **independe de autorização**. Exige-se apenas aviso, e o conteúdo da crítica não é motivo para impedir.
+## Garantias penais e processuais
+### Crimes com tratamento especial
+| Crime | Inafiançável | Imprescritível | Insuscetível de graça ou anistia |
+| **Racismo** (XLII) | sim | **sim** | o inciso não menciona |
+| **Ação de grupos armados** contra a ordem constitucional (XLIV) | sim | **sim** | o inciso não menciona |
+| **Tortura, tráfico, terrorismo e hediondos** (XLIII) | sim | não previsto | **sim** |
+> [importante] Memorize **RA-ÇÃO** é imprescritível: **ra**cismo e a**ção** de grupos armados. Os **3T + hediondos** são inafiançáveis e insuscetíveis de graça ou anistia, mas a CF não os declara imprescritíveis.
+### Penas
+Proibidas (XLVII): **morte** (salvo guerra **declarada**), **perpétua**, **trabalhos forçados**, **banimento** e **cruéis**. A pena não passa do condenado (XLV), mas a **reparação do dano** e o **perdimento de bens** alcançam os sucessores até o limite da herança.
+### Prisão (LXI a LXVII)
+Ninguém é preso senão em **flagrante** ou por **ordem escrita e fundamentada de juiz**, salvo transgressão militar ou crime propriamente militar. O preso tem direito a:
+- comunicação **imediata** ao **juiz** e à **família** ou pessoa indicada;
+- ser informado de seus direitos, inclusive o **silêncio**;
+- assistência da família e de **advogado**;
+- **identificação** de quem o prendeu ou interrogou.
+Prisão **ilegal**: **relaxamento**. Prisão legal, mas desnecessária: **liberdade provisória**. Prisão civil por dívida: só do devedor voluntário e inescusável de **alimentos**. O texto ainda cita o depositário infiel, mas a **Súmula Vinculante 25** a declara ilícita.
+> [lei] Súmula Vinculante 11: algemas só em caso de **resistência**, **fundado receio de fuga** ou **perigo** à integridade física própria ou alheia, com justificativa **por escrito**.
+### Processo
+Devido processo legal (LIV); contraditório e ampla defesa em processo **judicial ou administrativo** (LV); provas ilícitas são **inadmissíveis** (LVI); presunção de não culpabilidade **até o trânsito em julgado** (LVII); o civilmente identificado não passa por identificação criminal, **salvo** hipóteses legais (LVIII).
+> [atualizacao] A **EC 142/2026** acrescentou: **XLVI-A** (lei com sanções mais gravosas e regime especial para organizações criminosas de alta periculosidade, facções, organização paramilitar e milícia privada); **LXXX** (tutela judicial efetiva às **vítimas**: proteção, informação, assistência, acesso à justiça e participação); **LXXXI** (pena executada com o rigor necessário à justiça à vítima, à reparação do dano e à proteção da sociedade).
+## Remédios constitucionais
+| Remédio | Protege | Quem pode | Gratuito? |
+| **Habeas corpus** (LXVIII) | Locomoção | Qualquer pessoa, sem advogado | **Sim** |
+| **Habeas data** (LXXII) | Conhecer ou retificar dados **do impetrante** | O titular dos dados | **Sim** |
+| **Mandado de segurança** (LXIX) | Direito líquido e certo não amparado por HC ou HD | Titular do direito | Não |
+| **MS coletivo** (LXX) | Direitos de membros ou associados | Partido com representação no Congresso; sindicato, entidade de classe ou associação constituída há 1 ano | Não |
+| **Mandado de injunção** (LXXI) | Falta de norma regulamentadora | Quem tem o direito inviabilizado | Não |
+| **Ação popular** (LXXIII) | Patrimônio público, moralidade, meio ambiente, patrimônio histórico | **Cidadão** (eleitor) | Isenta, salvo **má-fé** |
+> [pegadinha] Certidão negada pela repartição? Cabe **mandado de segurança**, não habeas data. HD serve para dados **sobre a própria pessoa** em bancos governamentais ou de caráter público. E a exigência de **um ano** de constituição atinge a **associação**, não o sindicato.
+## Aplicação e tratados (§§ 1º a 4º)
+Direitos fundamentais têm **aplicação imediata** e o rol **não é taxativo**. Tratados de **direitos humanos** aprovados em cada Casa, em **dois turnos**, por **três quintos**, equivalem a **emenda**. Sem esse rito, têm status **supralegal** (STF).
+## Direitos sociais (arts. 6º a 11)
+**Art. 6º**: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância, assistência aos desamparados. O parágrafo único (EC 114/2021) garante **renda básica familiar** a quem está em vulnerabilidade.
+**Art. 7º**, para trabalhadores urbanos e rurais. Números que caem:
+- Hora extra: no mínimo **50%** a mais. Férias: **1/3** a mais. Aviso prévio: mínimo de **30 dias**.
+- Licença à gestante: **120 dias**. Creche e pré-escola: até **5 anos** de idade.
+- Turno ininterrupto de revezamento: **6 horas**, salvo negociação coletiva.
+- Idade: noturno, perigoso ou insalubre só a partir de **18**; qualquer trabalho a partir de **16**; **aprendiz** a partir de **14**.
+- Ação trabalhista: prazo de **5 anos**, até **2 anos** após o fim do contrato.
+> [atualizacao] A **EC 141, de 16/10/2026**, mudou o art. 7º: **8 horas diárias e 40 semanais** (XIII) e **2 dias** de repouso semanal remunerado, um preferencialmente aos domingos (XV). A redução é progressiva: teto de **42 horas** após 2 meses da publicação e de **40 horas** um ano depois disso. Material antigo ainda traz 44 horas e um dia de repouso.
+**Art. 8º**: um só sindicato por categoria na mesma base territorial, não inferior à área de um **Município** (**unicidade**); ninguém é obrigado a filiar-se; dirigente sindical não pode ser dispensado do **registro da candidatura** até **um ano após** o mandato, inclusive suplente, salvo falta grave. **Art. 9º**: greve; os trabalhadores decidem a oportunidade e os interesses. **Art. 11**: empresas com **mais de 200** empregados elegem um representante.
+? Um servidor quer obter da prefeitura dados sobre ele próprio que constam errados em um cadastro, e já teve o pedido recusado. Que ação cabe?
+! **Habeas data**, para conhecer ou retificar dados relativos à pessoa do impetrante.
+## Resumo
+- Casa: a qualquer hora em flagrante, desastre ou socorro; ordem judicial, só de dia.
+- Reunião: aviso, não autorização. Associação: dissolver exige trânsito em julgado.
+- Imprescritíveis: racismo e ação de grupos armados.
+- HC e HD são gratuitos; ação popular é do cidadão.
+- Tratado de direitos humanos + dois turnos + 3/5 = emenda.
+- EC 141: 40 horas e dois repousos. EC 142: vítimas e organizações criminosas no art. 5º.
+== BLOCO port | Tipos textuais e gêneros
+fonte: https://basenacionalcomum.mec.gov.br/ | BNCC, componente Língua Portuguesa (gêneros e campos de atuação)
+pontos: Tipo x gênero textual; Sequências narrativa, descritiva, expositiva, argumentativa e injuntiva; Propaganda, cartaz e anúncio; Editorial e artigo de opinião; Divulgação científica; Ofício e carta
+youtube: tipos textuais e gêneros textuais diferença; texto injuntivo e expositivo; editorial e artigo de opinião diferença; ofício redação oficial padrão; gênero anúncio e propaganda interpretação
+---
+Pergunta típica: “O texto é um(a) ........, em que predomina a sequência ........”. A primeira lacuna pede o **gênero**; a segunda, o **tipo**. Hoje você separa os dois.
+## Tipo não é gênero
+- **Tipo textual** é o **modo de organizar** a linguagem. São poucos: narrativo, descritivo, expositivo, argumentativo e instrucional (injuntivo).
+- **Gênero textual** é a **forma social** em que o texto circula: carta, edital, notícia, receita, cartaz. São inúmeros e surgem com as necessidades (o e-mail e a postagem são exemplos).
+Um gênero pode misturar tipos. Uma notícia **narra** um acidente, **descreve** o local e **expõe** dados. Classifique pelo que **predomina**.
+## Os cinco tipos
+| Tipo | Finalidade | Marcas | Gêneros frequentes |
+| **Narrativo** | Contar acontecimentos | Personagens, tempo, espaço, enredo; verbos de ação, muitas vezes no pretérito perfeito | Conto, crônica, relato |
+| **Descritivo** | Mostrar como é | Adjetivos, verbos de estado, presente ou pretérito imperfeito; sem progressão de tempo | Retrato falado, ficha, classificado |
+| **Expositivo** | Informar, explicar | Definições, dados, linguagem objetiva | Verbete, aula, divulgação científica |
+| **Argumentativo** | Convencer | Tese, argumentos, conectivos, modalizadores | Editorial, artigo de opinião |
+| **Instrucional ou injuntivo** | Orientar ações | Imperativo, infinitivo, passos | Receita, manual, regulamento |
+> [compare] **Expor** é explicar sem disputar posição. **Argumentar** é defender uma **tese**. “A dengue é transmitida pelo Aedes aegypti” expõe. “A prefeitura deveria priorizar o combate ao mosquito” argumenta.
+> [exemplo] *A rua estava escura e úmida. O portão, enferrujado, rangia.* Predomina a **descrição**: nada progride. *O portão rangeu, o vigia acendeu a lanterna e correu.* Predomina a **narração**: os fatos se sucedem.
+? “Antes de ligar o aparelho, verifique a voltagem. Não o coloque perto de líquidos.” Qual é o tipo?
+! **Instrucional** (injuntivo): os imperativos “verifique” e “não coloque” orientam a conduta.
+## Gêneros citados no edital
+### Propaganda, anúncio e cartaz
+- **Propaganda** busca a adesão a uma ideia ou comportamento (campanha de vacinação). No uso comum, também nomeia a publicidade de produtos.
+- **Anúncio** divulga produto, serviço ou evento.
+- **Cartaz** é definido pela visualidade: frase curta, letras grandes, imagem e leitura rápida em espaço público.
+Todos exploram **função apelativa** (foco no receptor): vocativo, imperativo, “você”. Verbo no imperativo aparece aqui também, mas a finalidade é **persuadir**, e não ensinar um procedimento.
+> [pegadinha] Imperativo não garante tipo injuntivo “puro”. Em “Doe sangue. Salve vidas”, há forma de instrução, porém o gênero é campanha e o objetivo é **convencer**.
+### Editorial e artigo de opinião
+| Critério | Editorial | Artigo de opinião |
+| Quem fala | O **veículo** (jornal, revista) | Um **autor** identificado |
+| Assinatura | Em regra, não | Sim |
+| Pessoa do discurso | Tom institucional, em geral 3ª pessoa ou “nós” | 1ª ou 3ª pessoa |
+| Tipo predominante | Argumentativo | Argumentativo |
+### Divulgação científica
+O artigo de divulgação científica explica pesquisas ao **público leigo**: usa comparação, exemplo e definição, com linguagem mais acessível que a do artigo acadêmico. Predomina a **exposição**.
+### Ofício e carta
+**Ofício** é comunicação **oficial**. Segundo o Manual de Redação da Presidência da República, segue o **padrão ofício**: identificação do expediente, local e data, destinatário, assunto, texto, fecho e identificação do signatário. A linguagem é impessoal, clara, concisa, formal e padronizada. Fechos: **Respeitosamente** (autoridades de hierarquia superior à do remetente) e **Atenciosamente** (mesma hierarquia, inferior ou demais casos).
+**Carta** tem local e data, vocativo, corpo, despedida e assinatura. Pode ser pessoal, com linguagem informal, ou formal: carta comercial, **carta do leitor** (opina sobre matéria publicada), **carta aberta** (dirige-se a alguém, mas é pública e, em geral, reivindica).
+> [caso] Um guarda precisa pedir ao secretário de obras o conserto da iluminação de uma praça. O gênero adequado é o **ofício**, com assunto definido e linguagem impessoal. Frases como “pelo amor de Deus, a praça está um breu” cabem em conversa, não nesse gênero.
+## Texto comentado
+> [texto] *Quem passa pela Praça da Matriz depois das 18h encontra lâmpadas queimadas e bancos quebrados. Não se trata de detalhe estético: espaço abandonado afasta famílias e atrai o crime. Por isso, este jornal entende que a recuperação da praça não pode esperar o próximo orçamento.*
+Como resolver:
+1. **Finalidade**: defender que a praça seja recuperada logo. Há **tese**: tipo **argumentativo**.
+2. **Quem fala**: “este jornal entende”. Voz do veículo: gênero **editorial**.
+3. **Mistura**: a primeira frase é descritiva, mas serve de apoio à opinião. A predominância continua argumentativa.
+? Se o último período fosse “Eu, moradora há 30 anos, entendo que...” e o texto fosse enviado à seção de leitores, qual seria o gênero?
+! **Carta do leitor**: assinada por uma leitora, com opinião sobre tema tratado no veículo.
+## Passo a passo na prova
+1. Leia primeiro a **fonte** e o formato: título, assinatura, veículo.
+2. Pergunte o **objetivo**: contar, mostrar, explicar, convencer ou orientar?
+3. Só depois confira marcas linguísticas. Elas confirmam a hipótese, mas não substituem a finalidade.
+## Resumo
+- Tipo = organização da linguagem (cinco). Gênero = forma social (inúmeros).
+- Vale o que **predomina**, mesmo com mistura.
+- Editorial: voz do veículo. Artigo de opinião: autor assinado.
+- Ofício: oficial, impessoal; “Respeitosamente” para superior, “Atenciosamente” para os demais.
+- Imperativo em campanha persuade; em manual, instrui.
+== QUESTOES
+Q esp | Direitos individuais e domicílio | A | CF, art. 5º, XI
+Às 21h, uma guarnição passou por uma residência trancada da qual saía muita fumaça e ouviu pedidos de ajuda. Sem mandado judicial, arrombou a porta e retirou os moradores. À luz da Constituição, a entrada foi
++ lícita, pois desastre e prestação de socorro autorizam o ingresso a qualquer hora. :: O inciso XI não limita essas hipóteses ao período diurno.
+- ilícita, pois à noite só se entra em casa alheia com ordem judicial. :: É o inverso: a ordem judicial é que se limita ao dia.
+- lícita, pois à noite a casa perde a proteção de asilo inviolável. :: A proteção é permanente; o que houve foi exceção constitucional.
+- ilícita, pois a exceção constitucional se limita ao flagrante delito. :: O texto inclui também desastre e socorro.
+= Sem consentimento, entram a qualquer hora: flagrante, desastre e socorro. Durante o dia: também ordem judicial.
+Q esp | Direitos individuais e domicílio | M | CF, art. 5º, XVI
+Um grupo comunicou previamente à prefeitura que faria ato pacífico e sem armas em uma praça onde nenhum outro evento estava marcado. O órgão respondeu que o ato dependia de autorização ainda não analisada. A exigência de autorização é
++ indevida, pois a Constituição exige apenas prévio aviso à autoridade. :: O inciso XVI dispensa autorização de forma expressa.
+- devida, pois toda reunião em bem público depende de ato discricionário. :: O direito de reunião independe de autorização.
+- devida, pois só reuniões em locais fechados dispensam autorização. :: A regra constitucional trata justamente de locais abertos ao público.
+- indevida, pois a Constituição dispensa também o aviso prévio. :: O aviso é exigido, ao menos para evitar conflito de reuniões.
+= Condições: fim pacífico, ausência de armas, aviso e não frustrar reunião já convocada para o mesmo local.
+Q esp | Direitos individuais e domicílio | A | CF, art. 5º, XIX
+Constatado que uma associação de moradores vinha sendo usada para fins ilícitos, buscou-se sua dissolução compulsória. Segundo a Constituição, a medida depende de
++ decisão judicial transitada em julgado. :: O inciso XIX exige o trânsito em julgado para a dissolução.
+- decisão administrativa da qual não caiba recurso. :: Autoridade administrativa não pode dissolver associação.
+- decisão judicial, ainda que sujeita a recurso. :: Isso basta para suspender as atividades, não para dissolver.
+- lei específica aprovada pela Câmara Municipal. :: Lei não é o instrumento previsto para dissolver associação determinada.
+= Suspensão: decisão judicial. Dissolução: decisão judicial com trânsito em julgado.
+Q esp | Garantias penais e processuais | M | CF, art. 5º, XLII, XLIII e XLIV
+De acordo com o texto constitucional, são crimes inafiançáveis e imprescritíveis
++ o racismo e a ação de grupos armados contra a ordem constitucional. :: Incisos XLII e XLIV.
+- a tortura e o tráfico ilícito de entorpecentes. :: São inafiançáveis e insuscetíveis de graça ou anistia; a CF não os diz imprescritíveis.
+- o terrorismo e os crimes hediondos. :: Seguem o inciso XLIII, que não prevê imprescritibilidade.
+- o racismo e o tráfico ilícito de entorpecentes. :: Só o racismo é imprescritível nesse par.
+= A palavra “imprescritível” aparece apenas nos incisos XLII e XLIV do art. 5º.
+Q esp | Garantias penais e processuais | A | CF, art. 5º, LXI a LXVI
+Preso em flagrante de forma legal, um homem primário demonstrou ao juiz que a manutenção da prisão era desnecessária. Em outro caso, constatou-se que a prisão de uma mulher não atendia às hipóteses legais. As providências adequadas são, respectivamente,
++ liberdade provisória e relaxamento da prisão. :: Prisão legal e desnecessária admite liberdade provisória; a ilegal deve ser relaxada.
+- relaxamento da prisão e liberdade provisória. :: A ordem está trocada em relação à legalidade das prisões.
+- habeas data e relaxamento da prisão. :: Habeas data trata de informações pessoais, e não de liberdade.
+- liberdade provisória e graça. :: Graça é perdão de pena; não corrige prisão ilegal.
+= Palavra-chave: ilegal leva a relaxar (LXV); legal, mas dispensável, leva à liberdade provisória (LXVI).
+Q esp | Garantias penais e processuais | M | Súmula Vinculante 11
+Um homem detido por furto de alimentos colaborou, não tentou fugir nem ofereceu perigo. Mesmo assim, foi algemado “por padrão”. O uso das algemas foi
++ irregular, pois não havia resistência, fundado receio de fuga nem perigo. :: A Súmula Vinculante 11 exige uma dessas situações e justificativa escrita.
+- regular, pois toda condução de preso em flagrante exige algemas. :: A regra é a excepcionalidade, e não o uso automático.
+- regular, desde que o fato conste de relatório posterior. :: A justificativa escrita não supre a falta das hipóteses materiais.
+- irregular, pois guardas municipais nunca podem usar algemas. :: A súmula não traz essa vedação; o problema foi a desnecessidade.
+= O uso sem fundamento pode gerar responsabilidade disciplinar, civil e penal, além da nulidade da prisão.
+Q esp | Garantias penais e processuais | M | CF, art. 5º, LXXX (EC 142/2026)
+A Emenda Constitucional 142/2026 inseriu no art. 5º a garantia de tutela judicial efetiva às vítimas de infração penal. Essa garantia compreende, entre outros, os direitos à
++ proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal. :: É a redação do inciso LXXX.
+- fixação da pena, à escolha do juízo e à substituição do Ministério Público. :: A norma não transfere à vítima funções do juiz ou do Ministério Público.
+- indenização paga pelo Estado em todos os crimes, sem necessidade de lei. :: O inciso não cria indenização estatal automática.
+- informação sobre o processo, excluída qualquer forma de participação. :: A participação no processo penal está expressamente assegurada.
+= O inciso destaca especialmente as mulheres e remete à forma da lei.
+Q esp | Remédios constitucionais | M | CF, art. 5º, LXIX e LXXII
+Uma servidora requereu certidão de tempo de serviço para se aposentar. A repartição recusou-se, sem justificativa, a expedi-la, embora o direito estivesse comprovado por documentos. O remédio constitucional adequado é o
++ mandado de segurança. :: Protege direito líquido e certo à certidão (XXXIV, b).
+- habeas data. :: Serve para conhecer ou retificar dados do impetrante em bancos de dados, não para obter certidão negada.
+- mandado de injunção. :: Exige falta de norma regulamentadora, que não é o caso.
+- habeas corpus. :: Protege a liberdade de locomoção.
+= A negativa de certidão é a “isca” mais usada para confundir mandado de segurança com habeas data.
+Q esp | Remédios constitucionais | A | CF, art. 5º, LXX
+Entre os legitimados a impetrar mandado de segurança coletivo, a exigência de funcionamento há pelo menos um ano aplica-se
++ à associação legalmente constituída, em defesa de seus associados. :: O STF entende que o requisito de um ano se refere à associação.
+- ao partido político com representação no Congresso Nacional. :: Do partido se exige representação no Congresso, e não tempo mínimo.
+- ao cidadão em dia com as obrigações eleitorais. :: O cidadão propõe ação popular; não impetra o mandado coletivo.
+- ao Ministério Público, quando defender interesses difusos. :: O MP não consta do inciso LXX, e não há prazo de um ano para ele.
+= Partido: representação no Congresso. Associação: constituída e em funcionamento há pelo menos um ano.
+Q esp | Direitos sociais | A | CF, art. 7º, XIII e XV; EC 141/2026
+Em estudo sobre a Emenda Constitucional 141/2026, um candidato encontrou apostila antiga sobre o art. 7º. Para atualizá-la quanto ao texto permanente da Constituição, deve registrar que a duração normal do trabalho passou a ser de até
++ 8 horas diárias e 40 semanais, com repouso semanal remunerado de 2 dias. :: É a atual redação dos incisos XIII e XV.
+- 8 horas diárias e 44 semanais, com repouso semanal remunerado de 1 dia. :: Corresponde ao regime anterior à emenda.
+- 6 horas diárias e 36 semanais, com repouso semanal remunerado de 2 dias. :: Seis horas é a jornada dos turnos ininterruptos de revezamento.
+- 8 horas diárias e 42 semanais, com repouso semanal remunerado de 2 dias. :: O teto de 42 horas é apenas a etapa de transição do art. 6º da emenda.
+= A emenda prevê implantação progressiva: 42 horas após dois meses da publicação e 40 horas um ano depois. O texto permanente do art. 7º fixa 40.
+Q esp | Direitos sociais | M | CF, art. 7º, XXXIII
+Uma padaria pretende contratar, das 23h às 5h, um jovem de 17 anos e, como aprendiz diurno em atividade segura, uma adolescente de 14 anos. À luz da Constituição, são possíveis
++ apenas a contratação da adolescente como aprendiz. :: Trabalho noturno é proibido a menores de 18; aprendizagem é permitida a partir de 14.
+- ambas as contratações, pois os dois têm idade para trabalhar. :: O jovem não pode trabalhar à noite.
+- apenas a contratação do jovem, pois já completou 16 anos. :: A idade de 16 não autoriza trabalho noturno, perigoso ou insalubre.
+- nenhuma das contratações, pois o trabalho é proibido antes dos 18 anos. :: Há permissão a partir de 16 e, como aprendiz, a partir de 14.
+= Três marcos: 14 (aprendiz), 16 (trabalho comum), 18 (noturno, perigoso ou insalubre).
+Q esp | Direitos sociais | M | CF, art. 8º
+Sobre a liberdade sindical na Constituição, assinale a afirmação correta.
++ É vedada mais de uma organização sindical da mesma categoria na mesma base territorial. :: É a regra da unicidade sindical (art. 8º, II).
+- A fundação de sindicato depende de autorização do Estado. :: A lei não pode exigir autorização, ressalvado o registro.
+- O trabalhador é obrigado a permanecer filiado durante a negociação coletiva. :: Ninguém é obrigado a filiar-se ou manter-se filiado.
+- A estabilidade do dirigente não alcança o suplente eleito. :: O texto inclui expressamente o suplente.
+= A base territorial não pode ser inferior à área de um Município.
+Q port | Tipos textuais | M | 
+Leia: “O homem era baixo, de barba rala e olhos fundos. Vestia um casaco gasto e cheirava a chuva.” No trecho, predomina a sequência
++ descritiva, pois apresenta características sem progressão de acontecimentos. :: Há adjetivos e verbos no imperfeito caracterizando um ser.
+- narrativa, pois relata uma sucessão de ações do personagem. :: Não há sucessão de fatos; apenas traços do homem.
+- expositiva, pois define um conceito com objetividade científica. :: Não há definição nem informação técnica.
+- argumentativa, pois tenta convencer o leitor de uma tese. :: Nenhum ponto de vista é defendido.
+= Pergunte se algo muda no tempo. Se a cena está “parada” e se mostra como é, há descrição.
+Q port | Tipos textuais | M | 
+Leia: “Em caso de incêndio, mantenha a calma, não utilize os elevadores e siga as placas até a saída.” Considerando a finalidade, o texto é predominantemente
++ instrucional, por orientar o comportamento do leitor. :: Os imperativos indicam procedimentos a seguir.
+- narrativo, por apresentar fatos em ordem cronológica. :: Não se conta um acontecimento; indicam-se condutas.
+- argumentativo, por defender uma opinião sobre incêndios. :: Não há tese nem argumentos.
+- descritivo, por caracterizar os elevadores e as saídas. :: Os elementos são citados, mas não caracterizados.
+= Imperativo + procedimento + objetivo prático formam o texto instrucional ou injuntivo.
+Q port | Tipos textuais | A | 
+Leia: “A lagartixa solta a cauda para escapar de predadores. O pedaço continua se mexendo e distrai o atacante, enquanto o animal foge. Meses depois, uma nova cauda cresce no lugar.” Embora mencione ações em sequência, o texto é predominantemente expositivo porque
++ explica um comportamento geral da espécie, e não um episódio particular. :: O presente com valor habitual generaliza a informação.
+- usa verbos de ação, exclusivos dos textos que transmitem conhecimento. :: Verbos de ação são comuns também na narração.
+- defende que a lagartixa merece maior proteção ambiental. :: Não há defesa de tese no trecho.
+- dá instruções para que o leitor observe o animal. :: Não há orientação de conduta.
+= Se fosse narração, haveria um caso determinado: “Ontem, uma lagartixa soltou a cauda”.
+Q port | Gêneros textuais | A | 
+Um texto publicado em jornal, sem assinatura individual, traz a passagem: “Esta Folha do Vale considera inaceitável o atraso nas obras da ponte.” O gênero e a sequência predominante são, respectivamente,
++ editorial e argumentativa. :: O texto expressa a posição institucional do veículo.
+- artigo de opinião e expositiva. :: O artigo é assinado por um autor, e o trecho defende posição.
+- notícia e narrativa. :: Há julgamento (“inaceitável”), incompatível com o objetivo de noticiar.
+- carta do leitor e argumentativa. :: A sequência confere, mas quem fala é o jornal, não um leitor.
+= A expressão “esta Folha considera” revela a voz do veículo, marca do editorial.
+Q port | Gêneros textuais | M | 
+Em um cartaz lê-se: “Você não precisa ser super-herói para salvar vidas. Doe sangue.” Quanto ao imperativo empregado, é correto dizer que ele
++ busca levar o leitor a aderir a um comportamento social. :: É recurso persuasivo típico de campanha.
+- ensina as etapas técnicas da coleta de sangue. :: O cartaz não descreve procedimentos.
+- comprova que o texto é um manual de instruções. :: A forma verbal, sozinha, não define o gênero.
+- indica ordem de autoridade cujo descumprimento gera punição. :: Trata-se de apelo, sem força obrigatória.
+= O gênero é cartaz de campanha: frase curta, contato direto com “você” e finalidade persuasiva.
+Q port | Gêneros textuais | M | 
+O chefe de um setor precisa solicitar formalmente ao secretário municipal, seu superior, a compra de equipamentos. De acordo com o padrão da redação oficial, são adequados
++ o ofício e o fecho “Respeitosamente”. :: O destinatário é de hierarquia superior à do remetente.
+- o ofício e o fecho “Cordiais abraços”. :: O fecho é informal e não faz parte do padrão oficial.
+- a carta pessoal e o fecho “Atenciosamente”. :: A carta pessoal não é o expediente próprio da comunicação oficial.
+- o ofício e o fecho “Atenciosamente”. :: Esse fecho se destina a autoridades de mesma hierarquia, inferiores ou demais casos.
+= São dois os fechos do padrão: Respeitosamente (superior) e Atenciosamente (demais).
+Q port | Gêneros textuais | A | 
+Ao transformar um artigo acadêmico sobre vacinas em texto de divulgação científica para o público geral, a adaptação mais adequada é
++ trocar termos técnicos por explicações e comparações, preservando a informação. :: A divulgação aproxima o leigo do conhecimento sem perder exatidão.
+- manter os jargões sem explicá-los, para conservar a autoridade do texto. :: Isso afastaria o leitor não especializado.
+- substituir os dados por opiniões pessoais do redator. :: O gênero informa e explica com base na pesquisa.
+- retirar as conclusões, pois só interessam a pesquisadores. :: As conclusões são justamente o que se quer divulgar.
+= Mudam o público e a linguagem; o compromisso com a precisão permanece.
+Q port | Tipos textuais | A | 
+Sobre a relação entre tipo e gênero textual, é correto afirmar que
++ um mesmo gênero pode reunir diferentes tipos, classificando-se pelo predominante. :: Uma notícia, por exemplo, narra, descreve e expõe.
+- cada gênero admite um único tipo textual em toda a sua extensão. :: As sequências costumam aparecer combinadas.
+- os tipos são ilimitados, enquanto os gêneros formam lista fechada. :: É o contrário: poucos tipos e muitos gêneros.
+- gênero é a sequência linguística, e tipo é a forma social de circulação. :: Os conceitos estão invertidos.
+= Tipo: organização da linguagem. Gênero: forma histórica e social, com função, suporte e público.
+== CARDS
+esp | Quando se pode entrar em uma casa à noite sem consentimento? => Em flagrante delito, desastre ou para prestar socorro. Ordem judicial só autoriza durante o dia.
+esp | Reunião em praça depende de quê? => De prévio aviso; não de autorização. Deve ser pacífica, sem armas e não frustrar outra já convocada.
+esp | O que é preciso para dissolver uma associação? => Decisão judicial transitada em julgado. Para suspender, basta decisão judicial.
+esp | Quais crimes a CF declara imprescritíveis? => Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.
+esp | Tratamento de tortura, tráfico, terrorismo e hediondos? => Inafiançáveis e insuscetíveis de graça ou anistia.
+esp | Prisão ilegal x prisão legal desnecessária? => Ilegal: relaxamento. Legal e desnecessária: liberdade provisória.
+esp | Habeas data x mandado de segurança? => Habeas data: conhecer ou retificar dados do próprio impetrante. Mandado de segurança: direito líquido e certo não amparado por HC ou HD, como certidão negada.
+esp | Quem propõe ação popular? => O cidadão (eleitor).
+esp | Quais remédios são gratuitos? => Habeas corpus e habeas data. Ação popular é isenta, salvo má-fé.
+esp | Tratado de direitos humanos vale como emenda quando? => Aprovado em cada Casa, em dois turnos, por três quintos dos votos.
+esp | Qual a jornada do art. 7º após a EC 141/2026? => 8 horas diárias e 40 semanais, com 2 dias de repouso semanal remunerado.
+esp | Idades mínimas para o trabalho? => 14 aprendiz; 16 trabalho comum; 18 noturno, perigoso ou insalubre.
+esp | O que a EC 142/2026 pôs no art. 5º, LXXX? => Tutela judicial efetiva às vítimas: proteção, informação, assistência, acesso à justiça e participação no processo.
+esp | Quando é lícito o uso de algemas (SV 11)? => Resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita.
+port | Tipo x gênero textual? => Tipo: organização da linguagem (cinco). Gênero: forma social em que o texto circula (inúmeros).
+port | Editorial x artigo de opinião? => Editorial: posição do veículo, em regra sem assinatura. Artigo: autor identificado.
+port | Expor x argumentar? => Expor explica. Argumentar defende uma tese.
+port | Fechos do padrão ofício? => Respeitosamente: autoridade superior. Atenciosamente: mesma hierarquia, inferior ou demais casos.

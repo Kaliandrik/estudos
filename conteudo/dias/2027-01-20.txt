@@ -1,0 +1,318 @@
+== BLOCO esp | Lei da Anistia (6.683/1979) e Estatuto dos Refugiados (9.474/1997)
+fonte: lei6683 | Lei 6.683/1979 (texto compilado)
+fonte: lei9474 | Lei 9.474/1997
+fonte: https://portal.stf.jus.br/ | STF, ADPF 153 (pesquise pelo número do processo no portal)
+pontos: Período da anistia; Crimes conexos; Exceções; Declaração de ausência; Conceito de refugiado; Extensão à família; Exclusão; Não devolução; Conare; Recurso; Cessação e perda
+youtube: lei da anistia 6.683 resumo; estatuto dos refugiados lei 9.474 questões; diferença entre asilo e refúgio
+---
+São duas leis curtas. A primeira olha para o **passado político** do Brasil; a segunda, para quem **foge de outro país**. As bancas cobram datas, conceitos, prazos e quem decide.
+## Parte 1: Lei da Anistia
+### O que é e quem alcança (art. 1º)
+**Anistia** é o perdão concedido **por lei**, que apaga os efeitos do fato punível. A Lei 6.683, de **28 de agosto de 1979**, alcançou fatos ocorridos entre:
+> [lei] **2 de setembro de 1961** e **15 de agosto de 1979**.
+Foram beneficiados os que cometeram **crimes políticos ou conexos** e **crimes eleitorais**, quem teve **direitos políticos suspensos** e servidores, militares, dirigentes e representantes sindicais punidos com base em **Atos Institucionais e Complementares**.
+**Crimes conexos** (§ 1º): os de **qualquer natureza**, relacionados com crimes políticos ou praticados por **motivação política**.
+**Exceção** (§ 2º): condenados por **terrorismo, assalto, sequestro e atentado pessoal**.
+> [pegadinha] A data **final** da anistia (15/08/1979) não é a data da **lei** (28/08/1979). A banca costuma trocar as duas.
+### Regras práticas
+- **Retorno ao serviço** (art. 3º): para o mesmo cargo ou posto, dependente de **vaga** e do **interesse da Administração**. Os arts. 2º, 4º e 5º foram revogados pela Lei 10.559/2002.
+- **Declaração de ausência** (art. 6º): cônjuge, parente, afim ou **Ministério Público** podiam pedir, quanto a pessoa envolvida em atividade política e desaparecida **há mais de 1 ano**. A petição trazia no mínimo **3 testemunhas**. A sentença gera **presunção de morte** para dissolver o casamento e abrir a sucessão definitiva.
+- **Empregados privados** demitidos por participar de greve ou movimento reivindicatório também foram anistiados (art. 7º).
+- A lei **não gera** vencimentos atrasados nem indenizações (art. 11). A reparação ao anistiado político veio depois, na **Lei 10.559/2002**.
+### O que o STF decidiu
+Em 2010, na **ADPF 153**, o STF considerou a lei **compatível com a Constituição de 1988**, inclusive na parte dos crimes conexos. Também em 2010, no caso **Gomes Lund** (Guerrilha do Araguaia), a Corte Interamericana entendeu que a lei não pode impedir a investigação e a punição de **graves violações** de direitos humanos.
+> [atualizacao] O STF voltou ao tema para decidir se a anistia alcança crimes **permanentes**, como a ocultação de cadáver (Tema 1.369). Na preparação deste material, só localizei o **início** do julgamento, em fevereiro de 2026, interrompido por pedido de vista. Não encontrei tese final. Para a prova, priorize o **texto da lei**.
+? Um crime comum, sem nenhuma motivação ou relação política, cometido em 1975, foi alcançado pela lei?
+! Não. É preciso ser crime político, eleitoral ou **conexo**. Estar dentro do período não basta.
+## Parte 2: Estatuto dos Refugiados
+### Quem é refugiado (art. 1º)
+| Hipótese | Elementos |
+| Perseguição | **Fundado temor** por motivo de **raça, religião, nacionalidade, grupo social ou opinião política**; está fora do país e não pode ou não quer a proteção dele |
+| Apátrida | Sem nacionalidade, fora do país onde tinha **residência habitual**, pelas mesmas circunstâncias |
+| Violação generalizada | Obrigado a deixar o país por **grave e generalizada violação de direitos humanos** |
+> [pegadinha] Quem migra apenas para **ganhar mais** não se encaixa no conceito de refugiado. Continua, porém, com direitos humanos e com acesso às regras de migração.
+**Extensão** (art. 2º): cônjuge, ascendentes, descendentes e demais membros do grupo que **dependam economicamente** do refugiado, desde que estejam **em território nacional**.
+**Exclusão** (art. 3º): quem já é protegido por outro organismo da ONU que não o ACNUR; residente com direitos de nacional brasileiro; quem cometeu **crime contra a paz, de guerra, contra a humanidade, hediondo**, participou de **terrorismo** ou **tráfico de drogas**; e culpado de atos contrários aos fins da ONU.
+> [compare] **Refúgio**: tem base na Lei 9.474, pode decorrer de temor fundado ou violação generalizada, e quem decide é o Conare. **Asilo político**: é princípio constitucional (art. 4º, X), liga-se a perseguição política concreta e é ato do Executivo. Não são sinônimos.
+### Entrada e pedido (arts. 7º a 10)
+- O pedido pode ser feito a **qualquer autoridade migratória na fronteira**, que orienta sobre o procedimento.
+- **Entrar irregularmente não impede** pedir refúgio (art. 8º).
+- O pedido **suspende** procedimento administrativo ou criminal pela entrada irregular (art. 10).
+- **Não devolução**: em hipótese alguma haverá deportação para fronteira de território onde a **vida ou a liberdade** esteja ameaçada por aqueles cinco motivos (art. 7º, § 1º). O refugiado considerado **perigoso para a segurança do Brasil** não pode invocar o benefício do artigo (§ 2º).
+> [caso] Uma família estrangeira dorme na rodoviária e diz que fugiu da guerra, sem documentos. O guarda não a detém “por estar irregular”. Protege as crianças, busca tradução, aciona assistência social e saúde e orienta a procurar a **Polícia Federal** para o pedido. Deve preservar o sigilo da história.
+### Da solicitação à decisão
+| Etapa | Quem ou quanto |
+| Declarações e preenchimento | Autoridade competente, com **intérprete** se necessário e **sigilo** |
+| Protocolo de permanência | **Polícia Federal**; autoriza a estada até a decisão final |
+| Trabalho | O protocolo permite **carteira de trabalho provisória** |
+| Decisão em 1ª instância | **Conare**; ato **declaratório** e fundamentado |
+| Recurso contra negativa | **Ministro da Justiça**, em **15 dias** da notificação |
+| Decisão do Ministro | **Irrecorrível** |
+A decisão é **declaratória** porque reconhece uma situação que já existe: a pessoa não vira refugiada por favor do Estado. O processo é **gratuito** e **urgente** (art. 47).
+**Conare** (arts. 11 a 16): órgão de deliberação coletiva no âmbito do Ministério da Justiça, que o preside. Tem representantes de Justiça, Relações Exteriores, Trabalho, Saúde, Educação, Polícia Federal e uma **ONG** da área. O **ACNUR** participa com **voz, sem voto**. Quórum: **4** membros com voto; decide por maioria simples; em empate, prevalece o voto do presidente. A participação **não é remunerada**.
+### Extradição e expulsão (arts. 33 a 37)
+- O **reconhecimento** impede a extradição baseada nos fatos que fundamentaram o refúgio.
+- A **solicitação** **suspende** o processo de extradição sobre esses fatos até a decisão definitiva.
+- Refugiado registrado só é expulso por **segurança nacional ou ordem pública**, e nunca para país onde haja risco de perseguição.
+### Cessação ou perda? (arts. 38 e 39)
+| Cessação: a proteção deixou de ser necessária | Perda: conduta ou fato que retira a condição |
+| Voltou a usar a proteção do seu país | **Renúncia** |
+| Recuperou voluntariamente a nacionalidade | **Falsidade** dos fundamentos |
+| Adquiriu nova nacionalidade e proteção | Atividade contrária à **segurança nacional ou ordem pública** |
+| Voltou a viver, voluntariamente, no país de origem | **Sair do Brasil sem autorização** prévia |
+| Acabaram as circunstâncias que geraram o refúgio | |
+Nos dois casos decide o Conare, com recurso ao Ministro em 15 dias.
+? Um refugiado viajou ao exterior sem autorização do Governo brasileiro. É cessação ou perda?
+! **Perda** (art. 39, IV). Cessação teria a ver com voltar à proteção do país de origem ou com o fim do perigo.
+### Soluções duráveis (arts. 42 a 46)
+- **Repatriação**: volta ao país de origem, em regra **voluntária**.
+- **Integração local**: facilitação de documentos, diplomas, residência e estudo.
+- **Reassentamento**: transferência para outro país, sempre que possível **voluntária**.
+## Resumo
+- Anistia: 02/09/1961 a 15/08/1979; crimes políticos, conexos e eleitorais.
+- Fora dela: condenados por terrorismo, assalto, sequestro e atentado pessoal.
+- Refúgio: cinco motivos de perseguição, ou violação grave e generalizada.
+- Entrada irregular não impede o pedido; não se devolve ao perigo.
+- Conare decide; recurso ao Ministro da Justiça em 15 dias.
+- Falsidade, renúncia e saída sem autorização geram perda.
+== BLOCO dir | Órgãos públicos, improbidade e processo administrativo
+fonte: lei8429 | Lei 8.429/1992, com a Lei 14.230/2021
+fonte: lei9784 | Lei 9.784/1999
+fonte: https://noticias.stf.jus.br/postsnoticias/stf-invalida-reducao-de-prazo-de-prescricao-prevista-na-reforma-da-lei-de-improbidade-administrativa/ | STF, ADIs 7156 e 7236: conclusão do julgamento em 01/07/2026
+pontos: Órgão e entidade; Dolo na improbidade; Três tipos de ato; Sanções; Prescrição e STF em 2026; Delegação e avocação; Impedimento e suspeição; Anulação e revogação; Prazos do recurso
+youtube: improbidade administrativa ADI 7236 STF 2026; lei 9.784 processo administrativo questões; delegação e avocação de competência
+---
+## Órgão não é entidade
+| | Órgão | Entidade |
+| Personalidade jurídica própria | **Não** tem | **Tem** |
+| Exemplo | Secretaria, Guarda Municipal como repartição | Município, autarquia, empresa pública |
+| Surge por | **Desconcentração** (divisão interna) | **Descentralização** (outra pessoa) |
+Pela **teoria do órgão**, o ato do agente é **imputado à pessoa jurídica**. Se o guarda causa dano em serviço, a ação de indenização é proposta contra o **Município**, e não contra “a Guarda”.
+Classificações mais cobradas:
+- quanto à posição: **independentes** (Prefeitura, Câmara), **autônomos** (Secretarias), **superiores** (departamentos) e **subalternos** (execução);
+- quanto à estrutura: **simples** (um centro) ou **compostos** (reúnem outros);
+- quanto à atuação: **singulares** (um agente decide) ou **colegiados** (vários decidem).
+> [pegadinha] Alguns órgãos, como a Câmara Municipal, podem ir a juízo para defender **suas prerrogativas**. Isso é capacidade judiciária, e **não** personalidade jurídica.
+## Improbidade administrativa
+### Sem dolo não há improbidade
+Desde a Lei 14.230/2021, só existe ato de improbidade **doloso**: vontade **livre e consciente** de alcançar o resultado ilícito. Erro, negligência ou voluntariedade não bastam. Em 2026, o STF **confirmou** essa exigência.
+| Tipo | Núcleo | Exemplo |
+| Art. 9º: **enriquecimento ilícito** | Agente recebe **vantagem** patrimonial indevida | Usar máquina pública na própria fazenda |
+| Art. 10: **prejuízo ao erário** | Perda patrimonial **efetiva e comprovada** | Facilitar que terceiro compre bem público por preço vil |
+| Art. 11: **ofensa a princípios** | Rol **taxativo** (fechado) | Nepotismo; frustrar concurso; quebrar sigilo com benefício |
+Teste rápido: o agente **ganhou**? Art. 9º. **Outro** ganhou e o erário perdeu? Art. 10. Ninguém precisa ter lucrado, mas a conduta está na lista de violações? Art. 11.
+> [caso] Um servidor **usa** o trator do Município em seu sítio: art. 9º. Se ele apenas **permite** que o vizinho use: art. 10.
+### Sanções (art. 12)
+| | Art. 9º | Art. 10 | Art. 11 |
+| Perda da função | Sim | Sim | **Não** |
+| Suspensão dos direitos políticos | até **14** anos | até **12** anos | **Não** |
+| Multa civil | valor do **acréscimo** | valor do **dano** | até **24 vezes** a remuneração |
+| Proibição de contratar | até **14** anos | até **12** anos | até **4** anos |
+A perda da função e a suspensão dos direitos políticos só se efetivam com o **trânsito em julgado** (art. 20). O herdeiro responde apenas pela reparação, **até o limite da herança** (art. 8º). O particular responde se **induzir ou concorrer dolosamente** (art. 3º).
+### Prescrição e o que o STF mudou
+A ação prescreve em **8 anos**, contados do fato ou do fim da permanência (art. 23).
+> [atualizacao] Em **1º/07/2026**, ao concluir as **ADIs 7156 e 7236**, o STF derrubou a regra que fazia o prazo recomeçar **pela metade** após a interrupção, e fixou teto de **20 anos**. Também invalidou a limitação da proibição de contratar só ao ente lesado e a exigência de “benefício direto” para responsabilizar sócios que participaram com dolo. A absolvição criminal **não encerra automaticamente** a ação de improbidade. Quanto à perda da função, o Tribunal ajustou a regra que a prendia ao cargo da época. O acórdão completo não estava disponível na preparação deste material; confira-o antes de decorar detalhes além destes.
+Atenção: o texto da lei no site do Planalto ainda mostra o art. 23, § 5º, com a expressão “pela metade”. Se a questão disser “**segundo a lei**” sem citar o STF, leia com cuidado o comando.
+A lei prevê a propositura da ação pelo **Ministério Público**. O STF reconheceu que o **ente público prejudicado** também pode propô-la (ADIs 7042 e 7043). **Qualquer pessoa** pode **representar** para que se investigue; representar contra quem sabe **inocente** é crime (art. 19).
+? Um servidor perdeu, por descuido, um rádio da Guarda. É improbidade?
+! Não. Falta **dolo**. Pode haver dever de indenizar e apuração disciplinar, mas não improbidade.
+## Processo administrativo (Lei 9.784/1999)
+A lei é **federal**. O Município deve ter regras próprias, mas o STJ admite aplicá-la por **analogia** quando faltar norma local (Súmula 633, sobre o prazo decadencial). É também a base usual das questões.
+### Princípios que caem como exemplos
+- Impulso **de ofício**: a Administração movimenta o processo, mesmo sem insistência do interessado.
+- **Formalismo moderado**: formas simples; reconhecer firma só se houver dúvida.
+- **Gratuidade**, salvo previsão legal.
+- Vedada aplicação **retroativa** de nova interpretação.
+- Advogado é **facultativo**, salvo se a lei exigir. A falta de advogado em processo disciplinar não ofende, por si só, a Constituição (Súmula Vinculante 5).
+### Competência
+**Delegar** é passar parte da competência, mesmo a quem **não é subordinado**. **Avocar** é chamar para si, por exceção e por tempo limitado, competência de órgão **inferior**.
+> [lei] Não se delegam: atos **normativos**, decisão de **recursos** e matérias de competência **exclusiva** (art. 13).
+A decisão tomada por delegação é considerada editada pelo **delegado** (art. 14, § 3º).
+### Impedimento e suspeição
+| Impedimento (objetivo) | Suspeição (relação pessoal) |
+| Interesse na matéria | **Amizade íntima** |
+| Atuou como perito, testemunha ou representante | **Inimizade notória** |
+| Está em litígio com o interessado | |
+| Deve ser **comunicado**; omissão é **falta grave** | **Pode** ser arguida |
+### Prazos que mais caem
+| Ato | Prazo |
+| Atos em geral, sem regra própria | **5 dias**, até o dobro |
+| Intimação para comparecer | antecedência de **3 dias úteis** |
+| Alegações finais | até **10 dias** |
+| Decisão após a instrução | até **30 dias**, prorrogável por igual período |
+| Recurso | **10 dias** |
+| Reconsideração pela autoridade | **5 dias** |
+| Decidir o recurso | **30 dias**, prorrogável |
+| Anular ato favorável ao destinatário | **5 anos**, salvo má-fé |
+O recurso vai à autoridade que decidiu; se ela não reconsiderar, encaminha à superior. Tramita por, no máximo, **3 instâncias**. Em regra, **não tem efeito suspensivo** e **não depende de caução**. A Súmula Vinculante 21 proíbe exigir depósito prévio.
+> [compare] No **recurso**, a situação pode até **piorar**, desde que o interessado seja avisado para se manifestar (art. 64). Na **revisão** de sanção, por fato novo, **nunca** pode haver agravamento (art. 65).
+**Anulação**: ilegalidade. **Revogação**: conveniência e oportunidade. **Convalidação**: defeito sanável, sem lesão ao interesse público nem a terceiros.
+? O interessado foi intimado e não apareceu. A Administração pode considerar verdadeiros os fatos contra ele?
+! Não. A falta **não** importa reconhecimento dos fatos nem renúncia a direito (art. 27). O processo segue, com ampla defesa.
+## Resumo
+- Órgão não tem personalidade; a pessoa jurídica responde.
+- Improbidade: sempre dolo. Art. 11 tem rol taxativo.
+- Prescrição: 8 anos; não recomeça mais pela metade (STF, 2026).
+- Não se delega: norma, recurso e competência exclusiva.
+- Recurso: 10 dias, sem caução e, em regra, sem efeito suspensivo.
+- Revisão não agrava; recurso pode agravar, com ciência prévia.
+== QUESTOES
+Q esp | Lei da Anistia | M | Lei 6.683/1979, art. 1º
+A anistia concedida pela Lei 6.683/1979 alcança fatos ocorridos entre
++ 2 de setembro de 1961 e 15 de agosto de 1979. :: É o período fixado no caput.
+- 31 de março de 1964 e 28 de agosto de 1979. :: A primeira data não está na lei; a segunda é a data da própria lei.
+- 2 de setembro de 1961 e 28 de agosto de 1979. :: O termo final é 15 de agosto.
+- 13 de dezembro de 1968 e 15 de agosto de 1979. :: O termo inicial é de 1961.
+= Diferencie o fim do período alcançado da data de publicação da lei.
+Q esp | Lei da Anistia | A | Lei 6.683/1979, art. 1º, § 2º
+Pelo texto da Lei da Anistia, foram excetuados do benefício os condenados por
++ terrorismo, assalto, sequestro e atentado pessoal. :: É a enumeração do § 2º.
+- crimes eleitorais e crimes conexos aos políticos. :: Esses foram alcançados pela anistia.
+- greve e participação em movimento reivindicatório. :: O art. 7º beneficiou empregados demitidos por esses motivos.
+- não cumprimento de obrigações do serviço militar. :: O art. 8º trouxe regra de anistia para certos casos.
+= A exceção legal menciona expressamente os que foram “condenados” por esses crimes.
+Q esp | Lei da Anistia | M | Lei 6.683/1979, art. 1º, § 1º
+Para a Lei 6.683/1979, crimes conexos são os
++ de qualquer natureza, relacionados a crimes políticos ou de motivação política. :: Reproduz o conceito do § 1º.
+- praticados por duas ou mais pessoas, em concurso, no mesmo dia. :: Esse não é o conceito da lei.
+- eleitorais, quando julgados junto com crimes comuns. :: Os eleitorais aparecem em categoria própria.
+- comuns, praticados no período, ainda que sem relação política. :: A ligação política é indispensável.
+= A conexão, nessa lei, depende da relação ou da motivação política.
+Q esp | Conceito de refugiado | M | Lei 9.474/1997, art. 1º
+Qual situação se enquadra diretamente no conceito legal de refugiado?
++ Pessoa que fugiu por fundado temor de perseguição religiosa. :: Religião é um dos cinco motivos do inciso I.
+- Pessoa que emigrou somente em busca de salário melhor. :: Motivo exclusivamente econômico não está no conceito.
+- Turista que perdeu o passaporte e quer prolongar a viagem. :: Não há perseguição nem violação generalizada.
+- Estudante cujo visto venceu durante o curso superior. :: Trata-se de questão migratória comum.
+= A lei também protege quem foge de grave e generalizada violação de direitos humanos.
+Q esp | Conceito de refugiado | A | Lei 9.474/1997, art. 2º
+Os efeitos da condição de refugiado estendem-se
++ a cônjuge, ascendentes, descendentes e dependentes que estejam no Brasil. :: A presença em território nacional é condição legal.
+- a todos os parentes, mesmo os que permanecem no país de origem. :: Falta o requisito de estar em território nacional.
+- somente ao cônjuge e aos filhos menores de quatorze anos. :: A lei é mais ampla.
+- a ninguém, pois cada pessoa precisa de reconhecimento isolado. :: O art. 2º prevê a extensão.
+= Os demais membros do grupo familiar precisam depender economicamente do refugiado.
+Q esp | Conceito de refugiado | A | Lei 9.474/1997, art. 3º, III
+Embora alegue perseguição política, não se beneficiará da condição de refugiado quem
++ tiver participado de tráfico de drogas. :: É causa expressa de exclusão.
+- tiver entrado no Brasil por via irregular. :: A entrada irregular não impede o pedido.
+- não tiver nenhuma nacionalidade reconhecida. :: O apátrida pode ser reconhecido como refugiado.
+- tiver opinião política contrária ao governo brasileiro. :: Opinião, por si, não é causa de exclusão.
+= Crimes hediondos, de guerra, contra a paz e contra a humanidade também excluem.
+Q esp | Pedido e proteção | M | Lei 9.474/1997, arts. 8º e 10
+Uma pessoa atravessou a fronteira irregularmente e, dias depois, pediu refúgio. Nessa hipótese,
++ o pedido é possível e suspende o procedimento pela entrada irregular. :: Arts. 8º e 10.
+- o pedido é inválido, pois só cabe no posto de fronteira. :: A entrada irregular não impede a solicitação.
+- a pessoa deve ser deportada antes do exame do pedido. :: A solicitação suspende o procedimento.
+- o pedido só será recebido após o pagamento de multa. :: O processo é gratuito, e não há essa condição.
+= Reconhecido o refúgio pelos mesmos fatos, o procedimento é arquivado.
+Q esp | Pedido e proteção | A | Lei 9.474/1997, arts. 7º, § 1º, e 37
+O princípio da não devolução significa, essencialmente, que
++ o refugiado não será enviado a território onde sua vida ou liberdade corra risco. :: É o núcleo da proteção.
+- o refugiado não pode deixar o Brasil, nem por vontade própria. :: Ele pode sair, observada a autorização prévia.
+- os bens trazidos pelo refugiado não podem ser apreendidos. :: O princípio protege a pessoa, não os bens.
+- a decisão sobre o refúgio não pode ser devolvida ao Conare. :: Não trata de tramitação.
+= A ameaça deve se ligar a raça, religião, nacionalidade, grupo social ou opinião política.
+Q esp | Conare e decisão | M | Lei 9.474/1997, arts. 12, 29 e 31
+O Conare negou o refúgio a um solicitante. Cabe recurso
++ ao Ministro da Justiça, em 15 dias da notificação. :: Autoridade e prazo previstos no art. 29.
+- ao Presidente da República, em 30 dias da publicação. :: Autoridade e prazo não correspondem à lei.
+- ao ACNUR, em 10 dias da notificação. :: O ACNUR participa com voz, mas não julga recurso.
+- ao Ministro das Relações Exteriores, em 15 dias. :: A autoridade competente é o Ministro da Justiça.
+= A decisão do Ministro não admite novo recurso administrativo.
+Q esp | Conare e decisão | A | Lei 9.474/1997, arts. 14, § 1º, e 16
+Nas reuniões do Conare, o ACNUR
++ participa como convidado, com direito a voz, sem voto. :: Art. 14, § 1º.
+- participa com direito a voto e preside as deliberações. :: A presidência é do Ministério da Justiça.
+- decide sozinho quando houver empate. :: O voto decisivo é do presidente do Conare.
+- só comparece se autorizado pelo solicitante. :: Ele é sempre membro convidado.
+= O quórum é de quatro membros com direito a voto, e a decisão se dá por maioria simples.
+Q esp | Cessação e perda | A | Lei 9.474/1997, arts. 38 e 39
+Assinale a hipótese de perda, e não de cessação, da condição de refugiado.
++ Prova de que os fundamentos do pedido eram falsos. :: Art. 39, II.
+- Aquisição de nova nacionalidade, com proteção desse país. :: É cessação, do art. 38, III.
+- Retorno voluntário para viver no país de origem. :: É cessação, do art. 38, IV.
+- Fim das circunstâncias que motivaram o refúgio. :: É cessação, do art. 38, V.
+= Na cessação, a proteção deixa de ser necessária; na perda, há conduta ou fato que a retira.
+Q esp | Pedido e proteção | M | Lei 9.474/1997, arts. 20 e 25; atuação profissional
+Um guarda auxilia solicitante de refúgio que contou ter sido perseguido. Um jornalista local pede nome e história. O guarda deve
++ preservar o sigilo e proteger as informações recebidas. :: A lei exige sigilo no procedimento.
+- divulgar o relato, por ser assunto de interesse público. :: A exposição pode colocar a pessoa e a família em risco.
+- divulgar só o nome e o país de origem, sem o relato. :: Esses dados já permitem a identificação.
+- exigir que a pessoa conceda entrevista para obter apoio. :: O apoio não depende de exposição.
+= Quem atua no processo guarda segredo profissional sobre o que soube.
+Q dir | Órgãos públicos | M | Doutrina: teoria do órgão; Constituição, art. 37, § 6º
+Uma pessoa sofreu dano causado por agente da Secretaria de Segurança, em serviço. A ação de indenização deve ser dirigida contra
++ o Município, pois a Secretaria não tem personalidade jurídica. :: O ato do agente é imputado à pessoa jurídica.
+- a Secretaria, por ser entidade da Administração indireta. :: Secretaria é órgão da Administração direta.
+- a Secretaria, pois todo órgão responde em nome próprio. :: Órgão não tem personalidade própria.
+- o chefe da Secretaria, por ser o superior do agente. :: A responsabilidade civil recai sobre a pessoa jurídica.
+= Depois de condenado, o Município pode cobrar do agente que agiu com dolo ou culpa.
+Q dir | Improbidade | M | Lei 8.429/1992, art. 1º, §§ 1º e 2º
+A respeito do elemento subjetivo da improbidade administrativa, assinale a alternativa correta.
++ Exige-se dolo, não bastando a voluntariedade do agente. :: Redação da Lei 14.230/2021, confirmada pelo STF.
+- Exige-se dolo no art. 9º, mas basta a culpa no art. 10. :: O art. 10 também passou a exigir dolo.
+- Basta culpa grave em qualquer dos tipos legais. :: A forma culposa foi afastada.
+- Dispensa-se dolo ou culpa se houver dano ao erário. :: Não há responsabilidade objetiva por improbidade.
+= Culpa pode gerar dever de indenizar ou punição disciplinar, mas não improbidade.
+Q dir | Improbidade | A | Lei 8.429/1992, arts. 9º, IV, e 10, XIII
+Um diretor permitiu, com dolo, que um empresário amigo usasse caminhão público em obra privada, com perda comprovada ao erário e sem ganho para si. O ato é, tipicamente, de
++ prejuízo ao erário. :: Permitir o uso por terceiro está no art. 10.
+- enriquecimento ilícito do agente. :: O agente não recebeu vantagem para si.
+- ofensa a princípios, por rol exemplificativo. :: O rol do art. 11 é taxativo, e há tipo específico.
+- mera falta disciplinar, sem improbidade. :: Há dolo, dano e previsão legal.
+= Se o próprio diretor usasse o caminhão em sua obra, a conduta estaria no art. 9º.
+Q dir | Improbidade | A | STF, ADIs 7156 e 7236 (julgamento concluído em 01/07/2026)
+Segundo o STF, depois de interrompida a prescrição da ação de improbidade, o prazo
++ não recomeça pela metade, observado o máximo de 20 anos. :: A redução para quatro anos foi declarada inconstitucional.
+- recomeça por quatro anos, metade do prazo original. :: Era a regra afastada pelo Tribunal.
+- deixa de correr, tornando a ação imprescritível. :: O Tribunal fixou teto de 20 anos.
+- recomeça por cinco anos, como nas demais ações. :: Esse prazo não foi adotado.
+= O prazo legal de base continua sendo de 8 anos, contados do fato ou do fim da permanência.
+Q dir | Processo administrativo | M | Lei 9.784/1999, art. 13
+O secretário deseja delegar tarefas a um diretor. Pela Lei 9.784/1999, é possível delegar
++ a assinatura de certidões, se não houver impedimento legal. :: É ato administrativo comum, não vedado.
+- a decisão de recursos administrativos. :: Vedação expressa.
+- a edição de atos de caráter normativo. :: Vedação expressa.
+- as matérias de sua competência exclusiva. :: Vedação expressa.
+= A delegação deve ser publicada e pode ser revogada a qualquer tempo.
+Q dir | Processo administrativo | A | Lei 9.784/1999, arts. 18 a 20
+O servidor designado para conduzir um processo está movendo ação judicial contra o interessado. Ele está
++ impedido e deve comunicar o fato, abstendo-se de atuar. :: Litígio com o interessado é causa de impedimento.
+- suspeito, mas pode atuar se ninguém reclamar. :: A hipótese é de impedimento, com dever de comunicar.
+- apto a atuar, pois a ação judicial é assunto particular. :: A lei prevê expressamente essa situação.
+- impedido, porém a omissão não gera falta funcional. :: A omissão é falta grave.
+= Amizade íntima e inimizade notória é que levam à suspeição.
+Q dir | Processo administrativo | M | Lei 9.784/1999, arts. 56, 59 e 61
+Assinale a afirmação correta sobre o recurso administrativo, na regra geral da Lei 9.784/1999.
++ É interposto em 10 dias e, em regra, não suspende a decisão. :: Arts. 59 e 61.
+- É interposto em 15 dias e, em regra, suspende a decisão. :: Prazo e efeito estão errados.
+- Depende de caução, salvo pessoa de baixa renda. :: Independe de caução, salvo exigência legal.
+- É dirigido diretamente à autoridade máxima do órgão. :: Dirige-se a quem decidiu, que pode reconsiderar.
+= A autoridade tem 5 dias para reconsiderar; se não o fizer, encaminha o recurso à superior.
+Q dir | Processo administrativo | A | Lei 9.784/1999, arts. 64 e 65
+Após receber suspensão, o servidor pediu revisão com base em fato novo que o favorecia. A autoridade entendeu que a pena deveria ter sido maior. Nesse pedido, ela
++ não pode agravar a sanção. :: Da revisão não pode resultar agravamento.
+- pode agravar, se ouvir antes o servidor. :: Essa possibilidade existe no recurso, não na revisão.
+- pode agravar, se o fato tiver menos de cinco anos. :: A vedação não depende de prazo.
+- deve arquivar, pois a revisão só cabe em 10 dias. :: A revisão pode ocorrer a qualquer tempo.
+= Recurso: agravamento possível com ciência prévia. Revisão: agravamento proibido.
+== CARDS
+esp | Período alcançado pela Lei da Anistia? => 02/09/1961 a 15/08/1979.
+esp | Condenados por quais crimes ficaram fora da anistia? => Terrorismo, assalto, sequestro e atentado pessoal.
+esp | O que são crimes conexos na Lei 6.683? => De qualquer natureza, relacionados a crimes políticos ou com motivação política.
+esp | Cinco motivos de perseguição do refúgio? => Raça, religião, nacionalidade, grupo social e opinião política.
+esp | Entrada irregular impede pedir refúgio? => Não, e o pedido suspende o procedimento por essa entrada.
+esp | Quem decide o refúgio em 1ª instância? => O Conare.
+esp | Recurso contra a negativa: a quem e em quanto tempo? => Ao Ministro da Justiça, em 15 dias.
+esp | O ACNUR vota no Conare? => Não. Tem voz, sem voto.
+esp | Sair do Brasil sem autorização gera cessação ou perda? => Perda da condição de refugiado.
+esp | O reconhecimento do refúgio é ato de que tipo? => Declaratório.
+dir | Órgão tem personalidade jurídica? => Não. Quem tem é a entidade.
+dir | Existe improbidade culposa? => Não. Exige-se dolo.
+dir | Usou para si × permitiu que outro usasse bem público? => Para si: art. 9º. Permitiu a outro: art. 10.
+dir | Prescrição da ação de improbidade? => 8 anos; para o STF (2026), não recomeça pela metade; teto de 20 anos.
+dir | O que não se delega? => Atos normativos, decisão de recursos e competência exclusiva.
+dir | Amizade íntima gera o quê? => Suspeição.
+dir | Prazo geral do recurso na Lei 9.784? => 10 dias.
+dir | A revisão da sanção pode agravá-la? => Nunca.

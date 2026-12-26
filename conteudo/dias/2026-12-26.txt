@@ -1,0 +1,304 @@
+== BLOCO esp | CF, art. 144: segurança pública
+fonte: cf88 | Constituição Federal, arts. 144, 144-A e 144-B (redação da EC 142/2026)
+fonte: ec142 | Emenda Constitucional 142, de 3/12/2026 (texto integral, inclusive art. 2º)
+fonte: lei13022 | Lei 13.022/2014 (Estatuto Geral das Guardas Municipais)
+pontos: Caput: dever, direito e responsabilidade; Órgãos do art. 144 após a EC 142; PF, PRF, civis, militares, bombeiros e penais; Guardas municipais (§ 8º); Polícias municipais (§§ 8º-A e 8º-B); Segurança viária (§ 10); SUSP e competências comuns
+youtube: artigo 144 constituição atualizado EC 142; emenda constitucional 142 polícia municipal guarda municipal; guardas municipais artigo 144 parágrafo 8; órgãos de segurança pública competências concurso
+---
+> [atualizacao] Este é o tema mais sensível do edital. A **EC 142, de 3 de dezembro de 2026**, reescreveu o art. 144 e entrou em vigor **antes** do corte do edital. Vídeos e apostilas anteriores estão **desatualizados**. Estude pelo texto oficial atual e, em questão antiga, corrija o gabarito mentalmente.
+## O caput
+> [lei] “A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: [...]”
+- **Dever do Estado**; **direito e responsabilidade de todos**.
+- Finalidade: **ordem pública** + **incolumidade das pessoas e do patrimônio**.
+- Novidades: **cooperação federativa** e **atuação integrada e descentralizada**.
+> [pegadinha] “Dever de todos e responsabilidade do Estado” inverte o texto. O **dever** é do Estado; a **responsabilidade** é de todos.
+## Os órgãos
+| Inciso | Órgão | Esfera |
+| I | Polícia federal | União |
+| II | Polícia rodoviária federal | União |
+| III | **Revogado** (era a polícia ferroviária federal) | – |
+| IV | Polícias civis | Estados e DF |
+| V | Polícias militares e corpos de bombeiros militares | Estados e DF |
+| VI | Polícias penais federal, estaduais e distrital | União, estados e DF |
+| VII | **Polícias municipais** (incluído) | Municípios |
+> [importante] **Guarda municipal não está nos incisos**: está no **§ 8º**. O que entrou no inciso VII foi a **polícia municipal**, figura nova. O STF já reconhecia que as guardas **integram o sistema** de segurança pública (ADPF 995).
+### Quem faz o quê
+| Órgão | Atribuições |
+| **PF** (§ 1º) | Apurar crimes contra a ordem política e social e contra bens, serviços e interesses da União, **inclusive o meio ambiente**; infrações com repercussão **interestadual ou internacional** que exijam repressão uniforme, **como as de organizações criminosas e milícias privadas**; prevenir e reprimir tráfico, contrabando e descaminho; polícia marítima, aeroportuária e de fronteiras; **exclusividade** na polícia judiciária da União |
+| **PRF** (§ 2º) | Policiamento ostensivo das **rodovias, ferrovias e hidrovias federais** |
+| **Civis** (§ 4º) | Dirigidas por **delegados de carreira**: polícia judiciária e apuração de infrações penais, **exceto as militares** e ressalvada a competência da União |
+| **Militares** (§ 5º) | Polícia **ostensiva** e **preservação da ordem pública** |
+| **Bombeiros** (§ 5º) | **Defesa civil**, além do que a lei definir |
+| **Penais** (§ 5º-A) | Custódia, ordem, disciplina e segurança dos **estabelecimentos penais**; natureza **civil** |
+A PRF também pode ser empregada (§ 2º-A) para proteger bens federais, **auxiliar estados e DF quando requerido pelo Governador** e atuar em calamidade ou desastre.
+**Subordinação** (§ 6º): PM e bombeiros, **forças auxiliares e reserva do Exército**, subordinam-se aos **Governadores**, junto com as polícias civis, penais e órgãos socioeducativos estaduais e distrital.
+? Um furto comum em uma loja de bairro, sem envolver a União, é investigado por quem?
+! Pela **polícia civil**. A PM faz o policiamento ostensivo; a PF atua nas matérias do § 1º.
+## Guardas municipais: § 8º
+> [lei] “Os Municípios **poderão** constituir guardas municipais destinadas à proteção de seus **bens, serviços e instalações**, conforme dispuser a lei.”
+- **Poderão**: é faculdade, não obrigação.
+- **BSI**: bens, serviços e instalações **do Município**.
+- **Conforme dispuser a lei**: hoje, a Lei 13.022/2014.
+**O que o STF decidiu**:
+- **ADPF 995**: guardas integram o Sistema Único de Segurança Pública.
+- **RE 608.588 (Tema 656)**: é constitucional o município legislar para que a guarda faça **ações de segurança urbana, inclusive policiamento ostensivo e comunitário**, respeitadas as atribuições dos demais órgãos e **sem atividade de polícia judiciária**, com controle externo do Ministério Público.
+- **RE 658.570 (Tema 472)**: guardas podem **fiscalizar o trânsito e aplicar multas**, se a lei lhes atribuir.
+> [caso] A guarda flagra um homem quebrando a porta de uma escola municipal. Detém o autor, preserva o local e o conduz à autoridade policial. **Não** instaura inquérito nem o interroga para apurar outros crimes: isso é polícia judiciária.
+## Polícias municipais: §§ 8º-A e 8º-B
+Os Municípios **poderão** constituir polícias municipais, de **natureza civil**, organizadas em **carreira**, para **policiamento ostensivo e comunitário**. Condições:
+1. **Acreditação periódica** pelo **conselho estadual** de segurança pública e defesa social, conforme padronização nacional de lei federal.
+2. **Capacidade financeira**, com **receita própria**, compatível com a manutenção.
+3. Se já houver guarda, **cumprimento integral** da lei que a rege.
+4. **Formação** pelos parâmetros nacionais básicos.
+5. **Pactuação** que assegure a integração das ações.
+6. **Vedada a coexistência**, no mesmo Município, de órgão municipal de segurança com atribuições sobrepostas.
+O **§ 8º-B** sujeita **guardas e polícias municipais** ao **controle externo do Ministério Público**.
+| Critério | Guarda (§ 8º) | Polícia municipal (§ 8º-A) |
+| Está nos incisos do caput? | Não | Sim, VII |
+| Criação | Faculdade do Município | Faculdade, com **requisitos** |
+| Destinação no texto constitucional | Bens, serviços e instalações | Policiamento ostensivo e comunitário |
+| Acreditação estadual | O § 8º não exige | Exige, periódica |
+| Controle externo do MP | Sim | Sim |
+> [pegadinha] A EC **não transformou automaticamente** toda guarda em polícia. O art. 2º da emenda admite compor o quadro por **concurso** ou por **transformação** dos cargos das guardas que atendam ao § 8º-A. Sem cumprir as condições, a guarda continua sendo guarda.
+? Um município sem receita própria suficiente, mas com repasse federal, pode criar polícia municipal?
+! Não, pelo texto: exige-se capacidade financeira demonstrada **por meio de receita própria**. Pode manter a guarda.
+## Segurança viária: § 10
+Exercida para preservar a ordem pública e a incolumidade das pessoas e do patrimônio **nas vias públicas**. Compreende **educação, engenharia e fiscalização** de trânsito. Cabe, nos estados, DF e municípios, aos órgãos **executivos** e a seus **agentes de trânsito**, estruturados em carreira.
+## Regras comuns e SUSP
+- **§ 13**: **corregedorias** com autonomia apuram a responsabilidade funcional.
+- **§ 14**: entes que constituírem guardas ou polícias municipais criam **ouvidorias** com autonomia.
+- **§ 15**, competências comuns de todos os órgãos: encaminhar por sistema eletrônico o registro de infração de **menor potencial ofensivo** diretamente ao Judiciário; **conduzir** à autoridade policial o preso em flagrante ou por mandado; conduzir quem descumpre medida cautelar ou protetiva.
+- **§ 12**: União repassa obrigatoriamente **50%** do Fundo Nacional de Segurança Pública aos estados e DF, e 50% do Fundo Penitenciário Nacional, feitas as exclusões do texto.
+- **Art. 144-A**: o **SUSP** ganhou assento constitucional. Diretrizes: força-tarefa, **interoperabilidade**, compartilhamento de informações, cooperação na produção de provas.
+- **Art. 144-B**: Sistema de **Políticas Penais**.
+## Resumo
+- Dever do Estado; direito e responsabilidade de todos.
+- Polícia ferroviária saiu; PRF cuida de rodovias, ferrovias e hidrovias federais.
+- Civis investigam; militares fazem ostensivo; bombeiros, defesa civil; penais, presídios.
+- Guarda: § 8º, faculdade, BSI. Polícia municipal: inciso VII e § 8º-A, com requisitos.
+- MP exerce controle externo sobre guardas e polícias municipais.
+- Guarda não faz polícia judiciária.
+== BLOCO mat | Operações fundamentais
+fonte: https://www.obmep.org.br/ | OBMEP: material didático gratuito
+pontos: Adição e subtração; Multiplicação e propriedades; Divisão: quociente e resto; Ordem das operações; Operações com decimais e frações; Múltiplos, divisores, MMC e MDC
+youtube: expressões numéricas ordem das operações; divisão com números decimais; MMC e MDC problemas concurso; operações com frações; resto da divisão problemas
+---
+O erro em prova quase nunca é não saber somar. É escolher a operação errada ou desrespeitar a ordem. Vamos treinar as duas coisas.
+## O que cada operação responde
+| Operação | Ideias | Pistas no enunciado |
+| Adição | Juntar, acrescentar | total, ao todo, a mais |
+| Subtração | Retirar, comparar, completar | sobrou, diferença, faltam |
+| Multiplicação | Parcelas iguais, combinações, área | cada, por, em grupos de |
+| Divisão | Repartir, medir quantos cabem | igualmente, quantos grupos |
+> [pegadinha] “Ana tem 12 anos **a mais** que Beto, e Ana tem 40” não pede soma. Beto tem 40 − 12 = 28. Leia quem tem mais antes de operar.
+## Propriedades úteis para calcular rápido
+- **Comutativa**: 8 × 25 = 25 × 8 (vale para + e ×).
+- **Associativa**: 25 × 17 × 4 = 25 × 4 × 17 = 1.700.
+- **Distributiva**: 18 × 99 = 18 × 100 − 18 = 1.782.
+- **Elemento neutro**: 0 na soma, 1 na multiplicação.
+Subtração e divisão **não** são comutativas: 10 − 4 ≠ 4 − 10. **Divisão por zero não existe.**
+## Divisão com resto
+Dividendo = divisor × quociente + resto, com **0 ≤ resto < divisor**.
+> [exemplo] 250 cadeiras em fileiras de 18: 250 = 18 × 13 + 16. São 13 fileiras completas e sobram 16 cadeiras.
+Interprete o resto:
+- “Quantas fileiras **completas**?” 13.
+- “Quantas viagens para **levar todos**, com 18 por vez?” 14: sobrou gente, precisa de mais uma.
+- “Quantas faltam para completar a próxima fileira?” 18 − 16 = 2.
+O **resto máximo** possível é o divisor menos 1.
+? Um número dividido por 7 dá quociente 12 e o maior resto possível. Qual é o número?
+! O maior resto é 6. 7 × 12 + 6 = **90**.
+## Ordem das operações
+1. **Parênteses**, depois colchetes, depois chaves.
+2. **Potências e raízes**.
+3. **Multiplicação e divisão**, da esquerda para a direita.
+4. **Adição e subtração**, da esquerda para a direita.
+> [passo] 60 − 4 × [18 ÷ (2 + 4) + 5]
+> Parênteses: 2 + 4 = 6
+> Colchetes: 18 ÷ 6 = 3; 3 + 5 = 8
+> Multiplicação: 4 × 8 = 32
+> Resultado: 60 − 32 = **28**
+> [pegadinha] 24 ÷ 4 × 2 = 6 × 2 = **12**, e não 3. Multiplicação e divisão têm a mesma prioridade: siga da esquerda para a direita.
+## Decimais
+- **Somar e subtrair**: vírgula embaixo de vírgula. 12,5 − 3,75 = 12,50 − 3,75 = 8,75.
+- **Multiplicar**: multiplique sem vírgula e conte o total de casas. 2,4 × 0,15: 24 × 15 = 360; três casas: 0,360 = 0,36.
+- **Dividir**: iguale as casas e retire as vírgulas. 7,2 ÷ 0,24 = 720 ÷ 24 = 30.
+Dividir por número **entre 0 e 1 aumenta** o resultado: 6 ÷ 0,5 = 12 (quantas metades cabem em 6).
+## Frações
+- **Soma e subtração**: denominador comum. 2/3 + 1/4 = 8/12 + 3/12 = 11/12.
+- **Multiplicação**: numerador com numerador, denominador com denominador. 3/5 × 10/9 = 30/45 = 2/3.
+- **Divisão**: mantenha a primeira e multiplique pelo **inverso** da segunda. 3/4 ÷ 1/8 = 3/4 × 8 = 6.
+## Múltiplos e divisores
+**MMC** resolve coincidências (“voltam a se encontrar”). **MDC** resolve repartição em partes iguais do maior tamanho possível, sem sobra.
+> [exemplo] Uma ronda passa a cada 12 min; outra, a cada 18. Saíram juntas às 8h. MMC(12, 18) = 36. Reencontram-se às **8h36**.
+> [exemplo] Cordas de 48 m e 60 m serão cortadas em pedaços iguais, os maiores possíveis, sem sobra. MDC(48, 60) = 12. São 48/12 + 60/12 = 4 + 5 = **9 pedaços** de 12 m.
+Critérios de divisibilidade: por 2 (par), por 3 (soma dos algarismos múltipla de 3), por 4 (dois últimos algarismos), por 5 (final 0 ou 5), por 9 (soma múltipla de 9), por 10 (final 0).
+? Três agentes tiram folga a cada 4, 6 e 10 dias. Folgaram juntos hoje. Daqui a quantos dias coincidirão de novo?
+! MMC(4, 6, 10) = 2² × 3 × 5 = **60 dias**.
+## Estratégia de conferência
+Estime antes: 398 × 21 é perto de 400 × 20 = 8.000. Se uma alternativa traz 83.580, houve erro de casa. O valor exato é 8.358.
+## Resumo
+- Dividendo = divisor × quociente + resto; resto menor que o divisor.
+- Mesma prioridade: esquerda para a direita.
+- Dividir por fração = multiplicar pelo inverso.
+- MMC: coincidência futura. MDC: maior parte igual sem sobra.
+- Leia o que se pede: grupos completos, total de viagens ou o que falta.
+== QUESTOES
+Q esp | Caput e órgãos do art. 144 | M | CF, art. 144, caput
+Segundo a redação atual do caput do art. 144 da Constituição, a segurança pública é
++ dever do Estado, direito e responsabilidade de todos, exercida em regime de cooperação federativa. :: Reproduz o texto após a EC 142/2026.
+- dever de todos, direito do Estado e responsabilidade exclusiva das polícias. :: Inverte os titulares e cria exclusividade inexistente.
+- dever do Estado e direito de todos, exercida isoladamente por cada ente federativo. :: O texto fala em cooperação federativa e atuação integrada.
+- responsabilidade do Estado, exercida somente pelos órgãos federais e estaduais. :: A atuação é descentralizada, e o caput inclui polícias municipais.
+= A EC 142/2026 introduziu as ideias de cooperação federativa e de atuação integrada e descentralizada.
+Q esp | Caput e órgãos do art. 144 | A | CF, art. 144, III, VII e § 2º (EC 142/2026)
+Um candidato comparou apostila de 2024 com o texto constitucional vigente. Entre as mudanças promovidas pela Emenda Constitucional 142/2026 nos órgãos do art. 144, ele deve anotar a
++ revogação do inciso da polícia ferroviária federal e a inclusão das polícias municipais. :: O inciso III foi revogado e o inciso VII foi incluído.
+- substituição da polícia rodoviária federal pela polícia ferroviária federal. :: Ocorreu o contrário: a PRF permanece e abrange as ferrovias federais.
+- inclusão das guardas municipais em inciso próprio e a revogação do § 8º. :: O § 8º permanece, e o inciso VII trata de polícias municipais.
+- exclusão das polícias penais e a criação das polícias legislativas. :: As polícias penais continuam no inciso VI.
+= A PRF passou a fazer o policiamento ostensivo de rodovias, ferrovias e hidrovias federais.
+Q esp | Atribuições das polícias | M | CF, art. 144, § 4º
+A função de polícia judiciária e a apuração de infrações penais, ressalvada a competência da União e excetuadas as militares, cabem às polícias
++ civis, dirigidas por delegados de polícia de carreira. :: É a regra do § 4º.
+- militares, subordinadas aos Governadores. :: Cabe-lhes a polícia ostensiva e a preservação da ordem pública.
+- penais, vinculadas ao órgão do sistema penal. :: Atuam na custódia e na segurança dos estabelecimentos penais.
+- municipais, organizadas em carreira. :: Destinam-se ao policiamento ostensivo e comunitário.
+= Investigar crimes comuns é tarefa da polícia civil; no âmbito da União, da polícia federal, com exclusividade na função judiciária.
+Q esp | Atribuições das polícias | M | CF, art. 144, § 2º (EC 142/2026)
+Para reforçar o policiamento ostensivo em uma ferrovia federal, a atribuição constitucional é da
++ polícia rodoviária federal. :: O § 2º abrange rodovias, ferrovias e hidrovias federais.
+- polícia ferroviária federal. :: O órgão foi retirado do art. 144 pela EC 142/2026.
+- polícia federal, com exclusividade. :: Sua exclusividade é a de polícia judiciária da União.
+- polícia militar do estado, por subordinação à União. :: A PM se subordina ao Governador e não tem essa atribuição específica.
+= Questões anteriores a dezembro de 2026 apontariam a polícia ferroviária. Observe a data do material.
+Q esp | Atribuições das polícias | A | CF, art. 144, § 1º, I, b (EC 142/2026)
+Uma organização criminosa pratica extorsões em quatro estados, exigindo repressão uniforme. Quanto à atuação da polícia federal, a Constituição
++ autoriza a apuração, sem prejuízo das atribuições das polícias estaduais e do Ministério Público. :: Art. 144, § 1º, I, b.
+- veda a apuração, por se tratar de crime contra particulares. :: O critério aqui é a repercussão interestadual com necessidade de repressão uniforme.
+- autoriza a apuração, com exclusão das polícias civis dos estados. :: O texto preserva expressamente as atribuições estaduais.
+- condiciona a apuração a pedido dos prefeitos das cidades atingidas. :: Não há essa condição no texto.
+= A emenda citou de forma expressa organizações criminosas e milícias privadas como exemplos.
+Q esp | Atribuições das polícias | M | CF, art. 144, § 6º
+As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se
++ aos Governadores dos Estados, do Distrito Federal e dos Territórios. :: É a regra do § 6º.
+- ao Comandante do Exército, em qualquer situação. :: Ser reserva do Exército não retira a subordinação aos Governadores.
+- ao Ministério Público, que exerce o comando externo. :: O MP exerce controle externo, e não comando.
+- aos Prefeitos dos municípios em que atuam. :: Prefeitos não comandam forças estaduais.
+= A mesma subordinação alcança polícias civis, penais e órgãos socioeducativos estaduais e distrital.
+Q esp | Guardas municipais | M | CF, art. 144, § 8º
+Quanto às guardas municipais, a Constituição estabelece que os Municípios
++ poderão constituí-las para proteger seus bens, serviços e instalações, conforme a lei. :: Reproduz o § 8º.
+- deverão constituí-las para exercer a polícia judiciária local. :: É faculdade, e a polícia judiciária não lhes cabe.
+- poderão constituí-las para substituir a polícia militar. :: A guarda atua em cooperação, sem substituir órgãos.
+- deverão constituí-las quando tiverem mais de 50 mil habitantes. :: A Constituição não fixa população para obrigar a criação.
+= Três palavras: “poderão”, “seus” e “lei”. A mais trocada em prova é “poderão” por “deverão”.
+Q esp | Guardas municipais | A | STF, RE 608.588 (Tema 656)
+Lei municipal autorizou a guarda a realizar rondas preventivas em praças e ruas, em cooperação com as polícias. Segundo o entendimento do Supremo Tribunal Federal, a previsão é
++ constitucional, desde que respeitadas as atribuições dos demais órgãos e excluída a polícia judiciária. :: É a tese do Tema 656.
+- inconstitucional, pois a guarda só pode permanecer dentro de prédios públicos. :: O STF admitiu ações de segurança urbana, inclusive policiamento ostensivo e comunitário.
+- constitucional, inclusive para instaurar inquéritos sobre crimes locais. :: A tese exclui atividade de polícia judiciária.
+- inconstitucional, pois somente lei federal pode tratar da guarda municipal. :: O Município tem competência para legislar sobre as ações de sua guarda.
+= A tese prevê ainda o controle externo do Ministério Público, hoje expresso também no § 8º-B.
+Q esp | Guardas municipais | M | CF, art. 144, § 8º-B (EC 142/2026)
+De acordo com o texto constitucional vigente, o controle externo pelo Ministério Público alcança
++ as guardas municipais e as polícias municipais. :: O § 8º-B menciona expressamente ambas.
+- apenas as polícias municipais, por integrarem o caput. :: As guardas também foram incluídas.
+- apenas as guardas armadas, por portarem arma de fogo. :: O texto não distingue guarda armada de desarmada.
+- apenas os órgãos federais e estaduais de segurança. :: O dispositivo trata justamente dos órgãos municipais.
+= O controle externo não elimina o interno: corregedorias e ouvidorias continuam necessárias (§§ 13 e 14).
+Q esp | Polícias municipais | A | CF, art. 144, § 8º-A (EC 142/2026)
+Um município que já possui guarda pretende criar polícia municipal. Entre as condições constitucionais está
++ demonstrar cumprimento integral da legislação que rege as guardas municipais. :: É a exigência do § 8º-A, II, b, quando já existe guarda.
+- comprovar população superior a 200 mil habitantes. :: Não há requisito populacional no § 8º-A.
+- obter autorização prévia do Comando do Exército. :: A acreditação cabe ao conselho estadual de segurança pública e defesa social.
+- manter a guarda com as mesmas atribuições da nova polícia. :: A coexistência com atribuições sobrepostas é vedada.
+= Somam-se capacidade financeira por receita própria, formação por parâmetros nacionais, pactuação e acreditação periódica.
+Q esp | Polícias municipais | A | EC 142/2026, art. 2º; CF, art. 144, § 8º-A
+No dia seguinte à promulgação da EC 142/2026, um servidor afirmou: “Agora toda guarda municipal do país é polícia”. A afirmação é
++ incorreta, pois a polícia municipal depende de constituição pelo Município e de requisitos próprios. :: A emenda criou uma faculdade condicionada, sem conversão automática.
+- correta, pois a emenda extinguiu as guardas municipais existentes. :: O § 8º, que trata das guardas, permanece em vigor.
+- incorreta, pois a polícia municipal só pode ser formada por policiais militares cedidos. :: O quadro é formado por concurso ou transformação de cargos das guardas que atendam às condições.
+- correta, desde que a guarda utilize arma de fogo. :: Armamento não é critério de conversão.
+= Guarda e polícia municipal são figuras distintas no texto constitucional.
+Q esp | Segurança viária e SUSP | M | CF, art. 144, § 10
+A segurança viária, segundo a Constituição, compreende
++ educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei. :: Art. 144, § 10, I.
+- somente a aplicação de multas por agentes concursados. :: Fiscalizar é apenas uma das atividades.
+- investigação de crimes de trânsito e julgamento de recursos. :: A apuração de crimes é da polícia judiciária.
+- patrulhamento das rodovias federais pelos municípios. :: Rodovias federais cabem à PRF.
+= Os “três Es” da segurança viária: educação, engenharia e “enforcement”, isto é, fiscalização.
+Q mat | Operações e expressões | M | 
+Um candidato resolveu a expressão 80 − 6 × [20 ÷ (1 + 4) + 3] respeitando a ordem das operações. O valor obtido foi
++ 38. :: 20 ÷ 5 = 4; 4 + 3 = 7; 6 × 7 = 42; 80 − 42 = 38.
+- 518. :: Resulta de fazer 80 − 6 antes da multiplicação.
+- 59. :: Resulta de multiplicar o 6 só pelo 4 e somar o 3 no fim.
+- 53. :: Resulta de multiplicar o 6 só pelo 4 e subtrair o 3 em separado.
+= Resolva de dentro para fora e deixe a subtração externa por último.
+Q mat | Operações e expressões | M | 
+Uma professora escreveu no quadro 36 ÷ 6 × 3 − 2 e pediu o resultado. A resposta correta é
++ 16. :: 36 ÷ 6 = 6; 6 × 3 = 18; 18 − 2 = 16.
+- 0. :: Resulta de fazer 6 × 3 = 18 antes: 36 ÷ 18 − 2.
+- 6. :: Resulta de fazer 3 − 2 antes de multiplicar.
+- 18. :: Esquece a subtração final.
+= Divisão e multiplicação têm a mesma prioridade; siga a ordem de escrita, da esquerda para a direita.
+Q mat | Operações e expressões | M | 
+Uma loja vende tecido a R$ 18,50 o metro. Uma cliente comprou 2,4 metros e pagou com uma nota de R$ 50,00. O troco foi de
++ R$ 5,60. :: 18,50 × 2,4 = 44,40; 50,00 − 44,40 = 5,60.
+- R$ 6,60. :: Decorre de erro de reagrupamento na subtração.
+- R$ 44,40. :: É o valor da compra, não o troco.
+- R$ 13,00. :: Considera a compra de apenas 2 metros.
+= Multiplique 185 × 24 = 4.440 e recoloque duas casas: 44,40.
+Q mat | Divisão e resto | A | 
+Uma associação levará 347 pessoas a um evento em ônibus de 46 lugares. O número mínimo de ônibus e a quantidade de lugares vazios, com os demais ônibus cheios, são, respectivamente,
++ 8 e 21. :: 347 = 46 × 7 + 25; é preciso o 8º ônibus, com 46 − 25 = 21 vagas.
+- 7 e 25. :: Com 7 ônibus, 25 pessoas ficam sem lugar.
+- 8 e 25. :: O número 25 é o de passageiros do último ônibus, e não de vagas.
+- 7 e 21. :: Sete ônibus transportam só 322 pessoas.
+= Resto diferente de zero significa mais um ônibus. As vagas são o divisor menos o resto.
+Q mat | Divisão e resto | A | 
+Na divisão de um número natural N por 13, o quociente é 15 e o resto é o maior possível. O valor de N é
++ 207. :: O maior resto é 12; 13 × 15 + 12 = 207.
+- 208. :: Usa resto 13, que não é permitido, pois o resto deve ser menor que o divisor.
+- 195. :: Corresponde ao resto zero.
+- 209. :: Usa resto 14, limitado pelo quociente em vez do divisor.
+= Quem limita o resto é o divisor: 0 ≤ r < 13.
+Q mat | Frações, MMC e MDC | M | 
+Duas sirenes de teste tocam a cada 16 e a cada 24 minutos. Se tocaram juntas às 9h10, voltarão a tocar juntas pela primeira vez às
++ 9h58. :: MMC(16, 24) = 48; 9h10 + 48 min = 9h58.
+- 9h50. :: Resulta de somar 16 + 24 = 40.
+- 9h18. :: Resulta de usar o MDC, que é 8.
+- 15h34. :: Resulta de usar o produto 384, que é múltiplo comum, mas não o menor.
+= “Voltam a coincidir” pede o menor múltiplo comum.
+Q mat | Frações, MMC e MDC | A | 
+Uma equipe quer montar kits idênticos com 84 lanternas e 126 pilhas, usando todo o material e formando o maior número possível de kits. Cada kit terá
++ 2 lanternas e 3 pilhas. :: MDC(84, 126) = 42 kits; 84 ÷ 42 = 2 e 126 ÷ 42 = 3.
+- 4 lanternas e 6 pilhas. :: Formaria apenas 21 kits, que não é o maior número.
+- 3 lanternas e 2 pilhas. :: Inverte as quantidades.
+- 6 lanternas e 9 pilhas. :: Formaria apenas 14 kits.
+= Maior número de grupos iguais sem sobra pede o MDC. Depois divida cada total por ele.
+Q mat | Frações, MMC e MDC | M | 
+Uma jarra contém 3/4 de litro de álcool em gel, que será distribuído em frascos de 3/40 de litro. O número de frascos que podem ser cheios é
++ 10. :: 3/4 ÷ 3/40 = 3/4 × 40/3 = 10.
+- 9. :: Não corresponde à divisão exata das frações.
+- 30. :: Esquece de dividir pelo numerador 3.
+- 40. :: Considera apenas o denominador da segunda fração.
+= Dividir por fração é multiplicar pelo inverso. Confira: 10 × 3/40 = 30/40 = 3/4.
+== CARDS
+esp | Segurança pública é dever, direito e responsabilidade de quem? => Dever do Estado; direito e responsabilidade de todos.
+esp | O que a EC 142/2026 mudou nos incisos do art. 144? => Revogou o III (polícia ferroviária federal) e incluiu o VII (polícias municipais).
+esp | O que cabe à PRF hoje? => Policiamento ostensivo de rodovias, ferrovias e hidrovias federais.
+esp | Quem faz polícia judiciária comum? => As polícias civis. A da União é exclusiva da polícia federal.
+esp | Função da PM e dos bombeiros? => PM: polícia ostensiva e preservação da ordem pública. Bombeiros: defesa civil e atribuições legais.
+esp | Texto do § 8º do art. 144? => Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.
+esp | Guarda municipal está nos incisos do caput? => Não. Está no § 8º. No inciso VII está a polícia municipal.
+esp | Requisitos da polícia municipal (§ 8º-A)? => Acreditação periódica estadual, capacidade financeira por receita própria, cumprimento da lei das guardas se houver guarda, formação nacional básica, pactuação e não sobreposição.
+esp | A guarda virou polícia automaticamente? => Não. A criação é faculdade do Município e depende de requisitos.
+esp | O que diz o Tema 656 do STF? => Município pode legislar para que a guarda faça ações de segurança urbana, inclusive policiamento ostensivo e comunitário, sem polícia judiciária.
+esp | Quem controla externamente guardas e polícias municipais? => O Ministério Público (§ 8º-B).
+esp | O que compreende a segurança viária? => Educação, engenharia e fiscalização de trânsito.
+esp | Onde o SUSP aparece na Constituição? => No art. 144-A, incluído pela EC 142/2026.
+mat | Relação fundamental da divisão? => Dividendo = divisor × quociente + resto, com resto menor que o divisor.
+mat | Ordem das operações? => Parênteses; potências e raízes; × e ÷ da esquerda para a direita; + e − da esquerda para a direita.
+mat | Quando usar MMC? => Para descobrir quando eventos periódicos voltam a coincidir.
+mat | Quando usar MDC? => Para repartir em partes iguais, as maiores possíveis, sem sobra.
+mat | Como dividir por fração? => Multiplicar pelo inverso dela.

@@ -1,0 +1,288 @@
+== BLOCO esp | Revisão: Declaração Universal, Pactos de 1966, CNDH, Anistia, Refúgio e declarações
+fonte: dec591 | Decreto 591/1992, Pacto de Direitos Econômicos, Sociais e Culturais
+fonte: dec592 | Decreto 592/1992, Pacto de Direitos Civis e Políticos
+fonte: lei12986 | Lei 12.986/2014, Conselho Nacional dos Direitos Humanos
+fonte: lei6683 | Lei 6.683/1979, Anistia
+fonte: lei9474 | Lei 9.474/1997, Refugiados
+pontos: Linha do tempo; Declaração x tratado; Pactos comparados; Direitos sem suspensão; CNDH; Anistia; Refúgio; Criança; Povos indígenas
+youtube: pactos internacionais 1966 diferenças concurso; estatuto dos refugiados lei 9474 resumo; declaração universal dos direitos humanos questões
+---
+O maior risco deste conjunto é **misturar documentos**. A melhor defesa é saber, de cada um, três coisas: **data, natureza e ideia central**.
+## 1. Linha do tempo
+| Ano | Documento | Natureza |
+| **1948** | Declaração Universal dos Direitos Humanos (10 de dezembro) | **Declaração** da ONU |
+| **1959** | Declaração dos Direitos da Criança (20 de novembro) | **Declaração** |
+| **1966** | Pactos Civil e Social; no Brasil desde **1992** | **Tratados** |
+| **1979** | Lei da Anistia (28 de agosto) | Lei brasileira |
+| **1997** | Estatuto dos Refugiados | Lei brasileira |
+| **2007** | Declaração sobre os Povos Indígenas (13 de setembro) | **Declaração** |
+| **2014** | Lei do CNDH | Lei brasileira |
+> [importante] **Declaração** não passa por ratificação. **Tratado** obriga o Estado que o assume. A Convenção sobre os Direitos da Criança (**1989**) e a Convenção 169 da OIT são **tratados**: não as confunda com as declarações de 1959 e de 2007.
+## 2. Os Pactos lado a lado
+| | **Decreto 591** | **Decreto 592** |
+| Direitos | Trabalho, saúde, educação, moradia, alimentação, greve | Vida, liberdade, processo justo, expressão, voto |
+| Obrigação | **Progressiva**, com o máximo dos recursos disponíveis | **Respeitar e garantir** desde logo |
+| Pessoas presas | – | Informadas das **razões** no ato; juiz **sem demora** |
+| Acompanhamento | Relatórios, Conselho Econômico e Social | **Comitê de Direitos Humanos**, 18 membros |
+> [pegadinha] “Progressivo” não significa “opcional”. O Estado deve agir desde já e **sem discriminar**.
+### Nunca se suspendem (Decreto 592, art. 4º)
+**Vida; proibição de tortura; de escravidão e servidão; de prisão por dívida contratual; legalidade penal; personalidade jurídica; pensamento e religião.** Reunião, expressão e circulação **podem** sofrer suspensão excepcional.
+? Em calamidade oficialmente proclamada, o Estado pode autorizar tortura para obter informação?
+! Não. A proibição da tortura **não admite** suspensão.
+## 3. Declaração Universal: detalhes que caem
+- **Asilo**: não vale para fugir de processo **legítimo** por crime comum.
+- **Associação**: ninguém pode ser **obrigado** a associar-se.
+- **Religião**: inclui **mudar** de crença.
+- **Deveres**: os limites vêm da **lei** e servem para respeitar o direito alheio.
+> [caso] Um grupo cita a Declaração para defender a expulsão de uma minoria. O art. 30 responde: nada nela autoriza **destruir** os direitos que ela reconhece.
+## 4. CNDH
+- **22 membros**: 11 do poder público e 11 da sociedade civil.
+- Age **sem precisar de provocação**.
+- Sanções: **advertência, censura pública, recomendação** de afastamento e **recomendação** de não conceder verbas.
+> [pegadinha] O CNDH **não demite** e não condena por crime. Ele **recomenda** e representa às autoridades.
+## 5. Anistia
+Fatos de **02/09/1961 a 15/08/1979**. Alcança crimes **políticos e conexos**. Exceção: **condenados** por terrorismo, assalto, sequestro e atentado pessoal. O STF, na ADPF 153, considerou a lei compatível com a Constituição; a Corte Interamericana, no caso Gomes Lund, entendeu que ela não pode impedir a apuração de graves violações.
+## 6. Refúgio
+| Pergunta | Resposta |
+| Quem é? | Quem tem **fundado temor** de perseguição por raça, religião, nacionalidade, grupo social ou opinião política; ou foge de **grave e generalizada violação** de direitos humanos |
+| Entrou irregularmente: pode pedir? | **Sim** |
+| Quem decide? | **Conare** |
+| Recurso | **Ministro da Justiça**, em **15 dias** |
+| Pode ser devolvido ao perigo? | **Não**: princípio da **não devolução** |
+> [compare] **Migrar para ganhar mais** não caracteriza refúgio. A pessoa mantém, porém, todos os direitos humanos e pode usar outras vias migratórias.
+? A guarda encontra estrangeira que diz fugir de perseguição religiosa e não tem visto. O que fazer?
+! Acolher, garantir comunicação compreensível, preservar o **sigilo** e orientar ou encaminhar à **Polícia Federal**. Não ameaçar com deportação.
+## 7. Criança e povos indígenas
+**Declaração de 1959**: dez princípios; **nome e nacionalidade** desde o nascimento; criança **entre os primeiros** a receber socorro; não fixa idade para o trabalho.
+**Declaração de 2007**: consentimento **livre, prévio e informado**; proibição de **remoção forçada**; autonomia em assuntos **internos**, sem romper a unidade do Estado.
+> [importante] O edital cita a Declaração das **Nações Unidas** sobre os Povos Indígenas (2007) e também duas “Declarações **Universais**”, da Criança e dos Adolescentes e dos Povos Indígenas, cujos nomes **não coincidem** com títulos oficiais da ONU. Este material adota os documentos mais próximos. Se a banca publicar esclarecimento, siga-o.
+## Resumo
+- 1948, 1959, 1966, 2007: declaração, declaração, pactos, declaração.
+- Social: progressivo. Civil: imediato.
+- Tortura nunca é autorizada.
+- CNDH recomenda; Conare decide refúgio.
+- Consentimento indígena: livre, prévio e informado.
+== BLOCO port | Revisão: sintaxe, pontuação e reescrita
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+pontos: Sujeito; Predicado e complementos; Concordância; Regência; Orações; Colocação pronominal; Reescrita
+youtube: análise sintática sujeito e complementos concurso; concordância verbal casos especiais; reescrita de frases questões comentadas
+---
+## 1. Encontre o verbo, depois o sujeito
+**Sujeito** é o termo com o qual o verbo concorda. Ele pode vir **depois** do verbo.
+> [passo] “**Chegaram**, ontem à noite, **os equipamentos**.” Quem chegou? Os equipamentos: verbo no plural.
+| Tipo | Exemplo |
+| Simples | *A equipe saiu.* |
+| Composto | *O guarda e a médica saíram.* |
+| Oculto | *Saímos cedo.* |
+| Indeterminado | *Roubaram a loja. Precisa-se de voluntários.* |
+| **Oração sem sujeito** | *Choveu. Havia vagas. Faz dois anos.* |
+> [pegadinha] “**Vendem-se** casas” (casas são vendidas: plural). “**Precisa-se** de guardas” (verbo com preposição: singular).
+## 2. Complementos
+- **Objeto direto**: sem preposição obrigatória. *Registrou **o fato**.*
+- **Objeto indireto**: com preposição. *Obedeceu **à norma**.*
+- **Complemento nominal**: completa **nome**. *Respeito **à lei**.*
+- **Predicativo**: qualidade ligada por verbo. *A rua está **calma**.*
+- **Aposto**: explica. ***Mucambo, cidade cearense,** cresce.*
+- **Vocativo**: chama. ***Guarda,** ajude aqui!*
+? Em “A população confia na guarda”, que função tem “na guarda”?
+! **Objeto indireto**: completa o verbo *confiar*, que exige *em*.
+## 3. Concordância: casos de prova
+| Caso | Regra |
+| **Haver** (existir) e **fazer** (tempo) | Singular: *houve falhas; faz dias* |
+| **Existir** | Concorda: *existem falhas* |
+| **A maioria dos guardas** | Singular ou plural |
+| **Mais de um guarda** | Singular, em regra |
+| **Um dos que** | De preferência, plural |
+| **É proibido entrada** / **É proibida a entrada** | Varia se houver artigo |
+| **Anexo, obrigado, mesmo, próprio** | Variam: *seguem anexas as fotos* |
+| **Em anexo, menos, alerta** (advérbio) | Não variam |
+> [caso] “Devem **haver** soluções” está errado: o auxiliar também fica no singular. Correto: “**Deve haver** soluções”. Mas: “**Devem existir** soluções”.
+## 4. Regência
+| Verbo | Sentido | Construção |
+| Assistir | Ver | **a** |
+| Assistir | Ajudar | Sem preposição (ou com *a*) |
+| Visar | Pretender | **a** |
+| Visar | Mirar, dar visto | Sem preposição |
+| Aspirar | Desejar | **a** |
+| Implicar | Acarretar | Sem *em*: *implica multa* |
+| Preferir | – | **isto a aquilo**, sem *mais* nem *do que* |
+Com pronome relativo, a preposição vai antes: *a norma **a que** obedeço; o tema **de que** falei*.
+## 5. Orações
+**Coordenadas**: aditivas (*e, nem*), adversativas (*mas, porém*), alternativas (*ou*), conclusivas (*logo, portanto*), explicativas (*pois, porque*).
+**Subordinadas adverbiais**: causa (*já que*), concessão (*embora*), condição (*se, caso*), finalidade (*para que*), proporção (*à medida que*), consequência (*tanto que*), tempo (*quando*), conformidade (*conforme*), comparação (*como*).
+> [compare] **Pois** antes do verbo: explicação ou causa. **Pois** depois do verbo, entre vírgulas: **conclusão**: *A rua alagou; está, pois, interditada.*
+## 6. Pronome
+Próclise com palavra negativa, relativo, conjunção subordinativa e advérbio sem vírgula. Futuro: **mesóclise** ou próclise (*entregar-se-á; não se entregará*), nunca ênclise. Particípio não recebe ênclise.
+## 7. Reescrever sem mudar o sentido
+1. Preserve **quem fez** e **quem recebeu** a ação.
+2. Preserve o **tempo verbal**.
+3. Preserve a **relação** (causa, oposição, condição).
+4. Refaça **concordância, regência e crase**.
+> [passo] “Os guardas orientaram a comerciante.” Passiva: “A comerciante **foi orientada** pelos guardas.” Mesmo tempo, mesmos papéis.
+> [caso] “O guarda viu o homem **com o binóculo**.” Quem estava com o binóculo? A frase é ambígua. Uma reescrita clara: “**Com o binóculo**, o guarda viu o homem”.
+? “Embora tenha estudado, errou” pode virar “Como estudou, errou”?
+! Não. A concessão viraria **causa**.
+## Resumo
+- Verbo concorda com o sujeito, mesmo posposto.
+- Haver (existir) e fazer (tempo): singular, inclusive com auxiliar.
+- Implicar (acarretar): sem “em”.
+- Preferir uma coisa a outra.
+- Reescrita: mesmos papéis, tempo e relação lógica.
+== QUESTOES
+Q esp | Documentos internacionais | A | Declaração Universal (1948); Decretos 591 e 592/1992
+Assinale a opção que distingue corretamente os documentos.
++ A Declaração Universal não foi submetida a ratificação; os Pactos de 1966 são tratados. :: Naturezas jurídicas diferentes.
+- A Declaração Universal é lei brasileira; os Pactos são decretos municipais. :: Todos têm origem internacional.
+- A Declaração Universal é de 1966; os Pactos, de 1948. :: As datas foram trocadas.
+- A Declaração Universal só trata de direitos sociais; os Pactos, de guerra. :: Os conteúdos estão incorretos.
+= A Declaração influenciou os Pactos, que criaram obrigações para os Estados que os assumiram.
+Q esp | Documentos internacionais | M | Decreto 591/1992, art. 2º
+A obrigação de realizar progressivamente os direitos, até o máximo dos recursos disponíveis, está prevista de modo típico no
++ Pacto de Direitos Econômicos, Sociais e Culturais. :: Art. 2º, item 1.
+- Estatuto dos Refugiados. :: Trata do reconhecimento da condição de refugiado.
+- texto da Lei da Anistia. :: Trata de fatos políticos passados.
+- regimento do CNDH. :: Trata de órgão nacional.
+= A não discriminação, contudo, é exigida desde logo.
+Q esp | Pacto Civil | A | Decreto 592/1992, art. 4º
+Durante emergência que ameaça a nação, regularmente proclamada, o Pacto Civil admite, nos limites necessários, suspender temporariamente
++ parte da liberdade de circulação. :: Não está na lista de direitos intangíveis.
+- a proibição da escravidão. :: Não admite suspensão.
+- a irretroatividade da lei penal. :: Não admite suspensão.
+- o reconhecimento da personalidade jurídica. :: Não admite suspensão.
+= A medida deve ser estritamente necessária e não discriminatória.
+Q esp | Pacto Civil | M | Decreto 592/1992, art. 10
+Quanto às pessoas privadas de liberdade, o Pacto estabelece que
++ devem ser tratadas com humanidade e respeito à dignidade. :: Art. 10, item 1.
+- perdem todos os direitos durante a pena. :: A prisão não suprime a dignidade.
+- processados e condenados ficam sempre juntos. :: Devem ficar separados, salvo situação excepcional.
+- jovens são mantidos com adultos por economia. :: Devem ser separados.
+= A finalidade do sistema inclui reforma e reabilitação moral.
+Q esp | Declaração Universal | A | Declaração Universal dos Direitos Humanos, art. 18
+Um servidor mudou de religião e foi impedido pelo chefe de usar, fora do serviço, símbolo de sua nova crença. À luz da Declaração Universal, a proibição
++ fere a liberdade religiosa, que inclui mudar de crença. :: Previsão do art. 18.
+- é válida, pois a crença não pode mudar. :: A Declaração assegura a mudança.
+- é válida, pois a religião só se exerce em casa. :: O exercício pode ser público ou particular.
+- fere apenas o direito à propriedade. :: O direito atingido é outro.
+= O artigo protege pensamento, consciência e religião.
+Q esp | CNDH | A | Lei 12.986/2014, arts. 2º e 6º
+O Conselho Nacional dos Direitos Humanos soube, pela imprensa, de grave violação, sem que a vítima o procurasse. O Conselho
++ pode agir por iniciativa própria. :: Art. 2º, § 2º.
+- precisa de autorização da vítima. :: A atuação independe de provocação.
+- só age por ordem do STF. :: Não há essa condição.
+- deve julgar criminalmente o autor. :: Não exerce função jurisdicional penal.
+= O órgão pode apurar, recomendar e representar às autoridades competentes.
+Q esp | CNDH | M | Lei 12.986/2014, art. 3º
+Quanto à sua composição, o Conselho Nacional dos Direitos Humanos reúne
++ onze representantes públicos e onze da sociedade civil. :: Previsão do art. 3º.
+- vinte e dois membros indicados pelos governadores. :: Não é essa a forma de composição.
+- onze ministros do Supremo Tribunal Federal. :: O CNDH não é tribunal.
+- vinte e três peritos internacionais. :: Esse número lembra o Comitê da CEDAW.
+= A função dos conselheiros não é remunerada.
+Q esp | Anistia | A | Lei 6.683/1979, art. 1º e § 2º
+Segundo a literalidade da Lei da Anistia,
++ alcança crimes políticos e conexos no período fixado, com exceções expressas. :: Art. 1º, §§ 1º e 2º.
+- alcança qualquer crime comum até hoje. :: Há período e relação política exigidos.
+- alcança só militares. :: Também abrange civis nas hipóteses legais.
+- garante pagamento de vencimentos atrasados. :: O art. 11 afasta esse efeito.
+= O período vai de 2 de setembro de 1961 a 15 de agosto de 1979.
+Q esp | Refugiados | A | Lei 9.474/1997, arts. 7º e 8º
+Uma pessoa entrou no Brasil por caminho não autorizado, fugindo de perseguição por opinião política. É correto afirmar que
++ ela pode pedir refúgio e não será devolvida ao território onde corre risco. :: Arts. 7º, § 1º, e 8º.
+- ela perde o direito, por ter entrado irregularmente. :: O ingresso irregular não impede o pedido.
+- ela deve voltar e entrar pelo posto oficial. :: Isso poderia expô-la ao perigo.
+- ela só pode pedir refúgio se tiver emprego. :: Não é requisito legal.
+= O procedimento de refúgio é gratuito e sigiloso.
+Q esp | Refugiados | M | Lei 9.474/1997, arts. 12 e 29
+A primeira decisão sobre o pedido de refúgio e o recurso contra a negativa cabem, respectivamente,
++ ao Conare e ao Ministro da Justiça. :: Arts. 12 e 29.
+- ao prefeito e ao governador. :: A matéria é federal.
+- ao ACNUR e ao STF. :: O ACNUR participa sem votar no Conare.
+- ao Conselho Tutelar e ao juiz. :: Não corresponde ao procedimento.
+= O prazo do recurso é de quinze dias da notificação.
+Q esp | Direitos da criança | A | Declaração dos Direitos da Criança (1959); Convenção de 1989
+Um candidato afirmou que a Declaração de 1959 é tratado e define criança como menor de 18 anos. A afirmação
++ está errada nas duas partes. :: É declaração e não fixa essa idade.
+- está certa nas duas partes. :: As características lembram a Convenção de 1989.
+- está certa só quanto à idade. :: A Declaração não define idade.
+- está certa só quanto à natureza. :: Não é tratado.
+= A Convenção de 1989, em regra, considera criança quem tem menos de 18 anos.
+Q esp | Povos indígenas | A | Declaração da ONU sobre os Direitos dos Povos Indígenas, arts. 10 e 19
+Uma obra pública afetará comunidade indígena. A consulta foi feita depois do início dos trabalhos e em linguagem técnica sem tradução. Faltaram as qualidades de
++ prévia e informada. :: Veio tarde e sem compreensão adequada.
+- gratuita e secreta. :: Não são os elementos do conceito.
+- paga e escrita. :: Não são exigências da fórmula.
+- judicial e militar. :: Não correspondem ao consentimento.
+= O consentimento deve ser livre, prévio e informado, com consulta de boa-fé.
+Q port | Sujeito | A |
+Em “Faltaram, na última reunião, os representantes dos bairros mais distantes”, o sujeito é
++ os representantes dos bairros mais distantes. :: São eles que faltaram.
+- na última reunião. :: É adjunto adverbial.
+- indeterminado. :: O sujeito está expresso.
+- inexistente. :: O verbo faltar tem sujeito na frase.
+= O sujeito posposto continua a comandar a concordância.
+Q port | Concordância | A |
+Está correta a concordância em:
++ Deve haver soluções, e já existem propostas. :: Haver é impessoal; existir concorda.
+- Devem haver soluções, e já existem propostas. :: O auxiliar de “haver” fica no singular.
+- Deve haver soluções, e já existe propostas. :: “Existir” deve ir ao plural.
+- Devem haver soluções, e já existe propostas. :: Há dois erros.
+= A impessoalidade do verbo principal passa ao auxiliar.
+Q port | Concordância nominal | M |
+De acordo com as regras de concordância nominal, está correta a frase:
++ Seguem anexas as fotografias, e é proibida a sua divulgação. :: Os adjetivos concordam com os nomes.
+- Seguem anexo as fotografias, e é proibido a sua divulgação. :: Faltam concordâncias.
+- Seguem anexas as fotografias, e é proibido a sua divulgação. :: Com artigo, usa-se “proibida”.
+- Segue anexas as fotografias, e é proibida a sua divulgação. :: O verbo deve ir ao plural.
+= Sem o determinante, seria “é proibido entrada”.
+Q port | Regência | A |
+Assinale a frase correta quanto à regência.
++ O atraso implica advertência, e prefiro prevenir a punir. :: As duas construções seguem a norma.
+- O atraso implica em advertência, e prefiro prevenir a punir. :: Nesse sentido, “implicar” dispensa “em”.
+- O atraso implica advertência, e prefiro mais prevenir do que punir. :: “Preferir” não usa “mais” nem “do que”.
+- O atraso implica em advertência, e prefiro prevenir do que punir. :: Há dois desvios.
+= A norma-padrão distingue “implicar algo”, acarretar, de “implicar com alguém”.
+Q port | Pronome relativo | A |
+Completa corretamente “A regra ........ o servidor se referiu continua válida”:
++ a que :: Referir-se exige a preposição “a”.
+- que :: Falta a preposição.
+- de que :: A preposição não corresponde ao verbo.
+- cuja :: “Cuja” indica posse e liga dois nomes.
+= Pergunte ao verbo: referiu-se a quê? A preposição passa para antes do relativo.
+Q port | Orações | M |
+Em “A equipe treinou tanto que venceu o desafio”, a segunda oração expressa
++ consequência. :: “Tanto... que” marca o resultado.
+- causa. :: A causa está na primeira oração.
+- concessão. :: Não há obstáculo.
+- condição. :: Não há hipótese.
+= Diferencie: a causa provoca; a consequência resulta.
+Q port | Voz passiva | M |
+A forma passiva de “A central registrará todas as chamadas” é
++ Todas as chamadas serão registradas pela central. :: Mantém o futuro e os papéis.
+- Todas as chamadas foram registradas pela central. :: Mudou para o passado.
+- Todas as chamadas seriam registradas pela central. :: Mudou para hipótese.
+- A central será registrada por todas as chamadas. :: Trocou agente e paciente.
+= O verbo “ser” assume o tempo do verbo da voz ativa.
+Q port | Reescrita | A |
+Mantém o sentido de “Caso chova, o evento será transferido” a frase:
++ Se chover, o evento será transferido. :: Conserva a condição.
+- Como choveu, o evento foi transferido. :: Indica causa e fato ocorrido.
+- Embora chova, o evento será transferido. :: Indica concessão.
+- Assim que choveu, o evento foi transferido. :: Indica tempo passado.
+= “Caso” pede presente do subjuntivo; “se” pede futuro do subjuntivo.
+== CARDS
+esp | Declaração Universal: data? => 10 de dezembro de 1948.
+esp | Pactos de 1966 no Brasil: desde quando? => 1992 (Decretos 591 e 592).
+esp | Direitos sociais: tipo de realização? => Progressiva, sem discriminação.
+esp | Tortura pode ser autorizada em emergência? => Nunca.
+esp | CNDH: composição? => 11 do poder público + 11 da sociedade civil.
+esp | CNDH demite servidor? => Não; recomenda o afastamento.
+esp | Período da anistia? => 02/09/1961 a 15/08/1979.
+esp | Quem decide o refúgio? => Conare; recurso ao Ministro da Justiça em 15 dias.
+esp | Não devolução? => Não enviar a pessoa para onde corre risco.
+esp | Consentimento indígena? => Livre, prévio e informado.
+port | Vendem-se casas ou vende-se casas? => Vendem-se casas.
+port | Devem haver ou deve haver problemas? => Deve haver.
+port | Implicar com sentido de acarretar? => Sem “em”: implica multa.
+port | Preferir? => Uma coisa a outra.
+port | “Pois” depois do verbo? => Conclusão.
+port | A regra ........ me referi? => A que me referi.

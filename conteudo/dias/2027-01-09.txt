@@ -1,0 +1,310 @@
+== BLOCO esp | ECA III: medidas de proteção, ato infracional e garantias (arts. 98 a 114)
+fonte: eca | Lei 8.069/1990, arts. 98 a 128 (texto vigente)
+pontos: Quando cabem medidas de proteção; Princípios; Medidas do art. 101; Acolhimento; Ato infracional; Criança x adolescente; Apreensão e identificação; Medidas socioeducativas
+youtube: ECA ato infracional artigos 103 a 114; medidas de proteção artigo 101; medidas socioeducativas ECA; apreensão de adolescente guarda municipal
+---
+Este é um dos temas mais próximos da rotina do guarda. Duas perguntas resolvem quase tudo: **a pessoa é criança ou adolescente?** e **houve ato infracional ou situação de risco?**
+## Medidas de proteção: quando cabem (art. 98)
+Sempre que os direitos forem **ameaçados ou violados**:
+1. por ação ou omissão da **sociedade ou do Estado**;
+2. por falta, omissão ou abuso dos **pais ou responsável**;
+3. em razão da **própria conduta**.
+Podem ser **isoladas, cumuladas ou substituídas a qualquer tempo** (art. 99), com preferência às que **fortaleçam vínculos** familiares e comunitários (art. 100).
+### Princípios do art. 100 que mais confundem
+| Princípio | Ideia |
+| **Intervenção precoce** | Agir **logo que** a situação de perigo for conhecida |
+| **Intervenção mínima** | Atuar só quem é **indispensável** |
+| **Proporcionalidade e atualidade** | Medida **necessária e adequada** ao perigo **no momento** da decisão |
+| **Responsabilidade parental** | Que os **pais assumam** seus deveres |
+| **Prevalência da família** | Preferir manter na família natural ou extensa; depois, adotiva |
+| **Obrigatoriedade da informação** | Informar direitos, motivos e forma da intervenção |
+| **Oitiva obrigatória e participação** | Direito de ser **ouvido** e de participar |
+> [pegadinha] **Precoce** fala de **tempo**: agir cedo. **Mínima** fala de **quem** intervém: só o indispensável.
+## Medidas do art. 101
+1. Encaminhamento aos pais, com **termo de responsabilidade**
+2. Orientação, apoio e acompanhamento temporários
+3. **Matrícula e frequência** obrigatórias
+4. Inclusão em serviços de proteção e apoio à família
+5. Requisição de **tratamento** médico, psicológico ou psiquiátrico
+6. Inclusão em programa para dependência de álcool e drogas
+7. **Acolhimento institucional**
+8. **Acolhimento familiar**
+9. Colocação em **família substituta**
+> [atualizacao] A **Lei 15.280/2025** ampliou o inciso V: o tratamento se estende às **famílias**, se for o caso, especialmente quando houve crime contra a **dignidade sexual**.
+O **Conselho Tutelar** aplica as medidas **I a VII** (art. 136, I). A inclusão em acolhimento familiar e a família substituta são do **juiz**.
+### Acolhimento não é prisão
+- É **provisório e excepcional**, transição para o retorno à família ou, sem isso, para família substituta (§ 1º).
+- **Não implica privação de liberdade**.
+- O **afastamento do convívio familiar** é de competência **exclusiva do juiz**, ressalvadas medidas **emergenciais** para proteger vítimas (§ 2º).
+- O encaminhamento a entidade exige **Guia de Acolhimento**, expedida pelo **juiz** (§ 3º).
+- Deve ocorrer no local **mais próximo** da residência dos pais (§ 7º).
+? Se há risco grave e imediato, é preciso esperar a decisão judicial para proteger a criança?
+! Não. Admitem-se medidas **emergenciais**, com comunicação imediata às autoridades. A decisão sobre o afastamento é do juiz.
+## Ato infracional (arts. 103 a 105)
+**Ato infracional** é a conduta descrita como **crime ou contravenção penal**. Menores de 18 são **penalmente inimputáveis**: não cometem crime nem recebem pena no sentido técnico.
+A idade considerada é a da **data do fato** (art. 104, parágrafo único). Se o fato ocorreu aos 17 e a pessoa foi localizada aos 18, segue-se o **ECA**.
+| Autor | Consequência |
+| **Criança** (até 12 incompletos) | Só **medidas de proteção** (art. 101) |
+| **Adolescente** | **Medidas socioeducativas** (112), que podem incluir as de proteção I a VI |
+> [importante] A criança que pratica ato infracional é encaminhada ao **Conselho Tutelar**, e **não** à delegacia para apreensão. Não recebe medida socioeducativa.
+| Linguagem técnica para adulto | Para adolescente |
+| Crime ou contravenção | Ato infracional |
+| Prisão | **Apreensão** |
+| Mandado de prisão | Mandado de busca e apreensão |
+| Pena | Medida socioeducativa |
+| Denúncia | **Representação** |
+## Direitos individuais (arts. 106 a 109)
+- Só é privado de liberdade em **flagrante** de ato infracional ou por **ordem escrita e fundamentada** do juiz.
+- Direito à **identificação dos responsáveis** pela apreensão e à informação de seus direitos.
+- Apreensão e local comunicados **incontinenti** (imediatamente) ao **juiz** e à **família** ou pessoa indicada.
+- Examina-se **desde logo** a possibilidade de **liberação imediata**.
+- **Internação provisória**, antes da sentença: máximo de **45 dias**, com decisão fundamentada, indícios suficientes de autoria e materialidade e necessidade imperiosa.
+- **Civilmente identificado** não passa por identificação compulsória, salvo para **confrontação**, havendo **dúvida fundada**.
+> [caso] Um adolescente de 15 anos é surpreendido roubando um celular. O guarda pode apreendê-lo em flagrante, preservar a integridade, informar os direitos, comunicar a família e apresentá-lo à **autoridade policial competente**. O art. 178 do ECA proíbe levá-lo em **compartimento fechado** de veículo policial em condições atentatórias à dignidade ou com risco à integridade.
+Sobre algemas, a Súmula Vinculante 11 exige resistência, fundado receio de fuga ou perigo, com justificativa por escrito. Para menor de idade, o cuidado é redobrado.
+? Um menino de 11 anos furtou um brinquedo. O guarda deve apreendê-lo em flagrante e pedir internação?
+! **Não.** Ele é **criança**: cabem medidas de proteção, com encaminhamento ao Conselho Tutelar e aos responsáveis.
+## Garantias processuais (arts. 110 e 111)
+Devido processo legal; conhecimento formal da acusação; igualdade na relação processual; **defesa técnica por advogado**; assistência judiciária gratuita; ser **ouvido pessoalmente** pela autoridade; pedir a **presença dos pais** em **qualquer fase**.
+A Súmula 342 do STJ considera **nula** a desistência de outras provas diante da **confissão** do adolescente.
+## Medidas socioeducativas (arts. 112 a 114)
+> [importante] O recorte do edital termina no art. **114**. Os prazos de execução, citados a partir da reparação do dano, estão nos arts. 116 a 122: leia como **contexto extra**, sem prioridade para memorizar.
+| Medida | Ideia central |
+| **Advertência** | Verbal, reduzida a termo. Basta **materialidade + indícios** de autoria |
+| **Reparar o dano** | Atos com reflexo patrimonial |
+| **Prestação de serviços** | Até **6 meses**; até **8 horas semanais** |
+| **Liberdade assistida** | Prazo **mínimo de 6 meses**; há orientador |
+| **Semiliberdade** | Atividades externas **sem** autorização judicial; sem prazo determinado |
+| **Internação** | Até **3 anos**; reavaliação no máximo a cada **6 meses**; liberação compulsória aos **21** |
+A medida leva em conta a **capacidade** de cumprir, as **circunstâncias** e a **gravidade**. **Trabalho forçado** é proibido em qualquer hipótese.
+**Internação** só em três casos (art. 122): **violência ou grave ameaça** a pessoa; **reiteração** em outras infrações graves; **descumprimento reiterado** e injustificável de medida anterior (neste caso, até **3 meses**). Para o STJ, o ato análogo ao tráfico, por si só, **não** obriga à internação (Súmula 492).
+> [pegadinha] As medidas II a VI exigem **prova suficiente de autoria e materialidade**. A **advertência** se contenta com materialidade e **indícios** de autoria (art. 114).
+## Resumo
+- Criança: medidas de proteção. Adolescente: socioeducativas e proteção.
+- Ato infracional: crime ou contravenção; idade na data do fato.
+- Apreensão: flagrante ou ordem judicial escrita; comunicar juiz e família.
+- Internação antes da sentença: no máximo 45 dias.
+- Escolha da medida: capacidade, circunstâncias e gravidade. Trabalho forçado: nunca.
+- Advertência: materialidade + indícios de autoria.
+== BLOCO mat | Raciocínio lógico: sequências e padrões
+fonte: https://www.obmep.org.br/ | OBMEP: banco de questões gratuito
+pontos: Sequências numéricas; Progressões; Sequências de letras; Ciclos e resto da divisão; Calendário; Padrões em figuras; Dedução por tabelas; Princípio do pior caso
+youtube: raciocínio lógico sequências numéricas concurso; questões de calendário raciocínio lógico; sequência de letras e figuras; princípio da casa dos pombos questões
+---
+Raciocínio lógico não é adivinhar. É **levantar uma regra, testar em todos os termos** e só depois responder.
+## Sequências numéricas
+Roteiro de busca:
+1. Calcule as **diferenças** entre vizinhos.
+2. Se não ajudar, calcule as **razões** (divisões).
+3. Verifique **posições alternadas**: pode haver duas sequências.
+4. Procure **quadrados, cubos, primos** ou soma dos anteriores.
+| Sequência | Regra | Próximo |
+| 4, 9, 14, 19 | +5 | 24 |
+| 3, 6, 12, 24 | × 2 | 48 |
+| 2, 3, 5, 8, 12 | +1, +2, +3, +4 | 17 |
+| 1, 4, 9, 16 | quadrados | 25 |
+| 1, 1, 2, 3, 5 | soma dos dois anteriores | 8 |
+| 5, 20, 7, 18, 9, 16 | alternadas: +2 e −2 | 11 |
+### Achar um termo distante
+**Progressão aritmética (PA)**: termo na posição n = primeiro termo + (n − 1) × razão.
+> [exemplo] Na sequência 7, 11, 15..., qual é o 50º termo? Razão 4. São 49 passos: 7 + 49 × 4 = **203**.
+> [pegadinha] Até o 50º termo há **49** saltos, e não 50. É o mesmo raciocínio de postes: 10 postes em linha têm **9** intervalos.
+**Soma de uma PA**: (primeiro + último) × quantidade ÷ 2. De 1 a 100: 101 × 50 = **5.050**.
+? Um agente faz ronda às 19h e, depois, a cada 45 minutos. A que horas começa a **5ª** ronda?
+! Quatro intervalos: 4 × 45 = 180 min = 3 h. Às **22h**.
+## Sequências de letras
+Numere o alfabeto de 26 letras: A = 1, ..., Z = 26.
+> [exemplo] B, E, H, K: posições 2, 5, 8, 11. Soma 3. Próxima: 14 = **N**.
+Também se usam iniciais: S, T, Q, Q, S, S, D (dias) ou J, F, M, A, M, J (meses).
+## Ciclos: use o resto
+Se um padrão se repete a cada **c** posições, divida a posição por c. O **resto** diz a posição no ciclo; **resto 0** indica o **último** do ciclo.
+> [exemplo] Cores: verde, amarelo, azul, branco, repetidas. Qual é a 47ª? 47 ÷ 4 = 11, resto **3** → **azul**.
+> [exemplo] Último algarismo de 3^{20}: os finais de 3^{1}, 3^{2}... são 3, 9, 7, 1. 20 ÷ 4 tem resto 0 → último do ciclo: **1**.
+### Calendário
+A semana é um ciclo de **7**. Para avançar N dias, use o **resto** de N ÷ 7.
+> [passo] Se hoje é quarta, que dia será daqui a 100 dias?
+> 100 ÷ 7 = 14, resto 2.
+> Quarta + 2 = **sexta**.
+Um ano comum tem 365 = 52 × 7 + **1**: a mesma data avança **1** dia da semana; se passar por **29 de fevereiro**, avança **2**.
+? Escala 12 por 36: o guarda trabalha dia 1º. Trabalha também no dia 25 do mesmo mês?
+! O ciclo é de 48 horas, 2 dias: trabalha nos dias **ímpares**. **Sim**, trabalha no dia 25.
+## Padrões em figuras
+Observe, um atributo por vez: **quantidade, forma, cor, posição e giro**. Depois confirme em todas as figuras.
+> [exemplo] Figuras feitas com palitos: 1 quadrado usa 4; 2 quadrados em linha usam 7; 3 usam 10. Regra: 3n + 1. Para 20 quadrados: **61** palitos.
+## Dedução com tabela
+Para “quem é quem”, monte uma tabela e marque **sim** ou **não**. Cada **sim** elimina os demais na mesma linha e na coluna.
+> [passo] Ana, Bia e Caio atuam em escola, trânsito e praça, um em cada. Ana não está no trânsito. Bia está na praça.
+> Bia = praça. Restam escola e trânsito para Ana e Caio.
+> Ana não está no trânsito → Ana = escola. Caio = **trânsito**.
+## Pior caso
+Para **garantir** um resultado, pense na pior sorte possível e some 1.
+> [exemplo] Uma gaveta escura tem 10 meias pretas e 8 brancas. Quantas retirar para **garantir** um par da mesma cor? Pior caso: uma de cada (2). A **3ª** forma o par.
+> [pegadinha] O total de meias não importa nesse caso. O que importa é o número de **cores**.
+? Em um grupo de 13 pessoas, é certo que duas fazem aniversário no mesmo mês?
+! **Sim.** São 12 meses. No pior caso, 12 pessoas em meses diferentes; a 13ª repete.
+## Resumo
+- Teste a regra em todos os termos.
+- n-ésimo termo: n − 1 saltos.
+- Ciclos: resto da divisão; resto 0 é o último.
+- Calendário: resto por 7.
+- Dedução: tabela de sim e não.
+- Garantir: pior caso + 1.
+== QUESTOES
+Q esp | Medidas de proteção | M | Lei 8.069/1990, art. 98
+As medidas de proteção do ECA são aplicáveis quando os direitos da criança ou do adolescente forem ameaçados ou violados, inclusive
++ em razão de sua própria conduta. :: É a hipótese do inciso III do art. 98.
+- somente por ação dos pais. :: Também por ação ou omissão da sociedade ou do Estado.
+- somente após condenação criminal do agressor. :: Não dependem de condenação.
+- apenas quando já houver dano consumado. :: A ameaça ao direito já basta.
+= Três origens: sociedade/Estado, pais/responsável, própria conduta.
+Q esp | Medidas de proteção | A | Lei 8.069/1990, art. 100, parágrafo único, VI
+O dever de as autoridades atuarem logo que a situação de perigo seja conhecida corresponde ao princípio da
++ intervenção precoce. :: É a definição do inciso VI.
+- intervenção mínima. :: Refere-se à atuação só das autoridades indispensáveis.
+- responsabilidade parental. :: Refere-se a que os pais assumam seus deveres.
+- prevalência da família. :: Refere-se à preferência por manter ou reintegrar na família.
+= Precoce: quando agir. Mínima: quem deve agir.
+Q esp | Medidas de proteção | A | Lei 8.069/1990, art. 101, § 1º
+Sobre o acolhimento institucional, o ECA estabelece que se trata de medida
++ provisória e excepcional, que não implica privação de liberdade. :: É a redação do § 1º do art. 101.
+- permanente, destinada a famílias de baixa renda. :: A pobreza, por si, não justifica o acolhimento.
+- punitiva, aplicável a quem pratica ato infracional. :: Tem natureza de proteção.
+- provisória, equivalente à internação socioeducativa. :: A internação é privativa de liberdade; o acolhimento, não.
+= Serve de transição para o retorno à família ou para a colocação em família substituta.
+Q esp | Medidas de proteção | M | Lei 8.069/1990, art. 101, § 3º
+A Guia de Acolhimento, necessária ao encaminhamento a instituição de acolhimento, é expedida
++ pela autoridade judiciária. :: É o que prevê o § 3º do art. 101.
+- pela guarda municipal. :: A guarda não tem essa competência.
+- pelo diretor da instituição. :: A instituição recebe a criança e não expede a guia.
+- pelo delegado de polícia. :: Não há essa atribuição.
+= Em urgência, protege-se primeiro e comunica-se de imediato.
+Q esp | Ato infracional | M | Lei 8.069/1990, art. 103
+Considera-se ato infracional a conduta
++ descrita como crime ou contravenção penal. :: É a definição do art. 103.
+- descrita apenas como crime grave. :: Inclui qualquer crime e também contravenção.
+- que viola regra escolar. :: A indisciplina escolar não é, por si, ato infracional.
+- que desagrada os pais ou responsáveis. :: Não há relação com a definição legal.
+= Mesmo tipo penal, regime diferente em razão da idade.
+Q esp | Ato infracional | A | Lei 8.069/1990, arts. 105 e 101
+Uma criança de 11 anos praticou conduta descrita como furto. De acordo com o ECA, a ela correspondem
++ as medidas de proteção previstas no art. 101. :: É a regra do art. 105.
+- as medidas socioeducativas, com prazo reduzido. :: Não se aplicam a crianças.
+- a internação provisória por até 45 dias. :: É cabível apenas a adolescente.
+- as penas do furto, com redução. :: Menores de 18 são inimputáveis.
+= Criança: proteção. Adolescente: medidas socioeducativas, com ou sem proteção.
+Q esp | Ato infracional | A | Lei 8.069/1990, art. 104, parágrafo único
+Um jovem praticou roubo dois dias antes de completar 18 anos e foi localizado um mês depois. A ele se aplica
++ o ECA, pois se considera a idade na data do fato. :: É a regra do parágrafo único do art. 104.
+- o Código Penal, pois já é maior de idade. :: A maioridade posterior não muda o regime.
+- o Código Penal, com atenuante por idade. :: Não há imputabilidade na data do fato.
+- nenhuma norma, pois completou 18 anos. :: O ECA pode ser aplicado até os 21 anos.
+= A apuração e a medida seguem o ECA, com limite de 21 anos.
+Q esp | Apreensão e garantias | M | Lei 8.069/1990, art. 106
+O adolescente só pode ser privado de liberdade
++ em flagrante de ato infracional ou por ordem escrita e fundamentada do juiz competente. :: É o texto do art. 106.
+- por decisão do Conselho Tutelar, em caso de reincidência. :: O Conselho não determina privação de liberdade.
+- por ordem verbal da autoridade policial, em caso de suspeita fundada. :: Exige-se flagrante ou ordem judicial escrita.
+- a pedido dos pais, para fins de correção disciplinar. :: Não é hipótese legal.
+= É a mesma lógica da garantia constitucional aplicada aos adultos.
+Q esp | Apreensão e garantias | A | Lei 8.069/1990, art. 107
+Apreendido um adolescente em flagrante, a apreensão e o local onde ele se encontra serão comunicados imediatamente
++ à autoridade judiciária competente e à família ou pessoa por ele indicada. :: É a exigência do art. 107.
+- à escola e ao empregador do adolescente, para controle de frequência. :: Não é o que determina o artigo.
+- somente ao Conselho Tutelar, que decidirá sobre a internação. :: O Conselho não decide internação, e o artigo aponta outros destinatários.
+- à imprensa local, com nome e foto, para identificação de vítimas. :: A divulgação violaria a proteção da identidade.
+= Também se examina, desde logo, a possibilidade de liberação imediata.
+Q esp | Apreensão e garantias | M | Lei 8.069/1990, art. 108
+A internação de adolescente antes da sentença pode durar, no máximo,
++ 45 dias. :: É o prazo do art. 108.
+- 30 dias. :: Não é o prazo legal.
+- 90 dias. :: Não corresponde ao art. 108.
+- 6 meses. :: É o intervalo máximo de reavaliação da internação definitiva.
+= A decisão deve ser fundamentada e demonstrar a necessidade imperiosa.
+Q esp | Medidas socioeducativas | A | Lei 8.069/1990, art. 114, parágrafo único
+Pode ser aplicada com base em prova da materialidade e indícios suficientes da autoria a medida de
++ advertência. :: É a exceção do parágrafo único do art. 114.
+- internação. :: Exige provas suficientes de autoria e materialidade.
+- semiliberdade. :: Também exige provas suficientes.
+- liberdade assistida. :: Também exige provas suficientes.
+= Ressalva-se a remissão, que tem regime próprio.
+Q esp | Medidas socioeducativas | M | Lei 8.069/1990, art. 112, §§ 1º e 2º
+Ao escolher a medida socioeducativa, a autoridade competente deve levar em conta
++ a capacidade de cumpri-la, as circunstâncias e a gravidade. :: Critérios do art. 112, § 1º.
+- a renda da família e o bairro em que ela mora. :: A lei não prevê esses critérios.
+- a possibilidade de impor trabalho forçado. :: O § 2º proíbe trabalho forçado em qualquer hipótese.
+- a preferência manifestada pela vítima. :: Não é critério do dispositivo.
+= Os três critérios servem para adequar a medida ao adolescente e ao fato praticado.
+Q mat | Sequências | M | 
+Na sequência 3, 4, 7, 12, 19, 28, ..., o próximo termo é
++ 39. :: As diferenças são 1, 3, 5, 7, 9; a próxima é 11: 28 + 11.
+- 37. :: Repete a diferença 9.
+- 38. :: Soma 10, mas as diferenças são ímpares.
+- 41. :: Soma 13, pulando uma diferença.
+= Também se pode ver como quadrado + 3: 0+3, 1+3, 4+3, 9+3... 36+3 = 39.
+Q mat | Sequências | A | 
+Um painel exibe os números 6, 13, 20, 27, ..., sempre com o mesmo acréscimo. O 40º número exibido será
++ 279. :: 6 + 39 × 7 = 279.
+- 286. :: Usa 40 saltos em vez de 39.
+- 272. :: Usa 38 saltos.
+- 280. :: Calcula 40 × 7, ignorando o primeiro termo.
+= Do 1º ao 40º termo há 39 acréscimos de 7.
+Q mat | Sequências | M | 
+Na sequência de letras C, F, I, L, ..., considerando o alfabeto de 26 letras, a próxima é
++ O. :: Posições 3, 6, 9, 12 e 15; a 15ª letra é O.
+- N. :: É a 14ª letra; avançou 2.
+- P. :: É a 16ª letra; avançou 4.
+- M. :: É a 13ª letra; avançou 1.
+= O avanço é de 3 posições a cada termo: 3, 6, 9, 12 e, portanto, 15.
+Q mat | Ciclos e calendário | M | 
+Se 21 de fevereiro de certo ano cai em um domingo, o dia da semana 60 dias depois será
++ quinta-feira. :: 60 ÷ 7 = 8, resto 4: domingo + 4.
+- quarta-feira. :: Corresponde a resto 3.
+- sexta-feira. :: Corresponde a resto 5.
+- domingo. :: Exigiria múltiplo de 7.
+= Só o resto da divisão por 7 altera o dia da semana.
+Q mat | Ciclos e calendário | A | 
+Luzes de sinalização acendem na ordem vermelha, azul, branca, amarela e verde, repetindo o ciclo. A 138ª luz a acender será
++ branca. :: 138 ÷ 5 = 27, resto 3: terceira cor.
+- azul. :: Corresponde a resto 2.
+- amarela. :: Corresponde a resto 4.
+- verde. :: Corresponde a resto 0.
+= Divida a posição pelo tamanho do ciclo e observe o resto.
+Q mat | Dedução e pior caso | A | 
+Marta, Nei e Otto trabalham na praça, na escola e no terminal, um em cada local. Marta não trabalha na escola nem no terminal. Nei não trabalha no terminal. Logo,
++ Otto trabalha no terminal. :: Marta fica na praça; Nei, na escola; resta o terminal para Otto.
+- Nei trabalha na praça. :: A praça é de Marta.
+- Otto trabalha na escola. :: A escola é de Nei.
+- Marta trabalha na escola. :: Contraria o enunciado.
+= Comece por quem tem mais restrições: Marta só pode estar na praça.
+Q mat | Dedução e pior caso | A | 
+Em uma caixa há 6 lanternas pretas, 5 amarelas e 4 vermelhas. Sem olhar, o menor número de lanternas a retirar para garantir pelo menos duas da mesma cor é
++ 4. :: No pior caso, as três primeiras têm cores diferentes; a quarta repete.
+- 3. :: Podem sair três cores diferentes.
+- 2. :: Podem sair duas cores diferentes.
+- 7. :: Garantiria algo diferente: ao menos uma lanterna não preta.
+= O pior caso é retirar uma lanterna de cada cor (3); a seguinte, a 4ª, repete uma delas.
+Q mat | Dedução e pior caso | M | 
+Com palitos, monta-se uma fila de triângulos: 1 triângulo usa 3 palitos; 2 usam 5; 3 usam 7. Para 25 triângulos, são necessários
++ 51 palitos. :: Regra 2n + 1: 2 × 25 + 1 = 51.
+- 75 palitos. :: Supõe triângulos separados: 25 × 3.
+- 50 palitos. :: Esquece o palito inicial.
+- 53 palitos. :: Corresponde a 26 triângulos.
+= O primeiro usa 3; cada novo acrescenta 2.
+== CARDS
+esp | Três origens da situação do art. 98? => Sociedade ou Estado; pais ou responsável; própria conduta.
+esp | Intervenção precoce x mínima? => Precoce: agir logo. Mínima: só autoridades indispensáveis.
+esp | Acolhimento institucional priva de liberdade? => Não. É provisório e excepcional.
+esp | Quem expede a Guia de Acolhimento? => O juiz.
+esp | Criança que pratica ato infracional? => Só medidas de proteção (art. 101).
+esp | Idade considerada no ato infracional? => A da data do fato.
+esp | Hipóteses de apreensão de adolescente? => Flagrante de ato infracional ou ordem judicial escrita e fundamentada.
+esp | A quem comunicar a apreensão? => Ao juiz competente e à família ou pessoa indicada, imediatamente.
+esp | Internação antes da sentença: prazo máximo? => 45 dias, com decisão fundamentada.
+esp | Critérios para escolher a medida do adolescente? => Capacidade de cumprir, circunstâncias e gravidade (art. 112, § 1º).
+esp | Exigência de prova para advertência? => Materialidade e indícios suficientes de autoria.
+esp | O adolescente pode ser obrigado a trabalho forçado? => Não, em hipótese alguma (art. 112, § 2º).
+mat | n-ésimo termo de uma PA? => Primeiro + (n − 1) × razão.
+mat | Ciclo de c posições: como achar a posição N? => Resto de N ÷ c; resto 0 é o último do ciclo.
+mat | Dia da semana daqui a N dias? => Avance o resto de N ÷ 7.
+mat | Como garantir um resultado? => Imagine o pior caso e some 1.
+mat | 10 postes em linha têm quantos intervalos? => 9.

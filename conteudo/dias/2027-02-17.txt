@@ -1,0 +1,271 @@
+== BLOCO esp | Revisão: Constituição para o cargo de guarda municipal
+fonte: cf88 | Constituição, arts. 1º a 11, 18 a 31, 37 a 41, 144 e 144-A, até a EC 142/2026
+pontos: Fundamentos e objetivos; Direitos na abordagem; Casa e prisão; Remédios; Greve; Competências; Município; Servidor; Segurança pública
+youtube: artigo 5 constituição questões comentadas segurança pública; competências da união estados e municípios resumo; emenda constitucional 142 artigo 5
+---
+Leia pensando no **serviço**: cada direito aqui define o que o guarda pode, deve ou não pode fazer.
+## 1. Base (arts. 1º a 4º)
+**Fundamentos**: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. **Objetivos**: *construir, garantir, erradicar, promover*.
+> [pegadinha] Verbo no infinitivo é **objetivo**. “Dignidade” é **fundamento**. “Defesa da paz” é princípio das **relações internacionais**.
+## 2. Na rua: art. 5º em ação
+| Situação | Regra |
+| Mandar fazer algo | Só com base em **lei** (II) |
+| Tratar pessoa detida | Vedada **tortura** e tratamento degradante (III) |
+| Manifestação | **Pacífica, sem armas**, com **aviso**, sem autorização (XVI) |
+| Crítica ao poder público | Livre, **vedado o anonimato** (IV) |
+| Culto | Livre exercício e proteção dos locais (VI) |
+| Prender | **Flagrante** ou **ordem judicial** escrita (LXI), salvo casos militares |
+| Preso | Comunicação **imediata** ao juiz e à família; **silêncio**; advogado; identificação de quem prendeu (LXII a LXIV) |
+| Provas | **Ilícitas** são inadmissíveis (LVI) |
+### Casa (XI)
+A qualquer hora: **consentimento, flagrante, desastre, socorro**. **Ordem judicial**: só **durante o dia**. O STF (**Tema 280**) exige **fundadas razões** para a entrada forçada em flagrante, justificadas depois.
+> [caso] Denúncia anônima diz que há drogas em uma casa, sem outro elemento. Só isso não autoriza arrombar a porta. É preciso apurar sinais concretos e acionar o órgão competente.
+**Algemas** (SV 11): só diante de **resistência, fundado receio de fuga ou perigo**, com justificativa **por escrito**.
+? O suspeito fica calado na abordagem. O silêncio prova culpa?
+! Não. É direito constitucional. Dados de identificação seguem regras próprias.
+### Crimes no art. 5º
+| Tratamento | Crimes |
+| **Imprescritíveis** e inafiançáveis | **Racismo**; ação de **grupos armados** contra a ordem constitucional |
+| Inafiançáveis, sem **graça ou anistia** | **Tortura, tráfico, terrorismo, hediondos** |
+> [atualizacao] A **EC 142/2026** acrescentou regras mais severas para organizações criminosas de alta periculosidade ou lesividade, além de tutela das **vítimas** (LXXX) e da finalidade da pena (LXXXI).
+## 3. Remédios
+| Problema | Remédio |
+| Locomoção | ***Habeas corpus*** |
+| Informação **sobre a própria pessoa** | ***Habeas data*** |
+| Direito líquido e certo | **Mandado de segurança** |
+| Falta de norma | **Mandado de injunção** |
+| Patrimônio público, moralidade | **Ação popular** (cidadão) |
+## 4. Direitos sociais (arts. 6º a 11)
+Greve do trabalhador comum: **permitida**, com regras. Militares: proibida. Quem atua diretamente na segurança pública: o STF, no **Tema 541**, **veda** a greve. A decisão é relevante para a guarda.
+> [importante] **Sindicato** é livre: ninguém é obrigado a filiar-se. Trabalho: **14** aprendiz, **16** comum, **18** noturno, perigoso ou insalubre.
+## 5. Quem faz o quê (arts. 21 a 30)
+| Competência | Tipo | Exemplo |
+| **União** (22) | Legislar, **privativa** | Penal, trânsito, trabalho |
+| **Todos** (23) | **Comum**, administrativa | Saúde, meio ambiente, educação para o **trânsito** |
+| **União, Estados e DF** (24) | Legislar, **concorrente** | Orçamento, meio ambiente, educação |
+| **Município** (30) | **Interesse local** e suplementar | Comércio local, transporte coletivo |
+| **Estados** (25) | **Residual** | O que não for vedado |
+> [pegadinha] O Município não aparece no *caput* do art. 24, mas pode **suplementar** a legislação federal e a estadual (art. 30, II).
+? Lei municipal pode criar crime para quem picha a praça?
+! Não. Direito **penal** é da **União**. O Município pode prever **sanção administrativa** local.
+## 6. Município e servidor
+Lei orgânica: **2 turnos, 10 dias, 2/3**. Controle externo: **Câmara**, com o Tribunal de Contas. Parecer prévio: só cai por **2/3**.
+Concurso: **até 2 anos**, mais uma prorrogação igual. Estabilidade: **3 anos** com avaliação. Improbidade: suspensão dos direitos políticos, perda da função, indisponibilidade de bens e ressarcimento (37, § 4º).
+## 7. Segurança pública
+Guarda no **§ 8º**; polícia municipal no **inciso VII** e no **§ 8º-A**; controle externo do **MP** no **§ 8º-B**; Susp no **art. 144-A**.
+? O prefeito pode, por decreto, transformar a guarda em polícia municipal amanhã?
+! Não. São necessárias as condições do § 8º-A, além da organização por **lei**.
+## Resumo
+- Prisão: flagrante ou ordem judicial. Casa: ordem só de dia.
+- Racismo e grupos armados: imprescritíveis.
+- União legisla sobre penal e trânsito; Município, sobre interesse local.
+- Guarda: greve vedada, conforme o entendimento do STF para a segurança pública.
+- Polícia municipal depende de condições constitucionais.
+== BLOCO dir | Revisão: Direito Constitucional geral
+fonte: cf88 | Constituição, arts. 1º a 19, 29 a 31 e 37 a 41, até a EC 142/2026
+pontos: Poderes; Igualdade e legalidade; Associação e propriedade; Nacionalidade; Direitos políticos; Federação; Vedações; Administração
+youtube: nacionalidade e direitos políticos questões; organização político administrativa artigo 18 e 19; direitos e deveres individuais resumo
+---
+## 1. Estado brasileiro
+República **Federativa**, formada pela união **indissolúvel** de Estados, Municípios e DF. Poderes **independentes e harmônicos**: Legislativo, Executivo e Judiciário.
+| Forma de... | Brasil |
+| Estado | **Federação** |
+| Governo | **República** |
+| Sistema | **Presidencialismo** |
+| Regime | **Democracia** |
+> [pegadinha] “Forma de governo federativa” está errado. Federação é forma de **Estado**.
+## 2. Direitos individuais
+- **Igualdade** formal: a lei vale para todos. **Material**: tratar diferenças para corrigir desigualdade.
+- **Associação**: criação livre; caráter **paramilitar** proibido. Suspender: decisão judicial. Dissolver: **trânsito em julgado**.
+- **Propriedade**: atende à **função social**. Em **iminente perigo público**, a autoridade usa o bem particular, com indenização **ulterior, se houver dano**.
+- **Lei penal** não retroage, salvo para **beneficiar** o réu.
+- **Pena** não passa da pessoa do condenado; reparação do dano alcança herdeiros até o valor da herança.
+- **Extradição**: nato, **nunca**. Naturalizado: crime comum **antes** da naturalização ou envolvimento comprovado com **tráfico**.
+> [caso] Durante enchente, a Defesa Civil usa um barco particular. Se houver dano, o dono será indenizado **depois**. Não é preciso pagamento antecipado.
+? Penas proibidas pela Constituição?
+! **Morte** (salvo guerra declarada), caráter **perpétuo**, **trabalhos forçados**, **banimento** e **cruéis**.
+## 3. Nacionalidade
+**Nato**: nascido no Brasil, salvo pais estrangeiros **a serviço de seu país**; ou nascido fora, de pai ou mãe brasileira, nas hipóteses do art. 12. **Naturalizado**: língua portuguesa, **1 ano** e idoneidade; demais, **mais de 15 anos** sem condenação penal, e pedido.
+**Privativos de nato**: Presidente e Vice, presidentes da Câmara e do Senado, ministro do **STF**, diplomata, oficial das Forças Armadas, ministro da **Defesa**.
+> [atualizacao] Desde a **EC 131/2023**, obter outra nacionalidade **não** causa, por si só, a perda da brasileira.
+## 4. Direitos políticos
+| Voto | Quem |
+| Obrigatório | Maiores de **18** |
+| Facultativo | **16 e 17**, maiores de **70**, **analfabetos** |
+| Vedado | Estrangeiros e **conscritos** |
+Idades: **35** presidente e senador; **30** governador; **21** prefeito e deputado; **18** vereador. Chefe do Executivo: **uma** reeleição consecutiva.
+> [atualizacao] A **EC 142/2026** incluiu a **prisão provisória**, durante o recolhimento, entre as hipóteses de suspensão dos direitos políticos (art. 15).
+> [compare] **Plebiscito**: povo decide **antes**. **Referendo**: povo confirma ou rejeita **depois**.
+## 5. Organização (arts. 18 e 19)
+Todos os entes são **autônomos**; Brasília é a **Capital Federal**. Criar Município: **lei estadual**, período fixado em lei complementar federal, **estudo de viabilidade** e **plebiscito**.
+**É vedado**: depender de igreja ou aliar-se a ela, salvo colaboração de interesse público; **recusar fé** a documentos públicos; distinguir **brasileiros**.
+? Uma repartição municipal pode recusar certidão emitida por outro Estado só por ser “de fora”?
+! Não. O art. 19, II, proíbe **recusar fé aos documentos públicos**.
+## 6. Administração
+**LIMPE**. Cargo em comissão: livre nomeação, para **direção, chefia e assessoramento**. Função de confiança: só **efetivos**. Nepotismo é vedado (**SV 13**). Publicidade oficial **sem promoção pessoal**.
+Aposentadoria e acumulação seguem regras próprias. Acumular exige **horários compatíveis** e hipótese permitida.
+> [passo] Diante de um caso de acumulação: 1) os **horários** são compatíveis? 2) São dois de professor, professor com outro cargo ou dois da saúde? Se faltar uma resposta positiva, é **vedada**.
+## Resumo
+- Federação: forma de Estado. República: forma de governo.
+- Dissolver associação: trânsito em julgado.
+- Nato não é extraditado.
+- Vereador 18; prefeito 21; governador 30; presidente 35.
+- Plebiscito antes; referendo depois.
+== QUESTOES
+Q esp | Direitos fundamentais | A | Constituição, art. 5º, XI; STF, Tema 280
+Guardas forçaram a entrada em residência com base apenas em denúncia anônima, sem outro sinal de crime. Encontraram objetos ilícitos. Segundo o STF, a entrada
++ é problemática, pois faltavam fundadas razões anteriores. :: O achado posterior não substitui a justificativa.
+- é lícita, porque algo foi encontrado. :: O resultado não legitima a entrada.
+- é lícita, se ocorreu de dia. :: Sem ordem judicial, o horário não resolve.
+- é lícita, pois denúncia anônima vale como mandado. :: Não tem força de ordem judicial.
+= As razões precisam existir antes da entrada e poder ser justificadas depois.
+Q esp | Direitos fundamentais | M | Súmula Vinculante 11 do STF
+O uso de algemas é lícito quando houver
++ resistência ou receio de fuga, com justificativa. :: Teor da súmula.
+- qualquer prisão, por padronização. :: O uso não é automático.
+- pedido da vítima, sem outro motivo. :: Não é critério da súmula.
+- interesse em mostrar o preso ao público. :: Violaria a dignidade.
+= O uso irregular pode gerar responsabilidade e nulidade do ato.
+Q esp | Direitos fundamentais | A | Constituição, art. 5º, XLII a XLIV
+Quanto aos crimes mencionados na Constituição, é correto afirmar que
++ o tráfico é inafiançável, mas não foi declarado imprescritível. :: Inciso XLIII.
+- a tortura é imprescritível e admite fiança. :: É inafiançável; a imprescritibilidade não consta do inciso.
+- o racismo é prescritível e admite fiança. :: É inafiançável e imprescritível.
+- o terrorismo admite graça e anistia. :: A Constituição as proíbe.
+= Imprescritíveis, no texto, são o racismo e a ação de grupos armados.
+Q esp | Remédios constitucionais | A | Constituição, art. 5º, LXVIII a LXXIII
+Um cidadão deseja anular ato que causa prejuízo ao patrimônio histórico do Município. O instrumento constitucional próprio é
++ a ação popular. :: Inciso LXXIII.
+- o habeas data. :: Protege informação pessoal.
+- o habeas corpus. :: Protege a locomoção.
+- o mandado de injunção. :: Supre falta de norma.
+= O autor deve ser cidadão e, salvo má-fé, fica isento de custas.
+Q esp | Direitos sociais | A | Constituição, art. 9º; STF, Tema 541
+Servidores que atuam diretamente na segurança pública pretendem iniciar greve. Segundo a tese do STF,
++ a greve lhes é vedada, em qualquer modalidade. :: Trata-se de tema 541.
+- a greve é livre, sem condição. :: A tese a proíbe.
+- a greve é possível com aviso de 24 horas. :: O aviso não afasta a vedação.
+- a greve depende de autorização da vítima. :: Critério inexistente.
+= O poder público deve participar de mediação promovida pelos órgãos classistas.
+Q esp | Competências | A | Constituição, arts. 22, XI, e 23, XII
+Sobre trânsito, a repartição constitucional de competências prevê que
++ legislar é privativo da União, e educar é tarefa comum de todos. :: Arts. 22, XI, e 23, XII.
+- legislar é exclusivo dos Municípios. :: A competência legislativa é da União.
+- educar é tarefa apenas dos Estados. :: A competência é comum.
+- legislar é tarefa comum de todos os entes. :: A competência comum é administrativa.
+= O Município atua na fiscalização e na organização do trânsito local, conforme o CTB.
+Q esp | Competências | M | Constituição, arts. 22, I, e 30, I
+A Câmara aprovou lei que cria crime, com pena de prisão, para quem estacionar sobre a calçada. A lei é
++ inconstitucional, pois só a União legisla sobre direito penal. :: Previsão do art. 22, I.
+- constitucional, por ser assunto local. :: Interesse local não permite criar crime.
+- constitucional, se o prefeito sancionou. :: A sanção não corrige a falta de competência.
+- inconstitucional, pois a competência é do Estado. :: Trata-se de é da União.
+= Sanções administrativas de trânsito também seguem a lei nacional.
+Q esp | Município | A | Constituição, art. 31
+Compete ao controle externo do Município, segundo a Constituição,
++ ser exercido pela Câmara Municipal. :: Art. 31, § 1º.
+- ser exercido pela guarda municipal. :: Ela não controla as contas públicas.
+- ser exercido apenas pelo próprio prefeito. :: O controle interno é do Executivo.
+- ser exercido pela Assembleia Legislativa. :: Ela atua em relação ao Estado.
+= O contribuinte também pode examinar as contas durante sessenta dias por ano.
+Q esp | Administração Pública | A | Constituição, art. 37, § 4º
+Assinale a consequência que NÃO consta do art. 37, § 4º, para atos de improbidade.
++ Prisão perpétua do servidor. :: Pena perpétua é proibida no Brasil.
+- Suspensão dos direitos políticos. :: Consta do dispositivo.
+- Perda da função pública. :: Consta do dispositivo.
+- Ressarcimento ao erário. :: Consta do dispositivo.
+= A indisponibilidade dos bens também é mencionada; a ação penal corre à parte.
+Q esp | Administração Pública | M | Constituição, art. 37, I e II
+A investidura em cargo efetivo de guarda municipal exige
++ aprovação prévia em concurso público. :: Art. 37, II.
+- indicação de autoridade local. :: Seria incompatível com o cargo efetivo.
+- eleição pelos moradores. :: Não é cargo eletivo.
+- contrato verbal de experiência. :: Não atende à Constituição.
+= Cargos em comissão são exceção, limitada a direção, chefia e assessoramento.
+Q esp | Segurança pública | A | Constituição, art. 144, § 8º-A
+Um Município sem guarda deseja criar polícia municipal. Entre as condições constitucionais está
++ a acreditação periódica pelo conselho estadual competente. :: Exigência ligada ao § 8º-A.
+- a subordinação do efetivo ao Exército. :: A instituição é civil e municipal.
+- a dispensa de formação dos agentes. :: A formação segue parâmetros nacionais.
+- a extinção da Polícia Militar no Estado. :: Os órgãos coexistem com atribuições próprias.
+= A capacidade financeira por receita própria também deve ser demonstrada.
+Q esp | Prisão | M | Constituição, art. 5º, LXI a LXIV
+Ao efetuar prisão em flagrante, o agente deve observar, entre outros, o direito do preso
++ à identificação dos responsáveis por sua prisão. :: Art. 5º, LXIV.
+- de escolher o juiz do processo. :: O juiz é definido por regras prévias.
+- de impedir o registro da ocorrência. :: O registro é dever do serviço.
+- de ser liberado se tiver residência. :: Residência não desfaz o flagrante.
+= Também são assegurados silêncio, assistência da família e de advogado.
+Q dir | Princípios fundamentais | M | Constituição, arts. 1º e 18
+Quanto à organização do Estado brasileiro, assinale a associação correta.
++ Forma de Estado: federação. :: Há entes políticos autônomos.
+- Forma de governo: federação. :: Forma de governo é república.
+- Sistema de governo: monarquia. :: O sistema é presidencialista.
+- Forma de Estado: presidencialismo. :: Presidencialismo é sistema de governo.
+= Separe Estado, governo e sistema: federação, república e presidencialismo.
+Q dir | Direitos individuais | A | Constituição, art. 5º, XVII a XIX
+Uma associação de moradores foi acusada de irregularidades. Para dissolvê-la compulsoriamente, é necessária
++ decisão judicial transitada em julgado. :: Art. 5º, XIX.
+- ordem escrita do prefeito. :: O Executivo não pode dissolvê-la.
+- decisão judicial liminar, em qualquer caso. :: Dissolver exige decisão definitiva.
+- votação da Câmara Municipal. :: O Legislativo não tem esse poder.
+= A suspensão das atividades exige decisão judicial, ainda que não definitiva.
+Q dir | Direitos individuais | A | Constituição, art. 5º, XXV
+Em incêndio, bombeiros usaram caminhão-pipa particular, sem autorização do dono, e o danificaram. A Constituição
++ permite o uso, com indenização posterior pelo dano. :: Art. 5º, XXV.
+- proíbe o uso sem ordem judicial. :: Há iminente perigo público.
+- exige pagamento antes do uso. :: A indenização é ulterior.
+- dispensa indenização em qualquer hipótese. :: Havendo dano, ela é devida.
+= O instituto é a requisição administrativa.
+Q dir | Nacionalidade | A | Constituição, art. 12, I
+O filho de um casal estrangeiro nasceu em Fortaleza. O pai trabalhava no Brasil para empresa privada. A criança é
++ brasileira nata. :: Os pais não estavam a serviço de seu país.
+- estrangeira, por ter pais estrangeiros. :: A regra é o local do nascimento.
+- naturalizada, depois de um ano. :: Não precisa de naturalização.
+- apátrida, até completar 18 anos. :: Já nasce brasileira.
+= A exceção atinge pais estrangeiros que estejam a serviço de seu país.
+Q dir | Direitos políticos | A | Constituição, art. 14, § 7º
+A irmã do prefeito, que nunca exerceu mandato, deseja concorrer a vereadora no mesmo Município, com ele no cargo. Em regra, a Constituição a considera
++ inelegível, por ser parente de segundo grau. :: Art. 14, § 7º.
+- elegível, pois o cargo é diferente. :: A regra alcança o território do titular.
+- elegível, pois irmãos não são parentes próximos. :: Irmãos são colaterais de segundo grau.
+- inelegível, apenas se morar com o prefeito. :: A moradia comum não é critério.
+= A exceção é para quem já tem mandato eletivo e concorre à reeleição.
+Q dir | Direitos políticos | A | Constituição, art. 14, §§ 1º e 4º
+Quanto ao analfabeto, a Constituição estabelece que
++ o voto é facultativo, e ele é inelegível. :: Art. 14, §§ 1º, II, “a”, e 4º.
+- o voto é proibido, mas ele é elegível. :: As duas partes estão erradas.
+- o voto é obrigatório, e ele é elegível. :: As duas partes estão erradas.
+- o voto é facultativo, e ele é elegível. :: Ele não pode ser eleito.
+= Votar e ser votado são capacidades diferentes.
+Q dir | Federação | M | Constituição, art. 19, II
+Servidora municipal recusou certidão pública autêntica apenas porque fora emitida em outro Estado. A recusa
++ viola a vedação de recusar fé a documentos públicos. :: Art. 19, II.
+- é correta, pois certidões valem só no Estado de origem. :: Têm validade nacional, em regra.
+- é correta, por autonomia municipal. :: A autonomia não autoriza essa recusa.
+- viola apenas o Código Penal. :: Há vedação constitucional expressa.
+= Pode haver verificação de autenticidade, se existir dúvida concreta.
+Q dir | Administração | A | Súmula Vinculante 13 do STF
+Um diretor nomeou a irmã para cargo em comissão administrativo em seu setor. O ato
++ viola a vedação ao nepotismo. :: Irmã é parente de segundo grau.
+- é válido, por ser livre a nomeação. :: A liberdade encontra limite constitucional.
+- é válido, se ela não receber gratificação. :: O vínculo indevido permanece.
+- viola a regra somente se ela for cônjuge. :: A súmula alcança parentes até o terceiro grau.
+= Nomeações recíprocas para contornar a regra também são vedadas.
+== CARDS
+esp | Entrada em casa por ordem judicial? => Só durante o dia.
+esp | Denúncia anônima, sozinha, autoriza entrada forçada? => Não; são necessárias fundadas razões.
+esp | Algemas? => Resistência, receio de fuga ou perigo; justificativa escrita.
+esp | Crimes imprescritíveis na CF? => Racismo e ação de grupos armados contra a ordem constitucional.
+esp | Quem legisla sobre direito penal e trânsito? => União, privativamente.
+esp | Greve de quem atua diretamente na segurança pública? => Vedada (Tema 541).
+esp | Ação popular: quem propõe? => Cidadão.
+dir | Federação é forma de quê? => De Estado.
+dir | Dissolver associação? => Decisão judicial transitada em julgado.
+dir | Uso de bem particular em perigo iminente? => Permitido; indenização posterior, se houver dano.
+dir | Nato pode ser extraditado? => Nunca.
+dir | Idade para vereador e prefeito? => 18 e 21.
+dir | Analfabeto? => Voto facultativo e inelegível.
+dir | Plebiscito x referendo? => Antes x depois do ato.
+dir | Preso provisório e direitos políticos? => Suspensos durante o recolhimento (EC 142/2026).
+dir | Nepotismo: até que grau? => Terceiro (SV 13).

@@ -1,0 +1,291 @@
+== BLOCO esp | Constitucional: princípios fundamentais (arts. 1º a 4º)
+fonte: cf88 | Constituição Federal, Preâmbulo e arts. 1º a 4º
+pontos: Conceito e classificação da Constituição; Forma de Estado, de governo, sistema e regime; Fundamentos (SoCiDiVaPlu); Separação dos Poderes; Objetivos fundamentais; Princípios das relações internacionais
+youtube: princípios fundamentais constituição artigo 1 ao 4; fundamentos e objetivos da república diferença; classificação das constituições concurso; princípios das relações internacionais artigo 4
+---
+A banca não costuma perguntar “o que é dignidade?”. Ela troca um item de lista: coloca um **fundamento** entre os **objetivos** ou um **objetivo** entre os **princípios internacionais**. Quem domina quatro artigos curtos ganha pontos seguros.
+## Noções de Direito Constitucional
+**Direito Constitucional** é o ramo do direito público que estuda a organização do Estado, a distribuição do poder e os direitos fundamentais. A **Constituição** é a norma suprema: toda lei precisa ser compatível com ela. A incompatibilidade chama-se **inconstitucionalidade**.
+### Como se classifica a Constituição de 1988
+| Critério | CF/1988 | O que significa |
+| Origem | **Promulgada** | Feita por Assembleia Constituinte eleita; a outorgada é imposta |
+| Forma | **Escrita** | Reunida em documento solene |
+| Extensão | **Analítica** | Extensa, detalhada |
+| Elaboração | **Dogmática** | Produto de um momento e de um órgão constituinte |
+| Estabilidade | **Rígida** | Exige processo mais difícil que o das leis para ser alterada |
+| Conteúdo | **Formal** | É constitucional o que está no texto, seja qual for o assunto |
+> [importante] **Rigidez** não é imutabilidade. A CF muda por emenda: três quintos dos votos, em dois turnos, em cada Casa (art. 60, § 2º). O que não pode ser **abolido** são as cláusulas pétreas: forma federativa de Estado; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais (art. 60, § 4º).
+### Eficácia das normas (José Afonso da Silva)
+- **Plena**: produz efeitos imediatos e não admite restrição por lei comum. Ex.: art. 2º.
+- **Contida**: produz efeitos imediatos, mas a lei pode restringir. Ex.: liberdade profissional (art. 5º, XIII).
+- **Limitada**: depende de lei para produzir todos os efeitos. Ex.: greve do servidor (art. 37, VII).
+O **Preâmbulo** orienta a interpretação, mas, segundo o STF, não tem força normativa autônoma. A menção a Deus não torna o Brasil um Estado confessional: ele é **laico** (art. 19, I).
+## Art. 1º: o que o Brasil é e em que se apoia
+> [lei] “A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos: I - a soberania; II - a cidadania; III - a dignidade da pessoa humana; IV - os valores sociais do trabalho e da livre iniciativa; V - o pluralismo político.”
+Do texto se tiram quatro escolhas:
+| Pergunta | Resposta | Alternativas que não adotamos |
+| Forma de **governo** | República | Monarquia |
+| Forma de **Estado** | Federação | Estado unitário |
+| **Sistema** de governo | Presidencialismo | Parlamentarismo |
+| **Regime** político | Democracia | Autocracia |
+- **União indissolúvel**: não existe direito de separação (secessão). Tentativa pode levar a intervenção federal (art. 34, I).
+- **Territórios** não aparecem no art. 1º. Se forem criados, integram a União (art. 18, § 2º) e não são entes federativos.
+Para os **fundamentos**, use **SO-CI-DI-VA-PLU**: soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa, pluralismo político.
+> [pegadinha] Três trocas recorrentes: “valores sociais do trabalho e da **propriedade**” (é livre iniciativa); “pluralismo **partidário**” (é político, conceito mais amplo, de convivência de ideias); “**independência** nacional” como fundamento (é princípio internacional, art. 4º; o fundamento é **soberania**).
+### Parágrafo único: de onde vem o poder
+“Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou **diretamente**, nos termos desta Constituição.” É a **democracia semidireta**: representantes + instrumentos diretos (plebiscito, referendo e iniciativa popular, art. 14).
+? Um candidato disse que o poder “emana dos representantes eleitos pelo povo”. Onde está o erro?
+! O poder emana **do povo**. Os representantes apenas o **exercem** em nome dele.
+## Art. 2º: separação dos Poderes
+“São Poderes da União, **independentes e harmônicos** entre si, o Legislativo, o Executivo e o Judiciário.” A separação não é absoluta: há **freios e contrapesos**. O Presidente veta lei; o Congresso derruba o veto; o Judiciário declara a lei inconstitucional; o Senado aprova ministros do STF.
+Ministério Público, Defensoria e Tribunais de Contas são instituições autônomas, mas **não são Poderes**. Os Municípios têm Executivo e Legislativo, mas **não têm Judiciário próprio**.
+## Art. 3º: aonde se quer chegar
+Os **objetivos fundamentais** começam com **verbos no infinitivo**:
+1. **Construir** uma sociedade livre, justa e solidária.
+2. **Garantir** o desenvolvimento nacional.
+3. **Erradicar** a pobreza e a marginalização e **reduzir** as desigualdades sociais e regionais.
+4. **Promover** o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
+Mnemônico: **CON-GA-ERRA-PRO**. São normas programáticas: orientam políticas públicas e a interpretação das leis.
+> [pegadinha] Pobreza e marginalização: **erradicar**. Desigualdades: **reduzir**. A troca dos verbos torna o item errado.
+> [caso] Um programa municipal cria escolinhas de esporte em bairros vulneráveis para jovens sem distinção de origem. Isso realiza objetivos do art. 3º (reduzir desigualdades e promover o bem de todos). A dignidade da pessoa, que inspira o programa, é **fundamento** do art. 1º.
+## Art. 4º: como o Brasil se comporta lá fora
+São dez princípios das **relações internacionais**:
+| Inciso | Princípio |
+| I | Independência nacional |
+| II | Prevalência dos direitos humanos |
+| III | Autodeterminação dos povos |
+| IV | Não intervenção |
+| V | Igualdade entre os Estados |
+| VI | Defesa da paz |
+| VII | Solução pacífica dos conflitos |
+| VIII | Repúdio ao terrorismo e ao racismo |
+| IX | Cooperação entre os povos para o progresso da humanidade |
+| X | Concessão de asilo político |
+O parágrafo único manda buscar a **integração** econômica, política, social e cultural dos povos da **América Latina**, visando a uma comunidade **latino-americana** de nações.
+> [pegadinha] “América do Sul”, “Mercosul” ou “comunidade sul-americana” estão errados. E o art. 4º, VIII, fala em **terrorismo e racismo**; o tráfico de drogas aparece no art. 5º, XLIII, não aqui.
+? Classifique: (a) cidadania; (b) defesa da paz; (c) garantir o desenvolvimento nacional; (d) prevalência dos direitos humanos.
+! (a) fundamento; (b) relação internacional; (c) objetivo; (d) relação internacional.
+## Resumo
+- República (governo), Federação (Estado), presidencialismo (sistema), democracia (regime).
+- Fundamentos: SO-CI-DI-VA-PLU. São substantivos: o que sustenta.
+- Objetivos: CON-GA-ERRA-PRO. São verbos: a meta.
+- Relações internacionais: dez incisos + integração **latino-americana**.
+- Poder emana do povo; exercício representativo ou direto.
+- Poderes independentes e harmônicos, com freios e contrapesos.
+== BLOCO dir | Administração Pública e seus princípios
+fonte: cf88 | Constituição Federal, art. 37, caput e §§ 1º, 4º e 6º
+fonte: lei9784 | Lei 9.784/1999, art. 2º (princípios e critérios)
+pontos: Administração direta e indireta; Desconcentração e descentralização; LIMPE aplicado; Princípios implícitos; Nepotismo; Autotutela e tutela
+youtube: administração direta e indireta autarquia fundação empresa pública; desconcentração e descentralização; princípios administrativos implícitos; súmula vinculante 13 nepotismo; autotutela e tutela
+---
+No dia 21 você viu os princípios em visão geral. Agora o objetivo é **aplicá-los**: diante de uma situação, dizer qual foi violado e por quê.
+## Como a Administração se organiza
+- **Administração direta**: os próprios entes (União, estados, DF e municípios) e seus **órgãos**. Órgão **não tem personalidade jurídica**. A Secretaria de Segurança de um município é órgão.
+- **Administração indireta**: **entidades** com personalidade jurídica própria.
+| Entidade | Natureza | Criação (CF, art. 37, XIX) | Exemplo |
+| Autarquia | Direito público | **Criada** por lei específica | INSS |
+| Fundação pública | Direito público ou privado | Lei específica cria ou autoriza; lei complementar define áreas | IBGE |
+| Empresa pública | Direito privado, capital 100% público | Instituição **autorizada** por lei | Caixa |
+| Sociedade de economia mista | Direito privado, S.A., controle público | Instituição **autorizada** por lei | Banco do Brasil |
+**Desconcentração** distribui tarefas **dentro da mesma pessoa** (cria órgãos; há hierarquia). **Descentralização** transfere a **outra pessoa** (cria entidade ou delega; há vinculação, não hierarquia).
+> [importante] Descon**cen**tração: **ce**ntro continua o mesmo. Descentralização: outra pessoa entra em cena.
+? A prefeitura dividiu a Secretaria de Saúde em três coordenadorias. É desconcentração ou descentralização?
+! **Desconcentração**: repartição interna, sem criar nova pessoa jurídica.
+## Os princípios expressos em situações reais
+### Legalidade
+O agente só age com base em lei. Uma portaria não pode criar multa que a lei não previu. Isso é diferente da legalidade do particular (art. 5º, II).
+### Impessoalidade
+Tem três faces:
+- **Isonomia**: tratar igualmente quem está na mesma situação. Concurso e licitação são aplicações diretas.
+- **Finalidade**: buscar o interesse público, sem perseguir nem favorecer.
+- **Imputação**: o ato é do órgão, não da pessoa. Por isso a publicidade oficial não traz nome, símbolo ou imagem de promoção pessoal (art. 37, § 1º).
+### Moralidade
+Exige ética, lealdade e boa-fé. O **nepotismo** a viola: a **Súmula Vinculante 13** proíbe nomear cônjuge, companheiro ou parente **até o terceiro grau** da autoridade nomeante, ou de servidor da mesma pessoa jurídica em cargo de direção, chefia ou assessoramento, para cargo em comissão ou função de confiança, inclusive em designações recíprocas (nepotismo cruzado).
+> [pegadinha] O STF tem afastado a aplicação automática da súmula a **cargos políticos** (como secretário municipal), sem impedir a análise de fraude ou de manifesta falta de qualificação. Primo é parente de **quarto** grau e fica fora do limite.
+### Publicidade
+Torna o controle possível. Não é absoluta: cede à segurança da sociedade e do Estado e à intimidade. Publicidade também não é o mesmo que **publicação**: um painel ou site oficial pode cumprir a exigência quando a lei permitir.
+### Eficiência
+Entrou pela **EC 19/1998**. Pede resultado com qualidade e economia. **Não autoriza descumprir a lei** para ir mais rápido.
+> [caso] Para acelerar a compra de rádios, um gestor dispensa licitação sem base legal e obtém bom preço. A eficiência não salva o ato: houve violação da legalidade e da isonomia.
+## Princípios reconhecidos ou implícitos
+| Princípio | Ideia central | Situação típica |
+| Supremacia do interesse público | Prerrogativas do Estado | Requisição de imóvel em enchente |
+| Indisponibilidade | O gestor não é dono da coisa pública | Não pode perdoar dívida sem lei |
+| Autotutela | Rever os próprios atos | Anular nomeação ilegal |
+| Tutela | Controle finalístico sobre a indireta | Ministério supervisiona autarquia |
+| Razoabilidade e proporcionalidade | Adequação entre meio e fim | Não interditar loja por falha leve e sanável |
+| Motivação | Expor razões de fato e de direito | Justificar a negativa de licença |
+| Segurança jurídica | Estabilidade e boa-fé | Vedada aplicação retroativa de nova interpretação |
+| Continuidade | O serviço não pode parar | Limites à greve em serviço essencial |
+> [compare] **Autotutela** recai sobre os **próprios atos**. **Tutela** é o controle da administração direta sobre a **indireta**, nos limites da lei e **sem hierarquia**.
+? Uma guarda municipal usa spray em toda a plateia de um show porque um único espectador jogou uma lata. Qual princípio foi violado de modo mais evidente?
+! **Proporcionalidade** (e razoabilidade): o meio foi excessivo em relação ao fim, atingindo quem nada fez.
+## Roteiro para questões de princípio
+1. Sublinhe o **fato central** do enunciado.
+2. Pergunte o que faltou: lei (legalidade), igualdade ou interesse público (impessoalidade), ética (moralidade), transparência (publicidade) ou resultado (eficiência).
+3. Se dois parecerem caber, escolha o **mais específico**. Foto do prefeito em propaganda ofende também a moralidade, mas o texto constitucional aponta diretamente a **impessoalidade**.
+## Resumo
+- Direta = entes e órgãos (sem personalidade). Indireta = entidades (com personalidade).
+- Autarquia é criada por lei; as demais têm a instituição autorizada.
+- Desconcentração: mesma pessoa. Descentralização: outra pessoa.
+- Nepotismo: até o terceiro grau (SV 13).
+- Eficiência não dispensa legalidade.
+- Autotutela = próprios atos; tutela = controle da indireta.
+== QUESTOES
+Q esp | Fundamentos da República | M | CF, art. 1º
+Ao elaborar um cartaz sobre a Constituição, um servidor listou como fundamentos da República: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e “desenvolvimento nacional”. Para corrigir o cartaz, o último item deve ser substituído por
++ pluralismo político. :: É o quinto fundamento, previsto no art. 1º, V.
+- independência nacional. :: É princípio das relações internacionais (art. 4º, I).
+- pluralidade partidária. :: A Constituição usa expressão diversa e mais ampla no art. 1º.
+- defesa da paz. :: Também está no art. 4º, entre os princípios internacionais.
+= “Garantir o desenvolvimento nacional” é objetivo fundamental (art. 3º, II). O fundamento que faltava era o pluralismo político.
+Q esp | Fundamentos da República | A | CF, art. 1º, parágrafo único, e art. 14
+Um município consultou a população, em plebiscito, sobre tema de interesse local, embora tivesse prefeito e vereadores regularmente eleitos. À luz do art. 1º, parágrafo único, da Constituição, a consulta é
++ compatível, porque o povo exerce o poder por representantes e também diretamente. :: É a chamada democracia semidireta ou participativa.
+- incompatível, porque a eleição de representantes esgota a soberania popular. :: O texto prevê expressamente o exercício direto.
+- compatível, porque o poder emana dos representantes, que podem devolvê-lo. :: O poder emana do povo, não dos representantes.
+- incompatível, porque plebiscito só é admitido no âmbito da União. :: O art. 14 não restringe o instituto à União, e há previsão de consultas locais.
+= Plebiscito, referendo e iniciativa popular convivem com a representação eletiva.
+Q esp | Fundamentos da República | M | CF, arts. 1º e 18, § 2º
+Sobre a organização adotada pela Constituição de 1988, é correto afirmar que
++ a forma de Estado é federativa e a união entre os entes é indissolúvel. :: É o que resulta do caput do art. 1º.
+- a forma de governo é federativa e o sistema é republicano. :: República é forma de governo; federação é forma de Estado.
+- os Territórios Federais são entes autônomos que formam a República. :: Os Territórios integram a União (art. 18, § 2º) e não constam do art. 1º.
+- os Municípios podem separar-se da Federação mediante plebiscito. :: A união é indissolúvel; não há direito de secessão.
+= Forma de Estado: Federação. Forma de governo: República. Sistema: presidencialismo.
+Q esp | Objetivos fundamentais | M | CF, art. 3º
+Assinale a alternativa que apresenta apenas objetivos fundamentais da República Federativa do Brasil.
++ Construir uma sociedade livre, justa e solidária e garantir o desenvolvimento nacional. :: São os incisos I e II do art. 3º.
+- Promover o bem de todos e assegurar a prevalência dos direitos humanos. :: O segundo item é princípio internacional (art. 4º, II).
+- Erradicar a marginalização e assegurar os valores sociais do trabalho. :: Os valores sociais do trabalho são fundamento (art. 1º, IV).
+- Reduzir as desigualdades regionais e conceder asilo político. :: A concessão de asilo político está no art. 4º, X.
+= Os objetivos começam por verbos, mas a banca pode “verbalizar” itens de outros artigos para confundir. Confira o conteúdo.
+Q esp | Objetivos fundamentais | A | CF, art. 3º, III
+Um projeto de lei municipal afirma, em sua justificativa, que busca “reduzir a pobreza e a marginalização e erradicar as desigualdades sociais e regionais”, reproduzindo o art. 3º da Constituição. A citação está
++ incorreta, pois os verbos foram invertidos em relação ao texto constitucional. :: O correto é erradicar a pobreza e a marginalização e reduzir as desigualdades.
+- correta, pois reproduz fielmente um dos objetivos fundamentais. :: Os verbos “reduzir” e “erradicar” estão trocados.
+- incorreta, pois a pobreza é tratada como tema das relações internacionais. :: A erradicação da pobreza está no art. 3º, III.
+- incorreta, pois a Constituição não menciona desigualdades regionais. :: O art. 3º, III, menciona desigualdades sociais e regionais.
+= Memorize o par: pobreza e marginalização se erradicam; desigualdades se reduzem.
+Q esp | Relações internacionais | M | CF, art. 4º
+Convidado a opinar sobre conflito armado entre dois países, o Brasil declarou que não interferiria nos assuntos internos deles e que defenderia a negociação. A postura realiza diretamente os princípios da
++ não intervenção e da solução pacífica dos conflitos. :: Correspondem aos incisos IV e VII do art. 4º.
+- soberania e do pluralismo político. :: São fundamentos da República, do art. 1º.
+- não intervenção e da livre iniciativa. :: A livre iniciativa integra fundamento do art. 1º, IV.
+- igualdade entre os Estados e da cidadania. :: A cidadania é fundamento, não princípio internacional.
+= O art. 4º rege a atuação externa do país. Separe-o dos fundamentos internos do art. 1º.
+Q esp | Relações internacionais | A | CF, art. 4º, parágrafo único
+De acordo com a Constituição, a República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da
++ América Latina, visando à formação de uma comunidade latino-americana de nações. :: É a redação do parágrafo único do art. 4º.
+- América do Sul, visando à formação de um mercado comum sul-americano. :: O texto fala em América Latina e em comunidade de nações.
+- América Latina, visando à adoção de moeda e de governo comuns. :: A Constituição não prevê moeda nem governo comuns.
+- comunidade lusófona, visando à formação de uma união de países irmãos. :: Não há essa previsão no art. 4º.
+= O alcance é latino-americano, mais amplo que o sul-americano.
+Q esp | Relações internacionais | M | CF, arts. 1º e 4º
+Um candidato organizou fichas em duas pilhas: “fundamentos” e “princípios internacionais”. Está na pilha errada a ficha que colocou
++ independência nacional entre os fundamentos. :: É princípio das relações internacionais (art. 4º, I).
+- autodeterminação dos povos entre os princípios internacionais. :: Está correta: art. 4º, III.
+- cidadania entre os fundamentos. :: Está correta: art. 1º, II.
+- repúdio ao terrorismo e ao racismo entre os princípios internacionais. :: Está correta: art. 4º, VIII.
+= Soberania é fundamento; independência nacional é princípio internacional. São ideias próximas em artigos diferentes.
+Q esp | Separação dos Poderes | M | CF, art. 2º
+O Presidente da República vetou um projeto, e o Congresso Nacional rejeitou o veto. A situação ilustra
++ o sistema de freios e contrapesos, compatível com a independência e a harmonia dos Poderes. :: O controle recíproco está previsto na própria Constituição.
+- a violação da separação dos Poderes, pois nenhum deles pode rever ato de outro. :: Há controles recíprocos autorizados pela Constituição.
+- a supremacia hierárquica do Legislativo sobre o Executivo. :: Não há hierarquia entre Poderes, e sim controle constitucional.
+- a delegação de função típica do Executivo ao Congresso Nacional. :: Apreciar veto é competência própria do Congresso, não delegada.
+= Independência não significa isolamento: cada Poder limita o outro nas formas previstas na Constituição.
+Q esp | Separação dos Poderes | M | CF, art. 2º; art. 29
+Quanto aos Poderes na organização municipal, é correto afirmar que o Município
++ possui Executivo e Legislativo próprios, mas não possui Judiciário próprio. :: Prefeito e Câmara Municipal existem; o Judiciário é da União, dos estados e do DF.
+- possui os três Poderes, pois a comarca é órgão municipal. :: A comarca integra a Justiça estadual.
+- possui apenas o Executivo, pois a Câmara é órgão auxiliar do prefeito. :: A Câmara Municipal é o Poder Legislativo local, independente.
+- possui Legislativo e Ministério Público como Poderes próprios. :: O Ministério Público não é Poder, nem há Ministério Público municipal.
+= O fato de haver fórum na cidade não cria Judiciário municipal.
+Q esp | Classificação e aplicação da Constituição | A | CF, art. 60, §§ 2º e 4º
+Ao afirmar que a Constituição de 1988 é rígida, a doutrina quer dizer que ela
++ só pode ser alterada por processo mais difícil que o das leis ordinárias. :: É o conceito de rigidez, evidenciado pelo quórum das emendas.
+- não admite alteração de nenhum de seus dispositivos. :: Isso seria imutabilidade; a CF admite emendas.
+- foi imposta por um grupo sem participação de representantes do povo. :: Isso descreve constituição outorgada; a de 1988 é promulgada.
+- trata apenas de matérias materialmente constitucionais. :: Trata-se de critério de conteúdo, e a CF é formal e analítica.
+= Emenda exige três quintos dos votos, em dois turnos, em cada Casa. Isso é mais difícil que a maioria simples da lei ordinária.
+Q esp | Classificação e aplicação da Constituição | A | CF, art. 5º, XIII; doutrina sobre eficácia
+O art. 5º, XIII, assegura o livre exercício de qualquer trabalho, “atendidas as qualificações profissionais que a lei estabelecer”. Quanto à eficácia, trata-se de norma
++ contida, pois já produz efeitos, mas a lei pode restringir seu alcance. :: Sem lei, a liberdade é ampla; a lei pode exigir qualificações.
+- limitada, pois ninguém pode trabalhar enquanto não houver lei. :: O direito é exercível desde logo; não depende de lei para existir.
+- plena, pois nenhuma lei pode condicionar o exercício profissional. :: O próprio texto autoriza a lei a exigir qualificações.
+- programática, pois apenas traça meta a ser alcançada pelo Estado. :: Assegura liberdade imediatamente exigível, e não mera meta.
+= Teste prático: sem lei, o direito já funciona? Se sim e a lei puder restringir, a eficácia é contida.
+Q dir | Organização da Administração | M | CF, art. 37, XIX
+Para prestar serviço de saneamento, um município pretende instituir uma empresa pública. Segundo a Constituição, a lei específica deverá
++ autorizar a instituição da entidade. :: Empresas públicas têm a instituição autorizada por lei específica.
+- criar diretamente a entidade, como ocorre com as autarquias. :: A criação direta por lei é própria da autarquia.
+- ser complementar, para definir a área de atuação da empresa. :: A lei complementar se refere às áreas de atuação das fundações.
+- ser dispensada, bastando decreto do prefeito. :: A Constituição exige lei específica.
+= Autarquia: lei cria. Empresa pública e sociedade de economia mista: lei autoriza; a existência depende ainda do registro.
+Q dir | Organização da Administração | M | Doutrina
+Um município transferiu a gestão do trânsito, antes feita por uma secretaria, a uma autarquia criada por lei. O fenômeno descrito é a
++ descentralização, pois a atividade passou a outra pessoa jurídica. :: A autarquia tem personalidade jurídica própria.
+- desconcentração, pois a atividade continuou no mesmo ente. :: Houve transferência a pessoa jurídica distinta.
+- avocação, pois a prefeitura chamou para si a competência. :: O movimento foi oposto: a tarefa saiu da administração direta.
+- delegação hierárquica, pois a autarquia obedece à secretaria. :: Entre direta e indireta há vinculação e tutela, não hierarquia.
+= Se surge ou participa outra pessoa jurídica, há descentralização.
+Q dir | Princípios expressos | M | CF, art. 37, § 1º
+Outdoors pagos pela prefeitura anunciavam uma nova creche com a fotografia do prefeito e a frase “mais uma obra dele para você”. O dispositivo constitucional violado concretiza, de modo mais direto, o princípio da
++ impessoalidade. :: O § 1º proíbe nomes, símbolos ou imagens de promoção pessoal.
+- continuidade. :: Trata da não interrupção do serviço, o que não está em jogo.
+- autotutela. :: Refere-se ao poder de rever os próprios atos.
+- eficiência. :: Trata de resultados e uso de recursos, e não é o foco do § 1º.
+= A obra é da Administração, não do governante. A publicidade deve ser educativa, informativa ou de orientação social.
+Q dir | Princípios expressos | A | Súmula Vinculante 13
+O presidente de uma autarquia nomeou, para cargo em comissão de chefia administrativa na própria entidade, a filha de sua irmã. À luz da Súmula Vinculante 13, a nomeação é
++ vedada, porque sobrinha é parente de terceiro grau da autoridade nomeante. :: A vedação alcança parentes até o terceiro grau, inclusive.
+- permitida, porque o limite da súmula é o segundo grau de parentesco. :: O limite é o terceiro grau.
+- permitida, porque cargos em comissão são de livre nomeação. :: A liberdade de nomear encontra limite na moralidade e na impessoalidade.
+- vedada, porque nenhum parente, em qualquer grau, pode ocupar cargo público. :: Não há vedação absoluta; parentes podem, por exemplo, ingressar por concurso.
+= Conte: você, seus pais (1º), irmã (2º), sobrinha (3º). O primo seria de quarto grau.
+Q dir | Princípios expressos | M | CF, art. 37, caput; EC 19/1998
+Com a intenção de reduzir filas, um diretor aboliu, por conta própria, etapa de conferência exigida em lei para a concessão de um benefício. A conduta
++ é irregular, pois a eficiência não autoriza afastar exigência legal. :: Os princípios convivem; eficiência se busca dentro da lei.
+- é regular, pois a eficiência prevalece sobre a legalidade desde a EC 19/1998. :: A emenda acrescentou o princípio, sem lhe dar superioridade.
+- é regular, pois a etapa abolida tinha natureza meramente interna. :: O enunciado informa que a etapa era exigida por lei.
+- é irregular, pois a eficiência só se aplica às empresas estatais. :: Aplica-se à administração direta e indireta de todos os Poderes.
+= Não há hierarquia entre os princípios, e nenhum deles autoriza o agente a dispensar a lei.
+Q dir | Princípios implícitos e reconhecidos | M | Lei 9.784/1999, art. 53; Súmula 473 do STF
+Ao descobrir que uma gratificação foi concedida sem amparo legal, a própria prefeitura instaurou procedimento, ouviu a interessada e anulou o ato. A atuação decorre do princípio da
++ autotutela. :: Permite à Administração rever e anular os próprios atos ilegais.
+- tutela. :: Refere-se ao controle da administração direta sobre a indireta.
+- inafastabilidade da jurisdição. :: Garante acesso ao Judiciário, que não participou do caso.
+- presunção de legitimidade. :: É atributo do ato, e não fundamento para anulá-lo.
+= Ao anular ato que atinge interesse do particular, a Administração deve garantir contraditório e ampla defesa.
+Q dir | Princípios implícitos e reconhecidos | A | Lei 9.784/1999, art. 2º, parágrafo único, VI
+Uma padaria recebeu a primeira notificação por falta de uma placa informativa, falha corrigida em poucas horas e sem risco a consumidores. Ainda assim, o fiscal determinou o fechamento por 60 dias. A medida ofende sobretudo a
++ proporcionalidade, por impor sanção maior que a necessária ao interesse público. :: A lei exige adequação entre meios e fins.
+- publicidade, porque o fechamento de estabelecimentos deve ser sigiloso. :: Não existe tal regra de sigilo, e esse não é o problema do caso.
+- continuidade, porque padaria presta serviço público essencial. :: Trata-se de atividade privada comum.
+- indisponibilidade, porque o fiscal renunciou ao poder de punir. :: Houve excesso na punição, e não renúncia.
+= A Lei 9.784 veda obrigações, restrições e sanções em medida superior à estritamente necessária.
+Q dir | Princípios implícitos e reconhecidos | A | Lei 9.784/1999, art. 2º, parágrafo único, XIII
+Durante anos, um órgão interpretou que certo documento bastava para comprovar residência. Ao mudar de entendimento, quis cassar todos os cadastros antigos, feitos de boa-fé. O princípio que mais diretamente impede a aplicação retroativa da nova interpretação é o da
++ segurança jurídica. :: A lei veda aplicação retroativa de nova interpretação.
+- supremacia do interesse público. :: Não autoriza, por si, surpreender retroativamente o cidadão de boa-fé.
+- eficiência. :: Trata de resultados, e não da estabilidade das relações.
+- especialidade. :: Refere-se às finalidades das entidades da administração indireta.
+= A Administração pode mudar de interpretação, mas com efeitos dali em diante.
+== CARDS
+esp | Quais são os cinco fundamentos da República? => Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político.
+esp | Quais são os objetivos fundamentais (art. 3º)? => Construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir desigualdades; promover o bem de todos sem preconceitos.
+esp | Pobreza x desigualdades: quais verbos? => Erradicar a pobreza e a marginalização; reduzir as desigualdades sociais e regionais.
+esp | Independência nacional é fundamento? => Não. É princípio das relações internacionais (art. 4º, I). O fundamento é a soberania.
+esp | Cite os dez princípios do art. 4º. => Independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre os Estados; defesa da paz; solução pacífica dos conflitos; repúdio ao terrorismo e ao racismo; cooperação entre os povos; asilo político.
+esp | Integração de quais povos (art. 4º, parágrafo único)? => Da América Latina, visando a uma comunidade latino-americana de nações.
+esp | Forma de Estado, forma de governo, sistema e regime do Brasil? => Federação, República, presidencialismo e democracia.
+esp | O que é constituição rígida? => A que exige, para ser alterada, processo mais difícil que o das leis comuns.
+esp | Quem é a fonte do poder, segundo o art. 1º, parágrafo único? => O povo, que o exerce por representantes eleitos ou diretamente.
+esp | Norma de eficácia contida x limitada? => Contida: já produz efeitos e a lei pode restringir. Limitada: depende de lei para produzir todos os efeitos.
+dir | Órgão tem personalidade jurídica? => Não. Entidade tem.
+dir | Desconcentração x descentralização? => Desconcentração: divisão interna, mesma pessoa. Descentralização: outra pessoa jurídica.
+dir | Lei cria ou autoriza: autarquia e empresa pública? => Lei específica cria a autarquia e autoriza a instituição da empresa pública.
+dir | Até que grau vai a vedação da Súmula Vinculante 13? => Terceiro grau, inclusive, por parentesco em linha reta, colateral ou por afinidade.
+dir | Autotutela x tutela? => Autotutela: rever os próprios atos. Tutela: controle finalístico da administração indireta, sem hierarquia.
+dir | Qual emenda incluiu a eficiência no art. 37? => A EC 19/1998.

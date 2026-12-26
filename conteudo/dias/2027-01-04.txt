@@ -1,0 +1,305 @@
+== BLOCO esp | Estatuto do Desarmamento I: Sinarm, registro, posse e porte (arts. 1º a 13)
+fonte: lei10826 | Lei 10.826/2003, arts. 1º a 13 (texto vigente)
+fonte: https://portal.stf.jus.br/ | STF, ADI 5538 (pesquise pelo número do processo no portal)
+pontos: Sinarm e Sigma; Registro e requisitos de aquisição; Posse x porte; Quem pode portar (art. 6º); Guardas municipais e ADI 5538; Posse irregular (art. 12); Omissão de cautela (art. 13)
+youtube: estatuto do desarmamento artigo 1 ao 13 comentado; diferença entre posse e porte de arma; porte de arma guarda municipal ADI 5538; Sinarm e Sigma diferença
+---
+O tema tem peso duplo: cai na prova e define como você poderá usar arma no serviço. Estude a lei e o que o STF decidiu sobre as **guardas municipais**.
+## Sinarm (arts. 1º e 2º)
+**Sistema Nacional de Armas**, do **Ministério da Justiça**, no âmbito da **Polícia Federal**, com circunscrição em todo o território nacional. Cabe-lhe, entre outros:
+- identificar e **cadastrar** armas produzidas, importadas e vendidas;
+- cadastrar **autorizações de porte** e renovações;
+- cadastrar transferências, extravio, furto, roubo e **apreensões**;
+- identificar **modificações** que alterem características ou funcionamento;
+- cadastrar **armeiros** e conceder-lhes licença;
+- cadastrar **identificação do cano** e marcas de disparo;
+- **informar** às Secretarias de Segurança os registros e portes nos respectivos territórios.
+As armas das **Forças Armadas e Auxiliares** e as de registros próprios ficam fora do Sinarm. Elas são controladas pelo **Sigma**, do Comando do Exército.
+| Critério | Sinarm / Polícia Federal | Sigma / Comando do Exército |
+| Armas de uso **permitido** de civis | Sim | – |
+| Armas de uso **restrito** (registro) | – | Sim (art. 3º, parágrafo único) |
+| Colecionadores, atiradores e caçadores | Regulamentação recente transferiu tarefas à PF | A lei cita o Exército (arts. 9º e 24) |
+> [atualizacao] Decretos de 2023 (como o 11.615) transferiram à PF, em etapas, atividades ligadas a CACs. Como o edital cobra a **lei**, responda pelo texto dela, salvo se a questão citar o decreto.
+## Aquisição e registro (arts. 3º a 5º)
+O registro é **obrigatório**. Para **adquirir** arma de uso permitido, o interessado declara **efetiva necessidade** e comprova:
+1. **Idoneidade**: certidões criminais das Justiças Federal, Estadual, Militar e Eleitoral e **não responder** a inquérito ou processo criminal.
+2. **Ocupação lícita** e **residência certa**.
+3. **Capacidade técnica** e **aptidão psicológica**.
+- Idade mínima geral para adquirir: **25 anos** (art. 28), com ressalva para integrantes de várias instituições, inclusive **guardas municipais**.
+- A autorização de compra é **pessoal e intransferível**, para a arma indicada. Resposta em **30 dias úteis**.
+- Venda entre **pessoas físicas**: só com autorização do **Sinarm**.
+- Munição: só no **calibre** da arma registrada.
+**Certificado de registro (CRAF)**: expedido pela **PF**, com autorização do Sinarm, válido em todo o país. Autoriza a manter a arma **exclusivamente**:
+- no interior da **residência ou dependência**; ou
+- no **local de trabalho**, desde que seja o **titular ou responsável legal** pelo estabelecimento.
+Na zona **rural**, considera-se residência **toda a extensão** do imóvel (§ 5º, Lei 13.870/2019). A renovação ocorre em período **não inferior a 3 anos**, conforme regulamento.
+> [pegadinha] O **empregado** que leva sua arma registrada para o balcão da loja do patrão **não** está coberto pelo registro. Só o titular ou responsável legal está. A conduta dele é, em regra, **porte ilegal**.
+### Posse não é porte
+| Critério | **Posse** | **Porte** |
+| Onde | Dentro de casa ou do local de trabalho de que é titular | Fora desses locais, consigo ou ao alcance |
+| Documento | **Registro** (CRAF) | **Autorização de porte**, além do registro |
+| Ilegal | Art. 12 | Art. 14 |
+? Um comerciante, dono da loja, tem arma registrada no caixa. Ao fechar, coloca-a na cintura e vai para casa a pé, sem porte. Está regular?
+! Na loja, sim (posse). Na rua, **não**: porte sem autorização, art. 14.
+## Quem pode portar (art. 6º)
+A regra é a **proibição** do porte. Exceções principais:
+- **I** Forças Armadas; **II** órgãos dos incisos I a V do art. 144 da CF e Força Nacional;
+- **III** **guardas municipais**; **V** agentes operacionais da Abin e segurança do GSI;
+- **VI** polícias legislativas; **VII** agentes e guardas prisionais, escoltas e guardas portuárias;
+- **VIII** segurança privada (em serviço); **IX** entidades de desporto; **X** Auditoria da Receita e do Trabalho; **XI** segurança de tribunais e MPs.
+> [atualizacao] A **Lei 15.306/2025** reescreveu o inciso VI: agora abrange as polícias legislativas da **Câmara, do Senado e dos estados**, com porte fora de serviço e validade nacional (§ 1º).
+### Guardas municipais: o ponto mais importante
+A redação original condicionava o porte à **população**: guardas de cidades com mais de 500 mil habitantes tinham porte; entre 50 e 500 mil, só em serviço; as menores ficavam fora. Na **ADI 5538** (com a ADC 38 e a ADI 5948), o STF declarou **inconstitucionais** essas restrições.
+> [importante] Hoje, integrantes de **todas** as guardas municipais podem ter porte, **em serviço ou fora dele**, **qualquer que seja a população**. O tamanho da cidade não importa, o que inclui Mucambo.
+Condições (§ 3º): **formação funcional** em estabelecimento de ensino de atividade policial; **mecanismos de fiscalização e controle interno**; condições do regulamento; supervisão do Ministério da Justiça. O § 1º dá validade **nacional** aos incisos I, II, V e VI, e **não menciona o inciso III** nessa parte: para a guarda, a abrangência territorial segue o regulamento.
+> [atualizacao] Em **26/11/2026**, na **ADI 7717**, o STF **manteve** essas condições do § 3º. Negou o pedido de igualar o porte dos guardas ao das polícias. As exigências de formação, fiscalização e controle interno continuam válidas.
+> [pegadinha] O § 7º, sobre regiões metropolitanas “quando em serviço”, ainda aparece no texto. A tese do STF afastou a restrição por população. Se a questão pedir a **literalidade** da lei, leia com calma; se citar o **STF**, use a ADI 5538.
+**Caçador para subsistência** (§ 5º): morador de área rural, **maior de 25 anos**, que dependa da arma para alimentar a família; uma arma de uso permitido, tiro simples, 1 ou 2 canos, alma lisa, calibre **igual ou inferior a 16**. Outro uso: porte ilegal ou disparo.
+## Porte concedido a civis (art. 10)
+Competência da **Polícia Federal**, após autorização do **Sinarm**. Requer: **efetiva necessidade** por atividade de risco ou ameaça à integridade; requisitos do art. 4º; arma registrada. Perde a eficácia **automaticamente** se o portador for detido ou abordado **embriagado** ou sob efeito de substâncias.
+## Crimes do intervalo: arts. 12 e 13
+| Crime | Conduta | Pena |
+| **Posse irregular** (12) | Arma, acessório ou munição de uso **permitido**, sem registro, **em casa** ou no trabalho (titular) | Detenção, 1 a 3 anos, e multa |
+| **Omissão de cautela** (13) | Não impedir que **menor de 18** ou **pessoa com deficiência mental** se apodere da arma | Detenção, 1 a 2 anos, e multa |
+| Equiparada (13, parágrafo único) | Dono ou diretor de empresa de segurança **não registra ocorrência e não comunica à PF** a perda ou o roubo em **24 horas** | Mesma pena |
+- A omissão de cautela é crime **culposo**. Não admite tentativa.
+- **Registro vencido** de arma de uso permitido: para o STJ, a guarda em casa é irregularidade **administrativa**, e não crime.
+- Arma de uso **restrito** em casa: não é art. 12, e sim **art. 16** (amanhã).
+> [caso] Um policial deixa a pistola carregada sobre a mesa, e o filho de 10 anos a pega. Não houve disparo. Já há **omissão de cautela**: basta que a criança se apodere da arma.
+## Resumo
+- Sinarm: Ministério da Justiça, no âmbito da PF. Uso restrito: registro no Exército.
+- Registro = posse em casa ou no trabalho do titular. Porte = fora.
+- 25 anos para adquirir, com ressalvas; resposta em 30 dias úteis.
+- Guarda municipal: porte sem distinção por população (ADI 5538), com formação e controle interno.
+- Art. 12: detenção 1 a 3. Art. 13: detenção 1 a 2; menor de 18 ou deficiência mental.
+== BLOCO port | Ortografia, acentuação e crase
+fonte: https://www.academia.org.br/nossa-lingua/busca-no-vocabulario | Vocabulário Ortográfico da ABL
+fonte: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm | Decreto 6.583/2008 (Acordo Ortográfico)
+pontos: Uso de s, z, ss, ç, x, ch, j e g; Hífen após o Acordo; Regras de acentuação; Acentos que caíram e que ficaram; Crase: teste e casos proibidos; Crase facultativa
+youtube: acentuação gráfica regras concurso; hífen novo acordo ortográfico; crase regras macete casos proibidos; s ou z ortografia derivação
+---
+## Ortografia: siga a família da palavra
+| Regra | Exemplos |
+| **-izar** quando a base não tem S; **-isar** quando tem | real → realizar; **análise** → analisar; **pesquisa** → pesquisar |
+| **-ez, -eza** em substantivo de adjetivo | rápido → rapidez; belo → beleza |
+| **-ês, -esa** em origem ou título | francês, princesa |
+| Verbos em **-nder** dão **-nsão**; **-ter** dá **-tenção** | pretender → pretensão; deter → detenção |
+| **-ceder, -gredir, -primir** dão **SS** | conceder → concessão; agredir → agressão |
+| Depois de ditongo, usa-se **X** (em geral) | caixa, peixe |
+| Depois de **en** inicial, X (em geral) | enxada; mas encher (de cheio) |
+| **-agem, -igem, -ugem** com G | viagem (substantivo); **viajem** é verbo |
+Formas que caem: e**xc**eção, priv**i**légio, **e**mpecilho, rei**vi**ndicar, benefi**c**ente, asteris**co**, m**e**ndigo, me**te**orologia, ascen**s**ão, ob**s**e**ss**ão, pa**r**alisar.
+### Hífen essencial
+- Prefixo + **H**: usa hífen: anti-higiênico, super-homem.
+- **Vogais iguais**: usa: micro-ondas, anti-inflamatório. **Diferentes**: não usa: autoescola, infraestrutura.
+- Prefixo terminado em vogal + **R ou S**: dobra: antirroubo, autosserviço, minissaia.
+- **Consoantes iguais**: usa: inter-regional, sub-bairro.
+- **Ex, vice, recém, pré, pró, pós** (tônicos): usam: ex-prefeito, vice-diretor, recém-chegado.
+- **Co-** e **re-** em geral se juntam: coautor, cooperar, reeleição.
+## Acentuação: ache a sílaba tônica
+| Tipo | Acentuam-se | Exemplos |
+| **Proparoxítonas** | **Todas** | médico, trânsito, lâmpada |
+| **Oxítonas** | Terminadas em A, E, O (s), EM, ENS | sofá, você, avó, também, parabéns |
+| **Paroxítonas** | Terminadas em **L, N, R, X, PS, I(s), US, UM(uns), Ã(s), ÃO(s)** e **ditongo** | fácil, hífen, caráter, tórax, júri, vírus, álbum, órgão, **polícia** |
+| **Monossílabos tônicos** | Terminados em A, E, O (s) | pá, pé, pó |
+| **Hiatos** | **I ou U** tônicos sozinhos na sílaba ou com S | saída, saúde, país; mas **rainha** (antes de NH), juiz |
+> [pegadinha] Paroxítona terminada em **EM/ENS não** tem acento: item, itens, hifens, jovem. Hífen tem (termina em N), mas **hifens** não.
+### O que o Acordo mudou
+- Caiu o acento de **éi** e **ói** abertos nas **paroxítonas**: ideia, assembleia, heroico, jiboia. **Continua** nas oxítonas: herói, papéis, troféu.
+- Caiu o circunflexo de **oo** e **eem**: voo, enjoo, leem, veem, creem.
+- Caiu o trema: linguiça, tranquilo.
+- Caiu o acento de **feiura, baiuca** (I/U depois de ditongo em paroxítona).
+- **Permanecem**: **pôr** (verbo) x por; **pôde** (passado) x pode; **têm** e **vêm** (plural) x tem e vem; **mantém** (singular) x **mantêm** (plural).
+? “Eles têm direito e a lei os mantém.” Os acentos estão corretos?
+! Sim. “Têm” é plural (eles). “Mantém” é singular (a lei).
+## Crase
+**Crase** é a fusão de **a + a**: preposição **a** + artigo **a**, ou + pronome **a(s)**, ou + **aquele(s), aquela(s), aquilo**. O sinal é o acento **grave**.
+> [passo] Teste do masculino: troque a palavra feminina por uma masculina.
+> “Fui **à** escola” → “Fui **ao** colégio”. Apareceu **ao**: use crase.
+> “Visitei **a** escola” → “Visitei **o** colégio”. Apareceu só **o**: sem crase.
+Para lugares: “Vou a, volto **da**: crase há. Vou a, volto **de**: crase pra quê?” Vou **à** Bahia (volto da). Vou **a** Fortaleza (volto de). Com qualificação, muda: vou **à** Fortaleza das praias.
+| **Proibida** | Exemplo |
+| Antes de palavra **masculina** | a pé, a prazo |
+| Antes de **verbo** | começou a chover |
+| Antes de **pronomes** sem artigo (ela, esta, você, quem, cuja, Vossa Excelência) | referiu-se a ela |
+| Entre palavras **repetidas** | cara a cara |
+| **A** no singular + **plural** | referiu-se a pessoas |
+| Antes de **uma** (artigo indefinido) | entregou a uma aluna |
+| **Obrigatória** | Exemplo |
+| **Horas** determinadas | às 8h, à meia-noite |
+| **Locuções femininas** | à noite, à direita, à procura de, à medida que |
+| “À moda de” subentendido | bife à milanesa |
+| **Facultativa** | Exemplo |
+| Antes de nome próprio **feminino** | a/à Maria |
+| Antes de **possessivo feminino singular** | a/à minha mãe |
+| Depois de **até** | até a/à porta |
+> [pegadinha] “Das 8h **às** 12h” tem crase, pois há artigo em “das”. Já “**de** segunda **a** sexta” não tem. E “**desde as** 8h” e “**após as** 8h” não têm, porque já existe outra preposição.
+? “Refiro-me à servidora que chegou, e não àquele rapaz.” Está correto?
+! Sim. “Refiro-me **a** + **a** servidora” e “**a** + **a**quele”.
+## Resumo
+- -isar se a base tem S; -izar nos demais casos.
+- Prefixo + R/S: dobra a consoante. Vogais iguais ou H: hífen.
+- Todas as proparoxítonas têm acento. Ideia e assembleia não têm mais.
+- Têm e vêm no plural; mantém/mantêm.
+- Crase: troque por masculino; se der “ao”, use.
+- Nunca antes de verbo, masculino ou palavra repetida.
+== QUESTOES
+Q esp | Sinarm, registro e aquisição | M | Lei 10.826/2003, art. 1º
+O Sistema Nacional de Armas (Sinarm) foi instituído
++ no Ministério da Justiça, no âmbito da Polícia Federal. :: É o que dispõe o art. 1º.
+- no Ministério da Defesa, no âmbito do Exército. :: O Exército administra o Sigma.
+- na Presidência da República, no âmbito da Abin. :: A Abin não administra o sistema.
+- em cada Secretaria Estadual de Segurança Pública. :: A circunscrição do Sinarm é nacional.
+= Sinarm: Polícia Federal. Sigma: Comando do Exército.
+Q esp | Sinarm, registro e aquisição | M | Lei 10.826/2003, art. 3º, parágrafo único
+As armas de fogo de uso restrito, segundo a lei, serão registradas
++ no Comando do Exército. :: É a regra do parágrafo único do art. 3º.
+- na Polícia Civil do estado do proprietário. :: Não há essa previsão.
+- no Sinarm, como as de uso permitido. :: O registro das restritas é próprio do Exército.
+- no Ministério Público Federal. :: O Ministério Público não registra armas.
+= Permitido: Polícia Federal. Restrito: Comando do Exército.
+Q esp | Sinarm, registro e aquisição | A | Lei 10.826/2003, art. 4º
+Para adquirir arma de fogo de uso permitido, um cidadão apresentou certidões negativas, comprovou residência certa, ocupação lícita, capacidade técnica e aptidão psicológica. Conforme a lei, ainda deverá
++ declarar a efetiva necessidade. :: É exigência do caput do art. 4º.
+- provar que já sofreu crime violento. :: A lei não exige essa prova.
+- obter autorização do prefeito. :: A autorização de compra é expedida pelo Sinarm.
+- contratar seguro contra acidentes. :: Não há essa exigência.
+= Também não pode responder a inquérito policial ou processo criminal.
+Q esp | Posse e porte | A | Lei 10.826/2003, art. 5º
+Um vendedor, empregado de uma loja, levou para o trabalho a própria arma, registrada em seu nome e sem autorização de porte. Quanto ao registro, ele
++ não autoriza a conduta, pois o vendedor não é titular nem responsável legal. :: O art. 5º exige essa condição no local de trabalho.
+- autoriza a conduta, pois o local de trabalho é equiparado à residência. :: A equiparação alcança só o titular ou responsável legal.
+- autoriza a conduta, se o patrão concordar por escrito. :: A concordância do patrão não substitui a exigência legal.
+- não autoriza a conduta, pois arma nunca pode ficar em loja. :: Pode, se o proprietário da arma for o titular ou responsável.
+= Além disso, no trajeto ele portou a arma em via pública sem autorização.
+Q esp | Posse e porte | M | Lei 10.826/2003, art. 5º, § 5º
+Para os residentes em área rural, a posse da arma registrada é admitida
++ em toda a extensão do imóvel rural. :: É a equiparação feita pela Lei 13.870/2019.
+- somente no interior da casa-sede. :: A lei ampliou o conceito para todo o imóvel.
+- em qualquer imóvel rural do município. :: Limita-se ao respectivo imóvel.
+- nas estradas vicinais que ligam as propriedades. :: Estrada é via pública; exige porte.
+= A equiparação serve à posse; não cria porte em via pública.
+Q esp | Posse e porte | M | Lei 10.826/2003, art. 10, § 2º
+Um cidadão com porte válido foi abordado embriagado, com a arma na cintura. Nesse caso, a autorização de porte
++ perde automaticamente a eficácia. :: É a consequência prevista no § 2º do art. 10.
+- permanece válida até decisão judicial. :: A lei prevê efeito automático.
+- é suspensa por 30 dias. :: A lei não fala em suspensão por prazo.
+- só é afetada se houver disparo. :: A detenção ou abordagem nesse estado já basta.
+= Vale também para efeito de substâncias químicas ou alucinógenas.
+Q esp | Porte das guardas municipais | A | STF, ADI 5538
+Após o julgamento da ADI 5538 pelo Supremo Tribunal Federal, o porte de arma por integrantes de guarda municipal de cidade com 14 mil habitantes é
++ possível, pois foram afastadas as restrições baseadas na população. :: O STF declarou inconstitucional o critério populacional.
+- vedado, pois a lei só admite porte em cidades com mais de 50 mil habitantes. :: Essa restrição foi declarada inconstitucional.
+- possível apenas em serviço, por ter o município menos de 500 mil habitantes. :: A distinção por população também caiu nesse ponto.
+- vedado, pois guardas municipais são instituições civis. :: O caráter civil não impede o porte, previsto em lei.
+= Continuam exigíveis a formação funcional e os mecanismos de controle interno.
+Q esp | Porte das guardas municipais | M | Lei 10.826/2003, art. 6º, § 3º
+A autorização para o porte de arma das guardas municipais está condicionada
++ à formação funcional e à existência de mecanismos de fiscalização e controle interno. :: São condições do § 3º do art. 6º.
+- à aprovação individual pela Câmara Municipal. :: A Câmara não autoriza porte.
+- ao tempo mínimo de cinco anos no cargo. :: Não há esse requisito.
+- à inexistência de polícia militar no município. :: A atuação de outros órgãos é irrelevante.
+= A formação deve ocorrer em estabelecimento de ensino de atividade policial, com supervisão do Ministério da Justiça.
+Q esp | Porte das guardas municipais | A | Lei 10.826/2003, art. 28
+Aprovado em concurso, um guarda municipal de 22 anos pretende adquirir arma de fogo. Quanto ao limite de idade de 25 anos do art. 28, ele
++ está ressalvado, por integrar instituição do inciso III do art. 6º. :: O art. 28 menciona expressamente o inciso III.
+- deve aguardar, pois a regra não admite exceções. :: O próprio artigo traz ressalvas.
+- está ressalvado, desde que seja filho de militar. :: O parentesco não interessa.
+- deve aguardar, pois a ressalva só alcança as Forças Armadas. :: Alcança várias instituições, inclusive as guardas.
+= A ressalva é da idade. Os demais requisitos legais e regulamentares permanecem.
+Q esp | Crimes dos arts. 12 e 13 | M | Lei 10.826/2003, art. 12
+Em cumprimento de mandado judicial, encontrou-se na gaveta do quarto do morador um revólver de uso permitido, sem registro. O crime é de
++ posse irregular de arma de fogo de uso permitido. :: A arma estava no interior da residência.
+- porte ilegal de arma de fogo de uso permitido. :: O porte pressupõe estar fora da residência ou do trabalho de que é titular.
+- omissão de cautela. :: Exigiria que menor ou pessoa com deficiência mental se apoderasse da arma.
+- posse de arma de uso restrito. :: O enunciado informa que a arma é de uso permitido.
+= Posse irregular (art. 12): dentro de casa, uso permitido, sem registro. Pena: detenção, de 1 a 3 anos, e multa.
+Q esp | Crimes dos arts. 12 e 13 | M | Lei 10.826/2003, art. 13
+O proprietário deixou a arma registrada sobre a cama, e a sobrinha de 12 anos a pegou para brincar, sem disparar. A conduta do proprietário configura
++ omissão de cautela. :: Não observou o cuidado necessário para impedir que menor de 18 anos se apoderasse da arma.
+- fato atípico, por não ter havido disparo. :: O disparo não é exigido.
+- posse irregular de arma de fogo. :: A arma estava registrada.
+- disparo de arma de fogo tentado. :: Não houve conduta nesse sentido.
+= O crime é culposo e se consuma quando o menor se apodera da arma.
+Q esp | Crimes dos arts. 12 e 13 | A | Lei 10.826/2003, art. 13, parágrafo único
+O diretor de uma empresa de segurança descobriu o roubo de três revólveres sob sua guarda e deixou de registrar ocorrência e de comunicar à Polícia Federal. Segundo a lei, essas providências deveriam ocorrer
++ nas primeiras 24 horas depois de ocorrido o fato. :: É o prazo do parágrafo único do art. 13.
+- em até 30 dias úteis. :: É o prazo para resposta ao pedido de compra.
+- em até 72 horas. :: Prazo inexistente no dispositivo.
+- no relatório semestral ao Sinarm. :: A atualização semestral se refere à lista de empregados.
+= O descumprimento sujeita o responsável às penas da omissão de cautela.
+Q port | Ortografia e hífen | M | 
+Todas as palavras estão corretamente grafadas em:
++ exceção, privilégio, empecilho. :: As três seguem a ortografia oficial.
+- excessão, privilégio, empecilho. :: O correto é “exceção”.
+- exceção, previlégio, impecilho. :: O correto é “privilégio” e “empecilho”.
+- exceção, privilégio, impecilho. :: O correto é “empecilho”.
+= “Excesso” tem SS; “exceção” tem Ç. São palavras diferentes.
+Q port | Ortografia e hífen | A | 
+De acordo com o Acordo Ortográfico, está correto o emprego do hífen em
++ micro-ondas, autoescola e antirroubo. :: Vogais iguais: hífen; diferentes: junta; R depois de vogal: dobra.
+- microondas, auto-escola e anti-roubo. :: As três grafias contrariam as regras vigentes.
+- micro-ondas, auto-escola e antirroubo. :: “Autoescola” é sem hífen: O e E são vogais diferentes.
+- microondas, autoescola e anti-roubo. :: “Micro-ondas” exige hífen, e “antirroubo” dobra o R.
+= Iguais se separam; diferentes se juntam; R e S dobram.
+Q port | Acentuação | M | 
+As palavras “trânsito”, “polícia” e “também” são acentuadas por serem, respectivamente,
++ proparoxítona, paroxítona terminada em ditongo e oxítona terminada em “em”. :: Aplicam-se três regras diferentes.
+- paroxítona, proparoxítona e oxítona terminada em “m”. :: “Trânsito” tem a antepenúltima sílaba tônica.
+- proparoxítona, oxítona e paroxítona. :: Em “polícia”, a tônica é “lí”; em “também”, é a última.
+- oxítona, paroxítona terminada em ditongo e proparoxítona. :: “Trânsito” e “também” estão trocadas.
+= Localize a tônica primeiro: TRÂN-si-to; po-LÍ-cia; tam-BÉM.
+Q port | Acentuação | A | 
+Assinale a alternativa em que todas as palavras estão corretas segundo a ortografia vigente.
++ assembleia, voo, herói. :: As paroxítonas perderam o acento em “ei”; a oxítona “herói” o mantém.
+- assembléia, vôo, herói. :: “Assembleia” e “voo” não têm mais acento.
+- assembleia, voo, heroi. :: “Herói” é oxítona e mantém o acento.
+- assembleia, vôo, heróico. :: “Voo” e “heroico” não levam acento.
+= A queda atingiu “ei” e “oi” abertos só nas paroxítonas.
+Q port | Acentuação | M | 
+Complete: “Os guardas ........ o equipamento em dia, e o setor ........ o registro; ontem ele não ........ comparecer.” As formas corretas são
++ mantêm, mantém, pôde. :: Plural; singular; passado.
+- mantém, mantêm, pode. :: Troca singular e plural e usa o presente.
+- mantêm, mantém, pode. :: “Ontem” exige o passado “pôde”.
+- mantém, mantém, pôde. :: “Os guardas” exige “mantêm”.
+= Derivados de ter: singular com agudo (mantém), plural com circunflexo (mantêm).
+Q port | Crase | M | 
+O sinal de crase está corretamente empregado em:
++ A reunião começará às 14h, próximo à entrada principal. :: Hora determinada e “próximo a + a entrada”.
+- A reunião começará as 14h, à partir da próxima semana. :: Falta crase na hora, e não há crase antes de verbo.
+- O servidor foi à pé e chegou à tempo. :: “Pé” e “tempo” são masculinos.
+- Ele se referiu à ela durante à reunião. :: Não há crase antes de “ela”, e “durante” já é preposição.
+= Teste: próximo ao portão → próximo à entrada.
+Q port | Crase | A | 
+O uso do sinal de crase é facultativo em
++ Entregue o relatório à minha chefe. :: Antes de possessivo feminino singular, o artigo é opcional.
+- Chegaremos à noite. :: Locução adverbial feminina: obrigatória.
+- Obedeça à sinalização. :: Preposição exigida pelo verbo mais artigo: obrigatória.
+- Refiro-me àquela proposta. :: Fusão de “a” com “aquela”: obrigatória.
+= São facultativos: possessivo feminino singular, nome próprio feminino e depois de “até”.
+Q port | Crase | M | 
+Assinale a frase em que a ausência do sinal de crase está correta.
++ O atendimento é de segunda a sexta. :: Não há artigo: compare com “de janeiro a março”.
+- O atendimento é das 8h as 12h. :: Deveria ser “às 12h”, pois “das” contém artigo.
+- Ele agiu as pressas. :: Locução feminina: “às pressas”.
+- Vou a Bahia nas férias. :: Volta-se “da” Bahia: “vou à Bahia”.
+= Respeite o paralelismo: “de segunda a sexta” (sem artigo) e “das 8h às 12h” (com artigo).
+== CARDS
+esp | Onde funciona o Sinarm? => No Ministério da Justiça, no âmbito da Polícia Federal.
+esp | Onde se registra arma de uso restrito? => No Comando do Exército.
+esp | Três requisitos do art. 4º, além da efetiva necessidade? => Idoneidade; ocupação lícita e residência certa; capacidade técnica e aptidão psicológica.
+esp | O que autoriza o registro (CRAF)? => Manter a arma em casa ou no local de trabalho, se for titular ou responsável legal.
+esp | Posse x porte? => Posse: dentro da residência ou do trabalho do titular. Porte: fora desses locais.
+esp | O que decidiu o STF na ADI 5538? => Inconstitucionalidade das restrições ao porte das guardas baseadas na população.
+esp | Condições do porte das guardas (art. 6º, § 3º)? => Formação funcional, fiscalização e controle interno, regulamento e supervisão do Ministério da Justiça.
+esp | Idade geral para adquirir arma? => 25 anos, com ressalvas, inclusive para guardas municipais (art. 28).
+esp | Quem concede o porte a civis? => A Polícia Federal, após autorização do Sinarm.
+esp | Quando o porte perde a eficácia automaticamente? => Se o portador for detido ou abordado embriagado ou sob efeito de substâncias.
+esp | Pena da posse irregular (art. 12)? => Detenção, 1 a 3 anos, e multa.
+esp | Omissão de cautela: quem se apodera da arma? => Menor de 18 anos ou pessoa com deficiência mental. Detenção, 1 a 2 anos, e multa.
+port | Analisar e realizar: por que S e Z? => Análise já tem S; real não tem, e recebe -izar.
+port | Hífen: vogais iguais e diferentes? => Iguais: hífen (micro-ondas). Diferentes: sem hífen (autoescola).
+port | Ideia tem acento? => Não. Paroxítona com “ei” aberto perdeu o acento.
+port | Teste da crase? => Troque por palavra masculina: se aparecer “ao”, há crase.
+port | Crase antes de verbo? => Nunca.
+port | Crase facultativa em três casos? => Nome próprio feminino, possessivo feminino singular e depois de “até”.

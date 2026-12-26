@@ -1,0 +1,224 @@
+== BLOCO misto | Simulado da semana 8: primeira semana de revisão
+fonte: cp | Código Penal
+fonte: lei13022 | Lei 13.022/2014
+fonte: lei10826 | Lei 10.826/2003
+fonte: lei13869 | Lei 13.869/2019
+fonte: eca | Lei 8.069/1990
+fonte: lei11343 | Lei 11.343/2006
+pontos: Verbos que decidem crimes; Números do edital; Pares que confundem; Português; Informática; Matemática; Administração do tempo
+youtube: simulado guarda municipal questões inéditas; como fazer prova objetiva gestão do tempo; revisão final direito penal concurso
+---
+> [importante] **Roteiro de hoje**: 1) 25 minutos nesta síntese; 2) 20 questões em até 1 hora; 3) descanso; 4) **simulado completo** em **Simulados**, em até 3 horas, sem consulta e com celular longe. É o ensaio mais parecido com a prova: falta exatamente **uma semana**.
+## 1. Verbos que decidem
+| Verbo | Crime |
+| Subtrair | Furto ou roubo |
+| Constranger a entregar, com ameaça | Extorsão |
+| Exigir, em razão do cargo | Concussão |
+| Solicitar ou receber | Corrupção passiva |
+| Oferecer ou prometer | Corrupção ativa |
+| Deixar de praticar, por sentimento pessoal | Prevaricação |
+| Opor-se com violência | Resistência |
+| Perseguir **reiteradamente** | *Stalking* |
+? O servidor atrasa o processo porque um amigo pediu. Qual é o crime?
+! **Corrupção passiva privilegiada**: cedeu a pedido. Na prevaricação, o motivo é o interesse ou sentimento **do próprio** servidor.
+## 2. Números para fechar
+| Número | Assunto |
+| **0,4% / 0,3% / 0,2%** | Efetivo da guarda |
+| **50** | Corregedoria obrigatória acima desse efetivo, ou com arma |
+| **4 anos** | Direção externa da guarda |
+| **24 h** | Perda de arma por empresa de segurança: comunicar |
+| **1 a 5 anos / 1 a 6 meses** | Abuso de autoridade: inabilitação / suspensão do cargo |
+| **45 dias** | Internação provisória |
+| **40 g ou 6 plantas** | Presunção relativa de uso de maconha |
+| **5% e 2%** | Vagas: idosos e pessoas com deficiência |
+| **20 a 40** | Feminicídio e vicaricídio |
+| **24 a 30** | Latrocínio |
+| **4 a 10** | Furto de celular |
+## 3. Pares que confundem
+> [compare] **Posse** × **porte**: casa ou trabalho × trazer consigo.
+> **Omissão de cautela** × **art. 16**: descuido × entrega ao menor.
+> **Medida de proteção** × **socioeducativa**: criança ou adolescente em risco × adolescente que praticou ato infracional.
+> **Associação para o tráfico** × **associação criminosa**: 2 × 3 pessoas.
+> **Ouvidoria** × **corregedoria**: externa × interna.
+> **Abuso de autoridade** × **erro**: finalidade específica × engano sem essa intenção.
+> [pegadinha] Quando duas alternativas são iguais, exceto por **uma palavra**, o conhecimento cobrado é essa palavra: *deve/pode*, *até/no mínimo*, *preferencialmente/obrigatoriamente*.
+? “A guarda usará uniforme **obrigatoriamente** azul-marinho.” Certo ou errado?
+! Errado: **preferencialmente**.
+## 4. Português em seis linhas
+- *Não **se** trata* (palavra negativa atrai o pronome).
+- *Assistir **a**o jogo* (ver); *visar **a**o cargo* (ter como objetivo).
+- *Fazem dois anos* está errado: *faz*.
+- *Haviam pessoas* está errado: *havia*.
+- *À* + verbo: nunca.
+- “Que” entre vírgulas: todos; sem vírgulas: parte.
+## 5. Informática e Matemática
+Ransomware cobra resgate; backup **desconectado** ajuda na recuperação. =SOMA(A1:A3) inclui o meio; =SOMA(A1;A3), não.
+> [passo] Aumento de 30% seguido de desconto de 30%: 1,3 × 0,7 = 0,91. Perda de **9%**.
+## 6. Tempo de prova
+São 40 questões em 180 minutos.
+1. **Primeira volta** (cerca de 100 min): resolva o que domina, com 2 min e meio por questão.
+2. **Segunda volta** (cerca de 45 min): volte às marcadas.
+3. **Gabarito** (cerca de 20 min): preencha com calma e confira a cada cinco.
+4. **Reserva** (cerca de 15 min).
+> [caso] Quem gasta 9 minutos em uma conta difícil perde o tempo de três questões fáceis de mesmo valor. Todas valem 2,5 pontos.
+? O que fazer se faltar certeza entre duas alternativas?
+! Volte ao comando, elimine a que contém exagero ou contradiz a lei, marque e siga. Só mude a resposta se achar um **motivo concreto**.
+## Resumo
+- Identifique o verbo e a finalidade do agente.
+- Confira a palavra que muda entre alternativas.
+- Três voltas: fáceis, marcadas e gabarito.
+- Hoje, treine o relógio tanto quanto o conteúdo.
+== QUESTOES
+Q esp | Penal: consolidação | A | Código Penal, arts. 317, § 2º, e 319
+Um agente deixou de registrar infração para agradar a um amigo que lhe telefonou pedindo o favor, sem oferecer vantagem. O crime é de
++ corrupção passiva privilegiada. :: Cedeu a pedido de outrem.
+- prevaricação. :: Exige interesse ou sentimento pessoal próprio.
+- concussão. :: Nada foi exigido.
+- condescendência criminosa. :: Não se trata de subordinado.
+= Procure no enunciado a origem da motivação: pedido alheio ou sentimento do servidor.
+Q esp | Penal: consolidação | A | Código Penal, arts. 146, 147 e 158
+Sob grave ameaça, um homem obrigou a vizinha a assinar documento que lhe transferia um terreno. Pela finalidade econômica indevida, o crime é
++ extorsão. :: Previsão do art. 158.
+- ameaça. :: Houve mais que a promessa de mal.
+- constrangimento ilegal. :: A vantagem econômica torna o fato mais específico.
+- estelionato. :: Não houve engano.
+= O comportamento da vítima foi obtido pela intimidação.
+Q esp | Penal: consolidação | M | Código Penal, art. 121-A, § 2º
+A pena do feminicídio é aumentada de um terço até a metade se o crime é praticado
++ na presença virtual de filho da vítima. :: Art. 121-A, § 2º, III.
+- durante qualquer viagem do agressor. :: Não é causa prevista.
+- em dia de feriado nacional. :: Não é causa prevista.
+- sem uso de instrumento. :: Não é causa prevista.
+= Presença física ou virtual de ascendente ou descendente gera o aumento.
+Q esp | Guardas: revisão | A | Lei 13.022/2014, arts. 7º e 13
+Município de 40.000 habitantes tem guarda com 45 servidores que utilizam arma de fogo. A situação está de acordo com a Lei 13.022 se houver
++ corregedoria e ouvidoria. :: A arma exige corregedoria; a ouvidoria é sempre exigida.
+- somente ouvidoria. :: O uso de arma torna obrigatória a corregedoria.
+- somente corregedoria. :: A ouvidoria independe do efetivo.
+- redução do efetivo para 40. :: O limite é de 160 servidores.
+= O efetivo está regular: o limite é de 0,4% de 40.000 habitantes, ou 160 guardas.
+Q esp | Desarmamento: revisão | M | Lei 10.826/2003, art. 14
+Um motorista, sem autorização, transportava munição de uso permitido no porta-luvas, sem arma. Conforme a lei, a conduta
++ é porte ilegal, que inclui munição. :: O art. 14 menciona munição.
+- é irrelevante, pois faltava a arma. :: O tipo inclui acessório e munição.
+- é omissão de cautela. :: Não houve acesso de menor.
+- é posse em residência. :: Veículo não é residência nem local de trabalho nesse caso.
+= Os tribunais examinam situações de quantidade ínfima caso a caso.
+Q esp | Abuso: revisão | A | Lei 13.869/2019, arts. 1º, § 2º, e 8º
+Assinale a afirmação correta sobre abuso de autoridade.
++ A sentença penal que reconhece legítima defesa vincula a esfera disciplinar. :: Previsão do art. 8º.
+- Toda decisão reformada por tribunal caracteriza abuso. :: Divergência de interpretação não é crime.
+- O crime depende de representação do ofendido. :: A ação é pública incondicionada.
+- Apenas servidor efetivo pode cometê-lo. :: Qualquer agente público pode ser autor.
+= A absolvição por falta de provas não produz, em regra, o mesmo efeito.
+Q esp | ECA: revisão | M | Lei 8.069/1990, art. 18-A
+Um cuidador ridiculariza publicamente uma criança como forma de discipliná-la, sem tocá-la. No ECA, a conduta é
++ tratamento cruel ou degradante. :: Art. 18-A, parágrafo único, II.
+- castigo físico. :: Não houve uso da força física.
+- ato infracional. :: O autor é adulto.
+- medida de proteção. :: Medida protege, e não humilha.
+= Humilhar, ameaçar gravemente ou ridicularizar são os três verbos do inciso.
+Q esp | Drogas: revisão | A | Lei 11.343/2006, art. 33, § 3º
+Para o uso compartilhado, menos grave que o tráfico, a oferta da droga deve ser
++ eventual, sem lucro, a pessoa próxima, para uso conjunto. :: Os quatro requisitos são cumulativos.
+- habitual, sem lucro, a qualquer pessoa. :: Habitualidade e desconhecido afastam a figura.
+- eventual, com lucro, a pessoa do relacionamento. :: O lucro afasta a figura.
+- eventual, sem lucro, a desconhecidos em festa. :: Falta a relação pessoal.
+= A falta de um só requisito impede a aplicação do § 3º.
+Q esp | Proteção social: revisão | A | Lei 13.146/2015, art. 9º, § 1º
+O acompanhante de pessoa com deficiência também tem direito à prioridade
++ na fila de atendimento ao público. :: Art. 9º, § 1º.
+- na restituição do imposto de renda. :: A lei excetua esse ponto.
+- na tramitação de processos judiciais. :: A lei excetua esse ponto.
+- na nomeação em concurso público. :: Não é direito previsto no artigo.
+= A extensão existe para tornar efetivo o atendimento da pessoa acompanhada.
+Q esp | Art. 144: revisão | M | Constituição, art. 144, § 10
+A segurança viária, de acordo com a Constituição, tem por finalidade preservar a ordem pública e a incolumidade das pessoas e de seu patrimônio
++ nas vias públicas. :: Art. 144, § 10.
+- nas fronteiras nacionais. :: É campo próprio da Polícia Federal.
+- no interior dos presídios. :: É campo das polícias penais.
+- no espaço aéreo. :: Não é objeto do dispositivo.
+= Ela inclui educação, engenharia, fiscalização e o direito à mobilidade urbana eficiente.
+Q port | Concordância | M |
+Está de acordo com a norma-padrão a frase:
++ Havia muitos pedidos, e fazia dois dias que ninguém os analisava. :: Os dois verbos são impessoais.
+- Haviam muitos pedidos, e fazia dois dias que ninguém os analisava. :: “Haver” com sentido de existir fica no singular.
+- Havia muitos pedidos, e faziam dois dias que ninguém os analisava. :: “Fazer” com sentido de tempo fica no singular.
+- Haviam muitos pedidos, e faziam dois dias que ninguém os analisava. :: Os dois verbos estão errados.
+= Se trocar “haver” por “existir”, o verbo vai ao plural: existiam pedidos.
+Q port | Regência | A |
+Quanto à regência, está correta a frase:
++ Os guardas assistiram ao treinamento e obedeceram às regras. :: Ver: assistir a; obedecer a.
+- Os guardas assistiram o treinamento e obedeceram as regras. :: Faltam as preposições.
+- Os guardas assistiram ao treinamento e obedeceram as regras. :: Falta a preposição no segundo verbo.
+- Os guardas assistiram o treinamento e obedeceram às regras. :: Falta a preposição no primeiro verbo.
+= “Assistir” no sentido de ajudar aceita complemento sem preposição.
+Q port | Colocação pronominal | M |
+Segundo a norma-padrão, o pronome está bem colocado em:
++ Nunca se deve deixar a base sem registro. :: Palavra negativa atrai o pronome.
+- Nunca deve-se deixar a base sem registro. :: “Nunca” exige próclise.
+- Me entregaram o relatório ontem. :: Não se inicia frase com pronome átono.
+- Quando entregarem-me o relatório, avisarei. :: A conjunção subordinativa atrai o pronome.
+= Negação, relativo e conjunção subordinativa costumam atrair o pronome.
+Q port | Interpretação | A |
+Leia: “Quem apaga incêndios todos os dias raramente encontra tempo para revisar a instalação elétrica.” Em sentido figurado, a frase critica
++ a falta de prevenção na rotina. :: “Revisar a instalação” simboliza prevenir.
+- o trabalho dos bombeiros nas cidades. :: A frase usa imagem figurada.
+- a qualidade dos materiais elétricos. :: É elemento da metáfora.
+- a existência de emergências reais. :: Não se nega que existam.
+= Apagar incêndios significa resolver problemas urgentes.
+Q port | Conectivos | M |
+“Ainda que o efetivo seja reduzido, a escala será cumprida.” A expressão inicial indica
++ concessão. :: Equivale a “embora”.
+- causa. :: Não apresenta motivo.
+- conclusão. :: Não introduz resultado lógico.
+- finalidade. :: Não indica objetivo.
+= O obstáculo mencionado não impede o fato principal.
+Q info | Segurança | A |
+Arquivos de uma secretaria foram cifrados por criminosos, que exigem pagamento. A medida prévia que mais ajuda a recuperar os dados é
++ manter cópia de segurança testada e desconectada. :: O ataque não alcança cópia isolada.
+- usar janela anônima no navegador. :: Não protege arquivos.
+- guardar tudo na Lixeira. :: Não é cópia de segurança.
+- renomear os arquivos toda semana. :: Não impede a cifragem.
+= O ataque descrito é ransomware: cifra os dados e cobra resgate para liberá-los.
+Q info | Aplicativos | M |
+No Google Docs, para retornar o documento ao estado que tinha dois dias atrás, usa-se
++ o histórico de versões. :: Mostra e restaura versões anteriores.
+- a contagem de palavras. :: Apenas informa quantidade.
+- a orientação da página. :: Muda entre retrato e paisagem.
+- o modo de impressão. :: Não recupera conteúdo.
+= Quem tem permissão de edição pode consultar as versões.
+Q dir | Constitucional | A | Constituição, art. 5º, XVI
+Moradores pretendem fazer reunião pacífica e sem armas em uma praça onde não há outro evento marcado. A Constituição exige
++ apenas prévio aviso à autoridade competente. :: Art. 5º, XVI.
+- autorização escrita do prefeito. :: O direito independe de autorização.
+- pagamento de taxa de segurança. :: O texto não faz essa exigência.
+- aprovação da maioria dos vizinhos. :: Não há essa condição.
+= O aviso permite organizar o trânsito e não frustrar outra reunião já convocada.
+Q mat | Porcentagem | A |
+Um produto teve aumento de 30% e, depois, desconto de 30%. Em relação ao preço inicial, o preço final é
++ 9% menor. :: 1,30 × 0,70 = 0,91.
+- igual. :: As porcentagens têm bases diferentes.
+- 9% maior. :: O sentido da variação está invertido.
+- 60% maior. :: Somou os percentuais.
+= O desconto incide sobre um valor maior que o inicial.
+Q mat | Lógica | A |
+Sabe-se que: “Se a sirene toca, então a equipe sai”. Hoje a equipe não saiu. Conclui-se, necessariamente, que
++ a sirene não tocou. :: É a contrapositiva.
+- a sirene tocou. :: Contradiria a condicional.
+- a sirene está quebrada. :: Não há dado sobre isso.
+- a equipe estava de folga. :: Não há dado sobre isso.
+= De “se P, então Q” e “não Q” conclui-se “não P”.
+== CARDS
+esp | Atrasar ato por pedido de amigo? => Corrupção passiva privilegiada.
+esp | Obrigar, sob ameaça, a assinar documento com valor? => Extorsão.
+esp | Transportar só munição, sem autorização? => Pode ser crime do art. 14.
+esp | Legítima defesa reconhecida na sentença penal? => Vincula as esferas cível e disciplinar.
+esp | Acompanhante tem prioridade no imposto de renda? => Não.
+esp | Ridicularizar criança para educar? => Tratamento cruel ou degradante.
+dir | Reunião em praça: autorização? => Não; só aviso prévio.
+port | Haviam pessoas: certo? => Não. Havia pessoas.
+port | Obedecer: regência? => Obedecer a algo ou alguém.
+info | Melhor defesa contra perda por ransomware? => Backup testado e desconectado.
+mat | +30% e −30%? => Perda de 9%.
+mat | Se P então Q; não Q. Logo? => Não P.
