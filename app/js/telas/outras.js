@@ -1,10 +1,10 @@
-import { E, hoje, sit, nivel, revisoes, cartoesDevidos, des, bloco, config, questao, carregarDia, questaoMud, instantaneo, restaurar, errosAssunto } from '../estado.js';
+import { E, hoje, sit, nivel, revisoes, des, bloco, config, questao, carregarDia, questaoMud, instantaneo, restaurar, errosAssunto } from '../estado.js';
 import { DISC, br, pct, recuperada, sequencia, difDias } from '../logica.js';
 import { $, esc, mostrar, barra, SIT, plural } from '../ui.js';
 import { empacotar, validarBackup } from '../db.js';
 import { S, entrar, sair, sincronizar } from '../sinc.js';
 import { quiz } from '../quiz.js';
-import { fila } from '../cartoes.js';
+import { fila, baralhos } from '../cartoes.js';
 
 export function telaCalendario() {
   const h = hoje(), sem = [...new Set(E.indice.dias.map(d => d.semana))];
@@ -33,9 +33,8 @@ async function sessao(id) {
 }
 
 export function telaCartoes() {
-  const ids = cartoesDevidos();
-  mostrar(`<h1>Cartões</h1><p class="fraco">Entram na fila os cartões dos conteúdos que você já leu. Os mais difíceis vêm primeiro.</p><div class="acoes"><label>Disciplina <select data-a="d"><option value="">Todas</option>${Object.entries(DISC).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></label></div><div id="fila"></div>`,
-  { d: s => fila($('#fila'), ids.filter(i => !s.value || E.cmeta.get(i).disc === s.value)) }); fila($('#fila'), ids);
+  mostrar(`<h1>Cartões</h1><p class="fraco">Entram na fila os cartões dos conteúdos que você já leu. Os mais difíceis vêm primeiro. <span class="conta"><b class="nova">novos</b><b class="apr">errados</b><b class="rev">a revisar</b></span></p><div class="baralhos" role="group" aria-label="Baralhos"></div><div id="fila"></div>`);
+  baralhos($('.baralhos'), $('#fila'));
 }
 
 export async function telaErros() {

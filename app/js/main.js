@@ -21,7 +21,7 @@ addEventListener('sinc', mostrarNuvem);
 addEventListener('progresso-remoto', () => { atualizarNotas(); if (/^#?\/?(calendario|revisoes|painel)?$/.test(location.hash)) rota(); });
 addEventListener('falha-gravacao', () => avisar('Não foi possível salvar o progresso. Exporte um backup em “Backup” e verifique o espaço em disco.'));
 $('#menu').onclick = () => { const o = $('#nav').classList.toggle('aberto'); $('#menu').setAttribute('aria-expanded', o); };
-$('#tema').onclick = () => { const r = document.documentElement, escuro = r.dataset.tema ? r.dataset.tema === 'escuro' : matchMedia('(prefers-color-scheme:dark)').matches; r.dataset.tema = localStorage.tema = escuro ? 'claro' : 'escuro'; };
+$('#tema').onclick = () => { const r = document.documentElement, escuro = r.dataset.tema === 'escuro'; r.dataset.tema = localStorage.papel = escuro ? 'claro' : 'escuro'; };
 try {
   await iniciar(); ligarAcoes(); ligarMarcador(); ligarPosicao();
   const f = difDias(hoje(), E.indice.prova); $('#contagem').textContent = f > 0 ? `${f} dias para a prova` : '';

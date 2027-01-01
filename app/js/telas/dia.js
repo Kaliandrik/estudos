@@ -3,6 +3,7 @@ import { DISC, br, difDias, sequencia } from '../logica.js';
 import { $, esc, mostrar, SIT, tela, texto, plural } from '../ui.js';
 import { quiz } from '../quiz.js';
 import { fila } from '../cartoes.js';
+import { pautar } from '../caderno.js';
 import { criarSimulado } from './simulados.js';
 const nomeBloco = b => b.disc === 'misto' ? 'Revisão' : DISC[b.disc];
 
@@ -52,7 +53,7 @@ function leitura(el, b, d) {
   <h2><label for="notas">Minhas anotações</label></h2><textarea id="notas" data-a="notas">${esc(st.notas)}</textarea>
   <div class="acoes" id="fimleitura">${botaoLido(st)}</div>`;
   for (const m of st.marcas) if (m.txt) destacar(m);
-  if (st.pos) { const p = $(`[data-bl="${st.pos}"]`); if (p) p.scrollIntoView({ block: 'start' }); }
+  pautar(); if (st.pos) { const p = $(`[data-bl="${st.pos}"]`); if (p) p.scrollIntoView({ block: 'start' }); }
 }
 const botaoLido = st => st.lido ? `<span class="tag concluido">Lido em ${br(st.lido)}</span><button data-a="desler">Desfazer</button><a class="bt pri" href="#/dia/${atual.d.data}/questoes">Ir para as questões</a>` : '<button class="pri" data-a="ler">Concluir leitura e agendar revisões</button>';
 function htmlBloco(x, i, marcas) {

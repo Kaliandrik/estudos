@@ -8,7 +8,7 @@ import { networkInterfaces } from 'node:os';
 const R = join(dirname(fileURLToPath(import.meta.url)), '..'), APP = join(R, 'app');
 const arg = process.argv, rede = arg.includes('--rede'), PORTA = +(arg[arg.indexOf('--porta') + 1] || 0) || 4127;
 const BK = process.env.GCM_BACKUPS || join(R, 'backups', 'progresso');
-const TIPO = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
+const TIPO = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
 const fim = (res, c, t = '', tipo = 'text/plain') => { res.writeHead(c, { 'content-type': tipo + '; charset=utf-8', 'cache-control': 'no-cache', 'x-content-type-options': 'nosniff' }); res.end(t); };
 let fila = Promise.resolve();
 
